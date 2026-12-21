@@ -1,0 +1,16 @@
+{
+  "name": "anime-krillion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test.js",
+    "validate-data": "node test.js",
+    "build": "node test.js && node build.js",
+    "preview": "node build.js",
+    "dev": "node build.js && node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

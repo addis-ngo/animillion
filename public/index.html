@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content"><title>Anime Krillion</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="view" data-mode="home">
+<div id="land">
+<canvas id="world" width="480" height="174" aria-label="Animated route"></canvas>
+<h1 id="logo">ANIME <em>KRILLION</em></h1>
+</div>
+<header>
+<div class="badge"><small>DISTANCE</small><strong id="score">0 m</strong></div>
+<div class="progress"><div id="blocks"></div><span id="counter">DAILY RUN</span></div>
+<div class="badge right"><small>DAILY</small><strong id="date"></strong></div>
+</header>
+<div id="track"><button id="jump" hidden>Skip animation</button></div>
+<div id="deck">
+<div id="panel" aria-live="polite"></div>
+<div id="bar"><button id="prev" aria-label="Previous character">‹</button><button id="choose"><span id="who"></span><small id="series"></small></button><button id="next" aria-label="Next character">›</button><button id="edit">Scenarios</button><button id="sound" aria-label="Toggle sound"></button><button id="help" aria-label="How to play">?</button></div>
+<footer id="legend"></footer>
+</div></main><dialog id="pop"></dialog>
+<script src="rules.js"></script><script src="art.js"></script><!--BANK--><script src="app.js"></script></body></html>

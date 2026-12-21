@@ -1,0 +1,51 @@
+const TEST_REPLAY=true
+const tiers=['common','uncommon','rare','mythic','legendary'],meters=[100,200,350,550,800]
+function norm(s){return s.replaceAll('♀','female').replaceAll('♂','male').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')}
+function edits(a,b){
+let M=Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i||j))
+for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){
+M[i][j]=Math.min(M[i-1][j]+1,M[i][j-1]+1,M[i-1][j-1]+Number(a[i-1]!==b[j-1]))
+if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])M[i][j]=Math.min(M[i][j],M[i-2][j-2]+1)}
+return M[a.length][b.length]}
+function match(q,input){
+let a=norm(input),min=4,best=null
+if(!a)return {}
+for(let ans of q.answers)for(let word of [ans.name,...ans.aliases]){
+let b=norm(word);if(a===b)return {ans}
+let len=Math.min(a.length,b.length),cap=len<4?0:len<8?1:len<13?2:3
+if(!cap||absDiff(a.length,b.length)>cap)continue
+let n=edits(a,b)
+if(n>cap||n*4>Math.max(a.length,b.length))continue
+if(n<min){min=n;best=ans.name}else if(n===min&&best!==ans.name)best=null
+}
+return {hint:best,ambiguous:!best&&min<4}}
+function absDiff(x,y){return Math.abs(x-y)}
+function questions(bank,day){
+let pools=['casts','letters','themes','specific'].map((c,i)=>{
+let p=bank.prompts.filter(x=>x.category===c),seed=2007+i
+for(let j=p.length-1;j;j--){seed=seed*16807%2147483647;let z=seed%(j+1);[p[z],p[j]]=[p[j],p[z]]}
+let start=day*(i?1:3)+Math.floor((day+3-i)/4)
+return Array.from({length:(i?1:3)+Number(day%4===i)},(_,j)=>p[(start+j)%p.length])})
+let out=pools.flat();return out.slice(day%7).concat(out.slice(0,day%7))}
+function play(bank,state,cmd,now=Date.now()){
+let day=Math.floor(now/86400000),s=state||{day,rows:[],total:0,deadline:0}
+if(s.day!==day&&(s.rows.length===7||!s.deadline&&!s.rows.length||now>=day*86400000+900000))return play(bank,null,{action:'sync'},now)
+// Temporary testing mode. Keep the first completed run intact.
+if(TEST_REPLAY&&cmd.action==='replay'&&s.day===day&&cmd.day===day&&s.rows.length===7&&cmd.index===7){
+ s={day,rows:[],total:0,deadline:now+25000,firstRun:s.firstRun||s.rows}
+}
+let i=s.rows.length,q=questions(bank,s.day)[i],msg='',suggest=''
+if(i<7){
+let valid=cmd.index===i&&cmd.day===s.day
+if(valid&&cmd.action==='start'&&!s.deadline)s.deadline=now+25000
+if(s.deadline&&(now>=s.deadline||valid&&['answer','skip'].includes(cmd.action))){
+let miss=now>=s.deadline?'Time up':cmd.action==='skip'?'Skipped':''
+let {ans,hint,ambiguous}=miss?{}:match(q,String(cmd.input||'').slice(0,100))
+if(miss||ans){
+let points=ans?meters[tiers.indexOf(ans.rarity)]:0
+s.rows.push({prompt:q.prompt,name:miss||ans.name,tier:ans?.rarity||'',points});s.total+=points;s.deadline=0
+}else if(hint)suggest=hint
+else msg=ambiguous?'Try a more specific name.':'Not in today’s list. Try another spelling or answer.'
+}}
+return {state:s,now,prompt:s.deadline?q.prompt:'',suggest,msg}}
+if(typeof module!=='undefined')module.exports={play,questions,match,norm}
