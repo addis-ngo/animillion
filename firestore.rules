@@ -1,0 +1,162 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Shared hardened primitives
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId && request.auth.token.email_verified == true;
+    }
+
+    // Validation blueprint: UserProfile (matches firebase-blueprint.json verbatim)
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'displayName', 'email', 'photoURL',
+          'bestScore', 'bestDistance', 'totalRuns', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'displayName', 'email', 'photoURL',
+          'bestScore', 'bestDistance', 'totalRuns', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string
+        && data.ownerId.size() <= 128
+        && data.ownerId.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.ownerId == userId
+        && data.displayName is string
+        && data.displayName.size() <= 120
+        && data.email is string
+        && data.email.size() <= 254
+        && data.photoURL is string
+        && data.photoURL.size() <= 512
+        && data.bestScore is int
+        && data.bestScore >= 0
+        && data.bestScore <= 560
+        && data.bestDistance is int
+        && data.bestDistance >= 0
+        && data.bestDistance <= 5600
+        && data.bestScore * 10 == data.bestDistance
+        && data.totalRuns is int
+        && data.totalRuns >= 0
+        && data.totalRuns <= 1000000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Validation blueprint: RunRecord (matches firebase-blueprint.json verbatim)
+    function isValidRunRecord(data, userId) {
+      return data.keys().hasAll([
+          'ownerId', 'dayKey', 'distance', 'score', 'promptsCompleted', 'characterId',
+          'commonCount', 'uncommonCount', 'rareCount', 'mythicCount', 'legendaryCount',
+          'bestAnswer', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'dayKey', 'distance', 'score', 'promptsCompleted', 'characterId',
+          'commonCount', 'uncommonCount', 'rareCount', 'mythicCount', 'legendaryCount',
+          'bestAnswer', 'createdAt'
+        ])
+        && data.ownerId is string
+        && data.ownerId.size() <= 128
+        && data.ownerId.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.ownerId == userId
+        && data.dayKey is string
+        && data.dayKey.size() == 10
+        && data.dayKey.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && data.distance is int
+        && data.distance >= 0
+        && data.distance <= 5600
+        && data.score is int
+        && data.score >= 0
+        && data.score <= 560
+        && data.score * 10 == data.distance
+        && data.promptsCompleted is int
+        && data.promptsCompleted == 7
+        && data.characterId is int
+        && (data.characterId == 1 || data.characterId == 2)
+        && data.commonCount is int && data.commonCount >= 0 && data.commonCount <= 7
+        && data.uncommonCount is int && data.uncommonCount >= 0 && data.uncommonCount <= 7
+        && data.rareCount is int && data.rareCount >= 0 && data.rareCount <= 7
+        && data.mythicCount is int && data.mythicCount >= 0 && data.mythicCount <= 7
+        && data.legendaryCount is int && data.legendaryCount >= 0 && data.legendaryCount <= 7
+        && (data.commonCount + data.uncommonCount + data.rareCount + data.mythicCount + data.legendaryCount) <= 7
+        && data.bestAnswer is string
+        && data.bestAnswer.size() <= 100
+        && data.createdAt is timestamp;
+    }
+
+    // Owner-only private profile & aggregate stats
+    match /users/{userId} {
+      allow get: if isVerifiedOwner(userId) && isValidId(userId);
+      allow list: if false;
+      allow create: if isVerifiedOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().email == request.auth.token.email
+        && incoming().bestScore == 0
+        && incoming().bestDistance == 0
+        && incoming().totalRuns == 0
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action 1: Refresh Google profile metadata
+          (incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'photoURL', 'updatedAt'])
+            && incoming().email == request.auth.token.email)
+          ||
+          // Action 2: Atomically record a completed run's stats update
+          (incoming().diff(existing()).affectedKeys().hasOnly(['bestScore', 'bestDistance', 'totalRuns', 'updatedAt'])
+            && incoming().totalRuns == existing().totalRuns + 1
+            && incoming().bestScore >= existing().bestScore
+            && incoming().bestDistance >= existing().bestDistance)
+        );
+      allow delete: if false;
+
+      // Server-managed future paid tier & feature entitlements (client READ-ONLY)
+      match /entitlements/{entitlementId} {
+        allow get: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(entitlementId);
+        allow list, create, update, delete: if false;
+      }
+
+      // Immutable completed 7-prompt run summaries
+      match /runs/{runId} {
+        allow get: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(runId);
+        allow list: if isSignedIn()
+          && request.auth.uid == userId
+          && request.auth.token.email_verified == true
+          && resource.data.ownerId == request.auth.uid;
+        allow create: if isVerifiedOwner(userId)
+          && isValidId(userId)
+          && isValidId(runId)
+          && isValidRunRecord(incoming(), userId)
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId))
+          && getAfter(/databases/$(database)/documents/users/$(userId)).data.totalRuns
+            == get(/databases/$(database)/documents/users/$(userId)).data.totalRuns + 1;
+        allow update, delete: if false;
+      }
+    }
+  }
+}

@@ -125,22 +125,94 @@ function hideBubble(){
 }
 
 const label=x=>x.charAt(0).toUpperCase()+x.slice(1)
-function markSound(){$('sound').innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3z"/><path d="'+(sound?'M15 9q3 3 0 6M18 5q7 7 0 14':'M16 9l6 6m0-6l-6 6')+'"/></svg>'}
-markSound()
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+let settingsOpen=false,wasSignedIn=false,acctBound=false
 function beep(f){if(!sound||!window.AudioContext)return;audio??=new AudioContext();let a=audio.createOscillator(),g=audio.createGain();a.type='square';a.frequency.value=f;g.gain.value=.045;g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.17);a.connect(g).connect(audio.destination);a.start();a.stop(audio.currentTime+.18)}
-$('sound').onclick=()=>{sound=!sound;localStorage.mute=sound?'0':'1';markSound();beep(600)}
+function markSettingsBtn(){
+ const btn=$('settings');if(!btn)return
+ const st=window.AKAccount?.getState?.()
+ const dot=btn.querySelector('.acct-dot')
+ const signedIn=Boolean(st?.user)
+ btn.classList.toggle('signed-in',signedIn)
+ if(dot)dot.hidden=!signedIn
+}
+function renderSettingsContent(){
+ const st=window.AKAccount?.getState?.()||{ready:false,available:false,user:null,profile:null,entitlements:{tier:'free',features:[]},runs:[],busy:false,error:'',syncNote:''}
+ const tier=String(st.entitlements?.tier||'free').toUpperCase()
+ const soundLabel=sound?'ON':'OFF'
+ let acctHtml=''
+ if(st.user){
+  const displayName=esc(st.user.displayName||'Player')
+  const email=esc(st.user.email||'')
+  const initial=esc((st.user.displayName||st.user.email||'P').charAt(0).toUpperCase())
+  const avatar=st.user.photoURL?'<img class="stg-avatar" src="'+esc(st.user.photoURL)+'" alt="" referrerpolicy="no-referrer">':'<span class="stg-avatar stg-initial">'+initial+'</span>'
+  const bestScore=Number(st.profile?.bestScore||0).toLocaleString('en-US')
+  const bestDist=Number(st.profile?.bestDistance||0).toLocaleString('en-US')
+  const totalRuns=Number(st.profile?.totalRuns||0).toLocaleString('en-US')
+  const runsHtml=st.runs.length
+   ?'<div class="stg-runs">'+st.runs.slice(0,5).map(r=>'<div class="stg-run"><span class="stg-run-day">'+esc(r.dayKey)+' · '+esc(names[r.characterId]||'Runner')+'</span><b>'+Number(r.score||0)+' pts</b><small>'+Number(r.distance||0).toLocaleString('en-US')+' m'+(r.bestAnswer?' · '+esc(r.bestAnswer):'')+'</small></div>').join('')+'</div>'
+   :'<p class="stg-empty">Complete a 7-prompt run to save it here.</p>'
+  acctHtml='<div class="stg-profile">'+avatar+'<div class="stg-user"><strong>'+displayName+'</strong><small>'+email+'</small></div></div>'
+   +'<div class="stg-stats"><div class="stg-stat"><small>BEST SCORE</small><strong>'+bestScore+'</strong></div><div class="stg-stat"><small>BEST DIST</small><strong>'+bestDist+' m</strong></div><div class="stg-stat"><small>RUNS</small><strong>'+totalRuns+'</strong></div></div>'
+   +'<div class="stg-subhead">RECENT RUNS</div>'+runsHtml
+   +'<button id="stgSignOut" class="stg-btn" '+(st.busy?'disabled':'')+'>'+(st.busy?'Updating…':'Sign out')+'</button>'
+ }else{
+  acctHtml='<p class="stg-desc">Sign in with your Google email to save your scores, run history, and future upgrades.</p>'
+   +'<button id="stgSignIn" class="stg-google" '+(st.busy||!st.ready?'disabled':'')+'>'
+   +'<span class="stg-g" aria-hidden="true">G</span>'
+   +(st.busy?'Signing in…':(!st.ready?'Loading account…':'Sign in with Google'))
+   +'</button>'
+ }
+ const feedbackHtml=(st.error?'<p class="stg-err" role="alert">'+esc(st.error)+'</p>':'')
+  +(st.syncNote?'<p class="stg-note">'+esc(st.syncNote)+'</p>':'')
+ const html=''
+  +'<section class="stg-section"><div class="stg-label">ACCOUNT</div><div class="stg-card">'+acctHtml+feedbackHtml+'</div></section>'
+  +'<section class="stg-section"><div class="stg-label">PREFERENCES</div><div class="stg-card stg-pref"><div><strong>Sound Effects</strong><small>Arcade beeps &amp; transitions</small></div><button id="stgSound" class="stg-toggle '+(sound?'on':'')+'" aria-pressed="'+sound+'">'+soundLabel+'</button></div></section>'
+  +'<section class="stg-section"><div class="stg-label">UPGRADES <span class="stg-tier">'+esc(tier)+'</span></div><div class="stg-card stg-upgrade"><span class="stg-lock" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="4" y="2" width="8" height="2"/><rect x="3" y="4" width="2" height="3"/><rect x="11" y="4" width="2" height="3"/><rect x="2" y="7" width="12" height="7"/><rect x="7" y="9" width="2" height="3" fill="#0c172c"/></svg></span><div><strong>Upgrades — Coming Soon</strong><small>Future paid features and unlocks will link directly to your signed-in account.</small></div></div></section>'
+ dialog('Settings',html)
+ settingsOpen=true
+ const soundBtn=$('stgSound')
+ if(soundBtn)soundBtn.onclick=()=>{sound=!sound;localStorage.mute=sound?'0':'1';beep(600);renderSettingsContent()}
+ const inBtn=$('stgSignIn')
+ if(inBtn)inBtn.onclick=()=>{window.AKAccount?.signIn?.()}
+ const outBtn=$('stgSignOut')
+ if(outBtn)outBtn.onclick=()=>{window.AKAccount?.signOut?.()}
+}
+function openSettings(){
+ renderSettingsContent()
+ const st=window.AKAccount?.getState?.()
+ if(st?.user&&!st.busy)window.AKAccount?.refresh?.()
+}
+function bindAccount(){
+ if(acctBound||!window.AKAccount)return
+ acctBound=true
+ window.AKAccount.subscribe(st=>{
+  markSettingsBtn()
+  const signedIn=Boolean(st.user)
+  if(signedIn&&!wasSignedIn&&s?.rows.length===7&&!s.deadline){
+   window.AKAccount.recordCompletedRun(s,id)
+  }
+  wasSignedIn=signedIn
+  if(settingsOpen&&pop.open)renderSettingsContent()
+ })
+ markSettingsBtn()
+}
+addEventListener('load',bindAccount)
+setTimeout(bindAccount,120)
 function change(n){id=n===0?2:n===3?1:n;localStorage.runner=id;$('who').textContent=names[id];$('series').textContent=series[id];beep(490);if(s?.rows.length===7)results()}
 $('prev').onclick=()=>change(id-1);$('next').onclick=()=>change(id+1)
 $('who').textContent=names[id];$('series').textContent=series[id]
-function dialog(title,html){pop.innerHTML='<div class="spread"><h2>'+title+'</h2><button id="close" aria-label="Close">×</button></div>'+html;$('close').onclick=closePopup;if(!pop.open)pop.showModal()}
-pop.onclose=()=>preview=null
+function dialog(title,html){settingsOpen=title==='Settings';pop.innerHTML='<div class="spread"><h2>'+title+'</h2><button id="close" aria-label="Close">×</button></div>'+html;$('close').onclick=closePopup;if(!pop.open)pop.showModal()}
+pop.onclose=()=>{preview=null;settingsOpen=false}
 function closePopup(){
  if(reduce.matches)return pop.close()
  const a=pop.animate([{opacity:1,translate:'0 0'},{opacity:0,translate:'0 10px'}],{duration:145})
  a.onfinish=()=>pop.close()
 }
 pop.oncancel=e=>{e.preventDefault();closePopup()}
+$('settings').onclick=openSettings
 $('help').onclick=()=>{
+ settingsOpen=false
 dialog('How to play','<p>Answer seven anime prompts. You get 25 seconds each. Try another answer as often as you like until one is accepted or time runs out. Confirm suggested spellings before time expires.</p>'+tiers.map((x,i)=>'<div class="result"><b class="tier-pts">+'+meters[i]+' m</b><span class="tier-key"><i class="tier-dot" style="background:'+palette[i]+'"></i>'+label(x)+'</span></div>').join('')+'<p>Rarity is hand-ranked. Each runner travels the same distance through a different story. Switch between rounds. The daily run resets at midnight UTC.</p><p><small>Character art adapted from player-supplied references, including the My Hero Academia Vigilantes Vol. 2 Villain Organization pixel-art sheet (DeviantArt, Plus Ultra).</small></p>')
 }
 function choose(n=id){
@@ -301,6 +373,9 @@ mode('end')
 panel.innerHTML=''
 if(TEST_REPLAY){
  button('Play Again',()=>act('replay'))
+}
+if(s?.rows.length===7&&!s.deadline){
+ window.AKAccount?.recordCompletedRun?.(s,id)
 }
 }
 // Fade outgoing controls at their last screen coordinates, without delaying input.

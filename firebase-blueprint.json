@@ -1,0 +1,194 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private player profile, aggregate stats, and timestamps owned by an authenticated Google user.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the account owner."
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Player display name from Google profile."
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "Player verified Google email address (PII, owner-only)."
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 512,
+          "description": "Optional Google avatar URL (or empty string)."
+        },
+        "bestScore": {
+          "type": "number",
+          "description": "Highest run score achieved (distance divided by 10)."
+        },
+        "bestDistance": {
+          "type": "number",
+          "description": "Highest run distance in meters achieved."
+        },
+        "totalRuns": {
+          "type": "number",
+          "description": "Total completed 7-prompt runs saved to this account."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "displayName",
+        "email",
+        "photoURL",
+        "bestScore",
+        "bestDistance",
+        "totalRuns",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "EntitlementStatus": {
+      "title": "EntitlementStatus",
+      "description": "Server-managed future paid tier and feature entitlements (read-only to clients).",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the account owner."
+        },
+        "tier": {
+          "type": "string",
+          "enum": ["free", "supporter", "pro"],
+          "maxLength": 32,
+          "description": "Current plan tier."
+        },
+        "features": {
+          "type": "array",
+          "description": "Bounded list of unlocked feature keys."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when entitlements were last updated."
+        }
+      },
+      "required": ["ownerId", "tier", "features", "updatedAt"]
+    },
+    "RunRecord": {
+      "title": "RunRecord",
+      "description": "Immutable completed 7-prompt daily run summary saved to a player's history.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the account owner."
+        },
+        "dayKey": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "UTC date string for the run (YYYY-MM-DD)."
+        },
+        "distance": {
+          "type": "number",
+          "description": "Total meters traveled (0 to 5600)."
+        },
+        "score": {
+          "type": "number",
+          "description": "Run score equal to distance divided by 10 (0 to 560)."
+        },
+        "promptsCompleted": {
+          "type": "number",
+          "description": "Completed prompt count (always 7)."
+        },
+        "characterId": {
+          "type": "number",
+          "description": "Selected runner ID (1 for Ichigo, 2 for Deku)."
+        },
+        "commonCount": {
+          "type": "number",
+          "description": "Count of common answers (0 to 7)."
+        },
+        "uncommonCount": {
+          "type": "number",
+          "description": "Count of uncommon answers (0 to 7)."
+        },
+        "rareCount": {
+          "type": "number",
+          "description": "Count of rare answers (0 to 7)."
+        },
+        "mythicCount": {
+          "type": "number",
+          "description": "Count of mythic answers (0 to 7)."
+        },
+        "legendaryCount": {
+          "type": "number",
+          "description": "Count of legendary answers (0 to 7)."
+        },
+        "bestAnswer": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Highest-rarity accepted answer name from the run (or empty string)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the run was recorded."
+        }
+      },
+      "required": [
+        "ownerId",
+        "dayKey",
+        "distance",
+        "score",
+        "promptsCompleted",
+        "characterId",
+        "commonCount",
+        "uncommonCount",
+        "rareCount",
+        "mythicCount",
+        "legendaryCount",
+        "bestAnswer",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Owner-only player profile document storing Google account metadata, best score, best distance, and total runs."
+    },
+    "/users/{userId}/entitlements/{entitlementId}": {
+      "schema": {
+        "$ref": "#/entities/EntitlementStatus"
+      },
+      "description": "Owner-readable, client-immutable future paid tier and unlocked features status."
+    },
+    "/users/{userId}/runs/{runId}": {
+      "schema": {
+        "$ref": "#/entities/RunRecord"
+      },
+      "description": "Immutable completed 7-prompt run summaries belonging to the player."
+    }
+  }
+}
