@@ -277,7 +277,7 @@ function loadPlfAssets(){
 }
 loadPlfAssets()
 // Player-supplied sprites for Yhwach, Ulquiorra, Deku, Stain, All Might, and Lady Nagant.
-const batch3Art={yhwach:null,ulquiorra:null,aizen:null,dekuIdle:null,dekuRun:null,stain:null,allmight:null,nagant:null,eri:null,overhaul:null}
+const batch3Art={yhwach:null,ulquiorra:null,aizen:null,dekuIdle:null,dekuRun:null,stain:null,allmight:null,nagant:null,eri:null,overhaul:null,ginjo:null,fktCrowd:null}
 function spansToGrid(sp){
  const g=Array.from({length:sp.h},()=>Array(sp.w).fill(null))
  for(let i=0;i<sp.spans.length;i++){
@@ -366,7 +366,7 @@ function loadBatch3Assets(){
    const W=img.naturalWidth,H=img.naturalHeight
    const off=document.createElement('canvas');off.width=W;off.height=H
    const octx=off.getContext('2d',{willReadFrequently:true});octx.drawImage(img,0,0,W,H)
-   cb(octx.getImageData(0,0,W,H).data,W)
+   cb(octx.getImageData(0,0,W,H).data,W,H)
   }
   img.src=src
  }
@@ -396,6 +396,192 @@ function loadBatch3Assets(){
  load('/assets/aistudio/image_8f6565ba.png',(data,W)=>{
   batch3Art.aizen=extractSharpSprite(data,W,98,133,1157,1083,74,4,0,false,false,false)
  })
+ load('/assets/aistudio/image_3611ec40.png',(data,W)=>{
+  batch3Art.ginjo=extractSharpSprite(data,W,372,189,958,1083,52,0,0,false,true,false)
+ })
+ load('/assets/aistudio/image_d423fb7d.png',(data,W,H)=>{
+  batch3Art.fktCrowd=extractFktCrowd(data,W,H)
+ })
+}
+function extractFktCrowd(data,W,H){
+ const isW=(x,y)=>{const i=(y*W+x)*4;return data[i]>=244&&data[i+1]>=244&&data[i+2]>=244}
+ const vis=new Uint8Array(W*H),cid=new Int32Array(W*H).fill(-1),comps=[]
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  const idx=y*W+x;if(vis[idx]||isW(x,y))continue
+  const id=comps.length;let minx=x,maxx=x,miny=y,maxy=y,area=0
+  const q=[[x,y]];vis[idx]=1;cid[idx]=id
+  while(q.length){
+   const [cx,cy]=q.pop();area++
+   if(cx<minx)minx=cx;if(cx>maxx)maxx=cx;if(cy<miny)miny=cy;if(cy>maxy)maxy=cy
+   if(cx+1<W){const ni=cy*W+cx+1;if(!vis[ni]&&!isW(cx+1,cy)){vis[ni]=1;cid[ni]=id;q.push([cx+1,cy])}}
+   if(cx>0){const ni=cy*W+cx-1;if(!vis[ni]&&!isW(cx-1,cy)){vis[ni]=1;cid[ni]=id;q.push([cx-1,cy])}}
+   if(cy+1<H){const ni=(cy+1)*W+cx;if(!vis[ni]&&!isW(cx,cy+1)){vis[ni]=1;cid[ni]=id;q.push([cx,cy+1])}}
+   if(cy>0){const ni=(cy-1)*W+cx;if(!vis[ni]&&!isW(cx,cy-1)){vis[ni]=1;cid[ni]=id;q.push([cx,cy-1])}}
+  }
+  if(area>40)comps.push({id,minx,miny,maxx,maxy,area})
+ }
+ const large=comps.filter(c=>c.area>=200),small=comps.filter(c=>c.area<200),alias={}
+ for(const s of small){
+  const sx=(s.minx+s.maxx)/2,sy=(s.miny+s.maxy)/2;let best=null,bd=1e9
+  for(const l of large){
+   const d=Math.hypot((l.minx+l.maxx)/2-sx,(l.miny+l.maxy)/2-sy)
+   if(d<bd){bd=d;best=l}
+  }
+  if(best){
+   alias[s.id]=best.id
+   best.minx=Math.min(best.minx,s.minx);best.maxx=Math.max(best.maxx,s.maxx)
+   best.miny=Math.min(best.miny,s.miny);best.maxy=Math.max(best.maxy,s.maxy)
+  }
+ }
+ large.sort((a,b)=>floor(a.miny/90)-floor(b.miny/90)||a.minx-b.minx)
+ // Build crisp native 2x2-downsampled sprites with exterior white flood-fill (keeps white haori coats solid).
+ return large.map(c=>{
+  const cw=c.maxx-c.minx+1,ch=c.maxy-c.miny+1,nw=Math.ceil(cw/2),nh=Math.ceil(ch/2)
+  const grid=Array.from({length:nh},()=>Array(nw).fill(null))
+  const bg=Array.from({length:nh},()=>Array(nw).fill(false))
+  for(let y=0;y<nh;y++)for(let x=0;x<nw;x++){
+   let r=0,g=0,b=0,n=0
+   for(let dy=0;dy<2;dy++)for(let dx=0;dx<2;dx++){
+    const sy=c.miny+y*2+dy,sx=c.minx+x*2+dx
+    if(sy>c.maxy||sx>c.maxx)continue
+    const k=cid[sy*W+sx]
+    if(k===c.id||alias[k]===c.id){const i=(sy*W+sx)*4;r+=data[i];g+=data[i+1];b+=data[i+2];n++}
+   }
+   if(n)grid[y][x]=ichigoHex([round(r/n),round(g/n),round(b/n)])
+  }
+  const q=[]
+  for(let x=0;x<nw;x++)q.push([x,0],[x,nh-1])
+  for(let y=0;y<nh;y++)q.push([0,y],[nw-1,y])
+  while(q.length){
+   const [x,y]=q.pop()
+   if(x<0||y<0||x>=nw||y>=nh||bg[y][x]||grid[y][x])continue
+   bg[y][x]=true;q.push([x+1,y],[x-1,y],[x,y+1],[x,y-1])
+  }
+  const spans=[]
+  for(let y=0;y<nh;y++)for(let x=0;x<nw;){
+   if(bg[y][x]){x++;continue}
+   const col=grid[y][x]||'#f4f6fb';let run=1
+   while(x+run<nw&&!bg[y][x+run]&&(grid[y][x+run]||'#f4f6fb')===col)run++
+   spans.push([x,y,run,col]);x+=run
+  }
+  return {w:nw,h:nh,spans}
+ })
+}
+function drawFktUnit(sp,cx,foot,sc,flipX){
+ if(!sp)return
+ const dw=Math.max(1,round(sp.w*sc)),dh=Math.max(1,round(sp.h*sc))
+ const x0=round(cx-dw/2),y0=round(foot-dh)
+ for(let i=0;i<sp.spans.length;i++){
+  const [sx,sy,sw,col]=sp.spans[i]
+  const px=flipX?sp.w-sx-sw:sx
+  const rx=round(px*sc),ry=round(sy*sc),rw=Math.max(1,round((px+sw)*sc)-rx),rh=Math.max(1,round((sy+1)*sc)-ry)
+  ctx.fillStyle=col;ctx.fillRect(x0+rx,y0+ry,rw,rh)
+ }
+}
+function drawFktCrowd(W,t,d=1650){
+ const list=batch3Art.fktCrowd;if(!list||list.length<35)return
+ const wide=W>=420,mid=W>=360
+ const sc=wide?.72:mid?.62:.54
+ const bossSc=wide?.86:mid?.74:.64
+ // Compute exact visible electric poles (shifted crossarm y=77) and tiled house roof ridges (y=98..107) from d.
+ const poles=[],roofs=[]
+ const pa=d*.42
+ for(let j=floor(pa/154)-1;j*154-pa<W;j++){
+  const px=round(j*154-pa)
+  if(px>=18&&px<=W-14)poles.push({x:px+2,y:77})
+ }
+ const ha=d*.32
+ for(let j=floor(ha/76)-1;j*76-ha<W;j++){
+  const hx=round(j*76-ha),idx=((j%97)+97)%97,hy=114+idx*13%10-16
+  if(hx+32>=16&&hx+32<=W-16)roofs.push({x:hx+32,y:hy})
+ }
+ const allyPoles=poles.filter(p=>p.x<=W*.58)
+ const allyRoofs=roofs.filter(r=>r.x<=W*.55)
+ // Helper: subtle glowing foothold beneath airborne fighters in the sky.
+ const airFoot=(x,y,col='#e8f8ff66',r=7)=>dot(round(x),round(y)+1,round(r*sc)+2,col,2)
+ // Helper: crisp close-quarters sword/fist clash spark right at the contact point (NO projectiles).
+ const clash=(cx,cy,phase=0,col='#fffef0',alt='#ffe17a')=>{
+  const s=sin(t*11+phase)
+  if(s<-.15)return
+  const r=s>.45?4:2
+  box(round(cx)-r,round(cy),r*2+1,1,col)
+  box(round(cx),round(cy)-r,1,r*2+1,col)
+  box(round(cx)-1,round(cy)-1,1,1,alt);box(round(cx)+1,round(cy)+1,1,1,alt)
+ }
+ // Subtle physical lunge motion for melee fighters so everyone feels locked in close combat.
+ const lunge=(amp,spd,ph)=>round(sin(t*spd+ph)*amp)
+ // Three villain duels spread evenly across the open sky (all facing LEFT toward their attackers):
+ // Tosen (32) upper-center sky, Gin (33) mid-lower right, Aizen (34) far-right commanding center.
+ const tx=round(W*(wide?.58:.53))+lunge(2,4.2,0),ty=round(44+sin(t*2.4)*2)
+ const gx=round(W*(wide?.70:.68))+lunge(2,4.8,1.5),gy=round(88+sin(t*2.6+1)*2)
+ const ax=round(W*(wide?.90:.89))+lunge(1,3.2,.8),ay=round(66+sin(t*1.9+.4)*2)
+ // Subtle spiritual pressure glow immediately behind Aizen (34), Gin (33), and Tosen (32).
+ dot(ax,ay-round(18*bossSc),round(20*bossSc),'#a268ff38',round(18*bossSc))
+ dot(ax,ay-round(18*bossSc),round(12*bossSc),'#efe6ff44',round(12*bossSc))
+ dot(gx,gy-round(16*sc),round(11*sc),'#d8f3ff28',round(10*sc))
+ dot(tx,ty-round(16*sc),round(11*sc),'#c98cff26',round(10*sc))
+ airFoot(tx,ty,'#d599ff70',8)
+ airFoot(gx,gy,'#e8f8ff70',8)
+ airFoot(ax,ay,'#cf9cff78',10)
+ // Left/mid perches on the actual electric poles & tiled rooftops (4 fighters ready or leaping into the fight).
+ const rSlot=(idx,dx,fx,fy)=>{
+  const rf=allyRoofs[idx]
+  if(rf)return [rf.x+dx,rf.y+2,false]
+  return [round(W*fx),round(fy),true]
+ }
+ const p0=allyPoles[0],p1=allyPoles[1]
+ // Soi Fon (16) crouched on left electric pole (or hovering at pole line).
+ const sfX=p0?p0.x:round(W*.17),sfY=p0?p0.y+2:round(76+sin(t*2.8)*2)
+ if(!p0)airFoot(sfX,sfY,'#9ef7ff66',6);else dot(sfX,sfY+1,round(6*sc),'#18203266',2)
+ drawFktUnit(list[16],sfX,sfY,sc,false)
+ // Yumichika (10) poised on second electric pole (or hovering between poles).
+ const ymX=p1?p1.x:round(W*.34),ymY=p1?p1.y+2:round(74+sin(t*2.5+.7)*2)
+ if(!p1)airFoot(ymX,ymY,'#f7c9ff66',6);else dot(ymX,ymY+1,round(6*sc),'#18203266',2)
+ drawFktUnit(list[10],ymX,ymY,sc,false)
+ // Momo (17) & Ikkaku (9) standing on actual tiled rooftops facing the battle.
+ const [moX,moY,moAir]=rSlot(wide?1:0,wide?0:4,.13,104)
+ if(moAir)airFoot(moX,moY);else dot(moX,moY+1,round(7*sc),'#18203255',2)
+ drawFktUnit(list[17],moX,moY,sc,false)
+ const [ikX,ikY,ikAir]=rSlot(wide?2:1,wide?-6:0,.38,104)
+ if(ikAir)airFoot(ikX,ikY);else dot(ikX,ikY+1,round(7*sc),'#18203255',2)
+ drawFktUnit(list[9],ikX,ikY,sc,false)
+ // Close-quarters sky melee vs TOSEN (32): Komamura (21) & Hisagi (19).
+ const koX=tx-round(wide?27:22)+lunge(3,4.2,1.2),koY=round(46+sin(t*2.1+.3)*2)
+ const hiX=tx-round(wide?18:15)+lunge(2,5.0,2.4),hiY=round(66+sin(t*2.7+1.1)*2)
+ airFoot(koX,koY,'#f7e8cc77',9);airFoot(hiX,hiY,'#e8f8ff66',7)
+ drawFktUnit(list[21],koX,koY,sc,false)
+ drawFktUnit(list[19],hiX,hiY,sc,false)
+ // Close-quarters sky melee vs GIN (33): Rangiku (15), Toshiro (14) & Izuru (18).
+ const rgX=gx-round(wide?41:32)+lunge(2,3.9,.5),rgY=round(86+sin(t*2.3+.8)*2)
+ const tsX=gx-round(wide?21:18)+lunge(3,5.2,1.8),tsY=round(78+sin(t*2.5+.2)*2)
+ const izX=gx-round(wide?17:14)+lunge(2,4.4,2.9),izY=round(104+sin(t*2.2+1.6)*2)
+ airFoot(rgX,rgY,'#ffe8f266',7);airFoot(tsX,tsY,'#9cf2ff88',7);airFoot(izX,izY,'#e8f8ff66',7)
+ drawFktUnit(list[15],rgX,rgY,sc,false)
+ drawFktUnit(list[18],izX,izY,sc,false)
+ drawFktUnit(list[14],tsX,tsY,sc,false)
+ // Close-quarters sky melee vs AIZEN (34): Ukitake (24), Yoruichi (7), Shunsui (25), Yamamoto (26), Urahara (6).
+ const ukX=ax-round(wide?52:40)+lunge(2,3.8,1.0),ukY=round(64+sin(t*2.0+.9)*2)
+ const yoX=ax-round(wide?42:32)+lunge(3,5.6,.3),yoY=round(40+sin(t*2.9+.4)*2)
+ const shX=ax-round(wide?20:17)+lunge(3,5.1,2.0),shY=round(39+sin(t*2.4+1.3)*2)
+ const yaX=ax-round(wide?24:19)+lunge(3,4.6,.7),yaY=round(64+sin(t*2.1+1.9)*2)
+ const urX=ax-round(wide?24:19)+lunge(2,4.3,2.7),urY=round(94+sin(t*2.3+.6)*2)
+ airFoot(ukX,ukY,'#e8f8ff66',7);airFoot(yoX,yoY,'#d8b4ff77',7)
+ airFoot(shX,shY,'#ffd8f077',7);airFoot(yaX,yaY,'#ffba5999',8);airFoot(urX,urY,'#a8ffd877',7)
+ drawFktUnit(list[24],ukX,ukY,sc,false)
+ drawFktUnit(list[7],yoX,yoY,sc,false)
+ drawFktUnit(list[25],shX,shY,sc,false)
+ drawFktUnit(list[26],yaX,yaY,sc,false)
+ drawFktUnit(list[6],urX,urY,sc,false)
+ // Draw Tosen (32), Gin (33), and Aizen (34) facing LEFT directly into the physical clashes!
+ drawFktUnit(list[32],tx,ty,sc,true)
+ drawFktUnit(list[33],gx,gy,sc,true)
+ drawFktUnit(list[34],ax,ay,bossSc,true)
+ // Tight physical blade-on-blade clash sparks right where each melee pair meets.
+ clash(round((koX+tx)/2),round(ty-16*sc),0,'#fffef0','#ffdf78')
+ clash(round((tsX+gx)/2),round(gy-16*sc),1.7,'#f2fcff','#9cf2ff')
+ clash(round((shX+ax)/2),round(ay-31*bossSc),2.8,'#fff8e6','#ff9ad5')
+ clash(round((yaX+ax)/2),round(ay-18*bossSc),4.1,'#fff9e0','#ffb347')
+ clash(round((urX+ax)/2),round(ay-4*bossSc),5.2,'#eafff8','#88ffcf')
 }
 loadBatch3Assets()
 function drawDekuSprite(t,run){
@@ -1343,7 +1529,7 @@ function bleachWorld(W,n,d,t){
   }
   box(x-r+4,y+11,2*r-8,3,shade);roof(x,y,r,shade)
  }
- if([0,2,5].includes(n)){
+ if([0,2].includes(n)){
   layer(19,.09,(x,i)=>block(x,55+i*37%38,18,far,base+'70'))
   layer(39,.22,(x,i)=>block(x,79+i*23%31,37,shade,i%3?far:lit))
  }
@@ -1447,33 +1633,36 @@ function bleachWorld(W,n,d,t){
    box(x-14,139,24,2,far)
   })
  }else if(n===5){
-  // Sunny residential Karakura, with tiled roofs, roadside hedges and power lines.
+  // Elevated sky-battle view of Fake Karakura: wide blue sky, low distant towers, full tiled roofs, upper windows, no stone walls.
   layer(121,.09,(x,i)=>{
-   for(let j=0;j<6;j++)dot(x+7*j,29+i*19%31,6+j%3*4,'#fffefa',4+j%3*4)
-   box(x-12,33+i*19%31,65,4,'#d5f2ff')
+   for(let j=0;j<6;j++)dot(x+7*j,24+i*19%34,6+j%3*4,'#fffefa',4+j%3*4)
+   box(x-12,28+i*19%34,65,4,'#d5f2ff')
   })
+  layer(19,.09,(x,i)=>block(x,92+i*37%24,18,far,base+'70'))
+  layer(39,.22,(x,i)=>block(x,106+i*23%20,37,shade,i%3?far:lit))
   layer(76,.32,(x,i)=>{
-   const y=72+i*13%15,roof=['#426797','#b64e3c','#365878'][i%3]
+   const y=114+i*13%10,roof=['#426797','#b64e3c','#365878'][i%3]
    box(x,y,65,142-y,'#fff1cc');box(x+48,y,17,142-y,'#ceb991')
    for(let k=0;k<16;k++){
     box(x+12-k,y-16+k,41+2*k,1,k%4?roof:shade)
     box(x+13-k,y-16+k,3,1,lit)
    }
    box(x-5,y,76,3,shade);box(x,y+3,65,3,'#daad7c')
-   for(let a=0;a<2;a++)for(let b=0;b<2;b++){
-    let u=x+6+22*a,v=y+9+23*b
-    box(u,v,16,14,shade);box(u+1,v+1,14,11,'#7fc1d5');box(u+7,v,2,13,white)
-    line(u+2,v+7,u+6,v+2,1,'#cfffff')
+   // Top row of windows visible beneath the eaves; stone walls are below the frame.
+   for(let a=0;a<2;a++){
+    let u=x+6+22*a,v=y+9,wh=Math.min(14,142-v)
+    if(wh>2){
+     box(u,v,16,wh,shade);box(u+1,v+1,14,Math.max(1,wh-3),'#7fc1d5')
+     box(u+7,v,2,Math.max(1,wh-1),white)
+     if(wh>7)line(u+2,v+7,u+6,v+2,1,'#cfffff')
+    }
    }
-   box(x-2,y+22,52,3,roof);box(x+51,y-20,5,20,shade);box(x+42,y-19,22,1,shade)
+   box(x+51,y-20,5,20,shade);box(x+42,y-19,22,1,shade)
   })
   layer(154,.42,x=>{
-   box(x,37,4,104,shade);box(x-9,41,22,2,shade)
-   for(let j=0;j<154;j++)for(let a=0;a<2;a++)box(x+j,40+a*6+11*sin(j*Math.PI/154),1,1,shade)
-   for(let j=0;j<5;j++)dot(x+12+j*7,109+j%3*4,10,'#34764f')
-   for(let j=0;j<6;j++)dot(x+11+j*6,104+j%3*3,7,j%2?'#66a841':'#95c957')
+   box(x,73,4,69,shade);box(x-9,77,22,2,shade)
+   for(let j=0;j<154;j++)for(let a=0;a<2;a++)box(x+j,76+a*6+9*sin(j*Math.PI/154),1,1,shade)
   })
-  layer(24,.68,x=>{box(x,123,24,19,'#b9bfc0');box(x,122,24,2,white);box(x,125,1,17,'#839399');box(x,132,24,1,'#839399')})
  }else if(n===6){
   layer(126,.05,(x,i)=>{
    for(let j=0;j<48;j++)box(x+j*2,24+i*37%45-j*.23,3,1+sin(j*.064)*3,'#dcf7ff90')
@@ -1650,7 +1839,7 @@ function bleachWorld(W,n,d,t){
   let rise=n===2||n===4
   box(wrap(j*133-d*.6-t*12,W),wrap(j*71+t*(rise?-17:11),141),2+j%3,1+j%2,n===4?"#d4ff9970":n===6?"#fff7df80":n===1?'#ffa3c6':glow)
  }
- spiritCast(n,X,W,t)
+ spiritCast(n,X,W,t,d)
  return top
 }
 // Shared pixel profile. All faces use the runner's eye line and dark stepped outline.
@@ -2643,7 +2832,7 @@ function spirit(name,x,foot,t,scale=1){
  line(4,-34,0,-30,3,'#674637');box(-1,-33,2,4,'#372532')
  })
 }
-function spiritCast(n,X,W,t){
+function spiritCast(n,X,W,t,d=0){
  const ground=(name,x,s)=>{dot(x,140,15,'#20182f66',2);spirit(name,x,139,t,s)}
  if(n===0){spirit('rukia',X-14,42,t,1);ground('orihime',X-83,1.13)}
  if(n===1)ground('byakuya',X,1.1)
@@ -2653,6 +2842,25 @@ function spiritCast(n,X,W,t){
  }
  if(n===3)ground('ulquiorra',X-43,1.19)
  if(n===4){ground('shinji',X-40,.78);ground('hiyori',X+13,.76)}
+ if(n===5)drawFktCrowd(W,t,d)
  if(n===6)spirit('aizen',X,92+sin(t*2)*4,t,1.32)
+ if(n===7&&batch3Art.ginjo){
+  const sp=batch3Art.ginjo,gx=round(W*.46),gy=140
+  dot(gx,141,15,'#0d142077',2)
+  // Gentle 1px upper-body breathing bob while legs, boots, and sword tip stay firmly grounded.
+  const lift=sin(t*2.4)<0?-1:0,x0=round(gx-sp.w/2),y0=round(gy-sp.h)
+  for(let i=0;i<sp.spans.length;i++){
+   const [x,y,w,c]=sp.spans[i]
+   const fx=sp.w-x-w,dy=y<28?lift:0
+   ctx.fillStyle=c;ctx.fillRect(x0+fx,y0+y+dy,w,1)
+   if(lift&&y===28)ctx.fillRect(x0+fx,y0+y-1,w,1)
+  }
+  // Periodic silver glint sliding vertically along Ginjo's broad Cross of Scaffold blade.
+  const p=(t*.45)%1
+  if(p<.35){
+   const gyGlint=y0+28+round((p/.35)*19),bx=x0+round(sp.w*.24)
+   box(bx,gyGlint,4,1,'#eef8ffcc')
+  }
+ }
  if(n===8)spirit('yhwach',batch3Art.yhwach?Math.min(W-44,round(W*.82))+round(sin(t*.91)*5):W*(.32+.055*sin(t*.91)),batch3Art.yhwach?76+4*sin(t*1.8):92+6*sin(t*1.8),t,1.04)
 }

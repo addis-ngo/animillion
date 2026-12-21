@@ -1,10 +1,130 @@
 const $=id=>document.getElementById(id),world=$('world'),pop=$('pop'),panel=$('panel')
-const names=[,'Ichigo','Deku'],series=[,'Bleach','My Hero Academia'],palette=['#b9bacc','#55cd87','#60b5ff','#bf84ff','#ffcb39']
+const names=[,'Ichigo','Deku'],series=[,'Bleach','My Hero Academia'],palette=['#b9bacc','#69d8ff','#ff5b6e','#bf84ff','#ffcb39']
 
-let id=localStorage.runner==='2'?2:1,colors=null,sound=localStorage.mute!=='1',audio,s,offsetTime=0,busy=false,motion=null,preview=null,lastDay
+let id=localStorage.runner==='2'?2:1,colors=null,sound=localStorage.mute!=='1',audio,s,offsetTime=0,busy=false,motion=null,preview=null,lastDay,bubbleState=null
+function runnerMetrics(){
+ const land=$('land'),deck=$('deck')
+ if(!land||!deck)return null
+ const width=land.clientWidth,height=land.clientHeight
+ if(!width||!height)return null
+ const w=Math.max(300,round(174*width/Math.max(1,height))),scale=width/w
+ const sky=Math.max(0,round(height/scale)-174)
+ return {width,height,rx:round(w*.14)*scale,headY:(sky+(id===2?90:85))*scale,scale}
+}
+function buildPixelOval(el,color){
+ const txt=el.querySelector('.bub-txt')
+ if(!txt)return
+ const px=3,tw=Math.max(24,txt.offsetWidth),th=Math.max(12,txt.offsetHeight)
+ let rx=Math.ceil((tw*.62)/px)+3
+ const ry=Math.ceil((th*.82)/px)+3
+ if(rx<ry+4)rx=ry+4
+ const tailH=5
+ const W=(rx*2+1)*px,H=(ry*2+1+tailH)*px,cx=rx,cy=ry
+ const ns='http://www.w3.org/2000/svg'
+ let svg=el.querySelector('svg.bub-svg')
+ if(!svg){
+  svg=document.createElementNS(ns,'svg')
+  svg.setAttribute('class','bub-svg')
+  svg.setAttribute('aria-hidden','true')
+  svg.setAttribute('shape-rendering','crispEdges')
+  el.prepend(svg)
+ }
+ svg.setAttribute('width',W);svg.setAttribute('height',H)
+ svg.setAttribute('viewBox','0 0 '+W+' '+H)
+ svg.style.left=Math.round((el.offsetWidth-W)/2)+'px'
+ svg.style.top=Math.round((el.offsetHeight-(ry*2+1)*px)/2)+'px'
+ svg.textContent=''
+ const r=(x,y,w,h,fill)=>{
+  const e=document.createElementNS(ns,'rect')
+  e.setAttribute('x',x*px);e.setAttribute('y',y*px);e.setAttribute('width',w*px);e.setAttribute('height',h*px);e.setAttribute('fill',fill)
+  svg.append(e)
+ }
+ // Outer dark pixel ellipse silhouette.
+ for(let y=-ry;y<=ry;y++){
+  const hw=Math.round(rx*Math.sqrt(Math.max(0,1-(y/(ry+.32))**2)))
+  if(hw>=0)r(cx-hw,cy+y,hw*2+1,1,'#13152f')
+ }
+ // Tail outer dark pixels stepping down-left from the bottom-left curve of the oval.
+ const tx=Math.max(3,cx-Math.round(rx*.42))
+ r(tx-1,cy+ry-1,5,2,'#13152f')
+ r(tx-2,cy+ry+1,4,2,'#13152f')
+ r(tx-3,cy+ry+3,3,1,'#13152f')
+ r(tx-4,cy+ry+4,2,1,'#13152f')
+ // Inner rarity-colored pixel ellipse fill.
+ for(let y=-(ry-1);y<=ry-1;y++){
+  const hw=Math.round((rx-1)*Math.sqrt(Math.max(0,1-(y/(ry-.6))**2)))
+  if(hw>=0)r(cx-hw,cy+y,hw*2+1,1,color)
+ }
+ // Subtle white pixel highlight arc near the top-left of the oval for crisp arcade depth.
+ const hy=-(ry-2),hhw=Math.max(2,Math.round((rx-2)*Math.sqrt(Math.max(0,1-(hy/(ry-.5))**2))*.45))
+ r(cx-hhw,cy+hy,Math.max(3,hhw),1,'rgba(255,255,255,0.42)')
+ // Inner rarity-colored tail pixels seamlessly connected to the oval interior (no dividing seam).
+ r(tx,cy+ry-2,3,3,color)
+ r(tx-1,cy+ry+1,2,2,color)
+ r(tx-2,cy+ry+3,1,1,color)
+ el.dataset.ovalExt=Math.round(((ry*2+1)*px-el.offsetHeight)/2+tailH*px)
+}
+function positionBubble(){
+ const b=$('bubble'),m=runnerMetrics()
+ if(!b||b.hidden||!m)return
+ const svg=b.querySelector('svg.bub-svg')
+ const fullW=svg?+svg.getAttribute('width'):b.offsetWidth
+ const ext=+(b.dataset.ovalExt||28)
+ const minLeft=Math.max(20,Math.round(fullW/2)+8)
+ const targetX=m.rx+Math.max(30,24*m.scale)
+ const bx=Math.min(m.width-minLeft,Math.max(minLeft,targetX))
+ b.style.left=bx+'px'
+ // Keep the bottom pixel tip of the stepped tail clearly above the runner's hair.
+ b.style.top=Math.max(46,m.headY-ext-4)+'px'
+}
+function say(text,color='#fffef4',ms=0){
+ const el=$('bubble');if(!el)return
+ const clean=String(text||'').trim();if(!clean)return
+ clearTimeout(bubbleState?.timer);clearTimeout(bubbleState?.hideTimer)
+ let txt=el.querySelector('.bub-txt')
+ if(!txt){txt=document.createElement('span');txt.className='bub-txt';el.append(txt)}
+ txt.textContent=clean.length>38?clean.slice(0,37)+'…':clean
+ el.style.setProperty('--bub-bg',color||'#fffef4')
+ el.className='pop'
+ el.hidden=false
+ buildPixelOval(el,color||'#fffef4')
+ positionBubble()
+ if(ms>0){
+  const timer=setTimeout(()=>{el.classList.add('fade')},Math.max(400,ms-260))
+  const hideTimer=setTimeout(()=>{el.hidden=true;el.className='';bubbleState=null},ms)
+  bubbleState={timer,hideTimer}
+ }else{
+  bubbleState=null
+ }
+}
+function spawnGain(points,tier){
+ const host=$('popups'),m=runnerMetrics()
+ if(!host||!m||!points)return
+ const col=palette[tiers.indexOf(tier)]||'#ffe16a'
+ const pts=round(points/10)
+ const x=Math.min(m.width-48,Math.max(54,round(m.rx+Math.max(46,38*m.scale))))
+ const y=Math.max(54,round(m.headY+10*m.scale))
+ const add=(text,cls,delay)=>{
+  const el=document.createElement('span')
+  el.className='up-pop'+(cls?' '+cls:'')
+  el.textContent=text
+  el.style.left=x+'px'
+  el.style.top=y+'px'
+  el.style.setProperty('--pop-col',col)
+  el.style.setProperty('--pop-delay',delay+'ms')
+  host.append(el)
+  setTimeout(()=>el.remove(),2300+delay)
+ }
+ add('+'+pts,'',0)
+ if(tier)add(label(tier).toUpperCase(),'tier',130)
+}
+function hideBubble(){
+ const el=$('bubble');if(!el)return
+ clearTimeout(bubbleState?.timer);clearTimeout(bubbleState?.hideTimer)
+ el.hidden=true;el.className='';el.style.removeProperty('--bub-bg');bubbleState=null
+}
 
 const label=x=>x.charAt(0).toUpperCase()+x.slice(1)
-$('legend').innerHTML=tiers.map((x,i)=>'<span><b style="background:'+palette[i]+'"></b>'+label(x)+'</span>').join('')
 function markSound(){$('sound').innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3z"/><path d="'+(sound?'M15 9q3 3 0 6M18 5q7 7 0 14':'M16 9l6 6m0-6l-6 6')+'"/></svg>'}
 markSound()
 function beep(f){if(!sound||!window.AudioContext)return;audio??=new AudioContext();let a=audio.createOscillator(),g=audio.createGain();a.type='square';a.frequency.value=f;g.gain.value=.045;g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.17);a.connect(g).connect(audio.destination);a.start();a.stop(audio.currentTime+.18)}
@@ -21,12 +141,12 @@ function closePopup(){
 }
 pop.oncancel=e=>{e.preventDefault();closePopup()}
 $('help').onclick=()=>{
-dialog('How to play','<p>Answer seven anime prompts. You get 25 seconds each. Try another answer as often as you like until one is accepted or time runs out. Confirm suggested spellings before time expires.</p>'+tiers.map((x,i)=>'<div class="result"><b>+'+meters[i]+' m</b>'+label(x)+'</div>').join('')+'<p>Rarity is hand-ranked. Each runner travels the same distance through a different story. Switch between rounds. The daily run resets at midnight UTC.</p><p><small>Character art adapted from player-supplied references, including the My Hero Academia Vigilantes Vol. 2 Villain Organization pixel-art sheet (DeviantArt, Plus Ultra).</small></p>')
+dialog('How to play','<p>Answer seven anime prompts. You get 25 seconds each. Try another answer as often as you like until one is accepted or time runs out. Confirm suggested spellings before time expires.</p>'+tiers.map((x,i)=>'<div class="result"><b class="tier-pts">+'+meters[i]+' m</b><span class="tier-key"><i class="tier-dot" style="background:'+palette[i]+'"></i>'+label(x)+'</span></div>').join('')+'<p>Rarity is hand-ranked. Each runner travels the same distance through a different story. Switch between rounds. The daily run resets at midnight UTC.</p><p><small>Character art adapted from player-supplied references, including the My Hero Academia Vigilantes Vol. 2 Villain Organization pixel-art sheet (DeviantArt, Plus Ultra).</small></p>')
 }
 function choose(n=id){
 let a=arc(n,s?.total||0)
 preview={n,d:+routes[n][a][0],run:false}
-dialog('Choose scenario','<div class="row">'+names.map((v,j)=>'<button data-i="'+j+'" class="'+(j===n?'selected':'')+'">'+v+'</button>').join('')+'</div><canvas id="preview" width="360" height="174"></canvas><div class="row"><strong>'+series[n]+'</strong><button id="test">Preview run</button></div><select aria-label="Explore route" id="arc">'+routes[n].map(([d,title],j)=>'<option '+(a===j?'selected':'')+' value="'+d+'">'+d+' m · '+title+'</option>').join('')+'</select>'+'<p><small>Preview any landmark here. Your run keeps its actual distance.</small></p><button class="primary wide" id="use">Use runner</button>')
+dialog('Choose scenario','<div class="dlg-tabs">'+names.map((v,j)=>'<button data-i="'+j+'" class="'+(j===n?'selected':'')+'">'+v+'</button>').join('')+'</div><div class="dlg-frame"><canvas id="preview" width="360" height="174"></canvas><span class="dlg-tag">'+series[n]+'</span></div><div class="dlg-meta"><div class="dlg-field"><small>LANDMARK</small><select aria-label="Explore route" id="arc">'+routes[n].map(([d,title],j)=>'<option '+(a===j?'selected':'')+' value="'+d+'">'+d+' m · '+title+'</option>').join('')+'</select></div><button id="test" class="dlg-toggle">Preview run</button></div><p class="dlg-hint">Preview any landmark here. Your run keeps its actual distance.</p><button class="primary wide" id="use">Use runner</button>')
 pop.querySelectorAll('[data-i]').forEach(el=>el.onclick=()=>choose(+el.dataset.i))
 $('arc').onchange=e=>{
  const d=+e.target.value
@@ -135,6 +255,7 @@ function frameWorld(canvas,id,d,t,run,colors,tile){
  c.globalAlpha=1;c.save();c.translate(0,sky)
  drawPlayer(canvas,id,t,run,colors)
  c.restore()
+ positionBubble()
 }
 
 let previous=-50
@@ -146,6 +267,7 @@ d=tile.d
 if(motion&&ms-motion.started>=motion.len)finish()
 frameWorld(world,id,d,t,!!motion,colors,tile)
 $('score').textContent=round(d).toLocaleString('en-US')+' m'
+if($('points'))$('points').textContent=round(d/10).toLocaleString('en-US')
 if(preview&&$('preview')){
  if(preview.run)preview.scroll=(preview.scroll||0)+Math.min(.1,t-(preview.last||t))*75
  preview.last=t
@@ -161,27 +283,24 @@ if(preview&&$('preview')){
 requestAnimationFrame(loop)
 function lock(b){document.querySelectorAll('#bar button').forEach(x=>x.disabled=b)}
 function button(name,fn){let el=document.createElement('button');el.className='primary wide';el.textContent=name;el.onclick=fn;panel.append(el)}
-function finish(){if(motion)fadeOut($('jump'));motion=null;$('jump').hidden=true;lock(false);if(s.rows.length===7)return results()
-mode('rest');let r=s.rows.at(-1);panel.innerHTML='<h2>'+r.name+'</h2><p>'+(r.tier?label(r.tier)+' · +'+r.points+' m':'No distance this round')+'</p>';button('Next prompt  →',()=>act('start'))}
-$('jump').onclick=finish
+function finish(){motion=null;lock(false);if(s.rows.length===7)return results()
+mode('rest');panel.innerHTML='';button('Next prompt  →',()=>{hideBubble();act('start')})}
+$('shareBtn').onclick=async()=>{
+ if(!s||s.rows.length<7)return
+ const text='Anime Krillion #'+(s.day-20807+1)+' · '+s.total+' m\n'+s.rows.map(x=>['⬛','⬜','🟦','🟥','🟪','🟨'][tiers.indexOf(x.tier)+1]).join('')
+ try{
+  await navigator.clipboard.writeText(text)
+  $('shareBtn').textContent='Copied!'
+  setTimeout(()=>{if($('shareBtn'))$('shareBtn').textContent='Share'},1600)
+ }catch{dialog('Copy result','<textarea readonly>'+text+'</textarea>')}
+}
+$('answersBtn').onclick=()=>{if(s?.rows.length)recap()}
 function results(){
+hideBubble()
 mode('end')
-let best=Math.max(...s.rows.map(r=>tiers.indexOf(r.tier)))
-panel.innerHTML='<h2>Run complete · '+s.total+' m</h2><p>'+(best>=0?'Best answer was '+label(tiers[best]):'No matches today')+'</p>'
-button('Share result',async()=>{let text='Anime Krillion #'+(s.day-20807+1)+' · '+s.total+' m\n'+s.rows.map(x=>['⬛','⬜','🟩','🟦','🟪','🟨'][tiers.indexOf(x.tier)+1]).join('');try{await navigator.clipboard.writeText(text);panel.querySelector('button').textContent='Copied!'}catch{dialog('Copy result','<textarea readonly>'+text+'</textarea>')}})
-panel.insertAdjacentHTML('beforeend','<div class="row"><span class="mini" id="reset"></span><button class="plain" id="details">View answers</button></div>')
-$('details').onclick=recap
+panel.innerHTML=''
 if(TEST_REPLAY){
- const share=panel.querySelector('.wide')
- const actions=document.createElement('div')
- actions.id='testActions'
- const replay=document.createElement('button')
- replay.className='primary wide'
- replay.textContent='Play Again'
- replay.onclick=()=>act('replay')
- share.className='plain'
- actions.append(replay,share)
- panel.append(actions)
+ button('Play Again',()=>act('replay'))
 }
 }
 // Fade outgoing controls at their last screen coordinates, without delaying input.
@@ -206,7 +325,7 @@ function swapUI(name){
  if(name===old||!$('view').dataset.ready||reduce.matches)return
  Array.from(panel.children).forEach(fadeOut)
  const isMenu=x=>['home','rest','end'].includes(x)
- if(isMenu(old)&&!isMenu(name)){fadeOut($('bar'));fadeOut($('legend'))}
+ if(isMenu(old)&&!isMenu(name))fadeOut($('bar'))
 }
 function mode(name){
  swapUI(name)
@@ -217,8 +336,11 @@ function mode(name){
  view.dataset.ready='1'
  view.classList.toggle('midrun',s.rows.length>0&&!done)
  logo.className=done?'return':name==='home'||(name==='play'&&!s.rows.length)?'':resumed?'away resume':'away'
+ if($('reset'))$('reset').hidden=!done
+ if($('shareBtn'))$('shareBtn').hidden=!done
+ if($('answersBtn'))$('answersBtn').hidden=!done
  const current=Math.min(7,s.rows.length+(s.deadline||name==='home'?1:0))
- $('counter').textContent=done?'RUN COMPLETE':'PROMPT '+current+' OF 7'
+ $('counter').textContent=done?'7 OF 7':'PROMPT '+current+' OF 7'
  $('blocks').innerHTML=Array.from({length:7},(_,i)=>{
   let r=s.rows[i]
   return r?'<b style="background:'+(palette[tiers.indexOf(r.tier)]||'#59617c')+'"></b>':'<b class="'+(i===current-1?'current':'')+'"></b>'
@@ -229,17 +351,24 @@ function recap(){
 $('report').onclick=()=>{dialog('Missing answer','<select id="q">'+s.rows.map(x=>'<option>'+x.prompt+'</option>').join('')+'</select><input placeholder="Missing answer" maxlength="100" id="missing"><button id="copy">Copy report</button><textarea id="reporttext" readonly></textarea>');$('copy').onclick=()=>{$('reporttext').value=[new Date(s.day*86400000).toISOString().slice(0,10),$('q').value,$('missing').value].join(' · ');$('reporttext').select();navigator.clipboard?.writeText($('reporttext').value)}}}
 function render(r,delta){
 lock(!!s.deadline)
-$('date').textContent=new Date(s.day*86400000).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'}).toUpperCase()
 if(delta&&!s.deadline){
 let x=s.rows.at(-1)
-if(x.points&&!matchMedia('(prefers-reduced-motion: reduce)').matches){mode('run');lock(true);motion={...travelPlan(id,s.total-x.points,s.total),started:performance.now()};$('jump').hidden=false;panel.innerHTML='<h2>'+label(x.tier)+' · +'+x.points+' m</h2><p>'+x.name+'</p>';beep(700);setTimeout(()=>beep(900),125);return}}
+if(x.name&&x.points){
+ const col=palette[tiers.indexOf(x.tier)]||'#fffef4'
+ say(x.name+'!',col,0)
+ spawnGain(x.points,x.tier)
+}else{
+ hideBubble()
+}
+if(x.points&&!matchMedia('(prefers-reduced-motion: reduce)').matches){mode('run');lock(true);motion={...travelPlan(id,s.total-x.points,s.total),started:performance.now()};panel.innerHTML='';beep(700);setTimeout(()=>beep(900),125);return}}
 if(!s.deadline){
 if(s.rows.length)return finish()
+hideBubble()
 mode('home');panel.innerHTML='<h2>How niche is your anime knowledge?</h2><p>7 prompts. 25 seconds each. Rarer answers take you farther.</p>'
 button('Start daily run  ▶',()=>act('start'));return}
 mode('play');if(!$('answer')||$('prompt').textContent!==r.prompt){
-panel.innerHTML='<div class="mini">PROMPT '+(s.rows.length+1)+' OF 7</div><h2 id="prompt"></h2><form class="row"><span id="clock">25</span><input id="answer" aria-label="Your answer" autocomplete="off" placeholder="Type an answer…" maxlength="100" required><button class="primary" aria-label="Submit">RUN ➜</button><button class="plain" type="button" id="skip">Skip</button></form><div id="timebar"></div><div id="note"></div>'
-$('prompt').textContent=r.prompt;$('skip').onclick=()=>act('skip')
+panel.innerHTML='<h2 id="prompt"></h2><form class="row"><span id="clock">25</span><input id="answer" aria-label="Your answer" autocomplete="off" placeholder="Type an answer…" maxlength="100" required><button class="primary" aria-label="Submit">RUN ➜</button></form><div id="timebar"></div><div id="note"></div>'
+$('prompt').textContent=r.prompt
 panel.querySelector('form').onsubmit=e=>{e.preventDefault();act('answer',$('answer').value)}
 $('answer').oninput=()=>{fadeOut($('note'));$('note').textContent=''};$('answer').focus({preventScroll:true})}
 if($('note').textContent)fadeOut($('note'))
@@ -260,8 +389,14 @@ s=r.state;offsetTime=r.now-Date.now();lastDay=floor(r.now/86400000);render(r,del
 }catch(e){console.error(e);panel.innerHTML='<p>Couldn’t sync the run.</p>';button('Reconnect',()=>act('sync'));s=null}
 finally{busy=false}}
 setInterval(()=>{if(!s)return;let now=Date.now()+offsetTime,rem=s.deadline-now
-if($('clock')){$('clock').textContent=Math.max(0,Math.ceil(rem/1000));$('timebar').style.transform='scaleX('+Math.max(0,rem/25000)+')'}
+if($('clock')){const frac=Math.max(0,Math.min(1,rem/25000)),sec=Math.max(0,Math.ceil(rem/1000));$('clock').textContent=sec;$('clock').style.setProperty('--clock-deg',(frac*360).toFixed(1)+'deg');$('clock').style.setProperty('--clock-fill',sec<=7?'#ff6591':'#6af0ff');$('timebar').style.transform='scaleX('+frac+')'}
 if($('reset'))$('reset').textContent='Next run in '+new Date(86400000-now%86400000).toISOString().slice(11,19)
-if(s.deadline&&rem<=0||floor(now/86400000)!==lastDay||s.day!==lastDay&&now%86400000>=900000)act('sync')},150)
+if(s.deadline&&rem<=0||floor(now/86400000)!==lastDay||s.day!==lastDay&&now%86400000>=900000)act('sync')},60)
 addEventListener('storage',e=>{if(e.key==='akrun')act('sync')})
+addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&!e.repeat&&!pop.open&&$('view').dataset.mode==='rest'&&!busy&&!motion){
+  const btn=panel.querySelector('button.primary')
+  if(btn){e.preventDefault();btn.click()}
+ }
+})
 act('sync')
