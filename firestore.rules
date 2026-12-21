@@ -109,7 +109,8 @@ service cloud.firestore {
       allow create: if isVerifiedOwner(userId)
         && isValidId(userId)
         && isValidUserProfile(incoming(), userId)
-        && incoming().email == request.auth.token.email
+        && request.auth.token.email is string
+        && incoming().email.lower() == request.auth.token.email.lower()
         && incoming().bestScore == 0
         && incoming().bestDistance == 0
         && incoming().totalRuns == 0
@@ -124,7 +125,8 @@ service cloud.firestore {
         && (
           // Action 1: Refresh Google profile metadata
           (incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'photoURL', 'updatedAt'])
-            && incoming().email == request.auth.token.email)
+            && request.auth.token.email is string
+            && incoming().email.lower() == request.auth.token.email.lower())
           ||
           // Action 2: Atomically record a completed run's stats update
           (incoming().diff(existing()).affectedKeys().hasOnly(['bestScore', 'bestDistance', 'totalRuns', 'updatedAt'])

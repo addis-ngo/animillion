@@ -18,7 +18,7 @@ import {
   query,
   where,
   limit,
-  writeBatch,
+  runTransaction,
   serverTimestamp,
 } from 'https://www.gstatic.com/firebasejs/11.4.0/firebase-firestore.js';
 
@@ -57,6 +57,8 @@ const state = {
   syncNote: '',
   lastSyncedKey: '',
 };
+let profilePromise = null;
+let savingRun = false;
 
 try {
   state.lastSyncedKey = localStorage.getItem('ak_last_synced_run') || '';
@@ -172,71 +174,77 @@ async function testConnection() {
 }
 
 async function ensureProfile(user) {
-  const path = `users/${user.uid}`;
-  const ref = doc(db, 'users', user.uid);
-  const displayName = safeStr(user.displayName || 'Player', MAX_DISPLAY_NAME);
-  const email = safeStr(user.email || '', MAX_EMAIL);
-  const photoURL = safePhotoUrl(user.photoURL);
+  if (profilePromise) return profilePromise;
+  profilePromise = (async () => {
+    const path = `users/${user.uid}`;
+    const ref = doc(db, 'users', user.uid);
+    const displayName = safeStr(user.displayName || 'Player', MAX_DISPLAY_NAME);
+    const email = safeStr(user.email || '', MAX_EMAIL);
+    const photoURL = safePhotoUrl(user.photoURL);
 
-  let snap;
-  try {
-    snap = await getDoc(ref);
-  } catch (error) {
-    handleFirestoreError(error, OperationType.GET, path);
-  }
-
-  if (!snap.exists()) {
-    const payload = {
-      ownerId: user.uid,
-      displayName,
-      email,
-      photoURL,
-      bestScore: 0,
-      bestDistance: 0,
-      totalRuns: 0,
-      createdAt: serverTimestamp(),
-      updatedAt: serverTimestamp(),
-    };
+    let snap;
     try {
-      await setDoc(ref, payload);
+      snap = await getDoc(ref);
     } catch (error) {
-      handleFirestoreError(error, OperationType.CREATE, path);
+      handleFirestoreError(error, OperationType.GET, path);
     }
-    return {
-      ownerId: user.uid,
-      displayName,
-      email,
-      photoURL,
-      bestScore: 0,
-      bestDistance: 0,
-      totalRuns: 0,
-    };
-  }
 
-  const data = snap.data();
-  const changed =
-    data.displayName !== displayName || data.email !== email || (data.photoURL || '') !== photoURL;
-  if (changed && user.emailVerified) {
-    try {
-      await updateDoc(ref, {
+    if (!snap.exists()) {
+      const payload = {
+        ownerId: user.uid,
         displayName,
         email,
         photoURL,
+        bestScore: 0,
+        bestDistance: 0,
+        totalRuns: 0,
+        createdAt: serverTimestamp(),
         updatedAt: serverTimestamp(),
-      });
-    } catch (error) {
-      handleFirestoreError(error, OperationType.UPDATE, path);
+      };
+      try {
+        await setDoc(ref, payload);
+      } catch (error) {
+        handleFirestoreError(error, OperationType.CREATE, path);
+      }
+      return {
+        ownerId: user.uid,
+        displayName,
+        email,
+        photoURL,
+        bestScore: 0,
+        bestDistance: 0,
+        totalRuns: 0,
+      };
     }
-  }
-  return {
-    ownerId: data.ownerId,
-    displayName,
-    email,
-    photoURL,
-    bestScore: Number(data.bestScore) || 0,
-    bestDistance: Number(data.bestDistance) || 0,
-    totalRuns: Number(data.totalRuns) || 0,
-  };
+
+    const data = snap.data();
+    const changed =
+      data.displayName !== displayName || data.email !== email || (data.photoURL || '') !== photoURL;
+    if (changed && user.emailVerified) {
+      try {
+        await updateDoc(ref, {
+          displayName,
+          email,
+          photoURL,
+          updatedAt: serverTimestamp(),
+        });
+      } catch (error) {
+        handleFirestoreError(error, OperationType.UPDATE, path);
+      }
+    }
+    return {
+      ownerId: data.ownerId,
+      displayName,
+      email,
+      photoURL,
+      bestScore: Number(data.bestScore) || 0,
+      bestDistance: Number(data.bestDistance) || 0,
+      totalRuns: Number(data.totalRuns) || 0,
+    };
+  })().finally(() => {
+    profilePromise = null;
+  });
+  return profilePromise;
 }
 
 async function loadEntitlements(uid) {
@@ -404,6 +412,7 @@ function buildRunPayload(runState, runnerId, uid) {
 }
 
 async function recordCompletedRun(runState, runnerId) {
+  if (savingRun) return;
   if (!state.available || !db || !state.user || !runState || !Array.isArray(runState.rows)) return;
   if (runState.rows.length !== 7 || runState.deadline) return;
   if (!state.user.emailVerified) return;
@@ -417,6 +426,7 @@ async function recordCompletedRun(runState, runnerId) {
   const runSig = `${uid}:${payload.dayKey}:${payload.distance}:${payload.commonCount}${payload.uncommonCount}${payload.rareCount}${payload.mythicCount}${payload.legendaryCount}:${payload.bestAnswer}`;
   if (state.lastSyncedKey === runSig) return;
 
+  savingRun = true;
   state.syncNote = 'Saving run to account…';
   notify();
 
@@ -427,24 +437,34 @@ async function recordCompletedRun(runState, runnerId) {
     if (!ID_REGEX.test(runId) || runId.length > 128) return;
     const runRef = doc(db, 'users', uid, 'runs', runId);
 
-    const nextBestDistance = Math.max(Number(profile.bestDistance) || 0, payload.distance);
-    const nextBestScore = Math.round(nextBestDistance / 10);
-    const nextTotalRuns = (Number(profile.totalRuns) || 0) + 1;
-
-    const batch = writeBatch(db);
-    batch.set(runRef, {
-      ...payload,
-      createdAt: serverTimestamp(),
-    });
-    batch.update(userRef, {
-      bestScore: nextBestScore,
-      bestDistance: nextBestDistance,
-      totalRuns: nextTotalRuns,
-      updatedAt: serverTimestamp(),
-    });
-
+    let updatedStats;
     try {
-      await batch.commit();
+      updatedStats = await runTransaction(db, async (tx) => {
+        const userSnap = await tx.get(userRef);
+        if (!userSnap.exists()) {
+          throw new Error('Profile document not ready yet.');
+        }
+        const cur = userSnap.data();
+        const nextBestDistance = Math.max(Number(cur.bestDistance) || 0, payload.distance);
+        const nextBestScore = Math.round(nextBestDistance / 10);
+        const nextTotalRuns = (Number(cur.totalRuns) || 0) + 1;
+
+        tx.set(runRef, {
+          ...payload,
+          createdAt: serverTimestamp(),
+        });
+        tx.update(userRef, {
+          bestScore: nextBestScore,
+          bestDistance: nextBestDistance,
+          totalRuns: nextTotalRuns,
+          updatedAt: serverTimestamp(),
+        });
+        return {
+          bestScore: nextBestScore,
+          bestDistance: nextBestDistance,
+          totalRuns: nextTotalRuns,
+        };
+      });
     } catch (error) {
       handleFirestoreError(error, OperationType.WRITE, `users/${uid}/runs/${runId}`);
     }
@@ -456,9 +476,7 @@ async function recordCompletedRun(runState, runnerId) {
 
     state.profile = {
       ...profile,
-      bestScore: nextBestScore,
-      bestDistance: nextBestDistance,
-      totalRuns: nextTotalRuns,
+      ...updatedStats,
     };
     state.runs = [
       { id: runId, ...payload, createdAtMs: Date.now() },
@@ -470,6 +488,7 @@ async function recordCompletedRun(runState, runnerId) {
     state.syncNote = '';
     state.error = friendlyError(error, 'Could not save this run to your account.');
   } finally {
+    savingRun = false;
     notify();
   }
 }

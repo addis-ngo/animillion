@@ -189,10 +189,15 @@ function bindAccount(){
  window.AKAccount.subscribe(st=>{
   markSettingsBtn()
   const signedIn=Boolean(st.user)
-  if(signedIn&&!wasSignedIn&&s?.rows.length===7&&!s.deadline){
-   window.AKAccount.recordCompletedRun(s,id)
+  const justSignedIn=signedIn&&!wasSignedIn
+  if(st.ready&&!st.busy){
+   wasSignedIn=signedIn
+   if(justSignedIn&&st.profile&&s?.rows.length===7&&!s.deadline){
+    window.AKAccount.recordCompletedRun(s,id)
+   }
+  }else if(!signedIn){
+   wasSignedIn=false
   }
-  wasSignedIn=signedIn
   if(settingsOpen&&pop.open)renderSettingsContent()
  })
  markSettingsBtn()
