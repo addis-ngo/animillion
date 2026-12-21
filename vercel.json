@@ -1,1 +1,5 @@
-{"framework":null,"outputDirectory":"public","buildCommand":"npm test"}
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}

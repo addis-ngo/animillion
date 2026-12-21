@@ -1,0 +1,597 @@
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import bank from './bank-loader';
+import { useAccount } from './context/AccountContext';
+import {
+  gameGlobals,
+  RARITY_PALETTE,
+  RUNNER_NAMES,
+  RUNNER_SERIES,
+  SHARE_EMOJIS,
+  type GameCommand,
+  type GameState,
+  type TravelPlan,
+} from './lib/gameGlobals';
+import { WorldCanvas, type WorldCanvasHandle } from './components/WorldCanvas';
+import { HeaderHud } from './components/HeaderHud';
+import { SettingsModal } from './components/SettingsModal';
+import { ScenarioModal } from './components/ScenarioModal';
+import { HelpModal } from './components/HelpModal';
+import { AnswersModal } from './components/AnswersModal';
+import { ShareFallbackModal } from './components/ShareFallbackModal';
+
+type ViewMode = 'home' | 'play' | 'run' | 'rest' | 'end';
+type ModalKind =
+  | null
+  | { type: 'settings' }
+  | { type: 'help' }
+  | { type: 'scenario' }
+  | { type: 'answers' }
+  | { type: 'share'; text: string };
+
+export function App() {
+  const g = gameGlobals();
+  const account = useAccount();
+
+  const [runnerId, setRunnerId] = useState<number>(() => (localStorage.runner === '2' ? 2 : 1));
+  const [sound, setSound] = useState<boolean>(() => localStorage.mute !== '1');
+  const [gameState, setGameState] = useState<GameState | null>(null);
+  const [mode, setMode] = useState<ViewMode>('home');
+  const [displayDist, setDisplayDist] = useState(0);
+  const [promptText, setPromptText] = useState('');
+  const [answerInput, setAnswerInput] = useState('');
+  const [noteMsg, setNoteMsg] = useState('');
+  const [suggest, setSuggest] = useState('');
+  const [syncError, setSyncError] = useState(false);
+  const [clockSec, setClockSec] = useState(25);
+  const [clockFrac, setClockFrac] = useState(1);
+  const [resetText, setResetText] = useState('');
+  const [shareCopied, setShareCopied] = useState(false);
+  const [modal, setModal] = useState<ModalKind>(null);
+  const [ready, setReady] = useState(false);
+  const [resumed, setResumed] = useState(false);
+
+  const worldRef = useRef<WorldCanvasHandle | null>(null);
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
+  const answerRef = useRef<HTMLInputElement | null>(null);
+  const audioRef = useRef<AudioContext | null>(null);
+  const motionRef = useRef<(TravelPlan & { started: number }) | null>(null);
+  const stateRef = useRef<GameState | null>(null);
+  const busyRef = useRef(false);
+  const offsetTimeRef = useRef(0);
+  const lastDayRef = useRef<number | undefined>(undefined);
+  const soundRef = useRef(sound);
+  const runnerRef = useRef(runnerId);
+  const wasSignedInRef = useRef(false);
+  const finishRef = useRef<() => void>(() => {});
+
+  stateRef.current = gameState;
+  soundRef.current = sound;
+  runnerRef.current = runnerId;
+
+  const beep = useCallback((f: number) => {
+    if (!soundRef.current || !window.AudioContext) return;
+    audioRef.current ??= new AudioContext();
+    const ctx = audioRef.current;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'square';
+    osc.frequency.value = f;
+    gain.gain.value = 0.045;
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.17);
+    osc.connect(gain).connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime + 0.18);
+  }, []);
+
+  const openModal = useCallback((next: ModalKind) => {
+    setModal(next);
+  }, []);
+
+  const closeModal = useCallback(() => {
+    const dlg = dialogRef.current;
+    if (!dlg) {
+      setModal(null);
+      return;
+    }
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+    if (reduce.matches) {
+      dlg.close();
+      setModal(null);
+      return;
+    }
+    const anim = dlg.animate(
+      [
+        { opacity: 1, translate: '0 0' },
+        { opacity: 0, translate: '0 10px' },
+      ],
+      { duration: 145 },
+    );
+    anim.onfinish = () => {
+      dlg.close();
+      setModal(null);
+    };
+  }, []);
+
+  useEffect(() => {
+    const dlg = dialogRef.current;
+    if (!dlg) return;
+    if (modal && !dlg.open) dlg.showModal();
+    if (!modal && dlg.open) dlg.close();
+  }, [modal]);
+
+  const showResults = useCallback(
+    (s: GameState) => {
+      worldRef.current?.hideBubble();
+      motionRef.current = null;
+      setMode('end');
+      setReady(true);
+      if (account.user && account.profile && s.rows.length === 7 && !s.deadline) {
+        void account.recordCompletedRun(s, runnerRef.current);
+      }
+    },
+    [account],
+  );
+
+  const finishMotion = useCallback(() => {
+    const s = stateRef.current;
+    motionRef.current = null;
+    if (!s) return;
+    if (s.rows.length === 7) {
+      showResults(s);
+      return;
+    }
+    setMode('rest');
+    setReady(true);
+  }, [showResults]);
+  finishRef.current = finishMotion;
+
+  const act = useCallback(
+    async (action: GameCommand['action'], input?: string) => {
+      if (busyRef.current || motionRef.current) return;
+      busyRef.current = true;
+      const cur = stateRef.current;
+      const cmd: GameCommand = { action, input, day: cur?.day, index: cur?.rows.length };
+      try {
+        const update = () => {
+          const a = g.play(bank, JSON.parse(localStorage.akrun || 'null'), cmd);
+          localStorage.akrun = JSON.stringify(a.state);
+          return a;
+        };
+        const r = navigator.locks ? await navigator.locks.request('akr', update) : update();
+        const delta = Boolean(cur && r.state.rows.length > cur.rows.length);
+        const s = r.state;
+        stateRef.current = s;
+        offsetTimeRef.current = r.now - Date.now();
+        lastDayRef.current = Math.floor(r.now / 86400000);
+        setSyncError(false);
+        setGameState(s);
+        setDisplayDist(s.total || 0);
+
+        if (!ready && s.rows.length && s.rows.length < 7) {
+          setResumed(true);
+        } else {
+          setResumed(false);
+        }
+
+        if (delta && !s.deadline) {
+          const last = s.rows[s.rows.length - 1];
+          if (last?.name && last.points) {
+            const col = RARITY_PALETTE[g.tiers.indexOf(last.tier)] || '#fffef4';
+            worldRef.current?.say(`${last.name}!`, col, 0);
+            worldRef.current?.spawnGain(last.points, last.tier);
+          } else {
+            worldRef.current?.hideBubble();
+          }
+          if (last?.points && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            setMode('run');
+            setReady(true);
+            motionRef.current = {
+              ...g.travelPlan(runnerRef.current, s.total - last.points, s.total),
+              started: performance.now(),
+            };
+            beep(700);
+            window.setTimeout(() => beep(900), 125);
+            return;
+          }
+        }
+
+        if (!s.deadline) {
+          if (s.rows.length) {
+            if (s.rows.length === 7) showResults(s);
+            else {
+              setMode('rest');
+              setReady(true);
+            }
+          } else {
+            worldRef.current?.hideBubble();
+            setMode('home');
+            setReady(true);
+          }
+          return;
+        }
+
+        setMode('play');
+        setReady(true);
+        if (r.prompt !== promptText || action === 'start' || action === 'replay') {
+          setPromptText(r.prompt);
+          setAnswerInput('');
+          window.setTimeout(() => answerRef.current?.focus({ preventScroll: true }), 0);
+        }
+        setSuggest(r.suggest || '');
+        setNoteMsg(r.suggest ? '' : r.msg || '');
+      } catch (err) {
+        console.error(err);
+        setSyncError(true);
+        setGameState(null);
+      } finally {
+        busyRef.current = false;
+      }
+    },
+    [beep, g, promptText, ready, showResults],
+  );
+
+  // Sync on mount and across tabs
+  useEffect(() => {
+    void act('sync');
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === 'akrun') void act('sync');
+    };
+    window.addEventListener('storage', onStorage);
+    return () => window.removeEventListener('storage', onStorage);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Auto-save completed run once when account transitions from signed-out to signed-in & hydrated.
+  useEffect(() => {
+    const signedIn = Boolean(account.user);
+    const justSignedIn = signedIn && !wasSignedInRef.current;
+    if (account.ready && !account.busy) {
+      wasSignedInRef.current = signedIn;
+      const s = stateRef.current;
+      if (justSignedIn && account.profile && s?.rows.length === 7 && !s.deadline) {
+        void account.recordCompletedRun(s, runnerRef.current);
+      }
+    } else if (!signedIn) {
+      wasSignedInRef.current = false;
+    }
+  }, [account]);
+
+  // Smooth countdown timer loop
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      const s = stateRef.current;
+      if (!s) return;
+      const now = Date.now() + offsetTimeRef.current;
+      const rem = s.deadline - now;
+      if (s.deadline) {
+        const frac = Math.max(0, Math.min(1, rem / 25000));
+        setClockFrac(frac);
+        setClockSec(Math.max(0, Math.ceil(rem / 1000)));
+      }
+      setResetText(`Next run in ${new Date(86400000 - (now % 86400000)).toISOString().slice(11, 19)}`);
+      if (
+        (s.deadline && rem <= 0) ||
+        Math.floor(now / 86400000) !== lastDayRef.current ||
+        (s.day !== lastDayRef.current && now % 86400000 >= 900000)
+      ) {
+        void act('sync');
+      }
+    }, 60);
+    return () => clearInterval(timer);
+  }, [act]);
+
+  // Pressing Enter in rest mode clicks Next prompt
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (
+        e.key === 'Enter' &&
+        !e.repeat &&
+        !modal &&
+        mode === 'rest' &&
+        !busyRef.current &&
+        !motionRef.current
+      ) {
+        e.preventDefault();
+        worldRef.current?.hideBubble();
+        void act('start');
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [act, modal, mode]);
+
+  const handleFrame = useCallback((d: number, ms: number) => {
+    setDisplayDist(d);
+    const m = motionRef.current;
+    if (m && ms - m.started >= m.len) {
+      finishRef.current();
+    }
+  }, []);
+
+  const changeRunner = useCallback(
+    (n: number) => {
+      const next = n === 0 ? 2 : n === 3 ? 1 : n;
+      localStorage.runner = String(next);
+      setRunnerId(next);
+      beep(490);
+    },
+    [beep],
+  );
+
+  const toggleSound = useCallback(() => {
+    setSound((prev) => {
+      const next = !prev;
+      localStorage.mute = next ? '0' : '1';
+      soundRef.current = next;
+      if (next) beep(600);
+      return next;
+    });
+  }, [beep]);
+
+  const handleShare = async () => {
+    if (!gameState || gameState.rows.length < 7) return;
+    const text = `Anime Krillion #${gameState.day - 20807 + 1} · ${gameState.total} m\n${gameState.rows
+      .map((x) => SHARE_EMOJIS[g.tiers.indexOf(x.tier) + 1])
+      .join('')}`;
+    try {
+      await navigator.clipboard.writeText(text);
+      setShareCopied(true);
+      window.setTimeout(() => setShareCopied(false), 1600);
+    } catch {
+      openModal({ type: 'share', text });
+    }
+  };
+
+  const rows = gameState?.rows || [];
+  const done = mode === 'end';
+  const current = Math.min(7, rows.length + (gameState?.deadline || mode === 'home' ? 1 : 0));
+  const locked = Boolean(gameState?.deadline) || mode === 'run';
+  const logoClassName = done
+    ? 'return'
+    : mode === 'home' || (mode === 'play' && !rows.length)
+      ? ''
+      : resumed
+        ? 'away resume'
+        : 'away';
+
+  const modalTitle =
+    modal?.type === 'settings'
+      ? 'Settings'
+      : modal?.type === 'help'
+        ? 'How to play'
+        : modal?.type === 'scenario'
+          ? 'Choose scenario'
+          : modal?.type === 'answers'
+            ? 'Your answers'
+            : modal?.type === 'share'
+              ? 'Copy result'
+              : '';
+
+  return (
+    <>
+      <main
+        id="view"
+        data-mode={mode}
+        data-ready={ready ? '1' : undefined}
+        className={rows.length > 0 && !done ? 'midrun' : undefined}
+      >
+        <WorldCanvas
+          ref={worldRef}
+          runnerId={runnerId}
+          distance={gameState?.total || 0}
+          motionRef={motionRef}
+          onFrame={handleFrame}
+          logoClassName={logoClassName}
+          showReset={done}
+          resetText={resetText}
+        />
+
+        <HeaderHud
+          distance={displayDist}
+          rows={rows}
+          tiers={g.tiers}
+          done={done}
+          current={current}
+        />
+
+        <div id="track" />
+
+        <div id="deck">
+          <div id="panel" aria-live="polite">
+            {syncError ? (
+              <>
+                <p>Couldn’t sync the run.</p>
+                <button className="primary wide" onClick={() => void act('sync')}>
+                  Reconnect
+                </button>
+              </>
+            ) : mode === 'home' ? (
+              <>
+                <h2>How niche is your anime knowledge?</h2>
+                <p>7 prompts. 25 seconds each. Rarer answers take you farther.</p>
+                <button className="primary wide" onClick={() => void act('start')}>
+                  Start daily run ▶
+                </button>
+              </>
+            ) : mode === 'play' ? (
+              <>
+                <h2 id="prompt">{promptText}</h2>
+                <form
+                  className="row"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    void act('answer', answerInput);
+                  }}
+                >
+                  <span
+                    id="clock"
+                    style={
+                      {
+                        '--clock-deg': `${(clockFrac * 360).toFixed(1)}deg`,
+                        '--clock-fill': clockSec <= 7 ? '#ff6591' : '#6af0ff',
+                      } as React.CSSProperties
+                    }
+                  >
+                    {clockSec}
+                  </span>
+                  <input
+                    ref={answerRef}
+                    id="answer"
+                    aria-label="Your answer"
+                    autoComplete="off"
+                    placeholder="Type an answer…"
+                    maxLength={100}
+                    required
+                    value={answerInput}
+                    onChange={(e) => {
+                      setAnswerInput(e.target.value);
+                      setNoteMsg('');
+                      setSuggest('');
+                    }}
+                  />
+                  <button className="primary" aria-label="Submit">
+                    RUN ➜
+                  </button>
+                </form>
+                <div id="timebar" style={{ transform: `scaleX(${clockFrac})` }} />
+                <div id="note">
+                  {suggest ? (
+                    <>
+                      Did you mean{' '}
+                      <button
+                        id="yes"
+                        type="button"
+                        onClick={() => void act('answer', suggest)}
+                      >
+                        {suggest}
+                      </button>{' '}
+                      <button
+                        className="plain"
+                        id="no"
+                        type="button"
+                        onClick={() => {
+                          setSuggest('');
+                          setNoteMsg('');
+                          answerRef.current?.focus({ preventScroll: true });
+                        }}
+                      >
+                        Keep editing
+                      </button>
+                    </>
+                  ) : (
+                    noteMsg
+                  )}
+                </div>
+              </>
+            ) : mode === 'rest' ? (
+              <button
+                className="primary wide"
+                onClick={() => {
+                  worldRef.current?.hideBubble();
+                  void act('start');
+                }}
+              >
+                Next prompt →
+              </button>
+            ) : mode === 'end' && g.TEST_REPLAY ? (
+              <button className="primary wide" onClick={() => void act('replay')}>
+                Play Again
+              </button>
+            ) : null}
+          </div>
+
+          <div id="bar">
+            <button id="prev" aria-label="Previous character" disabled={locked} onClick={() => changeRunner(runnerId - 1)}>
+              ‹
+            </button>
+            <button id="choose" disabled={locked} onClick={() => openModal({ type: 'scenario' })}>
+              <span id="who">{RUNNER_NAMES[runnerId]}</span>
+              <small id="series">{RUNNER_SERIES[runnerId]}</small>
+            </button>
+            <button id="next" aria-label="Next character" disabled={locked} onClick={() => changeRunner(runnerId + 1)}>
+              ›
+            </button>
+            <button id="edit" disabled={locked} onClick={() => openModal({ type: 'scenario' })}>
+              Scenarios
+            </button>
+            <button
+              id="shareBtn"
+              hidden={!done}
+              disabled={locked}
+              aria-label="Share result"
+              onClick={() => void handleShare()}
+            >
+              {shareCopied ? 'Copied!' : 'Share'}
+            </button>
+            <button
+              id="answersBtn"
+              hidden={!done}
+              disabled={locked}
+              aria-label="Show answers"
+              onClick={() => {
+                if (rows.length) openModal({ type: 'answers' });
+              }}
+            >
+              Answers
+            </button>
+            <button id="help" disabled={locked} aria-label="How to play" onClick={() => openModal({ type: 'help' })}>
+              ?
+            </button>
+            <button
+              id="settings"
+              disabled={locked}
+              aria-label="Settings"
+              className={account.user ? 'signed-in' : undefined}
+              onClick={() => openModal({ type: 'settings' })}
+            >
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="2" y="3" width="16" height="3" fill="currentColor" />
+                <rect x="2" y="8.5" width="16" height="3" fill="currentColor" />
+                <rect x="2" y="14" width="16" height="3" fill="currentColor" />
+              </svg>
+              <span className="acct-dot" hidden={!account.user} />
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <dialog
+        ref={dialogRef}
+        id="pop"
+        onCancel={(e) => {
+          e.preventDefault();
+          closeModal();
+        }}
+      >
+        {modal && (
+          <>
+            <div className="spread">
+              <h2>{modalTitle}</h2>
+              <button id="close" aria-label="Close" onClick={closeModal}>
+                ×
+              </button>
+            </div>
+            {modal.type === 'settings' && (
+              <SettingsModal sound={sound} onToggleSound={toggleSound} />
+            )}
+            {modal.type === 'help' && <HelpModal tiers={g.tiers} meters={g.meters} />}
+            {modal.type === 'scenario' && (
+              <ScenarioModal
+                initialRunner={runnerId}
+                currentDistance={gameState?.total || 0}
+                onSelect={(next) => {
+                  changeRunner(next);
+                  closeModal();
+                }}
+              />
+            )}
+            {modal.type === 'answers' && gameState && (
+              <AnswersModal day={gameState.day} rows={gameState.rows} />
+            )}
+            {modal.type === 'share' && <ShareFallbackModal text={modal.text} />}
+          </>
+        )}
+      </dialog>
+    </>
+  );
+}

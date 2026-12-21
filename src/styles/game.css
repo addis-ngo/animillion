@@ -1,4 +1,4 @@
-@font-face{font-family:pixel;src:url(font.woff2);font-display:swap}
+@font-face{font-family:pixel;src:url(/font.woff2);font-display:swap}
 :root{--night:#0c1328;--light:#eaf2ff;--blue:#6af0ff;--pink:#ff6591;--ink:#13152f;--cut:polygon(0 9px,5px 9px,5px 4px,10px 4px,10px 0,calc(100% - 10px) 0,calc(100% - 10px) 4px,calc(100% - 5px) 4px,calc(100% - 5px) 9px,100% 9px,100% calc(100% - 9px),calc(100% - 5px) calc(100% - 9px),calc(100% - 5px) calc(100% - 4px),calc(100% - 10px) calc(100% - 4px),calc(100% - 10px) 100%,10px 100%,10px calc(100% - 4px),5px calc(100% - 4px),5px calc(100% - 9px),0 calc(100% - 9px))}
 *{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--light);font:16px system-ui,sans-serif}main{min-height:100svh;display:flex;flex-direction:column;position:relative;overflow:hidden;background:#10192f}
 #land{position:relative;min-height:clamp(310px,38vw,650px);flex:1;background:var(--sky,#817ad5);overflow:hidden}

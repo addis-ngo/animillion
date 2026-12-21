@@ -130,7 +130,7 @@ for (const width of [300,360,480,900]) {
   last=left
  }
 }
-assert(!fs.readFileSync('public/index.html','utf8').includes('id="place"'))
+assert(!fs.readFileSync('index.html','utf8').includes('id="place"'))
 const ichigo=vm.runInNewContext(fs.readFileSync('public/art.js','utf8')+';routes[1]',{})
 assert.deepEqual(Array.from(ichigo,r=>r[1]),['Agent of the Shinigami','Soul Society','Arrancar Invasion','Hueco Mundo','Turn Back the Pendulum','Fake Karakura','Final Getsuga','The Lost Agent (Fullbring)','Thousand Year Blood War'])
 ichigo.forEach(([d],i)=>{
@@ -138,7 +138,7 @@ ichigo.forEach(([d],i)=>{
  if(i)assert.equal(routeVM.arc(1,d-1),i-1)
  assert.equal(+d,+routeVM.landmarks[i][0])
 })
-assert(!/Custom runner|randomColors|The Last Train/.test(fs.readFileSync('public/app.js','utf8')))
+assert(!/Custom runner|randomColors|The Last Train/.test(fs.readFileSync('src/App.tsx','utf8')))
 console.log('Ichigo route and both runner schedules passed.')
 for(const width of [300,320,480,900]){
  const cast={};vm.runInNewContext(fs.readFileSync('public/art.js','utf8')+';this.install=f=>{spirit=f}',cast)
