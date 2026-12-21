@@ -1,0 +1,96 @@
+const { initializeApp, getApps } = require('firebase-admin/app')
+const { getAuth } = require('firebase-admin/auth')
+const firebaseConfig = require('../firebase-applet-config.json')
+const Stripe = require('stripe')
+const { configured, redis, entitlementKey, purchaseKey } = require('./redis')
+
+const FEATURE = 'anime_krillion_unlimited'
+const PRICE_CENTS = 500
+
+class HttpError extends Error {
+  constructor(status, message) {
+    super(message)
+    this.status = status
+  }
+}
+
+function firebaseAuth() {
+  if (!getApps().length) initializeApp({ projectId: firebaseConfig.projectId })
+  return getAuth()
+}
+
+async function signedIn(req) {
+  const token = /^Bearer (.+)$/.exec(req.headers.authorization || '')?.[1]
+  if (!token) throw new HttpError(401, 'Sign in to use Anime Krillion Unlimited.')
+  let user
+  try {
+    user = await firebaseAuth().verifyIdToken(token)
+  } catch {
+    throw new HttpError(401, 'Please sign in again.')
+  }
+  if (!/^[a-zA-Z0-9_-]{1,128}$/.test(user.uid) || !user.email || user.email_verified !== true) {
+    throw new HttpError(403, 'A verified email is required.')
+  }
+  return user
+}
+
+function complimentary(user) {
+  const email = String(user.email || '').trim().toLowerCase()
+  const ownerEmail = String(process.env.COMPLIMENTARY_PREMIUM_EMAIL || '').trim().toLowerCase()
+  return Boolean(ownerEmail && user.email_verified === true && email === ownerEmail)
+}
+
+function requireStorage() {
+  if (!configured()) throw new HttpError(503, 'Premium storage is not configured yet.')
+}
+
+async function entitlements(user) {
+  requireStorage()
+  const paid = await redis('GET', entitlementKey(user.uid))
+  const features = paid === '1' || paid === 1 || complimentary(user) ? [FEATURE] : []
+  return { tier: features.length ? 'premium' : 'free', features }
+}
+
+function stripe() {
+  if (!process.env.STRIPE_SECRET_KEY) throw new HttpError(503, 'Checkout is not configured yet.')
+  return new Stripe(process.env.STRIPE_SECRET_KEY)
+}
+
+function appUrl() {
+  const value = process.env.APP_URL || (process.env.VERCEL_URL && 'https://' + process.env.VERCEL_URL)
+  if (!value) throw new HttpError(503, 'Checkout return URL is not configured yet.')
+  const url = new URL(value)
+  if (url.protocol !== 'https:' && !(url.protocol === 'http:' && url.hostname === 'localhost')) {
+    throw new Error('Invalid app URL')
+  }
+  return url.origin
+}
+
+async function fulfill(session, expectedUid) {
+  const uid = session.client_reference_id
+  if (session.mode !== 'payment' || session.payment_status !== 'paid' ||
+      session.amount_total !== PRICE_CENTS || session.currency !== 'usd' ||
+      session.metadata?.feature !== FEATURE || !/^[a-zA-Z0-9_-]{1,128}$/.test(uid || '') ||
+      session.metadata?.uid !== uid || (expectedUid && uid !== expectedUid)) {
+    throw new HttpError(400, 'This payment cannot be applied to this account.')
+  }
+  requireStorage()
+  const purchase = JSON.stringify({
+    uid, feature: FEATURE, amount: PRICE_CENTS, currency: 'usd',
+    paymentIntent: typeof session.payment_intent === 'string' ? session.payment_intent : '',
+    createdAt: Date.now(),
+  })
+  await redis('EVAL',
+    "if redis.call('EXISTS',KEYS[1])==1 then return 0 end redis.call('SET',KEYS[1],ARGV[1]) redis.call('SET',KEYS[2],'1') return 1",
+    2, purchaseKey(uid, session.id), entitlementKey(uid), purchase)
+}
+
+function respondError(res, error) {
+  const status = error instanceof HttpError ? error.status : 500
+  if (status === 500) console.error('Premium request failed:', error.code || error.name || 'error')
+  return res.status(status).json({ error: error instanceof HttpError ? error.message : 'Could not complete this request.' })
+}
+
+module.exports = {
+  FEATURE, PRICE_CENTS, HttpError, signedIn, entitlements, stripe, appUrl, fulfill, respondError,
+}

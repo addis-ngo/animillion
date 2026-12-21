@@ -1,6 +1,8 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useAccount } from '../context/AccountContext';
 import { RUNNER_NAMES } from '../lib/gameGlobals';
+import { auth } from '../lib/firebase';
+import { billing, UNLIMITED_FEATURE } from '../lib/premium';
 
 interface SettingsModalProps {
   sound: boolean;
@@ -8,8 +10,31 @@ interface SettingsModalProps {
 }
 
 export function SettingsModal({ sound, onToggleSound }: SettingsModalProps) {
-  const { ready, user, profile, entitlements, runs, busy, error, syncNote, signIn, signOut, refresh } =
+  const { ready, user, profile, entitlements, entitlementsReady, billingError, checkoutNotice, runs, busy, error, syncNote, signIn, signOut, refresh } =
     useAccount();
+  const [checkoutBusy, setCheckoutBusy] = useState(false);
+  const [checkoutError, setCheckoutError] = useState('');
+  const requestId = useRef('');
+  const unlimited = entitlements.features.includes(UNLIMITED_FEATURE);
+
+  const startCheckout = async () => {
+    const current = auth.currentUser;
+    if (!current || !user || current.uid !== user.uid || checkoutBusy) return;
+    setCheckoutBusy(true);
+    setCheckoutError('');
+    try {
+      requestId.current ||= crypto.randomUUID();
+      const { url } = await billing<{ url: string }>(current, 'checkout', { requestId: requestId.current });
+      const checkoutUrl = new URL(url);
+      if (checkoutUrl.protocol !== 'https:' || checkoutUrl.hostname !== 'checkout.stripe.com') {
+        throw new Error('Invalid checkout URL.');
+      }
+      window.location.assign(checkoutUrl.href);
+    } catch (err) {
+      setCheckoutError(err instanceof Error ? err.message : 'Could not open checkout.');
+      setCheckoutBusy(false);
+    }
+  };
 
   useEffect(() => {
     if (user && !busy) {
@@ -121,19 +146,29 @@ export function SettingsModal({ sound, onToggleSound }: SettingsModalProps) {
           UPGRADES <span className="stg-tier">{tier}</span>
         </div>
         <div className="stg-card stg-upgrade">
-          <span className="stg-lock" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
-              <rect x="4" y="2" width="8" height="2" />
-              <rect x="3" y="4" width="2" height="3" />
-              <rect x="11" y="4" width="2" height="3" />
-              <rect x="2" y="7" width="12" height="7" />
-              <rect x="7" y="9" width="2" height="3" fill="#0c172c" />
-            </svg>
-          </span>
-          <div>
-            <strong>Upgrades — Coming Soon</strong>
-            <small>Future paid features and unlocks will link directly to your signed-in account.</small>
-          </div>
+          <strong>Anime Krillion Unlimited</strong>
+          <small>Play unlimited rounds of 7 prompts with fresh questions each run.</small>
+          <small className="stg-price">$5 USD one-time purchase</small>
+          {unlimited ? (
+            <p className="stg-note">Unlimited is active on your account.</p>
+          ) : !user ? (
+            <button className="stg-btn" disabled={!ready || busy} onClick={() => void signIn()}>
+              Sign in to buy
+            </button>
+          ) : billingError ? (
+            <button className="stg-btn" disabled={busy} onClick={() => void refresh()}>
+              Retry account connection
+            </button>
+          ) : (
+            <button className="stg-btn" disabled={!entitlementsReady || busy || checkoutBusy || !user.emailVerified}
+              onClick={() => void startCheckout()}>
+              {checkoutBusy ? 'Opening checkout…' : 'Buy Unlimited · $5'}
+            </button>
+          )}
+          {billingError && user && <p className="stg-err" role="alert">{billingError}</p>}
+          {user && !user.emailVerified && <p className="stg-err">A verified email is required.</p>}
+          {checkoutError && <p className="stg-err" role="alert">{checkoutError}</p>}
+          {checkoutNotice && <p className="stg-note" role="status">{checkoutNotice}</p>}
         </div>
       </section>
     </>

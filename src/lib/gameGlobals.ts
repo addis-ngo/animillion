@@ -1,4 +1,3 @@
-declare const TEST_REPLAY: boolean;
 declare const tiers: string[];
 declare const meters: number[];
 declare const routes: Array<Array<[number, string]>>;
@@ -43,7 +42,7 @@ export interface GameState {
   rows: RunRow[];
   total: number;
   deadline: number;
-  firstRun?: RunRow[];
+  roundId?: string;
 }
 
 export interface GameCommand {
@@ -51,6 +50,7 @@ export interface GameCommand {
   input?: string;
   day?: number;
   index?: number;
+  roundId?: string;
 }
 
 export interface GameResponse {
@@ -87,7 +87,6 @@ export const capLabel = (x: string) => (x ? x.charAt(0).toUpperCase() + x.slice(
 
 export function gameGlobals() {
   return {
-    TEST_REPLAY: typeof TEST_REPLAY !== 'undefined' ? TEST_REPLAY : true,
     tiers: typeof tiers !== 'undefined' ? tiers : ['common', 'uncommon', 'rare', 'mythic', 'legendary'],
     meters: typeof meters !== 'undefined' ? meters : [100, 200, 350, 550, 800],
     play,

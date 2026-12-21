@@ -1,6 +1,8 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import bank from './bank-loader';
 import { useAccount } from './context/AccountContext';
+import { auth } from './lib/firebase';
+import { UNLIMITED_FEATURE, unlimitedGame } from './lib/premium';
 import {
   gameGlobals,
   RARITY_PALETTE,
@@ -31,6 +33,7 @@ type ModalKind =
 export function App() {
   const g = gameGlobals();
   const account = useAccount();
+  const isPremium = account.entitlements.features.includes(UNLIMITED_FEATURE);
 
   const [runnerId, setRunnerId] = useState<number>(() => (localStorage.runner === '2' ? 2 : 1));
   const [sound, setSound] = useState<boolean>(() => localStorage.mute !== '1');
@@ -46,7 +49,9 @@ export function App() {
   const [clockFrac, setClockFrac] = useState(1);
   const [resetText, setResetText] = useState('');
   const [shareCopied, setShareCopied] = useState(false);
-  const [modal, setModal] = useState<ModalKind>(null);
+  const [modal, setModal] = useState<ModalKind>(() =>
+    new URLSearchParams(window.location.search).has('upgrade') ? { type: 'settings' } : null
+  );
   const [ready, setReady] = useState(false);
   const [resumed, setResumed] = useState(false);
 
@@ -57,6 +62,7 @@ export function App() {
   const motionRef = useRef<(TravelPlan & { started: number }) | null>(null);
   const stateRef = useRef<GameState | null>(null);
   const busyRef = useRef(false);
+  const accessVersionRef = useRef(0);
   const offsetTimeRef = useRef(0);
   const lastDayRef = useRef<number | undefined>(undefined);
   const soundRef = useRef(sound);
@@ -147,17 +153,21 @@ export function App() {
 
   const act = useCallback(
     async (action: GameCommand['action'], input?: string) => {
-      if (busyRef.current || motionRef.current) return;
+      if (!account.ready || !account.entitlementsReady || busyRef.current || motionRef.current) return;
       busyRef.current = true;
+      const version = accessVersionRef.current;
       const cur = stateRef.current;
-      const cmd: GameCommand = { action, input, day: cur?.day, index: cur?.rows.length };
+      const cmd: GameCommand = { action, input, day: cur?.day, index: cur?.rows.length, roundId: cur?.roundId };
       try {
         const update = () => {
           const a = g.play(bank, JSON.parse(localStorage.akrun || 'null'), cmd);
           localStorage.akrun = JSON.stringify(a.state);
           return a;
         };
-        const r = navigator.locks ? await navigator.locks.request('akr', update) : update();
+        const r = isPremium
+          ? await unlimitedGame(auth.currentUser!, cmd)
+          : navigator.locks ? await navigator.locks.request('akr', update) : update();
+        if (version !== accessVersionRef.current) return;
         const delta = Boolean(cur && r.state.rows.length > cur.rows.length);
         const s = r.state;
         stateRef.current = s;
@@ -220,26 +230,39 @@ export function App() {
         setSuggest(r.suggest || '');
         setNoteMsg(r.suggest ? '' : r.msg || '');
       } catch (err) {
+        if (version !== accessVersionRef.current) return;
         console.error(err);
         setSyncError(true);
         setGameState(null);
       } finally {
-        busyRef.current = false;
+        if (version === accessVersionRef.current) busyRef.current = false;
       }
     },
-    [beep, g, promptText, ready, showResults],
+    [account.ready, account.entitlementsReady, beep, g, isPremium, promptText, ready, showResults],
   );
 
-  // Sync on mount and across tabs
+  // Switch between the daily game and the account's unlimited game after sign-in.
   useEffect(() => {
+    if (!account.ready || !account.entitlementsReady) return;
+    accessVersionRef.current += 1;
+    busyRef.current = false;
+    motionRef.current = null;
+    stateRef.current = null;
+    setGameState(null);
+    setReady(false);
+    setMode('home');
     void act('sync');
+    // The game is resynced when account access changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [account.ready, account.entitlementsReady, account.user?.uid, isPremium]);
+
+  useEffect(() => {
     const onStorage = (e: StorageEvent) => {
-      if (e.key === 'akrun') void act('sync');
+      if (!isPremium && e.key === 'akrun') void act('sync');
     };
     window.addEventListener('storage', onStorage);
     return () => window.removeEventListener('storage', onStorage);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [act, isPremium]);
 
   // Auto-save completed run once when account transitions from signed-out to signed-in & hydrated.
   useEffect(() => {
@@ -271,14 +294,14 @@ export function App() {
       setResetText(`Next run in ${new Date(86400000 - (now % 86400000)).toISOString().slice(11, 19)}`);
       if (
         (s.deadline && rem <= 0) ||
-        Math.floor(now / 86400000) !== lastDayRef.current ||
-        (s.day !== lastDayRef.current && now % 86400000 >= 900000)
+        (!isPremium && (Math.floor(now / 86400000) !== lastDayRef.current ||
+        (s.day !== lastDayRef.current && now % 86400000 >= 900000)))
       ) {
         void act('sync');
       }
     }, 60);
     return () => clearInterval(timer);
-  }, [act]);
+  }, [act, isPremium]);
 
   // Pressing Enter in rest mode clicks Next prompt
   useEffect(() => {
@@ -409,8 +432,8 @@ export function App() {
               <>
                 <h2>How niche is your anime knowledge?</h2>
                 <p>7 prompts. 25 seconds each. Rarer answers take you farther.</p>
-                <button className="primary wide" onClick={() => void act('start')}>
-                  Start daily run ▶
+                <button className="primary wide" disabled={!ready || !account.entitlementsReady} onClick={() => void act('start')}>
+                  {isPremium ? 'Start unlimited run ▶' : 'Start daily run ▶'}
                 </button>
               </>
             ) : mode === 'play' ? (
@@ -493,7 +516,7 @@ export function App() {
               >
                 Next prompt →
               </button>
-            ) : mode === 'end' && g.TEST_REPLAY ? (
+            ) : mode === 'end' && isPremium ? (
               <button className="primary wide" onClick={() => void act('replay')}>
                 Play Again
               </button>

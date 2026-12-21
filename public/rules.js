@@ -1,4 +1,3 @@
-const TEST_REPLAY=true
 const tiers=['common','uncommon','rare','mythic','legendary'],meters=[100,200,350,550,800]
 function norm(s){return s.replaceAll('♀','female').replaceAll('♂','male').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')}
 function edits(a,b){
@@ -27,14 +26,10 @@ for(let j=p.length-1;j;j--){seed=seed*16807%2147483647;let z=seed%(j+1);[p[z],p[
 let start=day*(i?1:3)+Math.floor((day+3-i)/4)
 return Array.from({length:(i?1:3)+Number(day%4===i)},(_,j)=>p[(start+j)%p.length])})
 let out=pools.flat();return out.slice(day%7).concat(out.slice(0,day%7))}
-function play(bank,state,cmd,now=Date.now()){
+function play(bank,state,cmd,now=Date.now(),selectedQuestions=null){
 let day=Math.floor(now/86400000),s=state||{day,rows:[],total:0,deadline:0}
-if(s.day!==day&&(s.rows.length===7||!s.deadline&&!s.rows.length||now>=day*86400000+900000))return play(bank,null,{action:'sync'},now)
-// Temporary testing mode. Keep the first completed run intact.
-if(TEST_REPLAY&&cmd.action==='replay'&&s.day===day&&cmd.day===day&&s.rows.length===7&&cmd.index===7){
- s={day,rows:[],total:0,deadline:now+25000,firstRun:s.firstRun||s.rows}
-}
-let i=s.rows.length,q=questions(bank,s.day)[i],msg='',suggest=''
+if(!selectedQuestions&&s.day!==day&&(s.rows.length===7||!s.deadline&&!s.rows.length||now>=day*86400000+900000))return play(bank,null,{action:'sync'},now)
+let i=s.rows.length,q=(selectedQuestions||questions(bank,s.day))[i],msg='',suggest=''
 if(i<7){
 let valid=cmd.index===i&&cmd.day===s.day
 if(valid&&cmd.action==='start'&&!s.deadline)s.deadline=now+25000
