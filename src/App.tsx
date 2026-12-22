@@ -6,8 +6,6 @@ import { UNLIMITED_FEATURE, unlimitedGame } from './lib/premium';
 import {
   gameGlobals,
   RARITY_PALETTE,
-  RUNNER_NAMES,
-  RUNNER_SERIES,
   SHARE_EMOJIS,
   type GameCommand,
   type GameState,
@@ -37,8 +35,10 @@ export function App() {
 
   const [runnerId, setRunnerId] = useState<number>(() => (localStorage.runner === '2' ? 2 : 1));
   const [sound, setSound] = useState<boolean>(() => localStorage.mute !== '1');
+  const [gameMode, setGameMode] = useState<'daily' | 'unlimited'>('daily');
   const [gameState, setGameState] = useState<GameState | null>(null);
   const [mode, setMode] = useState<ViewMode>('home');
+  const activeUnlimited = isPremium && gameMode === 'unlimited';
   const [displayDist, setDisplayDist] = useState(0);
   const [promptText, setPromptText] = useState('');
   const [answerInput, setAnswerInput] = useState('');
@@ -164,12 +164,12 @@ export function App() {
           localStorage.akrun = JSON.stringify(a.state);
           return a;
         };
-        if (isPremium && !auth.currentUser) {
+        if (activeUnlimited && !auth.currentUser) {
           setSyncError('Sign in again to continue your unlimited run.');
           setGameState(null);
           return;
         }
-        const r = isPremium
+        const r = activeUnlimited
           ? await unlimitedGame(auth.currentUser!, cmd)
           : navigator.locks ? await navigator.locks.request('akr', update) : update();
         if (version !== accessVersionRef.current) return;
@@ -243,10 +243,17 @@ export function App() {
         if (version === accessVersionRef.current) busyRef.current = false;
       }
     },
-    [account.ready, account.entitlementsReady, beep, g, isPremium, promptText, ready, showResults],
+    [account.ready, account.entitlementsReady, activeUnlimited, beep, g, promptText, ready, showResults],
   );
 
-  // Switch between the daily game and the account's unlimited game after sign-in.
+  // Fall back to Daily Run if the account no longer has Unlimited access.
+  useEffect(() => {
+    if (!isPremium && gameMode === 'unlimited') {
+      setGameMode('daily');
+    }
+  }, [isPremium, gameMode]);
+
+  // Switch between the daily game and the account's unlimited game when access or selected mode changes.
   useEffect(() => {
     if (!account.ready || !account.entitlementsReady) return;
     accessVersionRef.current += 1;
@@ -257,17 +264,17 @@ export function App() {
     setReady(false);
     setMode('home');
     void act('sync');
-    // The game is resynced when account access changes.
+    // The game is resynced when account access or selected mode changes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [account.ready, account.entitlementsReady, account.user?.uid, isPremium]);
+  }, [account.ready, account.entitlementsReady, account.user?.uid, activeUnlimited]);
 
   useEffect(() => {
     const onStorage = (e: StorageEvent) => {
-      if (!isPremium && e.key === 'akrun') void act('sync');
+      if (!activeUnlimited && e.key === 'akrun') void act('sync');
     };
     window.addEventListener('storage', onStorage);
     return () => window.removeEventListener('storage', onStorage);
-  }, [act, isPremium]);
+  }, [act, activeUnlimited]);
 
   // Auto-save completed run once when account transitions from signed-out to signed-in & hydrated.
   useEffect(() => {
@@ -299,14 +306,14 @@ export function App() {
       setResetText(`Next run in ${new Date(86400000 - (now % 86400000)).toISOString().slice(11, 19)}`);
       if (
         (s.deadline && rem <= 0) ||
-        (!isPremium && (Math.floor(now / 86400000) !== lastDayRef.current ||
+        (!activeUnlimited && (Math.floor(now / 86400000) !== lastDayRef.current ||
         (s.day !== lastDayRef.current && now % 86400000 >= 900000)))
       ) {
         void act('sync');
       }
     }, 60);
     return () => clearInterval(timer);
-  }, [act, isPremium]);
+  }, [act, activeUnlimited]);
 
   // Pressing Enter in rest mode clicks Next prompt
   useEffect(() => {
@@ -388,7 +395,7 @@ export function App() {
       : modal?.type === 'help'
         ? 'How to play'
         : modal?.type === 'scenario'
-          ? 'Choose scenario'
+          ? 'Characters'
           : modal?.type === 'answers'
             ? 'Your answers'
             : modal?.type === 'share'
@@ -410,7 +417,7 @@ export function App() {
           motionRef={motionRef}
           onFrame={handleFrame}
           logoClassName={logoClassName}
-          showReset={done}
+          showReset={done && !activeUnlimited}
           resetText={resetText}
         />
 
@@ -438,7 +445,7 @@ export function App() {
                 <h2>How niche is your anime knowledge?</h2>
                 <p>7 prompts. 25 seconds each. Rarer answers take you farther.</p>
                 <button className="primary wide" disabled={!ready || !account.entitlementsReady} onClick={() => void act('start')}>
-                  {isPremium ? 'Start unlimited run ▶' : 'Start daily run ▶'}
+                  {activeUnlimited ? 'Start unlimited run ▶' : 'Start daily run ▶'}
                 </button>
               </>
             ) : mode === 'play' ? (
@@ -521,7 +528,7 @@ export function App() {
               >
                 Next prompt →
               </button>
-            ) : mode === 'end' && isPremium ? (
+            ) : mode === 'end' && activeUnlimited ? (
               <button className="primary wide" onClick={() => void act('replay')}>
                 Play Again
               </button>
@@ -529,19 +536,6 @@ export function App() {
           </div>
 
           <div id="bar">
-            <button id="prev" aria-label="Previous character" disabled={locked} onClick={() => changeRunner(runnerId - 1)}>
-              ‹
-            </button>
-            <button id="choose" disabled={locked} onClick={() => openModal({ type: 'scenario' })}>
-              <span id="who">{RUNNER_NAMES[runnerId]}</span>
-              <small id="series">{RUNNER_SERIES[runnerId]}</small>
-            </button>
-            <button id="next" aria-label="Next character" disabled={locked} onClick={() => changeRunner(runnerId + 1)}>
-              ›
-            </button>
-            <button id="edit" disabled={locked} onClick={() => openModal({ type: 'scenario' })}>
-              Scenarios
-            </button>
             <button
               id="shareBtn"
               hidden={!done}
@@ -600,7 +594,17 @@ export function App() {
               </button>
             </div>
             {modal.type === 'settings' && (
-              <SettingsModal sound={sound} onToggleSound={toggleSound} />
+              <SettingsModal
+                sound={sound}
+                onToggleSound={toggleSound}
+                gameMode={activeUnlimited ? 'unlimited' : 'daily'}
+                onChangeGameMode={(next) => {
+                  setGameMode(next);
+                  closeModal();
+                }}
+                runnerId={runnerId}
+                onOpenCharacters={() => openModal({ type: 'scenario' })}
+              />
             )}
             {modal.type === 'help' && <HelpModal tiers={g.tiers} meters={g.meters} />}
             {modal.type === 'scenario' && (

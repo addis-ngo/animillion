@@ -82,7 +82,7 @@ function edits(a, b) {
   return M[a.length][b.length];
 }
 
-function buildBank() {
+function buildBank({ report = false } = {}) {
   const errors = [];
   const meta = readJson(META_PATH, errors);
   if (!isPlainObject(meta)) {
@@ -316,29 +316,68 @@ function buildBank() {
         prompt: q.prompt,
         answers: resolvedAnswers,
       };
+      const canonicalMap = new Map();
+      const aliasMap = new Map();
       for (const ans of resolvedAnswers) {
-        for (const word of [ans.name, ...ans.aliases]) {
-          const result = match(builtQuestion, word);
-          if (!result.ans || norm(result.ans.name) !== norm(ans.name)) {
-            errors.push(`Question "${q.id}" (${rel}): input "${word}" does not unambiguously match "${ans.name}".`);
+        const ck = norm(ans.name);
+        if (ck) {
+          if (!canonicalMap.has(ck)) canonicalMap.set(ck, new Set());
+          canonicalMap.get(ck).add(ans);
+        }
+        for (const alias of ans.aliases) {
+          const ak = norm(alias);
+          if (ak) {
+            if (!aliasMap.has(ak)) aliasMap.set(ak, new Set());
+            aliasMap.get(ak).add(ans);
+          }
+        }
+      }
+      if (resolvedAnswers.length <= 400) {
+        for (const ans of resolvedAnswers) {
+          for (const word of [ans.name, ...ans.aliases]) {
+            const result = match(builtQuestion, word);
+            if (!result.ans || norm(result.ans.name) !== norm(ans.name)) {
+              errors.push(`Question "${q.id}" (${rel}): input "${word}" does not unambiguously match "${ans.name}".`);
+            }
+          }
+        }
+      } else {
+        for (const ans of resolvedAnswers) {
+          for (const word of [ans.name, ...ans.aliases]) {
+            const nw = norm(word);
+            if (!nw) {
+              errors.push(`Question "${q.id}" (${rel}): input "${word}" does not unambiguously match "${ans.name}".`);
+              continue;
+            }
+            const cHits = canonicalMap.get(nw);
+            const aHits = aliasMap.get(nw);
+            const matched =
+              cHits?.size === 1 ? [...cHits][0]
+              : !cHits && aHits?.size === 1 ? [...aHits][0]
+              : null;
+            if (!matched || norm(matched.name) !== norm(ans.name)) {
+              errors.push(`Question "${q.id}" (${rel}): input "${word}" does not unambiguously match "${ans.name}".`);
+            }
           }
         }
       }
 
-      // Report within-question fuzzy near-collisions separately as non-fatal diagnostics
-      for (let i = 0; i < allWords.length; i++) {
-        for (let j = i + 1; j < allWords.length; j++) {
-          if (allWords[i].ans === allWords[j].ans) continue;
-          const a = allWords[i].nw;
-          const b = allWords[j].nw;
-          const len = Math.min(a.length, b.length);
-          const cap = len < 4 ? 0 : len < 8 ? 1 : len < 13 ? 2 : 3;
-          if (!cap || Math.abs(a.length - b.length) > cap) continue;
-          const dist = edits(a, b);
-          if (dist <= cap && dist * 4 <= Math.max(a.length, b.length)) {
-            fuzzyWarnings.push(
-              `${q.id}: "${allWords[i].word}" (${allWords[i].ans}) <-> "${allWords[j].word}" (${allWords[j].ans}) [distance=${dist}]`
-            );
+      // Report within-question fuzzy near-collisions separately as non-fatal diagnostics when --report is passed
+      if (report) {
+        for (let i = 0; i < allWords.length; i++) {
+          for (let j = i + 1; j < allWords.length; j++) {
+            if (allWords[i].ans === allWords[j].ans) continue;
+            const a = allWords[i].nw;
+            const b = allWords[j].nw;
+            const len = Math.min(a.length, b.length);
+            const cap = len < 4 ? 0 : len < 8 ? 1 : len < 13 ? 2 : 3;
+            if (!cap || Math.abs(a.length - b.length) > cap) continue;
+            const dist = edits(a, b);
+            if (dist <= cap && dist * 4 <= Math.max(a.length, b.length)) {
+              fuzzyWarnings.push(
+                `${q.id}: "${allWords[i].word}" (${allWords[i].ans}) <-> "${allWords[j].word}" (${allWords[j].ans}) [distance=${dist}]`
+              );
+            }
           }
         }
       }
@@ -366,7 +405,7 @@ function main() {
   const checkOnly = args.has('--check');
   const report = args.has('--report');
 
-  const result = buildBank();
+  const result = buildBank({ report });
   if (result.errors.length) {
     console.error(`Bank validation failed with ${result.errors.length} error(s):`);
     for (const err of result.errors) console.error(`  - ${err}`);

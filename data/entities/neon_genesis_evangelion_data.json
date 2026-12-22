@@ -90,5 +90,12 @@
   "neon-genesis-evangelion-shiro-tokita": {
     "name": "Shiro Tokita",
     "aliases": []
+  },
+  "shinji-ikari": {
+    "name": "Shinji Ikari",
+    "aliases": [
+      "Ikari Shinji",
+      "Shinji"
+    ]
   }
 }

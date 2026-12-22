@@ -142,13 +142,6 @@
     "name": "Rumiho Akiha",
     "aliases": []
   },
-  "shinji-ikari": {
-    "name": "Shinji Ikari",
-    "aliases": [
-      "Ikari Shinji",
-      "Shinji"
-    ]
-  },
   "suzuha-amane": {
     "name": "Suzuha Amane",
     "aliases": [
@@ -184,5 +177,15 @@
   "steins-gate-yukitaka-akiha": {
     "name": "Yukitaka Akiha",
     "aliases": []
+  },
+  "rintaro-okabe": {
+    "name": "Rintaro Okabe",
+    "aliases": [
+      "Hououin Kyouma",
+      "Okabe",
+      "Okabe Rintaro",
+      "Okarin",
+      "Rintaro"
+    ]
   }
 }

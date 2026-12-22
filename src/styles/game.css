@@ -112,6 +112,12 @@ dialog .primary.wide{width:100%;font:12px/1.5 pixel;min-height:48px;letter-spaci
 .stg-lock{flex:none;width:36px;height:36px;display:grid;place-items:center;background:#1a2640;border:2px solid #3f5578;color:#ffe16a}
 .stg-err{margin:10px 0 0!important;font:600 12px/1.35 system-ui;color:#ff8ca8}
 .stg-note{margin:8px 0 0!important;font:600 12px/1.35 system-ui;color:var(--blue)}
+.stg-mode-tabs{margin-bottom:0}
+.stg-mode-tabs button:disabled{opacity:.48;cursor:not-allowed}
+.stg-mode-note{margin:10px 0 0!important;font:600 12px/1.35 system-ui;color:#9eb3d6}
+.stg-char-card{text-align:center}
+.stg-char-btn{margin-top:0}
+.stg-char-meta{display:block;margin-top:8px;font:600 12px/1.3 system-ui;color:#9eb3d6}
 .selected{background:#183a52;border-color:var(--blue)}label{display:inline-block;font-size:13px;font-weight:bold;margin:6px 5px}input[type=color]{display:block;width:48px;padding:3px}.result{text-align:left;border-bottom:2px solid #1f3150;padding:9px 0}.result small{display:block}.result b{float:right;color:var(--blue);font:10px pixel}dialog .wide{width:100%}
 @media(max-width:740px){
 dialog{padding:16px 16px 18px}.dlg-meta{grid-template-columns:1fr}.dlg-toggle{width:100%}

@@ -1,15 +1,26 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useAccount } from '../context/AccountContext';
-import { RUNNER_NAMES } from '../lib/gameGlobals';
+import { RUNNER_NAMES, RUNNER_SERIES } from '../lib/gameGlobals';
 import { auth } from '../lib/firebase';
 import { billing, UNLIMITED_FEATURE } from '../lib/premium';
 
 interface SettingsModalProps {
   sound: boolean;
   onToggleSound: () => void;
+  gameMode: 'daily' | 'unlimited';
+  onChangeGameMode: (mode: 'daily' | 'unlimited') => void;
+  runnerId: number;
+  onOpenCharacters: () => void;
 }
 
-export function SettingsModal({ sound, onToggleSound }: SettingsModalProps) {
+export function SettingsModal({
+  sound,
+  onToggleSound,
+  gameMode,
+  onChangeGameMode,
+  runnerId,
+  onOpenCharacters,
+}: SettingsModalProps) {
   const { ready, user, profile, entitlements, entitlementsReady, billingError, checkoutNotice, runs, busy, error, syncNote, signIn, signOut, refresh } =
     useAccount();
   const [checkoutBusy, setCheckoutBusy] = useState(false);
@@ -50,6 +61,54 @@ export function SettingsModal({ sound, onToggleSound }: SettingsModalProps) {
 
   return (
     <>
+      <section className="stg-section">
+        <div className="stg-label">GAME MODE</div>
+        <div className="stg-card">
+          <div className="dlg-tabs stg-mode-tabs">
+            <button
+              type="button"
+              className={gameMode === 'daily' ? 'selected' : ''}
+              aria-pressed={gameMode === 'daily'}
+              onClick={() => onChangeGameMode('daily')}
+            >
+              Daily Run
+            </button>
+            <button
+              type="button"
+              className={gameMode === 'unlimited' ? 'selected' : ''}
+              aria-pressed={gameMode === 'unlimited'}
+              disabled={!unlimited}
+              onClick={() => onChangeGameMode('unlimited')}
+            >
+              Unlimited
+            </button>
+          </div>
+          <p className="stg-mode-note">
+            {gameMode === 'unlimited'
+              ? 'Playing Unlimited mode. Fresh 7-prompt rounds anytime.'
+              : unlimited
+                ? 'Playing today’s Daily Run. Switch to Unlimited for fresh rounds.'
+                : 'Playing today’s Daily Run. Unlock Unlimited below for endless rounds.'}
+          </p>
+        </div>
+      </section>
+
+      <section className="stg-section">
+        <div className="stg-label">CHARACTERS</div>
+        <div className="stg-card stg-char-card">
+          <button
+            type="button"
+            className="stg-btn stg-char-btn"
+            onClick={onOpenCharacters}
+          >
+            Characters
+          </button>
+          <small className="stg-char-meta">
+            Current: {RUNNER_NAMES[runnerId]} · {RUNNER_SERIES[runnerId]}
+          </small>
+        </div>
+      </section>
+
       <section className="stg-section">
         <div className="stg-label">ACCOUNT</div>
         <div className="stg-card">
