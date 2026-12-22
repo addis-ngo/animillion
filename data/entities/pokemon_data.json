@@ -607,64 +607,228 @@
     "name": "Kabutops",
     "aliases": []
   },
-  "fire-type": {
-    "name": "Fire",
+  "ash-ketchum": {
+    "name": "Ash Ketchum",
     "aliases": []
   },
-  "water-type": {
-    "name": "Water",
+  "misty": {
+    "name": "Misty",
     "aliases": []
   },
-  "grass-type": {
-    "name": "Grass",
+  "brock": {
+    "name": "Brock",
     "aliases": []
   },
-  "electric-type": {
-    "name": "Electric",
+  "professor-oak": {
+    "name": "Professor Oak",
     "aliases": []
   },
-  "psychic-type": {
-    "name": "Psychic",
+  "gary-oak": {
+    "name": "Gary Oak",
     "aliases": []
   },
-  "dragon-type": {
-    "name": "Dragon",
+  "jessie": {
+    "name": "Jessie",
     "aliases": []
   },
-  "normal-type": {
-    "name": "Normal",
+  "james": {
+    "name": "James",
     "aliases": []
   },
-  "flying-type": {
-    "name": "Flying",
+  "nurse-joy": {
+    "name": "Nurse Joy",
     "aliases": []
   },
-  "ice-type": {
-    "name": "Ice",
+  "officer-jenny": {
+    "name": "Officer Jenny",
     "aliases": []
   },
-  "ground-type": {
-    "name": "Ground",
+  "may": {
+    "name": "May",
     "aliases": []
   },
-  "rock-type": {
-    "name": "Rock",
+  "dawn": {
+    "name": "Dawn",
     "aliases": []
   },
-  "fighting-type": {
-    "name": "Fighting",
+  "cynthia": {
+    "name": "Cynthia",
     "aliases": []
   },
-  "ghost-type": {
-    "name": "Ghost",
+  "iris": {
+    "name": "Iris",
     "aliases": []
   },
-  "poison-type": {
-    "name": "Poison",
+  "serena": {
+    "name": "Serena",
     "aliases": []
   },
-  "bug-type": {
-    "name": "Bug",
+  "lillie": {
+    "name": "Lillie",
+    "aliases": []
+  },
+  "goh": {
+    "name": "Goh",
+    "aliases": []
+  },
+  "chloe-cerise": {
+    "name": "Chloe Cerise",
+    "aliases": []
+  },
+  "leon": {
+    "name": "Leon",
+    "aliases": []
+  },
+  "hop": {
+    "name": "Hop",
+    "aliases": []
+  },
+  "marnie": {
+    "name": "Marnie",
+    "aliases": []
+  },
+  "liko": {
+    "name": "Liko",
+    "aliases": []
+  },
+  "roy": {
+    "name": "Roy",
+    "aliases": []
+  },
+  "dot": {
+    "name": "Dot",
+    "aliases": []
+  },
+  "friede": {
+    "name": "Friede",
+    "aliases": []
+  },
+  "amethio": {
+    "name": "Amethio",
+    "aliases": []
+  },
+  "nemona": {
+    "name": "Nemona",
+    "aliases": []
+  },
+  "arven": {
+    "name": "Arven",
+    "aliases": []
+  },
+  "penny": {
+    "name": "Penny",
+    "aliases": []
+  },
+  "giovanni": {
+    "name": "Giovanni",
+    "aliases": []
+  },
+  "silver": {
+    "name": "Silver",
+    "aliases": []
+  },
+  "red": {
+    "name": "Red",
+    "aliases": []
+  },
+  "blue": {
+    "name": "Blue",
+    "aliases": []
+  },
+  "professor-kukui": {
+    "name": "Professor Kukui",
+    "aliases": []
+  },
+  "gladion": {
+    "name": "Gladion",
+    "aliases": []
+  },
+  "lusamine": {
+    "name": "Lusamine",
+    "aliases": []
+  },
+  "alain": {
+    "name": "Alain",
+    "aliases": []
+  },
+  "paul": {
+    "name": "Paul",
+    "aliases": []
+  },
+  "professor-juniper": {
+    "name": "Professor Juniper",
+    "aliases": []
+  },
+  "professor-sycamore": {
+    "name": "Professor Sycamore",
+    "aliases": []
+  },
+  "professor-sada": {
+    "name": "Professor Sada",
+    "aliases": []
+  },
+  "professor-turo": {
+    "name": "Professor Turo",
+    "aliases": []
+  },
+  "geeta": {
+    "name": "Geeta",
+    "aliases": []
+  },
+  "steven-stone": {
+    "name": "Steven Stone",
+    "aliases": []
+  },
+  "lance": {
+    "name": "Lance",
+    "aliases": []
+  },
+  "n-pokemon": {
+    "name": "N",
+    "aliases": []
+  },
+  "ghetsis": {
+    "name": "Ghetsis",
+    "aliases": []
+  },
+  "cyrus": {
+    "name": "Cyrus",
+    "aliases": []
+  },
+  "korrina": {
+    "name": "Korrina",
+    "aliases": []
+  },
+  "wallace": {
+    "name": "Wallace",
+    "aliases": []
+  },
+  "kiawe": {
+    "name": "Kiawe",
+    "aliases": []
+  },
+  "mallow": {
+    "name": "Mallow",
+    "aliases": []
+  },
+  "lana": {
+    "name": "Lana",
+    "aliases": []
+  },
+  "clemont": {
+    "name": "Clemont",
+    "aliases": []
+  },
+  "bonnie": {
+    "name": "Bonnie",
+    "aliases": []
+  },
+  "max": {
+    "name": "Max",
+    "aliases": []
+  },
+  "tracey-sketchit": {
+    "name": "Tracey Sketchit",
     "aliases": []
   }
 }
