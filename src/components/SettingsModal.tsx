@@ -16,6 +16,7 @@ export function SettingsModal({ sound, onToggleSound }: SettingsModalProps) {
   const [checkoutError, setCheckoutError] = useState('');
   const requestId = useRef('');
   const unlimited = entitlements.features.includes(UNLIMITED_FEATURE);
+  const purchasesEnabled = import.meta.env.VITE_ENABLE_STRIPE_PURCHASES === 'true';
 
   const startCheckout = async () => {
     const current = auth.currentUser;
@@ -151,6 +152,11 @@ export function SettingsModal({ sound, onToggleSound }: SettingsModalProps) {
           <small className="stg-price">$5 USD one-time purchase</small>
           {unlimited ? (
             <p className="stg-note">Unlimited is active on your account.</p>
+          ) : !purchasesEnabled ? (
+            <>
+              <button className="stg-btn" disabled>Coming soon</button>
+              <p className="stg-note">Purchases are currently locked.</p>
+            </>
           ) : !user ? (
             <button className="stg-btn" disabled={!ready || busy} onClick={() => void signIn()}>
               Sign in to buy
