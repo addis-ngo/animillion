@@ -9,6 +9,9 @@ module.exports = async (req, res) => {
     const user = await signedIn(req)
     const { action, sessionId, requestId } = req.body || {}
     if (action === 'status') return res.json(await entitlements(user))
+    if (['checkout', 'confirm'].includes(action) && process.env.ENABLE_STRIPE_PURCHASES !== 'true') {
+      throw new HttpError(403, 'Purchases are not available yet.')
+    }
     if (action === 'confirm') {
       if (typeof sessionId !== 'string' || !/^cs_[a-zA-Z0-9_]+$/.test(sessionId)) {
         throw new HttpError(400, 'Invalid checkout session.')
