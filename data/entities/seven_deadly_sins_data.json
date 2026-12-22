@@ -398,5 +398,233 @@
   "seven-deadly-sins-jillian": {
     "name": "Jillian",
     "aliases": []
+  },
+  "seven-deadly-sins-jude": {
+    "name": "Jude",
+    "aliases": []
+  },
+  "seven-deadly-sins-katz": {
+    "name": "Katz",
+    "aliases": []
+  },
+  "seven-deadly-sins-kilbeggan": {
+    "name": "Kilbeggan",
+    "aliases": []
+  },
+  "seven-deadly-sins-lancelot": {
+    "name": "Lancelot",
+    "aliases": []
+  },
+  "seven-deadly-sins-livet": {
+    "name": "Livet",
+    "aliases": []
+  },
+  "seven-deadly-sins-liz": {
+    "name": "Liz",
+    "aliases": []
+  },
+  "seven-deadly-sins-luigi": {
+    "name": "Luigi",
+    "aliases": []
+  },
+  "seven-deadly-sins-macduff": {
+    "name": "Macduff",
+    "aliases": []
+  },
+  "seven-deadly-sins-margaret-liones": {
+    "name": "Margaret Liones",
+    "aliases": []
+  },
+  "seven-deadly-sins-marmas": {
+    "name": "Marmas",
+    "aliases": []
+  },
+  "seven-deadly-sins-matrona": {
+    "name": "Matrona",
+    "aliases": []
+  },
+  "seven-deadly-sins-mead": {
+    "name": "Mead",
+    "aliases": []
+  },
+  "seven-deadly-sins-melascula": {
+    "name": "Melascula",
+    "aliases": []
+  },
+  "seven-deadly-sins-mortlach": {
+    "name": "Mortlach",
+    "aliases": []
+  },
+  "seven-deadly-sins-nasiens": {
+    "name": "Nasiens",
+    "aliases": []
+  },
+  "seven-deadly-sins-nerobasta": {
+    "name": "Nerobasta",
+    "aliases": []
+  },
+  "seven-deadly-sins-nob": {
+    "name": "Nob",
+    "aliases": []
+  },
+  "seven-deadly-sins-ordo": {
+    "name": "Ordo",
+    "aliases": []
+  },
+  "seven-deadly-sins-pellegarde": {
+    "name": "Pellegarde",
+    "aliases": []
+  },
+  "seven-deadly-sins-pelliot": {
+    "name": "Pelliot",
+    "aliases": []
+  },
+  "seven-deadly-sins-percival": {
+    "name": "Percival",
+    "aliases": []
+  },
+  "seven-deadly-sins-pink-demon": {
+    "name": "Pink Demon",
+    "aliases": []
+  },
+  "seven-deadly-sins-pump": {
+    "name": "Pump",
+    "aliases": []
+  },
+  "seven-deadly-sins-puora": {
+    "name": "Puora",
+    "aliases": []
+  },
+  "seven-deadly-sins-rosa": {
+    "name": "Rosa",
+    "aliases": []
+  },
+  "seven-deadly-sins-rosebank": {
+    "name": "Rosebank",
+    "aliases": []
+  },
+  "seven-deadly-sins-ruin": {
+    "name": "Ruin",
+    "aliases": []
+  },
+  "seven-deadly-sins-schwarz": {
+    "name": "Schwarz",
+    "aliases": []
+  },
+  "seven-deadly-sins-sennett": {
+    "name": "Sennett",
+    "aliases": []
+  },
+  "seven-deadly-sins-sin": {
+    "name": "Sin",
+    "aliases": []
+  },
+  "seven-deadly-sins-slader": {
+    "name": "Slader",
+    "aliases": []
+  },
+  "seven-deadly-sins-solada": {
+    "name": "Solada",
+    "aliases": []
+  },
+  "seven-deadly-sins-solaseed": {
+    "name": "Solaseed",
+    "aliases": []
+  },
+  "seven-deadly-sins-supreme-goddess": {
+    "name": "Supreme Goddess",
+    "aliases": []
+  },
+  "seven-deadly-sins-sylvan": {
+    "name": "Sylvan",
+    "aliases": []
+  },
+  "seven-deadly-sins-taizoo": {
+    "name": "Taizoo",
+    "aliases": []
+  },
+  "seven-deadly-sins-talisker": {
+    "name": "Talisker",
+    "aliases": []
+  },
+  "seven-deadly-sins-tamdhu": {
+    "name": "Tamdhu",
+    "aliases": []
+  },
+  "seven-deadly-sins-teaninich": {
+    "name": "Teaninich",
+    "aliases": []
+  },
+  "seven-deadly-sins-theo": {
+    "name": "Theo",
+    "aliases": []
+  },
+  "seven-deadly-sins-thetis": {
+    "name": "Thetis",
+    "aliases": []
+  },
+  "seven-deadly-sins-torah": {
+    "name": "Torah",
+    "aliases": []
+  },
+  "seven-deadly-sins-tristan-liones": {
+    "name": "Tristan Liones",
+    "aliases": []
+  },
+  "seven-deadly-sins-twigo": {
+    "name": "Twigo",
+    "aliases": []
+  },
+  "seven-deadly-sins-varghese": {
+    "name": "Varghese",
+    "aliases": []
+  },
+  "seven-deadly-sins-veronica-liones": {
+    "name": "Veronica Liones",
+    "aliases": []
+  },
+  "seven-deadly-sins-vivian": {
+    "name": "Vivian",
+    "aliases": []
+  },
+  "seven-deadly-sins-waillo": {
+    "name": "Waillo",
+    "aliases": []
+  },
+  "seven-deadly-sins-weinheidt": {
+    "name": "Weinheidt",
+    "aliases": []
+  },
+  "seven-deadly-sins-wild": {
+    "name": "Wild",
+    "aliases": []
+  },
+  "seven-deadly-sins-yousei": {
+    "name": "Yousei",
+    "aliases": []
+  },
+  "seven-deadly-sins-zalpa": {
+    "name": "Zalpa",
+    "aliases": []
+  },
+  "seven-deadly-sins-zaneri": {
+    "name": "Zaneri",
+    "aliases": []
+  },
+  "seven-deadly-sins-zaratras": {
+    "name": "Zaratras",
+    "aliases": []
+  },
+  "seven-deadly-sins-zeal": {
+    "name": "Zeal",
+    "aliases": []
+  },
+  "seven-deadly-sins-zhivago": {
+    "name": "Zhivago",
+    "aliases": []
+  },
+  "seven-deadly-sins-zoria": {
+    "name": "Zoria",
+    "aliases": []
   }
 }

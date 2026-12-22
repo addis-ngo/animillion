@@ -1,0 +1,306 @@
+{
+  "fire-force-benimaru-shinmon": {
+    "name": "Benimaru Shinmon",
+    "aliases": []
+  },
+  "fire-force-shinra-kusakabe": {
+    "name": "Shinra Kusakabe",
+    "aliases": []
+  },
+  "fire-force-arthur-boyle": {
+    "name": "Arthur Boyle",
+    "aliases": []
+  },
+  "fire-force-tamaki-kotatsu": {
+    "name": "Tamaki Kotatsu",
+    "aliases": []
+  },
+  "fire-force-joker": {
+    "name": "Joker",
+    "aliases": []
+  },
+  "fire-force-maki-oze": {
+    "name": "Maki Oze",
+    "aliases": []
+  },
+  "fire-force-iris": {
+    "name": "Iris",
+    "aliases": []
+  },
+  "fire-force-hibana": {
+    "name": "Hibana",
+    "aliases": []
+  },
+  "fire-force-akitaru-oubi": {
+    "name": "Akitaru Oubi",
+    "aliases": []
+  },
+  "fire-force-charon": {
+    "name": "Charon",
+    "aliases": []
+  },
+  "fire-force-takehisa-hinawa": {
+    "name": "Takehisa Hinawa",
+    "aliases": []
+  },
+  "fire-force-arrow": {
+    "name": "Arrow",
+    "aliases": []
+  },
+  "fire-force-assault": {
+    "name": "Assault",
+    "aliases": []
+  },
+  "fire-force-leonardo-burns": {
+    "name": "Leonardo Burns",
+    "aliases": []
+  },
+  "fire-force-karim-flam": {
+    "name": "Karim Flam",
+    "aliases": []
+  },
+  "fire-force-giovanni": {
+    "name": "Giovanni",
+    "aliases": []
+  },
+  "fire-force-souichirou-hague": {
+    "name": "Souichirou Hague",
+    "aliases": []
+  },
+  "fire-force-asako-hague": {
+    "name": "Asako Hague",
+    "aliases": []
+  },
+  "fire-force-amon-hajiki": {
+    "name": "Amon Hajiki",
+    "aliases": []
+  },
+  "fire-force-haumea": {
+    "name": "Haumea",
+    "aliases": []
+  },
+  "fire-force-hikage": {
+    "name": "Hikage",
+    "aliases": []
+  },
+  "fire-force-hinata": {
+    "name": "Hinata",
+    "aliases": []
+  },
+  "fire-force-hitohashirame": {
+    "name": "Hitohashirame",
+    "aliases": []
+  },
+  "fire-force-gustav-honda": {
+    "name": "Gustav Honda",
+    "aliases": []
+  },
+  "fire-force-rekka-hoshimiya": {
+    "name": "Rekka Hoshimiya",
+    "aliases": []
+  },
+  "fire-force-kayoko-huang": {
+    "name": "Kayoko Huang",
+    "aliases": []
+  },
+  "fire-force-iron": {
+    "name": "Iron",
+    "aliases": []
+  },
+  "fire-force-lisa-isaribe": {
+    "name": "Lisa Isaribe",
+    "aliases": []
+  },
+  "fire-force-vulcan-joseph": {
+    "name": "Vulcan Joseph",
+    "aliases": []
+  },
+  "fire-force-sasaki-karin": {
+    "name": "Sasaki Karin",
+    "aliases": []
+  },
+  "fire-force-inca-kasugatani": {
+    "name": "Inca Kasugatani",
+    "aliases": []
+  },
+  "fire-force-tooru-kishiri": {
+    "name": "Tooru Kishiri",
+    "aliases": []
+  },
+  "fire-force-pan-ko-paat": {
+    "name": "Pan Ko Paat",
+    "aliases": []
+  },
+  "fire-force-kuro-no-onna": {
+    "name": "Kuro no Onna",
+    "aliases": []
+  },
+  "fire-force-yuuichirou-kurono": {
+    "name": "Yuuichirou Kurono",
+    "aliases": []
+  },
+  "fire-force-shou-kusakabe": {
+    "name": "Shou Kusakabe",
+    "aliases": []
+  },
+  "fire-force-foien-li": {
+    "name": "Foien Li",
+    "aliases": []
+  },
+  "fire-force-viktor-licht": {
+    "name": "Viktor Licht",
+    "aliases": []
+  },
+  "fire-force-mamoru-kun": {
+    "name": "Mamoru-kun",
+    "aliases": []
+  },
+  "fire-force-mirage": {
+    "name": "Mirage",
+    "aliases": []
+  },
+  "fire-force-ogun-montgomery": {
+    "name": "Ogun Montgomery",
+    "aliases": []
+  },
+  "fire-force-takeru-noto": {
+    "name": "Takeru Noto",
+    "aliases": []
+  },
+  "fire-force-onyango": {
+    "name": "Onyango",
+    "aliases": []
+  },
+  "fire-force-orochi": {
+    "name": "Orochi",
+    "aliases": []
+  },
+  "fire-force-danrou-oze": {
+    "name": "Danrou Oze",
+    "aliases": []
+  },
+  "fire-force-takigi-oze": {
+    "name": "Takigi Oze",
+    "aliases": []
+  },
+  "fire-force-madoka-oze": {
+    "name": "Madoka Oze",
+    "aliases": []
+  },
+  "fire-force-puppeteer": {
+    "name": "Puppeteer",
+    "aliases": []
+  },
+  "fire-force-ritsu": {
+    "name": "Ritsu",
+    "aliases": []
+  },
+  "fire-force-konro-sagamiya": {
+    "name": "Konro Sagamiya",
+    "aliases": []
+  },
+  "fire-force-schop": {
+    "name": "Schop",
+    "aliases": []
+  },
+  "fire-force-nataku-son": {
+    "name": "Nataku Son",
+    "aliases": []
+  },
+  "fire-force-tenpe": {
+    "name": "Tenpe",
+    "aliases": []
+  },
+  "fire-force-yata": {
+    "name": "Yata",
+    "aliases": []
+  },
+  "fire-force-yona": {
+    "name": "Yona",
+    "aliases": []
+  },
+  "fire-force-conehead": {
+    "name": "Conehead",
+    "aliases": []
+  },
+  "fire-force-dragon": {
+    "name": "Dragon",
+    "aliases": []
+  },
+  "fire-force-fairy": {
+    "name": "Fairy",
+    "aliases": []
+  },
+  "fire-force-fire-defence-agency-chief": {
+    "name": "Fire Defence Agency Chief",
+    "aliases": []
+  },
+  "fire-force-flail": {
+    "name": "Flail",
+    "aliases": []
+  },
+  "fire-force-fracture": {
+    "name": "Fracture",
+    "aliases": []
+  },
+  "fire-force-gold": {
+    "name": "Gold",
+    "aliases": []
+  },
+  "fire-force-haran": {
+    "name": "Haran",
+    "aliases": []
+  },
+  "fire-force-ooguro": {
+    "name": "Ooguro",
+    "aliases": []
+  },
+  "fire-force-raffles-iii": {
+    "name": "Raffles III",
+    "aliases": []
+  },
+  "fire-force-sister-clematis": {
+    "name": "Sister Clematis",
+    "aliases": []
+  },
+  "fire-force-sister-sakura": {
+    "name": "Sister Sakura",
+    "aliases": []
+  },
+  "fire-force-sister-sumire": {
+    "name": "Sister Sumire",
+    "aliases": []
+  },
+  "fire-force-stream": {
+    "name": "Stream",
+    "aliases": []
+  },
+  "fire-force-evangelist": {
+    "name": "Evangelist",
+    "aliases": []
+  },
+  "fire-force-fake-hikage": {
+    "name": "Fake Hikage",
+    "aliases": []
+  },
+  "fire-force-kantarou": {
+    "name": "Kantarou",
+    "aliases": []
+  },
+  "fire-force-mari-kusakabe": {
+    "name": "Mari Kusakabe",
+    "aliases": []
+  },
+  "fire-force-mikako": {
+    "name": "Mikako",
+    "aliases": []
+  },
+  "fire-force-setsuo-miyamoto": {
+    "name": "Setsuo Miyamoto",
+    "aliases": []
+  },
+  "fire-force-toujou": {
+    "name": "Toujou",
+    "aliases": []
+  }
+}

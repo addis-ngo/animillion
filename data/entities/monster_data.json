@@ -1,0 +1,590 @@
+{
+  "monster-johan-liebert": {
+    "name": "Johan Liebert",
+    "aliases": []
+  },
+  "monster-kenzou-tenma": {
+    "name": "Kenzou Tenma",
+    "aliases": []
+  },
+  "monster-wolfgang-grimmer": {
+    "name": "Wolfgang Grimmer",
+    "aliases": []
+  },
+  "monster-heinrich-lunge": {
+    "name": "Heinrich Lunge",
+    "aliases": []
+  },
+  "monster-anna-liebert": {
+    "name": "Anna Liebert",
+    "aliases": []
+  },
+  "monster-eva-heinemann": {
+    "name": "Eva Heinemann",
+    "aliases": []
+  },
+  "monster-dieter": {
+    "name": "Dieter",
+    "aliases": []
+  },
+  "monster-martin-reest": {
+    "name": "Martin Reest",
+    "aliases": []
+  },
+  "monster-akanbou": {
+    "name": "Akanbou",
+    "aliases": []
+  },
+  "monster-anna": {
+    "name": "Anna",
+    "aliases": []
+  },
+  "monster-antonin": {
+    "name": "Antonin",
+    "aliases": []
+  },
+  "monster-beate": {
+    "name": "Beate",
+    "aliases": []
+  },
+  "monster-angelica-belger": {
+    "name": "Angelica Belger",
+    "aliases": []
+  },
+  "monster-hugo-bernhardt": {
+    "name": "Hugo Bernhardt",
+    "aliases": []
+  },
+  "monster-bka-chief": {
+    "name": "BKA Chief",
+    "aliases": []
+  },
+  "monster-blue-sophie": {
+    "name": "Blue Sophie",
+    "aliases": []
+  },
+  "monster-bodyguard-a": {
+    "name": "Bodyguard A",
+    "aliases": []
+  },
+  "monster-bodyguard-b": {
+    "name": "Bodyguard B",
+    "aliases": []
+  },
+  "monster-bodyguard-c": {
+    "name": "Bodyguard C",
+    "aliases": []
+  },
+  "monster-franz-bonaparta": {
+    "name": "Franz Bonaparta",
+    "aliases": []
+  },
+  "monster-karl-brandt": {
+    "name": "Karl Brandt",
+    "aliases": []
+  },
+  "monster-richard-braun": {
+    "name": "Richard Braun",
+    "aliases": []
+  },
+  "monster-carmen": {
+    "name": "Carmen",
+    "aliases": []
+  },
+  "monster-chairman": {
+    "name": "Chairman",
+    "aliases": []
+  },
+  "monster-charlotte": {
+    "name": "Charlotte",
+    "aliases": []
+  },
+  "monster-chief-detective": {
+    "name": "Chief Detective",
+    "aliases": []
+  },
+  "monster-chief-nepela": {
+    "name": "Chief Nepela",
+    "aliases": []
+  },
+  "monster-clara": {
+    "name": "Clara",
+    "aliases": []
+  },
+  "monster-coletta": {
+    "name": "Coletta",
+    "aliases": []
+  },
+  "monster-deniz": {
+    "name": "Deniz",
+    "aliases": []
+  },
+  "monster-detective": {
+    "name": "Detective",
+    "aliases": []
+  },
+  "monster-detective-a": {
+    "name": "Detective A",
+    "aliases": []
+  },
+  "monster-detective-b": {
+    "name": "Detective B",
+    "aliases": []
+  },
+  "monster-detective-janacek": {
+    "name": "Detective Janacek",
+    "aliases": []
+  },
+  "monster-detective-janda": {
+    "name": "Detective Janda",
+    "aliases": []
+  },
+  "monster-detective-martin": {
+    "name": "Detective Martin",
+    "aliases": []
+  },
+  "monster-detective-messener": {
+    "name": "Detective Messener",
+    "aliases": []
+  },
+  "monster-detective-novak": {
+    "name": "Detective Novak",
+    "aliases": []
+  },
+  "monster-detective-stransky": {
+    "name": "Detective Stransky",
+    "aliases": []
+  },
+  "monster-reinhard-dinger": {
+    "name": "Reinhard Dinger",
+    "aliases": []
+  },
+  "monster-dr-becker": {
+    "name": "Dr. Becker",
+    "aliases": []
+  },
+  "monster-dr-boyer": {
+    "name": "Dr. Boyer",
+    "aliases": []
+  },
+  "monster-dr-d-rer": {
+    "name": "Dr. Dürer",
+    "aliases": []
+  },
+  "monster-dr-eisen": {
+    "name": "Dr. Eisen",
+    "aliases": []
+  },
+  "monster-dr-geitel": {
+    "name": "Dr. Geitel",
+    "aliases": []
+  },
+  "monster-dr-neuer": {
+    "name": "Dr. Neuer",
+    "aliases": []
+  },
+  "monster-dr-norden": {
+    "name": "Dr. Norden",
+    "aliases": []
+  },
+  "monster-dr-oppenheim": {
+    "name": "Dr. Oppenheim",
+    "aliases": []
+  },
+  "monster-dr-schumann": {
+    "name": "Dr. Schumann",
+    "aliases": []
+  },
+  "monster-dr-takahashi": {
+    "name": "Dr. Takahashi",
+    "aliases": []
+  },
+  "monster-edda": {
+    "name": "Edda",
+    "aliases": []
+  },
+  "monster-edda-s-lover": {
+    "name": "Edda's Lover",
+    "aliases": []
+  },
+  "monster-eva-s-gardener": {
+    "name": "Eva's Gardener",
+    "aliases": []
+  },
+  "monster-farmer": {
+    "name": "Farmer",
+    "aliases": []
+  },
+  "monster-christianne-fortner": {
+    "name": "Christianne Fortner",
+    "aliases": []
+  },
+  "monster-erich-fortner": {
+    "name": "Erich Fortner",
+    "aliases": []
+  },
+  "monster-lotte-frank": {
+    "name": "Lotte Frank",
+    "aliases": []
+  },
+  "monster-frankfurt-police-inspector": {
+    "name": "Frankfurt Police Inspector",
+    "aliases": []
+  },
+  "monster-giebel": {
+    "name": "Giebel",
+    "aliases": []
+  },
+  "monster-rudy-gillen": {
+    "name": "Rudy Gillen",
+    "aliases": []
+  },
+  "monster-glause": {
+    "name": "Glause",
+    "aliases": []
+  },
+  "monster-g-nther-goedelitz": {
+    "name": "Günther Goedelitz",
+    "aliases": []
+  },
+  "monster-horst-grossman": {
+    "name": "Horst Grossman",
+    "aliases": []
+  },
+  "monster-hartmann": {
+    "name": "Hartmann",
+    "aliases": []
+  },
+  "monster-otto-heckel": {
+    "name": "Otto Heckel",
+    "aliases": []
+  },
+  "monster-udo-heinemann": {
+    "name": "Udo Heinemann",
+    "aliases": []
+  },
+  "monster-franka-heinich": {
+    "name": "Franka Heinich",
+    "aliases": []
+  },
+  "monster-henning-heinich": {
+    "name": "Henning Heinich",
+    "aliases": []
+  },
+  "monster-heinz": {
+    "name": "Heinz",
+    "aliases": []
+  },
+  "monster-arnold-hess": {
+    "name": "Arnold Hess",
+    "aliases": []
+  },
+  "monster-hospital-director": {
+    "name": "Hospital Director",
+    "aliases": []
+  },
+  "monster-h-l-ne": {
+    "name": "Hélène",
+    "aliases": []
+  },
+  "monster-toshio-iwai": {
+    "name": "Toshio Iwai",
+    "aliases": []
+  },
+  "monster-jalka": {
+    "name": "Jalka",
+    "aliases": []
+  },
+  "monster-stephan-joos": {
+    "name": "Stephan Joos",
+    "aliases": []
+  },
+  "monster-adolf-junkers": {
+    "name": "Adolf Junkers",
+    "aliases": []
+  },
+  "monster-peter-j-rgens": {
+    "name": "Peter Jürgens",
+    "aliases": []
+  },
+  "monster-franz-kiefer": {
+    "name": "Franz Kiefer",
+    "aliases": []
+  },
+  "monster-kipper": {
+    "name": "Kipper",
+    "aliases": []
+  },
+  "monster-herbert-knaup": {
+    "name": "Herbert Knaup",
+    "aliases": []
+  },
+  "monster-wim-knaup": {
+    "name": "Wim Knaup",
+    "aliases": []
+  },
+  "monster-kohl": {
+    "name": "Kohl",
+    "aliases": []
+  },
+  "monster-milan-kolasch": {
+    "name": "Milan Kolasch",
+    "aliases": []
+  },
+  "monster-konrad": {
+    "name": "Konrad",
+    "aliases": []
+  },
+  "monster-konstantin": {
+    "name": "Konstantin",
+    "aliases": []
+  },
+  "monster-kunz": {
+    "name": "Kunz",
+    "aliases": []
+  },
+  "monster-ivan-k-rten": {
+    "name": "Ivan Kürten",
+    "aliases": []
+  },
+  "monster-librarian": {
+    "name": "Librarian",
+    "aliases": []
+  },
+  "monster-jarom-r-lipsk": {
+    "name": "Jaromír Lipský",
+    "aliases": []
+  },
+  "monster-lunge-s-daughter": {
+    "name": "Lunge's Daughter",
+    "aliases": []
+  },
+  "monster-lunge-s-wife": {
+    "name": "Lunge's Wife",
+    "aliases": []
+  },
+  "monster-martin": {
+    "name": "Martin",
+    "aliases": []
+  },
+  "monster-jacob-maurer": {
+    "name": "Jacob Maurer",
+    "aliases": []
+  },
+  "monster-meres": {
+    "name": "Meres",
+    "aliases": []
+  },
+  "monster-gunther-milch": {
+    "name": "Gunther Milch",
+    "aliases": []
+  },
+  "monster-gustav-milch": {
+    "name": "Gustav Milch",
+    "aliases": []
+  },
+  "monster-milosz": {
+    "name": "Milosz",
+    "aliases": []
+  },
+  "monster-minh": {
+    "name": "Minh",
+    "aliases": []
+  },
+  "monster-mintach": {
+    "name": "Mintach",
+    "aliases": []
+  },
+  "monster-moumoku-no-roujin": {
+    "name": "Moumoku no Roujin",
+    "aliases": []
+  },
+  "monster-mr-heitmeyer": {
+    "name": "Mr. Heitmeyer",
+    "aliases": []
+  },
+  "monster-mr-jones": {
+    "name": "Mr. Jones",
+    "aliases": []
+  },
+  "monster-mr-liebert": {
+    "name": "Mr. Liebert",
+    "aliases": []
+  },
+  "monster-mr-lindner": {
+    "name": "Mr. Lindner",
+    "aliases": []
+  },
+  "monster-mrs-hesse": {
+    "name": "Mrs. Hesse",
+    "aliases": []
+  },
+  "monster-mrs-jones": {
+    "name": "Mrs. Jones",
+    "aliases": []
+  },
+  "monster-mrs-liebert": {
+    "name": "Mrs. Liebert",
+    "aliases": []
+  },
+  "monster-mrs-lindner": {
+    "name": "Mrs. Lindner",
+    "aliases": []
+  },
+  "monster-barbara-mueller": {
+    "name": "Barbara Mueller",
+    "aliases": []
+  },
+  "monster-michael-muller": {
+    "name": "Michael Muller",
+    "aliases": []
+  },
+  "monster-murder-convict": {
+    "name": "Murder Convict",
+    "aliases": []
+  },
+  "monster-murder-convict-a": {
+    "name": "Murder Convict A",
+    "aliases": []
+  },
+  "monster-murder-convict-b": {
+    "name": "Murder Convict B",
+    "aliases": []
+  },
+  "monster-mustafa": {
+    "name": "Mustafa",
+    "aliases": []
+  },
+  "monster-karl-neumann": {
+    "name": "Karl Neumann",
+    "aliases": []
+  },
+  "monster-helenka-novakova": {
+    "name": "Helenka Novakova",
+    "aliases": []
+  },
+  "monster-peter": {
+    "name": "Peter",
+    "aliases": []
+  },
+  "monster-petra": {
+    "name": "Petra",
+    "aliases": []
+  },
+  "monster-pionere": {
+    "name": "Pionere",
+    "aliases": []
+  },
+  "monster-police-chief": {
+    "name": "Police Chief",
+    "aliases": []
+  },
+  "monster-police-chief-hamrik": {
+    "name": "Police Chief Hamrik",
+    "aliases": []
+  },
+  "monster-professor-kronecker": {
+    "name": "Professor Kronecker",
+    "aliases": []
+  },
+  "monster-prostitute": {
+    "name": "Prostitute",
+    "aliases": []
+  },
+  "monster-karel-ranke": {
+    "name": "Karel Ranke",
+    "aliases": []
+  },
+  "monster-julius-reichwein": {
+    "name": "Julius Reichwein",
+    "aliases": []
+  },
+  "monster-robbie": {
+    "name": "Robbie",
+    "aliases": []
+  },
+  "monster-roberto": {
+    "name": "Roberto",
+    "aliases": []
+  },
+  "monster-rosso": {
+    "name": "Rosso",
+    "aliases": []
+  },
+  "monster-ruhenheim-police-chief": {
+    "name": "Ruhenheim Police Chief",
+    "aliases": []
+  },
+  "monster-schumer": {
+    "name": "Schumer",
+    "aliases": []
+  },
+  "monster-hans-georg-schuwald": {
+    "name": "Hans Georg Schuwald",
+    "aliases": []
+  },
+  "monster-section-manager-farobek": {
+    "name": "Section Manager Farobek",
+    "aliases": []
+  },
+  "monster-christof-sievernich": {
+    "name": "Christof Sievernich",
+    "aliases": []
+  },
+  "monster-max-steindorf": {
+    "name": "Max Steindorf",
+    "aliases": []
+  },
+  "monster-jan-suk": {
+    "name": "Jan Suk",
+    "aliases": []
+  },
+  "monster-suleiman": {
+    "name": "Suleiman",
+    "aliases": []
+  },
+  "monster-erna-tietze": {
+    "name": "Erna Tietze",
+    "aliases": []
+  },
+  "monster-tung": {
+    "name": "Tung",
+    "aliases": []
+  },
+  "monster-fritz-verdemann": {
+    "name": "Fritz Verdemann",
+    "aliases": []
+  },
+  "monster-ilsa-verdemann": {
+    "name": "Ilsa Verdemann",
+    "aliases": []
+  },
+  "monster-egon-weissbach": {
+    "name": "Egon Weissbach",
+    "aliases": []
+  },
+  "monster-helmut-wolf": {
+    "name": "Helmut Wolf",
+    "aliases": []
+  },
+  "monster-yamamoto": {
+    "name": "Yamamoto",
+    "aliases": []
+  },
+  "monster-filip-zeman": {
+    "name": "Filip Zeman",
+    "aliases": []
+  },
+  "monster-tomas-zoback": {
+    "name": "Tomas Zoback",
+    "aliases": []
+  },
+  "monster-peter-apek": {
+    "name": "Peter Čapek",
+    "aliases": []
+  },
+  "monster-viera-ern": {
+    "name": "Viera Černá",
+    "aliases": []
+  }
+}

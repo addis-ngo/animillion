@@ -437,5 +437,69 @@
   "spy-x-family-vides": {
     "name": "Vides",
     "aliases": []
+  },
+  "spy-x-family-waiter": {
+    "name": "Waiter",
+    "aliases": []
+  },
+  "spy-x-family-waitress": {
+    "name": "Waitress",
+    "aliases": []
+  },
+  "spy-x-family-walson": {
+    "name": "Walson",
+    "aliases": []
+  },
+  "spy-x-family-walter-evans": {
+    "name": "Walter Evans",
+    "aliases": []
+  },
+  "spy-x-family-westalian-diplomat": {
+    "name": "Westalian Diplomat",
+    "aliases": []
+  },
+  "spy-x-family-wise-agent": {
+    "name": "WISE Agent",
+    "aliases": []
+  },
+  "spy-x-family-wise-agent-a": {
+    "name": "WISE Agent A",
+    "aliases": []
+  },
+  "spy-x-family-wise-agent-b": {
+    "name": "WISE Agent B",
+    "aliases": []
+  },
+  "spy-x-family-wise-agent-c": {
+    "name": "WISE Agent C",
+    "aliases": []
+  },
+  "spy-x-family-wise-agent-d": {
+    "name": "WISE Agent D",
+    "aliases": []
+  },
+  "spy-x-family-wise-contact-a": {
+    "name": "WISE Contact A",
+    "aliases": []
+  },
+  "spy-x-family-wise-contact-b": {
+    "name": "WISE Contact B",
+    "aliases": []
+  },
+  "spy-x-family-wise-director": {
+    "name": "WISE Director",
+    "aliases": []
+  },
+  "spy-x-family-wise-secretary": {
+    "name": "WISE Secretary",
+    "aliases": []
+  },
+  "spy-x-family-zachry-feiss": {
+    "name": "Zachry Feiss",
+    "aliases": []
+  },
+  "spy-x-family-zeb": {
+    "name": "Zeb",
+    "aliases": []
   }
 }

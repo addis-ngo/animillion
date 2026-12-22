@@ -532,5 +532,2009 @@
   "naruto-amai": {
     "name": "Amai",
     "aliases": []
+  },
+  "naruto-amaru": {
+    "name": "Amaru",
+    "aliases": []
+  },
+  "naruto-ameno": {
+    "name": "Ameno",
+    "aliases": []
+  },
+  "naruto-ameyuri-ringo": {
+    "name": "Ameyuri Ringo",
+    "aliases": []
+  },
+  "naruto-ami": {
+    "name": "Ami",
+    "aliases": []
+  },
+  "naruto-aoba-yamashiro": {
+    "name": "Aoba Yamashiro",
+    "aliases": []
+  },
+  "naruto-aoda": {
+    "name": "Aoda",
+    "aliases": []
+  },
+  "naruto-aoi-rokushou": {
+    "name": "Aoi Rokushou",
+    "aliases": []
+  },
+  "naruto-arashi-fuuma": {
+    "name": "Arashi Fuuma",
+    "aliases": []
+  },
+  "naruto-ashura-ootsutsuki": {
+    "name": "Ashura Ootsutsuki",
+    "aliases": []
+  },
+  "naruto-atsui": {
+    "name": "Atsui",
+    "aliases": []
+  },
+  "naruto-ayame": {
+    "name": "Ayame",
+    "aliases": []
+  },
+  "naruto-azami": {
+    "name": "Azami",
+    "aliases": []
+  },
+  "naruto-baiu": {
+    "name": "Baiu",
+    "aliases": []
+  },
+  "naruto-baji": {
+    "name": "Baji",
+    "aliases": []
+  },
+  "naruto-baki": {
+    "name": "Baki",
+    "aliases": []
+  },
+  "naruto-baku": {
+    "name": "Baku",
+    "aliases": []
+  },
+  "naruto-banna": {
+    "name": "Banna",
+    "aliases": []
+  },
+  "naruto-bansai": {
+    "name": "Bansai",
+    "aliases": []
+  },
+  "naruto-baru-uchiha": {
+    "name": "Baru Uchiha",
+    "aliases": []
+  },
+  "naruto-bekkou": {
+    "name": "Bekkou",
+    "aliases": []
+  },
+  "naruto-bisuke": {
+    "name": "Bisuke",
+    "aliases": []
+  },
+  "naruto-biwako-sarutobi": {
+    "name": "Biwako Sarutobi",
+    "aliases": []
+  },
+  "naruto-blue-b": {
+    "name": "Blue B",
+    "aliases": []
+  },
+  "naruto-bunpuku": {
+    "name": "Bunpuku",
+    "aliases": []
+  },
+  "naruto-butsuma-senju": {
+    "name": "Butsuma Senju",
+    "aliases": []
+  },
+  "naruto-byakuren": {
+    "name": "Byakuren",
+    "aliases": []
+  },
+  "naruto-chen": {
+    "name": "Chen",
+    "aliases": []
+  },
+  "naruto-chikara": {
+    "name": "Chikara",
+    "aliases": []
+  },
+  "naruto-chino": {
+    "name": "Chino",
+    "aliases": []
+  },
+  "naruto-chiriku": {
+    "name": "Chiriku",
+    "aliases": []
+  },
+  "naruto-chishima": {
+    "name": "Chishima",
+    "aliases": []
+  },
+  "naruto-chouhan": {
+    "name": "Chouhan",
+    "aliases": []
+  },
+  "naruto-choujuurou": {
+    "name": "Choujuurou",
+    "aliases": []
+  },
+  "naruto-choumei": {
+    "name": "Choumei",
+    "aliases": []
+  },
+  "naruto-chouza-akimichi": {
+    "name": "Chouza Akimichi",
+    "aliases": []
+  },
+  "naruto-chuukaku": {
+    "name": "Chuukaku",
+    "aliases": []
+  },
+  "naruto-chuukichi": {
+    "name": "Chuukichi",
+    "aliases": []
+  },
+  "naruto-chuusin": {
+    "name": "Chuusin",
+    "aliases": []
+  },
+  "naruto-condor": {
+    "name": "Condor",
+    "aliases": []
+  },
+  "naruto-dai-might": {
+    "name": "Dai Might",
+    "aliases": []
+  },
+  "naruto-daibutsu": {
+    "name": "Daibutsu",
+    "aliases": []
+  },
+  "naruto-daikoku-funeno": {
+    "name": "Daikoku Funeno",
+    "aliases": []
+  },
+  "naruto-daimaru": {
+    "name": "Daimaru",
+    "aliases": []
+  },
+  "naruto-dan-katou": {
+    "name": "Dan Katou",
+    "aliases": []
+  },
+  "naruto-darui": {
+    "name": "Darui",
+    "aliases": []
+  },
+  "naruto-dengaku": {
+    "name": "Dengaku",
+    "aliases": []
+  },
+  "naruto-denka": {
+    "name": "Denka",
+    "aliases": []
+  },
+  "naruto-disonas": {
+    "name": "Disonas",
+    "aliases": []
+  },
+  "naruto-dock": {
+    "name": "Dock",
+    "aliases": []
+  },
+  "naruto-dodai": {
+    "name": "Dodai",
+    "aliases": []
+  },
+  "naruto-dosu-kinuta": {
+    "name": "Dosu Kinuta",
+    "aliases": []
+  },
+  "naruto-dotou-kazahana": {
+    "name": "Dotou Kazahana",
+    "aliases": []
+  },
+  "naruto-ebizou": {
+    "name": "Ebizou",
+    "aliases": []
+  },
+  "naruto-eff": {
+    "name": "Eff",
+    "aliases": []
+  },
+  "naruto-en-no-gyouja": {
+    "name": "En no Gyouja",
+    "aliases": []
+  },
+  "naruto-en-oyashiro": {
+    "name": "En Oyashiro",
+    "aliases": []
+  },
+  "naruto-enma": {
+    "name": "Enma",
+    "aliases": []
+  },
+  "naruto-ensui-nara": {
+    "name": "Ensui Nara",
+    "aliases": []
+  },
+  "naruto-female-bandit": {
+    "name": "Female Bandit",
+    "aliases": []
+  },
+  "naruto-fubuki-kakuyoku": {
+    "name": "Fubuki Kakuyoku",
+    "aliases": []
+  },
+  "naruto-fudou": {
+    "name": "Fudou",
+    "aliases": []
+  },
+  "naruto-fuen": {
+    "name": "Fuen",
+    "aliases": []
+  },
+  "naruto-fuguki-suikazan": {
+    "name": "Fuguki Suikazan",
+    "aliases": []
+  },
+  "naruto-fukasaku": {
+    "name": "Fukasaku",
+    "aliases": []
+  },
+  "naruto-fuki": {
+    "name": "Fuki",
+    "aliases": []
+  },
+  "naruto-fuku": {
+    "name": "Fuku",
+    "aliases": []
+  },
+  "naruto-fukusuke-hikyakuya": {
+    "name": "Fukusuke Hikyakuya",
+    "aliases": []
+  },
+  "naruto-fukuyokana": {
+    "name": "Fukuyokana",
+    "aliases": []
+  },
+  "naruto-furido": {
+    "name": "Furido",
+    "aliases": []
+  },
+  "naruto-furofoki": {
+    "name": "Furofoki",
+    "aliases": []
+  },
+  "naruto-fusou": {
+    "name": "Fusou",
+    "aliases": []
+  },
+  "naruto-futa-kagetsu": {
+    "name": "Futa Kagetsu",
+    "aliases": []
+  },
+  "naruto-futami": {
+    "name": "Futami",
+    "aliases": []
+  },
+  "naruto-fuu": {
+    "name": "Fuu",
+    "aliases": []
+  },
+  "naruto-fuu-yamanaka": {
+    "name": "Fuu Yamanaka",
+    "aliases": []
+  },
+  "naruto-fuujin": {
+    "name": "Fuujin",
+    "aliases": []
+  },
+  "naruto-fuuka": {
+    "name": "Fuuka",
+    "aliases": []
+  },
+  "naruto-fuyou": {
+    "name": "Fuyou",
+    "aliases": []
+  },
+  "naruto-fuzz": {
+    "name": "Fuzz",
+    "aliases": []
+  },
+  "naruto-gamabunta": {
+    "name": "Gamabunta",
+    "aliases": []
+  },
+  "naruto-gamahiro": {
+    "name": "Gamahiro",
+    "aliases": []
+  },
+  "naruto-gamaken": {
+    "name": "Gamaken",
+    "aliases": []
+  },
+  "naruto-gamakichi": {
+    "name": "Gamakichi",
+    "aliases": []
+  },
+  "naruto-gamamaru": {
+    "name": "Gamamaru",
+    "aliases": []
+  },
+  "naruto-gamatatsu": {
+    "name": "Gamatatsu",
+    "aliases": []
+  },
+  "naruto-gameru": {
+    "name": "Gameru",
+    "aliases": []
+  },
+  "naruto-ganryuu": {
+    "name": "Ganryuu",
+    "aliases": []
+  },
+  "naruto-gantetsu": {
+    "name": "Gantetsu",
+    "aliases": []
+  },
+  "naruto-gari": {
+    "name": "Gari",
+    "aliases": []
+  },
+  "naruto-gataro": {
+    "name": "Gataro",
+    "aliases": []
+  },
+  "naruto-gatou": {
+    "name": "Gatou",
+    "aliases": []
+  },
+  "naruto-gatsu": {
+    "name": "Gatsu",
+    "aliases": []
+  },
+  "naruto-gengetsu-hoozuki": {
+    "name": "Gengetsu Hoozuki",
+    "aliases": []
+  },
+  "naruto-gengo": {
+    "name": "Gengo",
+    "aliases": []
+  },
+  "naruto-genno": {
+    "name": "Genno",
+    "aliases": []
+  },
+  "naruto-genshou-ryuudouin": {
+    "name": "Genshou Ryuudouin",
+    "aliases": []
+  },
+  "naruto-genyuumaru": {
+    "name": "Genyuumaru",
+    "aliases": []
+  },
+  "naruto-genzou": {
+    "name": "Genzou",
+    "aliases": []
+  },
+  "naruto-gerotora": {
+    "name": "Gerotora",
+    "aliases": []
+  },
+  "naruto-giichi": {
+    "name": "Giichi",
+    "aliases": []
+  },
+  "naruto-ginkaku": {
+    "name": "Ginkaku",
+    "aliases": []
+  },
+  "naruto-gitai": {
+    "name": "Gitai",
+    "aliases": []
+  },
+  "naruto-gosunkugi": {
+    "name": "Gosunkugi",
+    "aliases": []
+  },
+  "naruto-gouzu": {
+    "name": "Gouzu",
+    "aliases": []
+  },
+  "naruto-gozu": {
+    "name": "Gozu",
+    "aliases": []
+  },
+  "naruto-guren": {
+    "name": "Guren",
+    "aliases": []
+  },
+  "naruto-guruko": {
+    "name": "Guruko",
+    "aliases": []
+  },
+  "naruto-gyuuki": {
+    "name": "Gyuuki",
+    "aliases": []
+  },
+  "naruto-hachidai": {
+    "name": "Hachidai",
+    "aliases": []
+  },
+  "naruto-hakkaku": {
+    "name": "Hakkaku",
+    "aliases": []
+  },
+  "naruto-hamura-ootsutsuki": {
+    "name": "Hamura Ootsutsuki",
+    "aliases": []
+  },
+  "naruto-han": {
+    "name": "Han",
+    "aliases": []
+  },
+  "naruto-hana-inuzuka": {
+    "name": "Hana Inuzuka",
+    "aliases": []
+  },
+  "naruto-hanabi-hyuuga": {
+    "name": "Hanabi Hyuuga",
+    "aliases": []
+  },
+  "naruto-hanare": {
+    "name": "Hanare",
+    "aliases": []
+  },
+  "naruto-hanzaki": {
+    "name": "Hanzaki",
+    "aliases": []
+  },
+  "naruto-hanzou": {
+    "name": "Hanzou",
+    "aliases": []
+  },
+  "naruto-harusame": {
+    "name": "Harusame",
+    "aliases": []
+  },
+  "naruto-hayama-shirakumo": {
+    "name": "Hayama Shirakumo",
+    "aliases": []
+  },
+  "naruto-hayate-gekkou": {
+    "name": "Hayate Gekkou",
+    "aliases": []
+  },
+  "naruto-heiji": {
+    "name": "Heiji",
+    "aliases": []
+  },
+  "naruto-hiashi-hyuuga": {
+    "name": "Hiashi Hyuuga",
+    "aliases": []
+  },
+  "naruto-hibachi": {
+    "name": "Hibachi",
+    "aliases": []
+  },
+  "naruto-himushi": {
+    "name": "Himushi",
+    "aliases": []
+  },
+  "naruto-hinoe": {
+    "name": "Hinoe",
+    "aliases": []
+  },
+  "naruto-hinoko": {
+    "name": "Hinoko",
+    "aliases": []
+  },
+  "naruto-hinoto": {
+    "name": "Hinoto",
+    "aliases": []
+  },
+  "naruto-hiruko": {
+    "name": "Hiruko",
+    "aliases": []
+  },
+  "naruto-hishaku": {
+    "name": "Hishaku",
+    "aliases": []
+  },
+  "naruto-hitode": {
+    "name": "Hitode",
+    "aliases": []
+  },
+  "naruto-hizashi-hyuuga": {
+    "name": "Hizashi Hyuuga",
+    "aliases": []
+  },
+  "naruto-hoheto-hyuuga": {
+    "name": "Hoheto Hyuuga",
+    "aliases": []
+  },
+  "naruto-hokushin": {
+    "name": "Hokushin",
+    "aliases": []
+  },
+  "naruto-hokuto": {
+    "name": "Hokuto",
+    "aliases": []
+  },
+  "naruto-homura-mitokado": {
+    "name": "Homura Mitokado",
+    "aliases": []
+  },
+  "naruto-honoka": {
+    "name": "Honoka",
+    "aliases": []
+  },
+  "naruto-hostess-san": {
+    "name": "Hostess-san",
+    "aliases": []
+  },
+  "naruto-hotaru": {
+    "name": "Hotaru",
+    "aliases": []
+  },
+  "naruto-hotarubi": {
+    "name": "Hotarubi",
+    "aliases": []
+  },
+  "naruto-houki": {
+    "name": "Houki",
+    "aliases": []
+  },
+  "naruto-hyou": {
+    "name": "Hyou",
+    "aliases": []
+  },
+  "naruto-ibara": {
+    "name": "Ibara",
+    "aliases": []
+  },
+  "naruto-ibiki-morino": {
+    "name": "Ibiki Morino",
+    "aliases": []
+  },
+  "naruto-ichi": {
+    "name": "Ichi",
+    "aliases": []
+  },
+  "naruto-idate-morino": {
+    "name": "Idate Morino",
+    "aliases": []
+  },
+  "naruto-igii": {
+    "name": "Igii",
+    "aliases": []
+  },
+  "naruto-ikkaku-umino": {
+    "name": "Ikkaku Umino",
+    "aliases": []
+  },
+  "naruto-inabi-uchiha": {
+    "name": "Inabi Uchiha",
+    "aliases": []
+  },
+  "naruto-inaho": {
+    "name": "Inaho",
+    "aliases": []
+  },
+  "naruto-inari": {
+    "name": "Inari",
+    "aliases": []
+  },
+  "naruto-indra-ootsutsuki": {
+    "name": "Indra Ootsutsuki",
+    "aliases": []
+  },
+  "naruto-inoichi-yamanaka": {
+    "name": "Inoichi Yamanaka",
+    "aliases": []
+  },
+  "naruto-iou": {
+    "name": "Iou",
+    "aliases": []
+  },
+  "naruto-isaribi": {
+    "name": "Isaribi",
+    "aliases": []
+  },
+  "naruto-ise": {
+    "name": "Ise",
+    "aliases": []
+  },
+  "naruto-ishikawa": {
+    "name": "Ishikawa",
+    "aliases": []
+  },
+  "naruto-isobu": {
+    "name": "Isobu",
+    "aliases": []
+  },
+  "naruto-isono": {
+    "name": "Isono",
+    "aliases": []
+  },
+  "naruto-itama-senju": {
+    "name": "Itama Senju",
+    "aliases": []
+  },
+  "naruto-ittan": {
+    "name": "Ittan",
+    "aliases": []
+  },
+  "naruto-ittetsu": {
+    "name": "Ittetsu",
+    "aliases": []
+  },
+  "naruto-iwa-kunoichi": {
+    "name": "Iwa Kunoichi",
+    "aliases": []
+  },
+  "naruto-iwana-akame": {
+    "name": "Iwana Akame",
+    "aliases": []
+  },
+  "naruto-iwashi-tatami": {
+    "name": "Iwashi Tatami",
+    "aliases": []
+  },
+  "naruto-izumi-uchiha": {
+    "name": "Izumi Uchiha",
+    "aliases": []
+  },
+  "naruto-izuna-uchiha": {
+    "name": "Izuna Uchiha",
+    "aliases": []
+  },
+  "naruto-jako": {
+    "name": "Jako",
+    "aliases": []
+  },
+  "naruto-jakou-ryuudouin": {
+    "name": "Jakou Ryuudouin",
+    "aliases": []
+  },
+  "naruto-jantou": {
+    "name": "Jantou",
+    "aliases": []
+  },
+  "naruto-jei": {
+    "name": "Jei",
+    "aliases": []
+  },
+  "naruto-jibachi-kamizuru": {
+    "name": "Jibachi Kamizuru",
+    "aliases": []
+  },
+  "naruto-jiga": {
+    "name": "Jiga",
+    "aliases": []
+  },
+  "naruto-jigumo-fuuma": {
+    "name": "Jigumo Fuuma",
+    "aliases": []
+  },
+  "naruto-jinin-akebino": {
+    "name": "Jinin Akebino",
+    "aliases": []
+  },
+  "naruto-jinpachi-munashi": {
+    "name": "Jinpachi Munashi",
+    "aliases": []
+  },
+  "naruto-jiroubou": {
+    "name": "Jiroubou",
+    "aliases": []
+  },
+  "naruto-jirouchou-wasabi": {
+    "name": "Jirouchou Wasabi",
+    "aliases": []
+  },
+  "naruto-jouseki": {
+    "name": "Jouseki",
+    "aliases": []
+  },
+  "naruto-juuzou-biwa": {
+    "name": "Juuzou Biwa",
+    "aliases": []
+  },
+  "naruto-kagami-uchiha": {
+    "name": "Kagami Uchiha",
+    "aliases": []
+  },
+  "naruto-kagero": {
+    "name": "Kagero",
+    "aliases": []
+  },
+  "naruto-kaiza": {
+    "name": "Kaiza",
+    "aliases": []
+  },
+  "naruto-kakkou": {
+    "name": "Kakkou",
+    "aliases": []
+  },
+  "naruto-kamikiri-fuuma": {
+    "name": "Kamikiri Fuuma",
+    "aliases": []
+  },
+  "naruto-kanabun": {
+    "name": "Kanabun",
+    "aliases": []
+  },
+  "naruto-kandachi": {
+    "name": "Kandachi",
+    "aliases": []
+  },
+  "naruto-kanna": {
+    "name": "Kanna",
+    "aliases": []
+  },
+  "naruto-karai": {
+    "name": "Karai",
+    "aliases": []
+  },
+  "naruto-karashi": {
+    "name": "Karashi",
+    "aliases": []
+  },
+  "naruto-karui": {
+    "name": "Karui",
+    "aliases": []
+  },
+  "naruto-katazu": {
+    "name": "Katazu",
+    "aliases": []
+  },
+  "naruto-katsuyu": {
+    "name": "Katsuyu",
+    "aliases": []
+  },
+  "naruto-kawarama-senjuu": {
+    "name": "Kawarama Senjuu",
+    "aliases": []
+  },
+  "naruto-kayo": {
+    "name": "Kayo",
+    "aliases": []
+  },
+  "naruto-kayui": {
+    "name": "Kayui",
+    "aliases": []
+  },
+  "naruto-kazabune": {
+    "name": "Kazabune",
+    "aliases": []
+  },
+  "naruto-kazami": {
+    "name": "Kazami",
+    "aliases": []
+  },
+  "naruto-kazan": {
+    "name": "Kazan",
+    "aliases": []
+  },
+  "naruto-kidoumaru": {
+    "name": "Kidoumaru",
+    "aliases": []
+  },
+  "naruto-kigiri": {
+    "name": "Kigiri",
+    "aliases": []
+  },
+  "naruto-kihou": {
+    "name": "Kihou",
+    "aliases": []
+  },
+  "naruto-kikunojou": {
+    "name": "Kikunojou",
+    "aliases": []
+  },
+  "naruto-kin-tsuchi": {
+    "name": "Kin Tsuchi",
+    "aliases": []
+  },
+  "naruto-kinkaku": {
+    "name": "Kinkaku",
+    "aliases": []
+  },
+  "naruto-kiri": {
+    "name": "Kiri",
+    "aliases": []
+  },
+  "naruto-kisuke-maboroshi": {
+    "name": "Kisuke Maboroshi",
+    "aliases": []
+  },
+  "naruto-kitane": {
+    "name": "Kitane",
+    "aliases": []
+  },
+  "naruto-kitsuchi": {
+    "name": "Kitsuchi",
+    "aliases": []
+  },
+  "naruto-kiyoyasu-kagetsu": {
+    "name": "Kiyoyasu Kagetsu",
+    "aliases": []
+  },
+  "naruto-kizashi-haruno": {
+    "name": "Kizashi Haruno",
+    "aliases": []
+  },
+  "naruto-kohari-umino": {
+    "name": "Kohari Umino",
+    "aliases": []
+  },
+  "naruto-koharu-utatane": {
+    "name": "Koharu Utatane",
+    "aliases": []
+  },
+  "naruto-kokuou": {
+    "name": "Kokuou",
+    "aliases": []
+  },
+  "naruto-kokuyou": {
+    "name": "Kokuyou",
+    "aliases": []
+  },
+  "naruto-komushi": {
+    "name": "Komushi",
+    "aliases": []
+  },
+  "naruto-korobi": {
+    "name": "Korobi",
+    "aliases": []
+  },
+  "naruto-kosuke-maruboshi": {
+    "name": "Kosuke Maruboshi",
+    "aliases": []
+  },
+  "naruto-kotetsu-hagane": {
+    "name": "Kotetsu Hagane",
+    "aliases": []
+  },
+  "naruto-kotohime-fuuma": {
+    "name": "Kotohime Fuuma",
+    "aliases": []
+  },
+  "naruto-kou-hyuuga": {
+    "name": "Kou Hyuuga",
+    "aliases": []
+  },
+  "naruto-koumei": {
+    "name": "Koumei",
+    "aliases": []
+  },
+  "naruto-kousuke": {
+    "name": "Kousuke",
+    "aliases": []
+  },
+  "naruto-kouza-kubisaki": {
+    "name": "Kouza Kubisaki",
+    "aliases": []
+  },
+  "naruto-koyuki-kazahana": {
+    "name": "Koyuki Kazahana",
+    "aliases": []
+  },
+  "naruto-kujaku": {
+    "name": "Kujaku",
+    "aliases": []
+  },
+  "naruto-kunihisa": {
+    "name": "Kunihisa",
+    "aliases": []
+  },
+  "naruto-kunijirou": {
+    "name": "Kunijirou",
+    "aliases": []
+  },
+  "naruto-kurobachi-kamizuru": {
+    "name": "Kurobachi Kamizuru",
+    "aliases": []
+  },
+  "naruto-kuromaru": {
+    "name": "Kuromaru",
+    "aliases": []
+  },
+  "naruto-kurotsuchi": {
+    "name": "Kurotsuchi",
+    "aliases": []
+  },
+  "naruto-kusabi": {
+    "name": "Kusabi",
+    "aliases": []
+  },
+  "naruto-kushimaru-kuriarare": {
+    "name": "Kushimaru Kuriarare",
+    "aliases": []
+  },
+  "naruto-kusuna": {
+    "name": "Kusuna",
+    "aliases": []
+  },
+  "naruto-kusune": {
+    "name": "Kusune",
+    "aliases": []
+  },
+  "naruto-kyuuroku-wagarashi": {
+    "name": "Kyuuroku Wagarashi",
+    "aliases": []
+  },
+  "naruto-kyuusuke": {
+    "name": "Kyuusuke",
+    "aliases": []
+  },
+  "naruto-land": {
+    "name": "Land",
+    "aliases": []
+  },
+  "naruto-land-of-earth-daimyo": {
+    "name": "Land of Earth Daimyo",
+    "aliases": []
+  },
+  "naruto-land-of-fire-daimyo": {
+    "name": "Land of Fire Daimyo",
+    "aliases": []
+  },
+  "naruto-land-of-frost-daimyo": {
+    "name": "Land of Frost Daimyo",
+    "aliases": []
+  },
+  "naruto-land-of-lightning-daimyo": {
+    "name": "Land of Lightning Daimyo",
+    "aliases": []
+  },
+  "naruto-land-of-this-daimyo": {
+    "name": "Land of This Daimyo",
+    "aliases": []
+  },
+  "naruto-land-of-water-daimyo": {
+    "name": "Land of Water Daimyo",
+    "aliases": []
+  },
+  "naruto-land-of-wind-daimyo": {
+    "name": "Land of Wind Daimyo",
+    "aliases": []
+  },
+  "naruto-mabui": {
+    "name": "Mabui",
+    "aliases": []
+  },
+  "naruto-madam-shijimi": {
+    "name": "Madam Shijimi",
+    "aliases": []
+  },
+  "naruto-mai-kagetsu": {
+    "name": "Mai Kagetsu",
+    "aliases": []
+  },
+  "naruto-maki": {
+    "name": "Maki",
+    "aliases": []
+  },
+  "naruto-manabu-akado": {
+    "name": "Manabu Akado",
+    "aliases": []
+  },
+  "naruto-manda": {
+    "name": "Manda",
+    "aliases": []
+  },
+  "naruto-mangetsu-hoozuki": {
+    "name": "Mangetsu Hoozuki",
+    "aliases": []
+  },
+  "naruto-maroi": {
+    "name": "Maroi",
+    "aliases": []
+  },
+  "naruto-masako": {
+    "name": "Masako",
+    "aliases": []
+  },
+  "naruto-matatabi": {
+    "name": "Matatabi",
+    "aliases": []
+  },
+  "naruto-matsuri": {
+    "name": "Matsuri",
+    "aliases": []
+  },
+  "naruto-mebuki-haruno": {
+    "name": "Mebuki Haruno",
+    "aliases": []
+  },
+  "naruto-meizu": {
+    "name": "Meizu",
+    "aliases": []
+  },
+  "naruto-menma": {
+    "name": "Menma",
+    "aliases": []
+  },
+  "naruto-menma-namikaze": {
+    "name": "Menma Namikaze",
+    "aliases": []
+  },
+  "naruto-michizou-manaka": {
+    "name": "Michizou Manaka",
+    "aliases": []
+  },
+  "naruto-midare": {
+    "name": "Midare",
+    "aliases": []
+  },
+  "naruto-mii": {
+    "name": "Mii",
+    "aliases": []
+  },
+  "naruto-miina": {
+    "name": "Miina",
+    "aliases": []
+  },
+  "naruto-mirai-sarutobi": {
+    "name": "Mirai Sarutobi",
+    "aliases": []
+  },
+  "naruto-miru": {
+    "name": "Miru",
+    "aliases": []
+  },
+  "naruto-misumi-tsurugi": {
+    "name": "Misumi Tsurugi",
+    "aliases": []
+  },
+  "naruto-mito-uzumaki": {
+    "name": "Mito Uzumaki",
+    "aliases": []
+  },
+  "naruto-mizore-fuyukuma": {
+    "name": "Mizore Fuyukuma",
+    "aliases": []
+  },
+  "naruto-mizuki-touji": {
+    "name": "Mizuki Touji",
+    "aliases": []
+  },
+  "naruto-mizura": {
+    "name": "Mizura",
+    "aliases": []
+  },
+  "naruto-moegi-kazamatsuri": {
+    "name": "Moegi Kazamatsuri",
+    "aliases": []
+  },
+  "naruto-momiji": {
+    "name": "Momiji",
+    "aliases": []
+  },
+  "naruto-mondai": {
+    "name": "Mondai",
+    "aliases": []
+  },
+  "naruto-monga": {
+    "name": "Monga",
+    "aliases": []
+  },
+  "naruto-monju": {
+    "name": "Monju",
+    "aliases": []
+  },
+  "naruto-motoi": {
+    "name": "Motoi",
+    "aliases": []
+  },
+  "naruto-mozuku": {
+    "name": "Mozuku",
+    "aliases": []
+  },
+  "naruto-mubi": {
+    "name": "Mubi",
+    "aliases": []
+  },
+  "naruto-mui": {
+    "name": "Mui",
+    "aliases": []
+  },
+  "naruto-mukade": {
+    "name": "Mukade",
+    "aliases": []
+  },
+  "naruto-muku": {
+    "name": "Muku",
+    "aliases": []
+  },
+  "naruto-murakumo-kurama": {
+    "name": "Murakumo Kurama",
+    "aliases": []
+  },
+  "naruto-musai": {
+    "name": "Musai",
+    "aliases": []
+  },
+  "naruto-muta-aburame": {
+    "name": "Muta Aburame",
+    "aliases": []
+  },
+  "naruto-muu": {
+    "name": "Muu",
+    "aliases": []
+  },
+  "naruto-muyami": {
+    "name": "Muyami",
+    "aliases": []
+  },
+  "naruto-nadare-rouga": {
+    "name": "Nadare Rouga",
+    "aliases": []
+  },
+  "naruto-nadeshiko-previous-leader": {
+    "name": "Nadeshiko Previous Leader",
+    "aliases": []
+  },
+  "naruto-nagare": {
+    "name": "Nagare",
+    "aliases": []
+  },
+  "naruto-naho": {
+    "name": "Naho",
+    "aliases": []
+  },
+  "naruto-naka-uchiha": {
+    "name": "Naka Uchiha",
+    "aliases": []
+  },
+  "naruto-nan": {
+    "name": "Nan",
+    "aliases": []
+  },
+  "naruto-nanafushi": {
+    "name": "Nanafushi",
+    "aliases": []
+  },
+  "naruto-nangou": {
+    "name": "Nangou",
+    "aliases": []
+  },
+  "naruto-naori-uchiha": {
+    "name": "Naori Uchiha",
+    "aliases": []
+  },
+  "naruto-natsu": {
+    "name": "Natsu",
+    "aliases": []
+  },
+  "naruto-natsu-hyuuga": {
+    "name": "Natsu Hyuuga",
+    "aliases": []
+  },
+  "naruto-natsuhi": {
+    "name": "Natsuhi",
+    "aliases": []
+  },
+  "naruto-nawaki": {
+    "name": "Nawaki",
+    "aliases": []
+  },
+  "naruto-nekobaa": {
+    "name": "Nekobaa",
+    "aliases": []
+  },
+  "naruto-nekomata": {
+    "name": "Nekomata",
+    "aliases": []
+  },
+  "naruto-nigai": {
+    "name": "Nigai",
+    "aliases": []
+  },
+  "naruto-nonota": {
+    "name": "Nonota",
+    "aliases": []
+  },
+  "naruto-nonou-yakushi": {
+    "name": "Nonou Yakushi",
+    "aliases": []
+  },
+  "naruto-nurari": {
+    "name": "Nurari",
+    "aliases": []
+  },
+  "naruto-nurui": {
+    "name": "Nurui",
+    "aliases": []
+  },
+  "naruto-okisuke": {
+    "name": "Okisuke",
+    "aliases": []
+  },
+  "naruto-omoi": {
+    "name": "Omoi",
+    "aliases": []
+  },
+  "naruto-oowashi": {
+    "name": "Oowashi",
+    "aliases": []
+  },
+  "naruto-osoi": {
+    "name": "Osoi",
+    "aliases": []
+  },
+  "naruto-pakkun": {
+    "name": "Pakkun",
+    "aliases": []
+  },
+  "naruto-pakura": {
+    "name": "Pakura",
+    "aliases": []
+  },
+  "naruto-potcha": {
+    "name": "Potcha",
+    "aliases": []
+  },
+  "naruto-rai-uchiha": {
+    "name": "Rai Uchiha",
+    "aliases": []
+  },
+  "naruto-raidou-namiashi": {
+    "name": "Raidou Namiashi",
+    "aliases": []
+  },
+  "naruto-raiga-kurosuki": {
+    "name": "Raiga Kurosuki",
+    "aliases": []
+  },
+  "naruto-raijin": {
+    "name": "Raijin",
+    "aliases": []
+  },
+  "naruto-ranka": {
+    "name": "Ranka",
+    "aliases": []
+  },
+  "naruto-ranmaru": {
+    "name": "Ranmaru",
+    "aliases": []
+  },
+  "naruto-rasa": {
+    "name": "Rasa",
+    "aliases": []
+  },
+  "naruto-renga": {
+    "name": "Renga",
+    "aliases": []
+  },
+  "naruto-reto": {
+    "name": "Reto",
+    "aliases": []
+  },
+  "naruto-rinji": {
+    "name": "Rinji",
+    "aliases": []
+  },
+  "naruto-rokkaku-ryuudouin": {
+    "name": "Rokkaku Ryuudouin",
+    "aliases": []
+  },
+  "naruto-rokusuke": {
+    "name": "Rokusuke",
+    "aliases": []
+  },
+  "naruto-roushi": {
+    "name": "Roushi",
+    "aliases": []
+  },
+  "naruto-ruiga": {
+    "name": "Ruiga",
+    "aliases": []
+  },
+  "naruto-ruka": {
+    "name": "Ruka",
+    "aliases": []
+  },
+  "naruto-ryuugan": {
+    "name": "Ryuugan",
+    "aliases": []
+  },
+  "naruto-ryuuzetsu": {
+    "name": "Ryuuzetsu",
+    "aliases": []
+  },
+  "naruto-saara": {
+    "name": "Saara",
+    "aliases": []
+  },
+  "naruto-saara-s-daughter": {
+    "name": "Saara's daughter",
+    "aliases": []
+  },
+  "naruto-sabiru": {
+    "name": "Sabiru",
+    "aliases": []
+  },
+  "naruto-sabu": {
+    "name": "Sabu",
+    "aliases": []
+  },
+  "naruto-sadai": {
+    "name": "Sadai",
+    "aliases": []
+  },
+  "naruto-sagan": {
+    "name": "Sagan",
+    "aliases": []
+  },
+  "naruto-sagi": {
+    "name": "Sagi",
+    "aliases": []
+  },
+  "naruto-sagiri": {
+    "name": "Sagiri",
+    "aliases": []
+  },
+  "naruto-saiken": {
+    "name": "Saiken",
+    "aliases": []
+  },
+  "naruto-sajou": {
+    "name": "Sajou",
+    "aliases": []
+  },
+  "naruto-sakon": {
+    "name": "Sakon",
+    "aliases": []
+  },
+  "naruto-sakumo-hatake": {
+    "name": "Sakumo Hatake",
+    "aliases": []
+  },
+  "naruto-samui": {
+    "name": "Samui",
+    "aliases": []
+  },
+  "naruto-sandaime-kazekage": {
+    "name": "Sandaime Kazekage",
+    "aliases": []
+  },
+  "naruto-sandayuu-asama": {
+    "name": "Sandayuu Asama",
+    "aliases": []
+  },
+  "naruto-sangorou": {
+    "name": "Sangorou",
+    "aliases": []
+  },
+  "naruto-sanshou": {
+    "name": "Sanshou",
+    "aliases": []
+  },
+  "naruto-santa-yamanaka": {
+    "name": "Santa Yamanaka",
+    "aliases": []
+  },
+  "naruto-sarai": {
+    "name": "Sarai",
+    "aliases": []
+  },
+  "naruto-sari": {
+    "name": "Sari",
+    "aliases": []
+  },
+  "naruto-sasame-fuuma": {
+    "name": "Sasame Fuuma",
+    "aliases": []
+  },
+  "naruto-sazanami": {
+    "name": "Sazanami",
+    "aliases": []
+  },
+  "naruto-seeramu": {
+    "name": "Seeramu",
+    "aliases": []
+  },
+  "naruto-seimei": {
+    "name": "Seimei",
+    "aliases": []
+  },
+  "naruto-sen": {
+    "name": "Sen",
+    "aliases": []
+  },
+  "naruto-senta": {
+    "name": "Senta",
+    "aliases": []
+  },
+  "naruto-shamon": {
+    "name": "Shamon",
+    "aliases": []
+  },
+  "naruto-shiba": {
+    "name": "Shiba",
+    "aliases": []
+  },
+  "naruto-shibi-aburame": {
+    "name": "Shibi Aburame",
+    "aliases": []
+  },
+  "naruto-shibire": {
+    "name": "Shibire",
+    "aliases": []
+  },
+  "naruto-shibuki": {
+    "name": "Shibuki",
+    "aliases": []
+  },
+  "naruto-shigure": {
+    "name": "Shigure",
+    "aliases": []
+  },
+  "naruto-shiho": {
+    "name": "Shiho",
+    "aliases": []
+  },
+  "naruto-shii": {
+    "name": "Shii",
+    "aliases": []
+  },
+  "naruto-shiin": {
+    "name": "Shiin",
+    "aliases": []
+  },
+  "naruto-shikaku-nara": {
+    "name": "Shikaku Nara",
+    "aliases": []
+  },
+  "naruto-shima": {
+    "name": "Shima",
+    "aliases": []
+  },
+  "naruto-shimon-hijiri": {
+    "name": "Shimon Hijiri",
+    "aliases": []
+  },
+  "naruto-shin-emon": {
+    "name": "Shin'emon",
+    "aliases": []
+  },
+  "naruto-shinayakana": {
+    "name": "Shinayakana",
+    "aliases": []
+  },
+  "naruto-shinko-inari": {
+    "name": "Shinko Inari",
+    "aliases": []
+  },
+  "naruto-shinku-yuuhi": {
+    "name": "Shinku Yuuhi",
+    "aliases": []
+  },
+  "naruto-shinnou": {
+    "name": "Shinnou",
+    "aliases": []
+  },
+  "naruto-shiore": {
+    "name": "Shiore",
+    "aliases": []
+  },
+  "naruto-ship-s-captain": {
+    "name": "Ship's Captain",
+    "aliases": []
+  },
+  "naruto-shira": {
+    "name": "Shira",
+    "aliases": []
+  },
+  "naruto-shiranami": {
+    "name": "Shiranami",
+    "aliases": []
+  },
+  "naruto-shiseru": {
+    "name": "Shiseru",
+    "aliases": []
+  },
+  "naruto-shisou": {
+    "name": "Shisou",
+    "aliases": []
+  },
+  "naruto-shizuka": {
+    "name": "Shizuka",
+    "aliases": []
+  },
+  "naruto-shizuku": {
+    "name": "Shizuku",
+    "aliases": []
+  },
+  "naruto-shizune": {
+    "name": "Shizune",
+    "aliases": []
+  },
+  "naruto-shouseki": {
+    "name": "Shouseki",
+    "aliases": []
+  },
+  "naruto-shukaku": {
+    "name": "Shukaku",
+    "aliases": []
+  },
+  "naruto-shun": {
+    "name": "Shun",
+    "aliases": []
+  },
+  "naruto-shura-sanjurou": {
+    "name": "Shura Sanjurou",
+    "aliases": []
+  },
+  "naruto-shuu": {
+    "name": "Shuu",
+    "aliases": []
+  },
+  "naruto-sock-lee": {
+    "name": "Sock Lee",
+    "aliases": []
+  },
+  "naruto-son-gokuu": {
+    "name": "Son Gokuu",
+    "aliases": []
+  },
+  "naruto-sousetsu-kazehana": {
+    "name": "Sousetsu Kazehana",
+    "aliases": []
+  },
+  "naruto-stone-carver-s-assistant": {
+    "name": "Stone carver's assistant",
+    "aliases": []
+  },
+  "naruto-suguro": {
+    "name": "Suguro",
+    "aliases": []
+  },
+  "naruto-suiko": {
+    "name": "Suiko",
+    "aliases": []
+  },
+  "naruto-suiren": {
+    "name": "Suiren",
+    "aliases": []
+  },
+  "naruto-sukea": {
+    "name": "Sukea",
+    "aliases": []
+  },
+  "naruto-sukeza": {
+    "name": "Sukeza",
+    "aliases": []
+  },
+  "naruto-sukui": {
+    "name": "Sukui",
+    "aliases": []
+  },
+  "naruto-sukune": {
+    "name": "Sukune",
+    "aliases": []
+  },
+  "naruto-sumaru": {
+    "name": "Sumaru",
+    "aliases": []
+  },
+  "naruto-suzume": {
+    "name": "Suzume",
+    "aliases": []
+  },
+  "naruto-suzumebachi-kamizuru": {
+    "name": "Suzumebachi Kamizuru",
+    "aliases": []
+  },
+  "naruto-taiseki": {
+    "name": "Taiseki",
+    "aliases": []
+  },
+  "naruto-taji": {
+    "name": "Taji",
+    "aliases": []
+  },
+  "naruto-tajima-uchiha": {
+    "name": "Tajima Uchiha",
+    "aliases": []
+  },
+  "naruto-tamaki": {
+    "name": "Tamaki",
+    "aliases": []
+  },
+  "naruto-tamao": {
+    "name": "Tamao",
+    "aliases": []
+  },
+  "naruto-tango": {
+    "name": "Tango",
+    "aliases": []
+  },
+  "naruto-tanishi": {
+    "name": "Tanishi",
+    "aliases": []
+  },
+  "naruto-tanzou": {
+    "name": "Tanzou",
+    "aliases": []
+  },
+  "naruto-taruho": {
+    "name": "Taruho",
+    "aliases": []
+  },
+  "naruto-tatewaki": {
+    "name": "Tatewaki",
+    "aliases": []
+  },
+  "naruto-tatsuma-aburame": {
+    "name": "Tatsuma Aburame",
+    "aliases": []
+  },
+  "naruto-tayuya": {
+    "name": "Tayuya",
+    "aliases": []
+  },
+  "naruto-tazuna": {
+    "name": "Tazuna",
+    "aliases": []
+  },
+  "naruto-tekka-uchiha": {
+    "name": "Tekka Uchiha",
+    "aliases": []
+  },
+  "naruto-tekuno-kanden": {
+    "name": "Tekuno Kanden",
+    "aliases": []
+  },
+  "naruto-tenga": {
+    "name": "Tenga",
+    "aliases": []
+  },
+  "naruto-tenji": {
+    "name": "Tenji",
+    "aliases": []
+  },
+  "naruto-tenma-izumo": {
+    "name": "Tenma Izumo",
+    "aliases": []
+  },
+  "naruto-teyaki-uchiha": {
+    "name": "Teyaki Uchiha",
+    "aliases": []
+  },
+  "naruto-tobio": {
+    "name": "Tobio",
+    "aliases": []
+  },
+  "naruto-todoroki": {
+    "name": "Todoroki",
+    "aliases": []
+  },
+  "naruto-tokiwa": {
+    "name": "Tokiwa",
+    "aliases": []
+  },
+  "naruto-tokuma-hyuuga": {
+    "name": "Tokuma Hyuuga",
+    "aliases": []
+  },
+  "naruto-tonbei": {
+    "name": "Tonbei",
+    "aliases": []
+  },
+  "naruto-tonbo-tobitake": {
+    "name": "Tonbo Tobitake",
+    "aliases": []
+  },
+  "naruto-tonika-village-head": {
+    "name": "Tonika Village Head",
+    "aliases": []
+  },
+  "naruto-tonton": {
+    "name": "Tonton",
+    "aliases": []
+  },
+  "naruto-toroi": {
+    "name": "Toroi",
+    "aliases": []
+  },
+  "naruto-torune-aburame": {
+    "name": "Torune Aburame",
+    "aliases": []
+  },
+  "naruto-toubei-kagetsu": {
+    "name": "Toubei Kagetsu",
+    "aliases": []
+  },
+  "naruto-toufu": {
+    "name": "Toufu",
+    "aliases": []
+  },
+  "naruto-touka-senju": {
+    "name": "Touka Senju",
+    "aliases": []
+  },
+  "naruto-tsubaki": {
+    "name": "Tsubaki",
+    "aliases": []
+  },
+  "naruto-tsukado": {
+    "name": "Tsukado",
+    "aliases": []
+  },
+  "naruto-tsukiko-kagetsu": {
+    "name": "Tsukiko Kagetsu",
+    "aliases": []
+  },
+  "naruto-tsume-inuzuka": {
+    "name": "Tsume Inuzuka",
+    "aliases": []
+  },
+  "naruto-tsunami": {
+    "name": "Tsunami",
+    "aliases": []
+  },
+  "naruto-tsurugi": {
+    "name": "Tsurugi",
+    "aliases": []
+  },
+  "naruto-tsuzumi": {
+    "name": "Tsuzumi",
+    "aliases": []
+  },
+  "naruto-udon-ise": {
+    "name": "Udon Ise",
+    "aliases": []
+  },
+  "naruto-ukon": {
+    "name": "Ukon",
+    "aliases": []
+  },
+  "naruto-unkai-kurama": {
+    "name": "Unkai Kurama",
+    "aliases": []
+  },
+  "naruto-urakaku": {
+    "name": "Urakaku",
+    "aliases": []
+  },
+  "naruto-uroko-kurama": {
+    "name": "Uroko Kurama",
+    "aliases": []
+  },
+  "naruto-uruchi-uchiha": {
+    "name": "Uruchi Uchiha",
+    "aliases": []
+  },
+  "naruto-urushi": {
+    "name": "Urushi",
+    "aliases": []
+  },
+  "naruto-ushi": {
+    "name": "Ushi",
+    "aliases": []
+  },
+  "naruto-utakata": {
+    "name": "Utakata",
+    "aliases": []
+  },
+  "naruto-waraji": {
+    "name": "Waraji",
+    "aliases": []
+  },
+  "naruto-watase": {
+    "name": "Watase",
+    "aliases": []
+  },
+  "naruto-yagura": {
+    "name": "Yagura",
+    "aliases": []
+  },
+  "naruto-yajirobee": {
+    "name": "Yajirobee",
+    "aliases": []
+  },
+  "naruto-yakku": {
+    "name": "Yakku",
+    "aliases": []
+  },
+  "naruto-yakumi-uchiha": {
+    "name": "Yakumi Uchiha",
+    "aliases": []
+  },
+  "naruto-yakumo-kurama": {
+    "name": "Yakumo Kurama",
+    "aliases": []
+  },
+  "naruto-yaoki": {
+    "name": "Yaoki",
+    "aliases": []
+  },
+  "naruto-yashamaru": {
+    "name": "Yashamaru",
+    "aliases": []
+  },
+  "naruto-yashiro-uchiha": {
+    "name": "Yashiro Uchiha",
+    "aliases": []
+  },
+  "naruto-yokaze": {
+    "name": "Yokaze",
+    "aliases": []
+  },
+  "naruto-yome": {
+    "name": "Yome",
+    "aliases": []
+  },
+  "naruto-yomi": {
+    "name": "Yomi",
+    "aliases": []
+  },
+  "naruto-yone": {
+    "name": "Yone",
+    "aliases": []
+  },
+  "naruto-yoroi-akado": {
+    "name": "Yoroi Akado",
+    "aliases": []
+  },
+  "naruto-yoshino-nara": {
+    "name": "Yoshino Nara",
+    "aliases": []
+  },
+  "naruto-yota": {
+    "name": "Yota",
+    "aliases": []
+  },
+  "naruto-yotaka": {
+    "name": "Yotaka",
+    "aliases": []
+  },
+  "naruto-yugao-uzuki": {
+    "name": "Yugao Uzuki",
+    "aliases": []
+  },
+  "naruto-yugito-nii": {
+    "name": "Yugito Nii",
+    "aliases": []
+  },
+  "naruto-yukai": {
+    "name": "Yukai",
+    "aliases": []
+  },
+  "naruto-yukata": {
+    "name": "Yukata",
+    "aliases": []
+  },
+  "naruto-yukimaru": {
+    "name": "Yukimaru",
+    "aliases": []
+  },
+  "naruto-yukimi": {
+    "name": "Yukimi",
+    "aliases": []
+  },
+  "naruto-yurinojou": {
+    "name": "Yurinojou",
+    "aliases": []
+  },
+  "naruto-yurito": {
+    "name": "Yurito",
+    "aliases": []
+  },
+  "naruto-yurui": {
+    "name": "Yurui",
+    "aliases": []
+  },
+  "naruto-yuuki-minazuki": {
+    "name": "Yuuki Minazuki",
+    "aliases": []
+  },
+  "naruto-yuura": {
+    "name": "Yuura",
+    "aliases": []
+  },
+  "naruto-yuusuke": {
+    "name": "Yuusuke",
+    "aliases": []
+  },
+  "naruto-zaji": {
+    "name": "Zaji",
+    "aliases": []
+  },
+  "naruto-zaku-abumi": {
+    "name": "Zaku Abumi",
+    "aliases": []
+  },
+  "naruto-zou": {
+    "name": "Zou",
+    "aliases": []
+  },
+  "naruto-zouri": {
+    "name": "Zouri",
+    "aliases": []
+  },
+  "naruto-hinata-hyuuga": {
+    "name": "Hinata Hyuuga",
+    "aliases": []
+  },
+  "naruto-neji-hyuuga": {
+    "name": "Neji Hyuuga",
+    "aliases": []
+  },
+  "naruto-guy-might": {
+    "name": "Guy Might",
+    "aliases": []
+  },
+  "naruto-tobi": {
+    "name": "Tobi",
+    "aliases": []
+  },
+  "naruto-temari": {
+    "name": "Temari",
+    "aliases": []
+  },
+  "naruto-zabuza-momochi": {
+    "name": "Zabuza Momochi",
+    "aliases": []
+  },
+  "naruto-kushina-uzumaki": {
+    "name": "Kushina Uzumaki",
+    "aliases": []
+  },
+  "naruto-sai": {
+    "name": "Sai",
+    "aliases": []
+  },
+  "naruto-kurama": {
+    "name": "Kurama",
+    "aliases": []
+  },
+  "naruto-haku": {
+    "name": "Haku",
+    "aliases": []
+  },
+  "naruto-tenten": {
+    "name": "Tenten",
+    "aliases": []
+  },
+  "naruto-kabuto-yakushi": {
+    "name": "Kabuto Yakushi",
+    "aliases": []
+  },
+  "naruto-suigetsu-hoozuki": {
+    "name": "Suigetsu Hoozuki",
+    "aliases": []
+  },
+  "naruto-iruka-umino": {
+    "name": "Iruka Umino",
+    "aliases": []
+  },
+  "naruto-asuma-sarutobi": {
+    "name": "Asuma Sarutobi",
+    "aliases": []
+  },
+  "naruto-yamato": {
+    "name": "Yamato",
+    "aliases": []
+  },
+  "naruto-akamaru": {
+    "name": "Akamaru",
+    "aliases": []
+  },
+  "naruto-kankurou": {
+    "name": "Kankurou",
+    "aliases": []
   }
 }

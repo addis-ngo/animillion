@@ -406,5 +406,333 @@
   "sword-art-online-lind": {
     "name": "Lind",
     "aliases": []
+  },
+  "sword-art-online-linel-synthesis-twenty-eight": {
+    "name": "Linel Synthesis Twenty-Eight",
+    "aliases": []
+  },
+  "sword-art-online-lipia-zankale": {
+    "name": "Lipia Zankale",
+    "aliases": []
+  },
+  "sword-art-online-liten": {
+    "name": "Liten",
+    "aliases": []
+  },
+  "sword-art-online-mai-kirishima": {
+    "name": "Mai Kirishima",
+    "aliases": []
+  },
+  "sword-art-online-max": {
+    "name": "Max",
+    "aliases": []
+  },
+  "sword-art-online-mei-mei-xiang": {
+    "name": "Mei-Mei Xiang",
+    "aliases": []
+  },
+  "sword-art-online-midori-kirigaya": {
+    "name": "Midori Kirigaya",
+    "aliases": []
+  },
+  "sword-art-online-milana-sidorova": {
+    "name": "Milana Sidorova",
+    "aliases": []
+  },
+  "sword-art-online-mina": {
+    "name": "Mina",
+    "aliases": []
+  },
+  "sword-art-online-minetaka-kirigaya": {
+    "name": "Minetaka Kirigaya",
+    "aliases": []
+  },
+  "sword-art-online-misumi-tozawa": {
+    "name": "Misumi Tozawa",
+    "aliases": []
+  },
+  "sword-art-online-miyu-shinohara": {
+    "name": "Miyu Shinohara",
+    "aliases": []
+  },
+  "sword-art-online-moe-annaka": {
+    "name": "Moe Annaka",
+    "aliases": []
+  },
+  "sword-art-online-moonphase": {
+    "name": "Moonphase",
+    "aliases": []
+  },
+  "sword-art-online-moricca": {
+    "name": "Moricca",
+    "aliases": []
+  },
+  "sword-art-online-morte": {
+    "name": "Morte",
+    "aliases": []
+  },
+  "sword-art-online-naijan": {
+    "name": "Naijan",
+    "aliases": []
+  },
+  "sword-art-online-nakanishi": {
+    "name": "Nakanishi",
+    "aliases": []
+  },
+  "sword-art-online-namekuji": {
+    "name": "Namekuji",
+    "aliases": []
+  },
+  "sword-art-online-natsuki-aki": {
+    "name": "Natsuki Aki",
+    "aliases": []
+  },
+  "sword-art-online-nishida": {
+    "name": "Nishida",
+    "aliases": []
+  },
+  "sword-art-online-nobuyuki-sugou": {
+    "name": "Nobuyuki Sugou",
+    "aliases": []
+  },
+  "sword-art-online-nori": {
+    "name": "Nori",
+    "aliases": []
+  },
+  "sword-art-online-novelist": {
+    "name": "Novelist",
+    "aliases": []
+  },
+  "sword-art-online-nygr-barbossa": {
+    "name": "Nygr Barbossa",
+    "aliases": []
+  },
+  "sword-art-online-park-officer": {
+    "name": "Park Officer",
+    "aliases": []
+  },
+  "sword-art-online-peter": {
+    "name": "Peter",
+    "aliases": []
+  },
+  "sword-art-online-pitohui": {
+    "name": "Pitohui",
+    "aliases": []
+  },
+  "sword-art-online-raios-antinous": {
+    "name": "Raios Antinous",
+    "aliases": []
+  },
+  "sword-art-online-rengil-gila-scobo": {
+    "name": "Rengil Gila Scobo",
+    "aliases": []
+  },
+  "sword-art-online-renly-synthesis-twenty-seven": {
+    "name": "Renly Synthesis Twenty-Seven",
+    "aliases": []
+  },
+  "sword-art-online-renly-s-best-friend": {
+    "name": "Renly's Best Friend",
+    "aliases": []
+  },
+  "sword-art-online-rinko-koujiro": {
+    "name": "Rinko Koujiro",
+    "aliases": []
+  },
+  "sword-art-online-risa-kusunoki": {
+    "name": "Risa Kusunoki",
+    "aliases": []
+  },
+  "sword-art-online-robacca": {
+    "name": "Robacca",
+    "aliases": []
+  },
+  "sword-art-online-rock": {
+    "name": "Rock",
+    "aliases": []
+  },
+  "sword-art-online-ronie-arabel": {
+    "name": "Ronie Arabel",
+    "aliases": []
+  },
+  "sword-art-online-rosalia": {
+    "name": "Rosalia",
+    "aliases": []
+  },
+  "sword-art-online-roy": {
+    "name": "Roy",
+    "aliases": []
+  },
+  "sword-art-online-sadore": {
+    "name": "Sadore",
+    "aliases": []
+  },
+  "sword-art-online-saki-nitobe": {
+    "name": "Saki Nitobe",
+    "aliases": []
+  },
+  "sword-art-online-sam": {
+    "name": "Sam",
+    "aliases": []
+  },
+  "sword-art-online-sasamaru": {
+    "name": "Sasamaru",
+    "aliases": []
+  },
+  "sword-art-online-sasha": {
+    "name": "Sasha",
+    "aliases": []
+  },
+  "sword-art-online-scheta-synthesis-twelve": {
+    "name": "Scheta Synthesis Twelve",
+    "aliases": []
+  },
+  "sword-art-online-schmitt": {
+    "name": "Schmitt",
+    "aliases": []
+  },
+  "sword-art-online-seijirou-kikuoka": {
+    "name": "Seijirou Kikuoka",
+    "aliases": []
+  },
+  "sword-art-online-selka-zuberg": {
+    "name": "Selka Zuberg",
+    "aliases": []
+  },
+  "sword-art-online-shack": {
+    "name": "Shack",
+    "aliases": []
+  },
+  "sword-art-online-shibori": {
+    "name": "Shibori",
+    "aliases": []
+  },
+  "sword-art-online-shinichi-nagata": {
+    "name": "Shinichi Nagata",
+    "aliases": []
+  },
+  "sword-art-online-shinohara": {
+    "name": "Shinohara",
+    "aliases": []
+  },
+  "sword-art-online-shiori-noguchi": {
+    "name": "Shiori Noguchi",
+    "aliases": []
+  },
+  "sword-art-online-shivata": {
+    "name": "Shivata",
+    "aliases": []
+  },
+  "sword-art-online-shouichi-shinkawa": {
+    "name": "Shouichi Shinkawa",
+    "aliases": []
+  },
+  "sword-art-online-shouzou-yuuki": {
+    "name": "Shouzou Yuuki",
+    "aliases": []
+  },
+  "sword-art-online-si-eun-an": {
+    "name": "Si-eun An",
+    "aliases": []
+  },
+  "sword-art-online-sigurd": {
+    "name": "Sigurd",
+    "aliases": []
+  },
+  "sword-art-online-sigurosig": {
+    "name": "Sigurosig",
+    "aliases": []
+  },
+  "sword-art-online-sister-azariya": {
+    "name": "Sister Azariya",
+    "aliases": []
+  },
+  "sword-art-online-sortiliena-serlut": {
+    "name": "Sortiliena Serlut",
+    "aliases": []
+  },
+  "sword-art-online-summon": {
+    "name": "Summon",
+    "aliases": []
+  },
+  "sword-art-online-takeru-higa": {
+    "name": "Takeru Higa",
+    "aliases": []
+  },
+  "sword-art-online-talken": {
+    "name": "Talken",
+    "aliases": []
+  },
+  "sword-art-online-tecchi": {
+    "name": "Tecchi",
+    "aliases": []
+  },
+  "sword-art-online-tetsuhiro-shigemura": {
+    "name": "Tetsuhiro Shigemura",
+    "aliases": []
+  },
+  "sword-art-online-tetsuo": {
+    "name": "Tetsuo",
+    "aliases": []
+  },
+  "sword-art-online-the-gleam-eyes": {
+    "name": "The Gleam Eyes",
+    "aliases": []
+  },
+  "sword-art-online-thinker": {
+    "name": "Thinker",
+    "aliases": []
+  },
+  "sword-art-online-tiese-shtolienen": {
+    "name": "Tiese Shtolienen",
+    "aliases": []
+  },
+  "sword-art-online-tomtom": {
+    "name": "Tomtom",
+    "aliases": []
+  },
+  "sword-art-online-ugachi": {
+    "name": "Ugachi",
+    "aliases": []
+  },
+  "sword-art-online-uolo-levanteinn": {
+    "name": "Uolo Levanteinn",
+    "aliases": []
+  },
+  "sword-art-online-vassago-casals": {
+    "name": "Vassago Casals",
+    "aliases": []
+  },
+  "sword-art-online-vassago-s-half-brother": {
+    "name": "Vassago's half-brother",
+    "aliases": []
+  },
+  "sword-art-online-vixur-ul-shasta": {
+    "name": "Vixur Ul Shasta",
+    "aliases": []
+  },
+  "sword-art-online-wolfgang": {
+    "name": "Wolfgang",
+    "aliases": []
+  },
+  "sword-art-online-yamata": {
+    "name": "Yamata",
+    "aliases": []
+  },
+  "sword-art-online-yanai": {
+    "name": "Yanai",
+    "aliases": []
+  },
+  "sword-art-online-yolko": {
+    "name": "Yolko",
+    "aliases": []
+  },
+  "sword-art-online-yotte": {
+    "name": "Yotte",
+    "aliases": []
+  },
+  "sword-art-online-yulier": {
+    "name": "Yulier",
+    "aliases": []
   }
 }

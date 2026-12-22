@@ -427,5 +427,61 @@
   "re-zero-sekhmet": {
     "name": "Sekhmet",
     "aliases": []
+  },
+  "re-zero-setanta": {
+    "name": "Setanta",
+    "aliases": []
+  },
+  "re-zero-shopkeeper": {
+    "name": "Shopkeeper",
+    "aliases": []
+  },
+  "re-zero-sirius-roman-e-conti": {
+    "name": "Sirius Romanée-Conti",
+    "aliases": []
+  },
+  "re-zero-subaru-s-gradfather": {
+    "name": "Subaru's Gradfather",
+    "aliases": []
+  },
+  "re-zero-sylphy-elmart": {
+    "name": "Sylphy Elmart",
+    "aliases": []
+  },
+  "re-zero-temae": {
+    "name": "Temae",
+    "aliases": []
+  },
+  "re-zero-thames-astrea": {
+    "name": "Thames Astrea",
+    "aliases": []
+  },
+  "re-zero-theresia-van-astrea": {
+    "name": "Theresia van Astrea",
+    "aliases": []
+  },
+  "re-zero-tina": {
+    "name": "Tina",
+    "aliases": []
+  },
+  "re-zero-tivey-pearlbaton": {
+    "name": "Tivey Pearlbaton",
+    "aliases": []
+  },
+  "re-zero-typhon": {
+    "name": "Typhon",
+    "aliases": []
+  },
+  "re-zero-village-youth": {
+    "name": "Village Youth",
+    "aliases": []
+  },
+  "re-zero-wolf": {
+    "name": "Wolf",
+    "aliases": []
+  },
+  "re-zero-young-men-s-leader": {
+    "name": "Young Men's Leader",
+    "aliases": []
   }
 }

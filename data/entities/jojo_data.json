@@ -444,5 +444,405 @@
   "jojo-gloria-costello": {
     "name": "Gloria Costello",
     "aliases": []
+  },
+  "jojo-gray-fly": {
+    "name": "Gray Fly",
+    "aliases": []
+  },
+  "jojo-green-baby": {
+    "name": "Green Baby",
+    "aliases": []
+  },
+  "jojo-guccio": {
+    "name": "Guccio",
+    "aliases": []
+  },
+  "jojo-gwess": {
+    "name": "Gwess",
+    "aliases": []
+  },
+  "jojo-hayato-kawajiri": {
+    "name": "Hayato Kawajiri",
+    "aliases": []
+  },
+  "jojo-holy-kuujou": {
+    "name": "Holy Kuujou",
+    "aliases": []
+  },
+  "jojo-illuso": {
+    "name": "Illuso",
+    "aliases": []
+  },
+  "jojo-j-geil": {
+    "name": "J. Geil",
+    "aliases": []
+  },
+  "jojo-johngalli-a": {
+    "name": "Johngalli A",
+    "aliases": []
+  },
+  "jojo-josuke-s-saviour": {
+    "name": "Josuke's Saviour",
+    "aliases": []
+  },
+  "jojo-kai-harada": {
+    "name": "Kai Harada",
+    "aliases": []
+  },
+  "jojo-keichou-nijimura": {
+    "name": "Keichou Nijimura",
+    "aliases": []
+  },
+  "jojo-kempo-fighter": {
+    "name": "Kempo Fighter",
+    "aliases": []
+  },
+  "jojo-ken-oyanagi": {
+    "name": "Ken Oyanagi",
+    "aliases": []
+  },
+  "jojo-kenny-g": {
+    "name": "Kenny G.",
+    "aliases": []
+  },
+  "jojo-kenzou": {
+    "name": "Kenzou",
+    "aliases": []
+  },
+  "jojo-khan": {
+    "name": "Khan",
+    "aliases": []
+  },
+  "jojo-kousaku-kawajiri": {
+    "name": "Kousaku Kawajiri",
+    "aliases": []
+  },
+  "jojo-lang-rangler": {
+    "name": "Lang Rangler",
+    "aliases": []
+  },
+  "jojo-lawyer": {
+    "name": "Lawyer",
+    "aliases": []
+  },
+  "jojo-loccobarocco": {
+    "name": "Loccobarocco",
+    "aliases": []
+  },
+  "jojo-loggins": {
+    "name": "Loggins",
+    "aliases": []
+  },
+  "jojo-luca": {
+    "name": "Luca",
+    "aliases": []
+  },
+  "jojo-malena": {
+    "name": "Malena",
+    "aliases": []
+  },
+  "jojo-mariah": {
+    "name": "Mariah",
+    "aliases": []
+  },
+  "jojo-mario-zeppeli": {
+    "name": "Mario Zeppeli",
+    "aliases": []
+  },
+  "jojo-mario-zucchero": {
+    "name": "Mario Zucchero",
+    "aliases": []
+  },
+  "jojo-mark": {
+    "name": "Mark",
+    "aliases": []
+  },
+  "jojo-masazo-kinoto": {
+    "name": "Masazo Kinoto",
+    "aliases": []
+  },
+  "jojo-mela-ghirga": {
+    "name": "Mela Ghirga",
+    "aliases": []
+  },
+  "jojo-melone": {
+    "name": "Melone",
+    "aliases": []
+  },
+  "jojo-messina": {
+    "name": "Messina",
+    "aliases": []
+  },
+  "jojo-midler": {
+    "name": "Midler",
+    "aliases": []
+  },
+  "jojo-mikitaka-hasekura": {
+    "name": "Mikitaka Hasekura",
+    "aliases": []
+  },
+  "jojo-miraschon": {
+    "name": "Miraschon",
+    "aliases": []
+  },
+  "jojo-miuccia-miuller": {
+    "name": "Miuccia Miuller",
+    "aliases": []
+  },
+  "jojo-monica-ultello": {
+    "name": "Monica Ultello",
+    "aliases": []
+  },
+  "jojo-mrs-menini": {
+    "name": "Mrs. Menini",
+    "aliases": []
+  },
+  "jojo-n-doul": {
+    "name": "N'Doul",
+    "aliases": []
+  },
+  "jojo-nena": {
+    "name": "Nena",
+    "aliases": []
+  },
+  "jojo-nukesaku": {
+    "name": "Nukesaku",
+    "aliases": []
+  },
+  "jojo-nunzio-pericolo": {
+    "name": "Nunzio Pericolo",
+    "aliases": []
+  },
+  "jojo-oingo": {
+    "name": "Oingo",
+    "aliases": []
+  },
+  "jojo-old-janitor": {
+    "name": "Old Janitor",
+    "aliases": []
+  },
+  "jojo-paolo-bucciarati": {
+    "name": "Paolo Bucciarati",
+    "aliases": []
+  },
+  "jojo-paramedic": {
+    "name": "Paramedic",
+    "aliases": []
+  },
+  "jojo-perla-pucci": {
+    "name": "Perla Pucci",
+    "aliases": []
+  },
+  "jojo-pesci": {
+    "name": "Pesci",
+    "aliases": []
+  },
+  "jojo-pet-shop": {
+    "name": "Pet Shop",
+    "aliases": []
+  },
+  "jojo-poco": {
+    "name": "Poco",
+    "aliases": []
+  },
+  "jojo-poco-s-sister": {
+    "name": "Poco's Sister",
+    "aliases": []
+  },
+  "jojo-polpo": {
+    "name": "Polpo",
+    "aliases": []
+  },
+  "jojo-prosciutto": {
+    "name": "Prosciutto",
+    "aliases": []
+  },
+  "jojo-reiko": {
+    "name": "Reiko",
+    "aliases": []
+  },
+  "jojo-rikiel": {
+    "name": "Rikiel",
+    "aliases": []
+  },
+  "jojo-romeo-jisso": {
+    "name": "Romeo Jisso",
+    "aliases": []
+  },
+  "jojo-roses": {
+    "name": "Roses",
+    "aliases": []
+  },
+  "jojo-rubber-soul": {
+    "name": "Rubber Soul",
+    "aliases": []
+  },
+  "jojo-ryouhei-higashikata": {
+    "name": "Ryouhei Higashikata",
+    "aliases": []
+  },
+  "jojo-sale": {
+    "name": "Sale",
+    "aliases": []
+  },
+  "jojo-santana": {
+    "name": "Santana",
+    "aliases": []
+  },
+  "jojo-sardinian-fortune-teller": {
+    "name": "Sardinian Fortune Teller",
+    "aliases": []
+  },
+  "jojo-scolippi": {
+    "name": "Scolippi",
+    "aliases": []
+  },
+  "jojo-secco": {
+    "name": "Secco",
+    "aliases": []
+  },
+  "jojo-sherry-polnareff": {
+    "name": "Sherry Polnareff",
+    "aliases": []
+  },
+  "jojo-shigekiyo-yangu": {
+    "name": "Shigekiyo Yangu",
+    "aliases": []
+  },
+  "jojo-shinobu-kawajiri": {
+    "name": "Shinobu Kawajiri",
+    "aliases": []
+  },
+  "jojo-shizuka-joestar": {
+    "name": "Shizuka Joestar",
+    "aliases": []
+  },
+  "jojo-smokey-brown": {
+    "name": "Smokey Brown",
+    "aliases": []
+  },
+  "jojo-sorbet": {
+    "name": "Sorbet",
+    "aliases": []
+  },
+  "jojo-speedwagon-foundation-agent": {
+    "name": "Speedwagon Foundation Agent",
+    "aliases": []
+  },
+  "jojo-speedwagon-foundation-ship-captain": {
+    "name": "Speedwagon Foundation Ship Captain",
+    "aliases": []
+  },
+  "jojo-sports-maxx": {
+    "name": "Sports Maxx",
+    "aliases": []
+  },
+  "jojo-squalo": {
+    "name": "Squalo",
+    "aliases": []
+  },
+  "jojo-steely-dan": {
+    "name": "Steely Dan",
+    "aliases": []
+  },
+  "jojo-straizo": {
+    "name": "Straizo",
+    "aliases": []
+  },
+  "jojo-suzie-q": {
+    "name": "Suzie Q",
+    "aliases": []
+  },
+  "jojo-tamami-kobayashi": {
+    "name": "Tamami Kobayashi",
+    "aliases": []
+  },
+  "jojo-tarkus": {
+    "name": "Tarkus",
+    "aliases": []
+  },
+  "jojo-tattoo": {
+    "name": "Tattoo",
+    "aliases": []
+  },
+  "jojo-telence-d-arby": {
+    "name": "Telence D'Arby",
+    "aliases": []
+  },
+  "jojo-terunosuke-miyamoto": {
+    "name": "Terunosuke Miyamoto",
+    "aliases": []
+  },
+  "jojo-thunder-mcqueen": {
+    "name": "Thunder McQueen",
+    "aliases": []
+  },
+  "jojo-tizzano": {
+    "name": "Tizzano",
+    "aliases": []
+  },
+  "jojo-tomoko-higashikata": {
+    "name": "Tomoko Higashikata",
+    "aliases": []
+  },
+  "jojo-tonpeti": {
+    "name": "Tonpeti",
+    "aliases": []
+  },
+  "jojo-toshikazu-hazamada": {
+    "name": "Toshikazu Hazamada",
+    "aliases": []
+  },
+  "jojo-toyohiro-kanedaichi": {
+    "name": "Toyohiro Kanedaichi",
+    "aliases": []
+  },
+  "jojo-truck-driver": {
+    "name": "Truck Driver",
+    "aliases": []
+  },
+  "jojo-ungalo": {
+    "name": "Ungalo",
+    "aliases": []
+  },
+  "jojo-vanilla-ice": {
+    "name": "Vanilla Ice",
+    "aliases": []
+  },
+  "jojo-viviano-westwood": {
+    "name": "Viviano Westwood",
+    "aliases": []
+  },
+  "jojo-wang-chan": {
+    "name": "Wang Chan",
+    "aliases": []
+  },
+  "jojo-wilson-phillips": {
+    "name": "Wilson Phillips",
+    "aliases": []
+  },
+  "jojo-wired-beck": {
+    "name": "Wired Beck",
+    "aliases": []
+  },
+  "jojo-yoshie": {
+    "name": "Yoshie",
+    "aliases": []
+  },
+  "jojo-yoshihiro-kira": {
+    "name": "Yoshihiro Kira",
+    "aliases": []
+  },
+  "jojo-yuuya-fungami": {
+    "name": "Yuuya Fungami",
+    "aliases": []
+  },
+  "jojo-gyro-zeppeli": {
+    "name": "Gyro Zeppeli",
+    "aliases": []
+  },
+  "jojo-johnny-joestar": {
+    "name": "Johnny Joestar",
+    "aliases": []
   }
 }

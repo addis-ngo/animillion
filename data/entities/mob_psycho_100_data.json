@@ -436,5 +436,25 @@
   "mob-psycho-100-tsuyoshi-edano": {
     "name": "Tsuyoshi Edano",
     "aliases": []
+  },
+  "mob-psycho-100-udo": {
+    "name": "Udo",
+    "aliases": []
+  },
+  "mob-psycho-100-wriggle-wriggle": {
+    "name": "Wriggle Wriggle",
+    "aliases": []
+  },
+  "mob-psycho-100-yamazaki": {
+    "name": "Yamazaki",
+    "aliases": []
+  },
+  "mob-psycho-100-yuusuke-sakurai": {
+    "name": "Yuusuke Sakurai",
+    "aliases": []
+  },
+  "mob-psycho-100-yuuto-kenzaki": {
+    "name": "Yuuto Kenzaki",
+    "aliases": []
   }
 }

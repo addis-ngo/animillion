@@ -518,5 +518,329 @@
   "demon-slayer-koinatsu": {
     "name": "Koinatsu",
     "aliases": []
+  },
+  "demon-slayer-kotetsu": {
+    "name": "Kotetsu",
+    "aliases": []
+  },
+  "demon-slayer-koto-shinazugawa": {
+    "name": "Koto Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-kotoha": {
+    "name": "Kotoha",
+    "aliases": []
+  },
+  "demon-slayer-kozo-kanamori": {
+    "name": "Kozo Kanamori",
+    "aliases": []
+  },
+  "demon-slayer-kyogoku-house-madam": {
+    "name": "Kyogoku House Madam",
+    "aliases": []
+  },
+  "demon-slayer-kyogoku-house-master": {
+    "name": "Kyogoku House Master",
+    "aliases": []
+  },
+  "demon-slayer-kyougai": {
+    "name": "Kyougai",
+    "aliases": []
+  },
+  "demon-slayer-kyougo-shinazugawa": {
+    "name": "Kyougo Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-lecherous-tourist": {
+    "name": "Lecherous Tourist",
+    "aliases": []
+  },
+  "demon-slayer-maid": {
+    "name": "Maid",
+    "aliases": []
+  },
+  "demon-slayer-makio": {
+    "name": "Makio",
+    "aliases": []
+  },
+  "demon-slayer-makomo": {
+    "name": "Makomo",
+    "aliases": []
+  },
+  "demon-slayer-male-neighbor": {
+    "name": "Male Neighbor",
+    "aliases": []
+  },
+  "demon-slayer-mantis-demon": {
+    "name": "Mantis Demon",
+    "aliases": []
+  },
+  "demon-slayer-matsuemon-tennouji": {
+    "name": "Matsuemon Tennouji",
+    "aliases": []
+  },
+  "demon-slayer-mitsuri-s-kakushi": {
+    "name": "Mitsuri's Kakushi",
+    "aliases": []
+  },
+  "demon-slayer-mugen-conductor": {
+    "name": "Mugen Conductor",
+    "aliases": []
+  },
+  "demon-slayer-mugen-engineer": {
+    "name": "Mugen Engineer",
+    "aliases": []
+  },
+  "demon-slayer-mukago": {
+    "name": "Mukago",
+    "aliases": []
+  },
+  "demon-slayer-naho-takada": {
+    "name": "Naho Takada",
+    "aliases": []
+  },
+  "demon-slayer-nakime": {
+    "name": "Nakime",
+    "aliases": []
+  },
+  "demon-slayer-nichika-ubuyashiki": {
+    "name": "Nichika Ubuyashiki",
+    "aliases": []
+  },
+  "demon-slayer-older-brother-spider-demon": {
+    "name": "Older Brother Spider Demon",
+    "aliases": []
+  },
+  "demon-slayer-older-sister-spider-demon": {
+    "name": "Older Sister Spider Demon",
+    "aliases": []
+  },
+  "demon-slayer-omitsu": {
+    "name": "Omitsu",
+    "aliases": []
+  },
+  "demon-slayer-ozaki": {
+    "name": "Ozaki",
+    "aliases": []
+  },
+  "demon-slayer-rashomon-madam": {
+    "name": "Rashomon Madam",
+    "aliases": []
+  },
+  "demon-slayer-rashomon-samurai": {
+    "name": "Rashomon Samurai",
+    "aliases": []
+  },
+  "demon-slayer-red-robed-courtesan": {
+    "name": "Red-Robed Courtesan",
+    "aliases": []
+  },
+  "demon-slayer-rei-kibutsuji": {
+    "name": "Rei Kibutsuji",
+    "aliases": []
+  },
+  "demon-slayer-reporting-demon-slayer": {
+    "name": "Reporting Demon Slayer",
+    "aliases": []
+  },
+  "demon-slayer-reporting-kyogoku-chaperone": {
+    "name": "Reporting Kyogoku Chaperone",
+    "aliases": []
+  },
+  "demon-slayer-rokuro": {
+    "name": "Rokuro",
+    "aliases": []
+  },
+  "demon-slayer-rokuta-kamado": {
+    "name": "Rokuta Kamado",
+    "aliases": []
+  },
+  "demon-slayer-ruka-rengoku": {
+    "name": "Ruka Rengoku",
+    "aliases": []
+  },
+  "demon-slayer-saburo": {
+    "name": "Saburo",
+    "aliases": []
+  },
+  "demon-slayer-sekido": {
+    "name": "Sekido",
+    "aliases": []
+  },
+  "demon-slayer-senjurou-rengoku": {
+    "name": "Senjurou Rengoku",
+    "aliases": []
+  },
+  "demon-slayer-shigeru-kamado": {
+    "name": "Shigeru Kamado",
+    "aliases": []
+  },
+  "demon-slayer-shinjurou-rengoku": {
+    "name": "Shinjurou Rengoku",
+    "aliases": []
+  },
+  "demon-slayer-shizu-shinazugawa": {
+    "name": "Shizu Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-shoichi": {
+    "name": "Shoichi",
+    "aliases": []
+  },
+  "demon-slayer-shuya-shinazugawa": {
+    "name": "Shuya Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-slasher": {
+    "name": "Slasher",
+    "aliases": []
+  },
+  "demon-slayer-suma": {
+    "name": "Suma",
+    "aliases": []
+  },
+  "demon-slayer-sumi-nakahara": {
+    "name": "Sumi Nakahara",
+    "aliases": []
+  },
+  "demon-slayer-sumi-shinazugawa": {
+    "name": "Sumi Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-sumiyoshi": {
+    "name": "Sumiyoshi",
+    "aliases": []
+  },
+  "demon-slayer-susamaru": {
+    "name": "Susamaru",
+    "aliases": []
+  },
+  "demon-slayer-suyako": {
+    "name": "Suyako",
+    "aliases": []
+  },
+  "demon-slayer-swamp-demon": {
+    "name": "Swamp Demon",
+    "aliases": []
+  },
+  "demon-slayer-takeo-kamado": {
+    "name": "Takeo Kamado",
+    "aliases": []
+  },
+  "demon-slayer-takeuchi": {
+    "name": "Takeuchi",
+    "aliases": []
+  },
+  "demon-slayer-tamayo": {
+    "name": "Tamayo",
+    "aliases": []
+  },
+  "demon-slayer-tanjuurou-kamado": {
+    "name": "Tanjuurou Kamado",
+    "aliases": []
+  },
+  "demon-slayer-tecchin-tecchikawahara": {
+    "name": "Tecchin Tecchikawahara",
+    "aliases": []
+  },
+  "demon-slayer-teiko-shinazugawa": {
+    "name": "Teiko Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-temple-demon": {
+    "name": "Temple Demon",
+    "aliases": []
+  },
+  "demon-slayer-teruko": {
+    "name": "Teruko",
+    "aliases": []
+  },
+  "demon-slayer-tetsugoro": {
+    "name": "Tetsugoro",
+    "aliases": []
+  },
+  "demon-slayer-tetsuhiro": {
+    "name": "Tetsuhiro",
+    "aliases": []
+  },
+  "demon-slayer-tetsuido": {
+    "name": "Tetsuido",
+    "aliases": []
+  },
+  "demon-slayer-tokie": {
+    "name": "Tokie",
+    "aliases": []
+  },
+  "demon-slayer-tokito-house-madam": {
+    "name": "Tokito House Madam",
+    "aliases": []
+  },
+  "demon-slayer-tokito-house-master": {
+    "name": "Tokito House Master",
+    "aliases": []
+  },
+  "demon-slayer-tomi": {
+    "name": "Tomi",
+    "aliases": []
+  },
+  "demon-slayer-tongue-demon": {
+    "name": "Tongue Demon",
+    "aliases": []
+  },
+  "demon-slayer-toyo": {
+    "name": "Toyo",
+    "aliases": []
+  },
+  "demon-slayer-tsuzumi-house-survivor": {
+    "name": "Tsuzumi House Survivor",
+    "aliases": []
+  },
+  "demon-slayer-ukogi": {
+    "name": "Ukogi",
+    "aliases": []
+  },
+  "demon-slayer-urogi": {
+    "name": "Urogi",
+    "aliases": []
+  },
+  "demon-slayer-wakuraba": {
+    "name": "Wakuraba",
+    "aliases": []
+  },
+  "demon-slayer-ya-chan": {
+    "name": "Ya-chan",
+    "aliases": []
+  },
+  "demon-slayer-ya-chan-s-brother": {
+    "name": "Ya-chan's Brother",
+    "aliases": []
+  },
+  "demon-slayer-ya-chan-s-sister-in-law": {
+    "name": "Ya-chan's Sister-in-Law",
+    "aliases": []
+  },
+  "demon-slayer-yahaba": {
+    "name": "Yahaba",
+    "aliases": []
+  },
+  "demon-slayer-yellow-robed-courtesan": {
+    "name": "Yellow-Robed Courtesan",
+    "aliases": []
+  },
+  "demon-slayer-young-engineer": {
+    "name": "Young Engineer",
+    "aliases": []
+  },
+  "demon-slayer-yushirou": {
+    "name": "Yushirou",
+    "aliases": []
+  },
+  "demon-slayer-yuuichirou-tokitou": {
+    "name": "Yuuichirou Tokitou",
+    "aliases": []
+  },
+  "demon-slayer-zohakuten": {
+    "name": "Zohakuten",
+    "aliases": []
   }
 }

@@ -1,0 +1,566 @@
+{
+  "danmachi-bell-cranel": {
+    "name": "Bell Cranel",
+    "aliases": []
+  },
+  "danmachi-hestia": {
+    "name": "Hestia",
+    "aliases": []
+  },
+  "danmachi-ais-wallenstein": {
+    "name": "Ais Wallenstein",
+    "aliases": []
+  },
+  "danmachi-ryuu-lion": {
+    "name": "Ryuu Lion",
+    "aliases": []
+  },
+  "danmachi-liliruca-arde": {
+    "name": "Liliruca Arde",
+    "aliases": []
+  },
+  "danmachi-freya": {
+    "name": "Freya",
+    "aliases": []
+  },
+  "danmachi-haruhime-sanjouno": {
+    "name": "Haruhime Sanjouno",
+    "aliases": []
+  },
+  "danmachi-hermes": {
+    "name": "Hermes",
+    "aliases": []
+  },
+  "danmachi-astraea": {
+    "name": "Astraea",
+    "aliases": []
+  },
+  "danmachi-aisha-belka": {
+    "name": "Aisha Belka",
+    "aliases": []
+  },
+  "danmachi-dormul-bolster": {
+    "name": "Dormul Bolster",
+    "aliases": []
+  },
+  "danmachi-iska-bra": {
+    "name": "Iska Bra",
+    "aliases": []
+  },
+  "danmachi-tsubaki-collbrande": {
+    "name": "Tsubaki Collbrande",
+    "aliases": []
+  },
+  "danmachi-welf-crozzo": {
+    "name": "Welf Crozzo",
+    "aliases": []
+  },
+  "danmachi-bors-elder": {
+    "name": "Bors Elder",
+    "aliases": []
+  },
+  "danmachi-naza-ersuisu": {
+    "name": "Naza Ersuisu",
+    "aliases": []
+  },
+  "danmachi-lunoire-faust": {
+    "name": "Lunoire Faust",
+    "aliases": []
+  },
+  "danmachi-fear": {
+    "name": "Fear",
+    "aliases": []
+  },
+  "danmachi-fels": {
+    "name": "Fels",
+    "aliases": []
+  },
+  "danmachi-anya-flomer": {
+    "name": "Anya Flomer",
+    "aliases": []
+  },
+  "danmachi-syr-flova": {
+    "name": "Syr Flova",
+    "aliases": []
+  },
+  "danmachi-kaguya-gojouno": {
+    "name": "Kaguya Gojouno",
+    "aliases": []
+  },
+  "danmachi-gros": {
+    "name": "Gros",
+    "aliases": []
+  },
+  "danmachi-jura-halmer": {
+    "name": "Jura Halmer",
+    "aliases": []
+  },
+  "danmachi-chigusa-hitachi": {
+    "name": "Chigusa Hitachi",
+    "aliases": []
+  },
+  "danmachi-cassandra-ilion": {
+    "name": "Cassandra Ilion",
+    "aliases": []
+  },
+  "danmachi-ouka-kashima": {
+    "name": "Ouka Kashima",
+    "aliases": []
+  },
+  "danmachi-asta-knox": {
+    "name": "Asta Knox",
+    "aliases": []
+  },
+  "danmachi-laura": {
+    "name": "Laura",
+    "aliases": []
+  },
+  "danmachi-let": {
+    "name": "Let",
+    "aliases": []
+  },
+  "danmachi-ryana-lietz": {
+    "name": "Ryana Lietz",
+    "aliases": []
+  },
+  "danmachi-luvis-lilix": {
+    "name": "Luvis Lilix",
+    "aliases": []
+  },
+  "danmachi-chloe-lolo": {
+    "name": "Chloe Lolo",
+    "aliases": []
+  },
+  "danmachi-alise-lovell": {
+    "name": "Alise Lovell",
+    "aliases": []
+  },
+  "danmachi-lyd": {
+    "name": "Lyd",
+    "aliases": []
+  },
+  "danmachi-lyra": {
+    "name": "Lyra",
+    "aliases": []
+  },
+  "danmachi-ouranos": {
+    "name": "Ouranos",
+    "aliases": []
+  },
+  "danmachi-neze-rankett": {
+    "name": "Neze Rankett",
+    "aliases": []
+  },
+  "danmachi-daphne-rauros": {
+    "name": "Daphne Rauros",
+    "aliases": []
+  },
+  "danmachi-maryuu-reage": {
+    "name": "Maryuu Reage",
+    "aliases": []
+  },
+  "danmachi-celty-srowa": {
+    "name": "Celty Srowa",
+    "aliases": []
+  },
+  "danmachi-amid-teasanare": {
+    "name": "Amid Teasanare",
+    "aliases": []
+  },
+  "danmachi-tark-thread": {
+    "name": "Tark Thread",
+    "aliases": []
+  },
+  "danmachi-eina-tulle": {
+    "name": "Eina Tulle",
+    "aliases": []
+  },
+  "danmachi-noin-unic": {
+    "name": "Noin Unic",
+    "aliases": []
+  },
+  "danmachi-wiene": {
+    "name": "Wiene",
+    "aliases": []
+  },
+  "danmachi-mikoto-yamato": {
+    "name": "Mikoto Yamato",
+    "aliases": []
+  },
+  "danmachi-ibri-achaa": {
+    "name": "Ibri Achaa",
+    "aliases": []
+  },
+  "danmachi-riveria-ljos-alf": {
+    "name": "Riveria Ljos Alf",
+    "aliases": []
+  },
+  "danmachi-asufi-al-andromeda": {
+    "name": "Asufi Al Andromeda",
+    "aliases": []
+  },
+  "danmachi-falgar-batros": {
+    "name": "Falgar Batros",
+    "aliases": []
+  },
+  "danmachi-finne-deimne": {
+    "name": "Finne Deimne",
+    "aliases": []
+  },
+  "danmachi-demeter": {
+    "name": "Demeter",
+    "aliases": []
+  },
+  "danmachi-allen-flomer": {
+    "name": "Allen Flomer",
+    "aliases": []
+  },
+  "danmachi-misha-flott": {
+    "name": "Misha Flott",
+    "aliases": []
+  },
+  "danmachi-ganesha": {
+    "name": "Ganesha",
+    "aliases": []
+  },
+  "danmachi-mia-grand": {
+    "name": "Mia Grand",
+    "aliases": []
+  },
+  "danmachi-alfrigg-gulliver": {
+    "name": "Alfrigg Gulliver",
+    "aliases": []
+  },
+  "danmachi-berling-gulliver": {
+    "name": "Berling Gulliver",
+    "aliases": []
+  },
+  "danmachi-grer-gulliver": {
+    "name": "Grer Gulliver",
+    "aliases": []
+  },
+  "danmachi-dvalinn-gulliver": {
+    "name": "Dvalinn Gulliver",
+    "aliases": []
+  },
+  "danmachi-hephaistos": {
+    "name": "Hephaistos",
+    "aliases": []
+  },
+  "danmachi-tiona-hiryute": {
+    "name": "Tiona Hiryute",
+    "aliases": []
+  },
+  "danmachi-tione-hiryute": {
+    "name": "Tione Hiryute",
+    "aliases": []
+  },
+  "danmachi-horn": {
+    "name": "Horn",
+    "aliases": []
+  },
+  "danmachi-ilde": {
+    "name": "Ilde",
+    "aliases": []
+  },
+  "danmachi-guile-india": {
+    "name": "Guile India",
+    "aliases": []
+  },
+  "danmachi-mord-latro": {
+    "name": "Mord Latro",
+    "aliases": []
+  },
+  "danmachi-bete-loga": {
+    "name": "Bete Loga",
+    "aliases": []
+  },
+  "danmachi-loki": {
+    "name": "Loki",
+    "aliases": []
+  },
+  "danmachi-lona": {
+    "name": "Lona",
+    "aliases": []
+  },
+  "danmachi-lulune-louie": {
+    "name": "Lulune Louie",
+    "aliases": []
+  },
+  "danmachi-magni": {
+    "name": "Magni",
+    "aliases": []
+  },
+  "danmachi-royman-mardeel": {
+    "name": "Royman Mardeel",
+    "aliases": []
+  },
+  "danmachi-miach": {
+    "name": "Miach",
+    "aliases": []
+  },
+  "danmachi-modi": {
+    "name": "Modi",
+    "aliases": []
+  },
+  "danmachi-scott-olds": {
+    "name": "Scott Olds",
+    "aliases": []
+  },
+  "danmachi-ottarl": {
+    "name": "Ottarl",
+    "aliases": []
+  },
+  "danmachi-hogni-ragnar": {
+    "name": "Hogni Ragnar",
+    "aliases": []
+  },
+  "danmachi-rask": {
+    "name": "Rask",
+    "aliases": []
+  },
+  "danmachi-remilia": {
+    "name": "Remilia",
+    "aliases": []
+  },
+  "danmachi-samira": {
+    "name": "Samira",
+    "aliases": []
+  },
+  "danmachi-hedin-selland": {
+    "name": "Hedin Selland",
+    "aliases": []
+  },
+  "danmachi-takemikazuchi": {
+    "name": "Takemikazuchi",
+    "aliases": []
+  },
+  "danmachi-lena-tall": {
+    "name": "Lena Tall",
+    "aliases": []
+  },
+  "danmachi-van": {
+    "name": "Van",
+    "aliases": []
+  },
+  "danmachi-shakti-varma": {
+    "name": "Shakti Varma",
+    "aliases": []
+  },
+  "danmachi-heith-velvet": {
+    "name": "Heith Velvet",
+    "aliases": []
+  },
+  "danmachi-alec": {
+    "name": "Alec",
+    "aliases": []
+  },
+  "danmachi-jean": {
+    "name": "Jean",
+    "aliases": []
+  },
+  "danmachi-marie": {
+    "name": "Marie",
+    "aliases": []
+  },
+  "danmachi-dix-perdix": {
+    "name": "Dix Perdix",
+    "aliases": []
+  },
+  "danmachi-rana": {
+    "name": "Rana",
+    "aliases": []
+  },
+  "danmachi-shario": {
+    "name": "Shario",
+    "aliases": []
+  },
+  "danmachi-adventurer": {
+    "name": "Adventurer",
+    "aliases": []
+  },
+  "danmachi-asuka": {
+    "name": "Asuka",
+    "aliases": []
+  },
+  "danmachi-kanu-belway": {
+    "name": "Kanu Belway",
+    "aliases": []
+  },
+  "danmachi-comrade-b": {
+    "name": "Comrade B",
+    "aliases": []
+  },
+  "danmachi-bom-cornwall": {
+    "name": "Bom Cornwall",
+    "aliases": []
+  },
+  "danmachi-grandfather-cranel": {
+    "name": "Grandfather Cranel",
+    "aliases": []
+  },
+  "danmachi-god-c": {
+    "name": "God C",
+    "aliases": []
+  },
+  "danmachi-gareth-landrock": {
+    "name": "Gareth Landrock",
+    "aliases": []
+  },
+  "danmachi-ged-laysh": {
+    "name": "Ged Laysh",
+    "aliases": []
+  },
+  "danmachi-raul-noord": {
+    "name": "Raul Noord",
+    "aliases": []
+  },
+  "danmachi-soma-familia-member": {
+    "name": "Soma Familia Member",
+    "aliases": []
+  },
+  "danmachi-lefiya-viridis": {
+    "name": "Lefiya Viridis",
+    "aliases": []
+  },
+  "danmachi-asterius": {
+    "name": "Asterius",
+    "aliases": []
+  },
+  "danmachi-elfy-colette": {
+    "name": "Elfy Colette",
+    "aliases": []
+  },
+  "danmachi-ilta-farna": {
+    "name": "Ilta Farna",
+    "aliases": []
+  },
+  "danmachi-ikelos": {
+    "name": "Ikelos",
+    "aliases": []
+  },
+  "danmachi-zanis-lustra": {
+    "name": "Zanis Lustra",
+    "aliases": []
+  },
+  "danmachi-ranye": {
+    "name": "Ranye",
+    "aliases": []
+  },
+  "danmachi-ray": {
+    "name": "Ray",
+    "aliases": []
+  },
+  "danmachi-artemis": {
+    "name": "Artemis",
+    "aliases": []
+  },
+  "danmachi-meryl": {
+    "name": "Meryl",
+    "aliases": []
+  },
+  "danmachi-thane": {
+    "name": "Thane",
+    "aliases": []
+  },
+  "danmachi-apollo": {
+    "name": "Apollo",
+    "aliases": []
+  },
+  "danmachi-ares": {
+    "name": "Ares",
+    "aliases": []
+  },
+  "danmachi-tammuz-belili": {
+    "name": "Tammuz Belili",
+    "aliases": []
+  },
+  "danmachi-caam": {
+    "name": "Caam",
+    "aliases": []
+  },
+  "danmachi-hyakinthos-clio": {
+    "name": "Hyakinthos Clio",
+    "aliases": []
+  },
+  "danmachi-luan-espel": {
+    "name": "Luan Espel",
+    "aliases": []
+  },
+  "danmachi-chandra-ihito": {
+    "name": "Chandra Ihito",
+    "aliases": []
+  },
+  "danmachi-ishtar": {
+    "name": "Ishtar",
+    "aliases": []
+  },
+  "danmachi-phyrne-jameel": {
+    "name": "Phyrne Jameel",
+    "aliases": []
+  },
+  "danmachi-lina": {
+    "name": "Lina",
+    "aliases": []
+  },
+  "danmachi-lissos": {
+    "name": "Lissos",
+    "aliases": []
+  },
+  "danmachi-marius-victrix-rakia": {
+    "name": "Marius Victrix Rakia",
+    "aliases": []
+  },
+  "danmachi-soma": {
+    "name": "Soma",
+    "aliases": []
+  },
+  "danmachi-olivas-act": {
+    "name": "Olivas Act",
+    "aliases": []
+  },
+  "danmachi-aria": {
+    "name": "Aria",
+    "aliases": []
+  },
+  "danmachi-riine-arshe": {
+    "name": "Riine Arshe",
+    "aliases": []
+  },
+  "danmachi-anakity-autumn": {
+    "name": "Anakity Autumn",
+    "aliases": []
+  },
+  "danmachi-cruz-bussell": {
+    "name": "Cruz Bussell",
+    "aliases": []
+  },
+  "danmachi-filvis-challia": {
+    "name": "Filvis Challia",
+    "aliases": []
+  },
+  "danmachi-dionysus": {
+    "name": "Dionysus",
+    "aliases": []
+  },
+  "danmachi-hashana-dorlia": {
+    "name": "Hashana Dorlia",
+    "aliases": []
+  },
+  "danmachi-ein": {
+    "name": "Ein",
+    "aliases": []
+  },
+  "danmachi-goibniu": {
+    "name": "Goibniu",
+    "aliases": []
+  },
+  "danmachi-revis": {
+    "name": "Revis",
+    "aliases": []
+  },
+  "danmachi-villy": {
+    "name": "Villy",
+    "aliases": []
+  }
+}

@@ -70,6 +70,6 @@ An optional `nameOverrides` map is also supported if a question must preserve a 
 
 ## Cast coverage
 
-The series catalogs contain characters documented as appearing in anime releases. Large series target at least 100 entries; shorter or sparsely documented series can have fewer. Adding an entity to a catalog does not automatically make it an answer to a question: add its ID to the relevant question's rarity group when you want it accepted.
+The series catalogs contain characters documented as appearing in anime releases. Series files include every distinct anime-appearing character found in the two referenced datasets after excluding generic unnamed roles; longer series can exceed 100 entries. Shorter or sparsely documented series can have fewer. Adding an entity to a catalog does not automatically make it an answer to a question: add its ID to the relevant question's rarity group when you want it accepted.
 
 The December 2026 cast expansion cross-checked names against the [anime-characters-79k](https://github.com/Yuyusukii/anime-characters-79k) anime/character listing and the [Anime Character Offline Database](https://github.com/arda-/anime-character-offline-database). Their anime appearance fields were used to avoid importing characters known only from manga or novels. Names and series assignments should still be reviewed when adding or editing questions, especially for franchise spinoffs and alternate romanizations.

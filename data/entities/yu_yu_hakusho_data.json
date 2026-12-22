@@ -406,5 +406,85 @@
   "yu-yu-hakusho-shishiwakamaru": {
     "name": "Shishiwakamaru",
     "aliases": []
+  },
+  "yu-yu-hakusho-shizuru-kuwabara": {
+    "name": "Shizuru Kuwabara",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shougo-satou": {
+    "name": "Shougo Satou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shu": {
+    "name": "Shu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shuichi-hatanaka": {
+    "name": "Shuichi Hatanaka",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shura": {
+    "name": "Shura",
+    "aliases": []
+  },
+  "yu-yu-hakusho-souketsu": {
+    "name": "Souketsu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sports-goblin": {
+    "name": "Sports Goblin",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sukezo-gondawara": {
+    "name": "Sukezo Gondawara",
+    "aliases": []
+  },
+  "yu-yu-hakusho-suzaku": {
+    "name": "Suzaku",
+    "aliases": []
+  },
+  "yu-yu-hakusho-suzuki": {
+    "name": "Suzuki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-takenaka": {
+    "name": "Takenaka",
+    "aliases": []
+  },
+  "yu-yu-hakusho-touou": {
+    "name": "Touou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-touya": {
+    "name": "Touya",
+    "aliases": []
+  },
+  "yu-yu-hakusho-tsukihito-amanuma": {
+    "name": "Tsukihito Amanuma",
+    "aliases": []
+  },
+  "yu-yu-hakusho-uraurashima": {
+    "name": "Uraurashima",
+    "aliases": []
+  },
+  "yu-yu-hakusho-yakumo": {
+    "name": "Yakumo",
+    "aliases": []
+  },
+  "yu-yu-hakusho-yoda": {
+    "name": "Yoda",
+    "aliases": []
+  },
+  "yu-yu-hakusho-yomi": {
+    "name": "Yomi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-yuu-kaitou": {
+    "name": "Yuu Kaitou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-zeru": {
+    "name": "Zeru",
+    "aliases": []
   }
 }

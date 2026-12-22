@@ -437,5 +437,921 @@
   "sailor-moon-glycina": {
     "name": "Glycina",
     "aliases": []
+  },
+  "sailor-moon-gomumario": {
+    "name": "Gomumario",
+    "aliases": []
+  },
+  "sailor-moon-grandpa-hino": {
+    "name": "Grandpa Hino",
+    "aliases": []
+  },
+  "sailor-moon-grape": {
+    "name": "Grape",
+    "aliases": []
+  },
+  "sailor-moon-green-esmeraude": {
+    "name": "Green Esmeraude",
+    "aliases": []
+  },
+  "sailor-moon-guardian-cosmos": {
+    "name": "Guardian Cosmos",
+    "aliases": []
+  },
+  "sailor-moon-gurio-umino": {
+    "name": "Gurio Umino",
+    "aliases": []
+  },
+  "sailor-moon-haikyun": {
+    "name": "Haikyun",
+    "aliases": []
+  },
+  "sailor-moon-haruna-sakurada": {
+    "name": "Haruna Sakurada",
+    "aliases": []
+  },
+  "sailor-moon-hawk-s-eye": {
+    "name": "Hawk's Eye",
+    "aliases": []
+  },
+  "sailor-moon-hebihanabiko": {
+    "name": "Hebihanabiko",
+    "aliases": []
+  },
+  "sailor-moon-helios": {
+    "name": "Helios",
+    "aliases": []
+  },
+  "sailor-moon-hell-ant": {
+    "name": "Hell Ant",
+    "aliases": []
+  },
+  "sailor-moon-higure-akiyama": {
+    "name": "Higure Akiyama",
+    "aliases": []
+  },
+  "sailor-moon-himeko-nayotake": {
+    "name": "Himeko Nayotake",
+    "aliases": []
+  },
+  "sailor-moon-hiromi-matsuno": {
+    "name": "Hiromi Matsuno",
+    "aliases": []
+  },
+  "sailor-moon-housenka": {
+    "name": "Housenka",
+    "aliases": []
+  },
+  "sailor-moon-hurdler": {
+    "name": "Hurdler",
+    "aliases": []
+  },
+  "sailor-moon-ichirou-ohno": {
+    "name": "Ichirou Ohno",
+    "aliases": []
+  },
+  "sailor-moon-iguara": {
+    "name": "Iguara",
+    "aliases": []
+  },
+  "sailor-moon-ikuko-tsukino": {
+    "name": "Ikuko Tsukino",
+    "aliases": []
+  },
+  "sailor-moon-irondar": {
+    "name": "Irondar",
+    "aliases": []
+  },
+  "sailor-moon-ittou-asanuma": {
+    "name": "Ittou Asanuma",
+    "aliases": []
+  },
+  "sailor-moon-jadeite": {
+    "name": "Jadeite",
+    "aliases": []
+  },
+  "sailor-moon-jakoku": {
+    "name": "Jakoku",
+    "aliases": []
+  },
+  "sailor-moon-jamanen": {
+    "name": "Jamanen",
+    "aliases": []
+  },
+  "sailor-moon-james-hogan": {
+    "name": "James Hogan",
+    "aliases": []
+  },
+  "sailor-moon-janelyn": {
+    "name": "Janelyn",
+    "aliases": []
+  },
+  "sailor-moon-jinta-araki": {
+    "name": "Jinta Araki",
+    "aliases": []
+  },
+  "sailor-moon-jotaro-kiriyama": {
+    "name": "Jotaro Kiriyama",
+    "aliases": []
+  },
+  "sailor-moon-jumeau": {
+    "name": "Jumeau",
+    "aliases": []
+  },
+  "sailor-moon-jun-godai": {
+    "name": "Jun Godai",
+    "aliases": []
+  },
+  "sailor-moon-junjun": {
+    "name": "JunJun",
+    "aliases": []
+  },
+  "sailor-moon-kakeru-ozora": {
+    "name": "Kakeru Ozora",
+    "aliases": []
+  },
+  "sailor-moon-kakusui-yakushiji": {
+    "name": "Kakusui Yakushiji",
+    "aliases": []
+  },
+  "sailor-moon-kameda": {
+    "name": "Kameda",
+    "aliases": []
+  },
+  "sailor-moon-kaolinite": {
+    "name": "Kaolinite",
+    "aliases": []
+  },
+  "sailor-moon-karakuriko": {
+    "name": "Karakuriko",
+    "aliases": []
+  },
+  "sailor-moon-kariko-tokoyama": {
+    "name": "Kariko Tokoyama",
+    "aliases": []
+  },
+  "sailor-moon-katarina": {
+    "name": "Katarina",
+    "aliases": []
+  },
+  "sailor-moon-kazuko-tadashita": {
+    "name": "Kazuko Tadashita",
+    "aliases": []
+  },
+  "sailor-moon-kengo-ibuki": {
+    "name": "Kengo Ibuki",
+    "aliases": []
+  },
+  "sailor-moon-kenji-tsukino": {
+    "name": "Kenji Tsukino",
+    "aliases": []
+  },
+  "sailor-moon-kerokero-musume": {
+    "name": "KeroKero Musume",
+    "aliases": []
+  },
+  "sailor-moon-kigaan": {
+    "name": "Kigaan",
+    "aliases": []
+  },
+  "sailor-moon-kigurumiko": {
+    "name": "Kigurumiko",
+    "aliases": []
+  },
+  "sailor-moon-kijin-shinokawa": {
+    "name": "Kijin Shinokawa",
+    "aliases": []
+  },
+  "sailor-moon-kiriko": {
+    "name": "Kiriko",
+    "aliases": []
+  },
+  "sailor-moon-kisenian": {
+    "name": "Kisenian",
+    "aliases": []
+  },
+  "sailor-moon-kitakata": {
+    "name": "Kitakata",
+    "aliases": []
+  },
+  "sailor-moon-kotono-sarashina": {
+    "name": "Kotono Sarashina",
+    "aliases": []
+  },
+  "sailor-moon-kou-taiki": {
+    "name": "Kou Taiki",
+    "aliases": []
+  },
+  "sailor-moon-kou-yaten": {
+    "name": "Kou Yaten",
+    "aliases": []
+  },
+  "sailor-moon-kunitachi": {
+    "name": "Kunitachi",
+    "aliases": []
+  },
+  "sailor-moon-kunzite": {
+    "name": "Kunzite",
+    "aliases": []
+  },
+  "sailor-moon-kuri": {
+    "name": "Kuri",
+    "aliases": []
+  },
+  "sailor-moon-kurume-suri": {
+    "name": "Kurume Suri",
+    "aliases": []
+  },
+  "sailor-moon-kyokubadanko": {
+    "name": "Kyokubadanko",
+    "aliases": []
+  },
+  "sailor-moon-kyouko": {
+    "name": "Kyouko",
+    "aliases": []
+  },
+  "sailor-moon-kyurene": {
+    "name": "Kyurene",
+    "aliases": []
+  },
+  "sailor-moon-kyuusuke-sarashina": {
+    "name": "Kyuusuke Sarashina",
+    "aliases": []
+  },
+  "sailor-moon-lake-monster": {
+    "name": "Lake Monster",
+    "aliases": []
+  },
+  "sailor-moon-lilika-hubert": {
+    "name": "Lilika Hubert",
+    "aliases": []
+  },
+  "sailor-moon-maid": {
+    "name": "Maid",
+    "aliases": []
+  },
+  "sailor-moon-makaiju": {
+    "name": "Makaiju",
+    "aliases": []
+  },
+  "sailor-moon-manami": {
+    "name": "Manami",
+    "aliases": []
+  },
+  "sailor-moon-manemane-musume": {
+    "name": "ManeMane Musume",
+    "aliases": []
+  },
+  "sailor-moon-marzipan": {
+    "name": "Marzipan",
+    "aliases": []
+  },
+  "sailor-moon-masanori-tsuzuki": {
+    "name": "Masanori Tsuzuki",
+    "aliases": []
+  },
+  "sailor-moon-mawashitarou": {
+    "name": "Mawashitarou",
+    "aliases": []
+  },
+  "sailor-moon-maya": {
+    "name": "Maya",
+    "aliases": []
+  },
+  "sailor-moon-mayako": {
+    "name": "Mayako",
+    "aliases": []
+  },
+  "sailor-moon-mie-sayama": {
+    "name": "Mie Sayama",
+    "aliases": []
+  },
+  "sailor-moon-miharu": {
+    "name": "Miharu",
+    "aliases": []
+  },
+  "sailor-moon-miharu-akiyama": {
+    "name": "Miharu Akiyama",
+    "aliases": []
+  },
+  "sailor-moon-mii": {
+    "name": "Mii",
+    "aliases": []
+  },
+  "sailor-moon-mika-kayama": {
+    "name": "Mika Kayama",
+    "aliases": []
+  },
+  "sailor-moon-mikan-shiratori": {
+    "name": "Mikan Shiratori",
+    "aliases": []
+  },
+  "sailor-moon-mikuji": {
+    "name": "Mikuji",
+    "aliases": []
+  },
+  "sailor-moon-mimete": {
+    "name": "Mimete",
+    "aliases": []
+  },
+  "sailor-moon-minotauron": {
+    "name": "Minotauron",
+    "aliases": []
+  },
+  "sailor-moon-mirror-paredri": {
+    "name": "Mirror Paredri",
+    "aliases": []
+  },
+  "sailor-moon-misa": {
+    "name": "Misa",
+    "aliases": []
+  },
+  "sailor-moon-mister-magic-pierrot": {
+    "name": "Mister Magic Pierrot",
+    "aliases": []
+  },
+  "sailor-moon-mizugeiko": {
+    "name": "Mizugeiko",
+    "aliases": []
+  },
+  "sailor-moon-momoko-momohara": {
+    "name": "Momoko Momohara",
+    "aliases": []
+  },
+  "sailor-moon-morga": {
+    "name": "Morga",
+    "aliases": []
+  },
+  "sailor-moon-morino": {
+    "name": "Morino",
+    "aliases": []
+  },
+  "sailor-moon-motoki-furuhata": {
+    "name": "Motoki Furuhata",
+    "aliases": []
+  },
+  "sailor-moon-murid": {
+    "name": "Murid",
+    "aliases": []
+  },
+  "sailor-moon-nana-asahina": {
+    "name": "Nana Asahina",
+    "aliases": []
+  },
+  "sailor-moon-nanako": {
+    "name": "Nanako",
+    "aliases": []
+  },
+  "sailor-moon-naru-oosaka": {
+    "name": "Naru Oosaka",
+    "aliases": []
+  },
+  "sailor-moon-natsumi-ichinose": {
+    "name": "Natsumi Ichinose",
+    "aliases": []
+  },
+  "sailor-moon-ned": {
+    "name": "Ned",
+    "aliases": []
+  },
+  "sailor-moon-nekonneru": {
+    "name": "Nekonneru",
+    "aliases": []
+  },
+  "sailor-moon-nephrite": {
+    "name": "Nephrite",
+    "aliases": []
+  },
+  "sailor-moon-nipasu": {
+    "name": "Nipasu",
+    "aliases": []
+  },
+  "sailor-moon-noriko-okamachi": {
+    "name": "Noriko Okamachi",
+    "aliases": []
+  },
+  "sailor-moon-octave": {
+    "name": "Octave",
+    "aliases": []
+  },
+  "sailor-moon-orangeat": {
+    "name": "Orangeat",
+    "aliases": []
+  },
+  "sailor-moon-osouji": {
+    "name": "Osouji",
+    "aliases": []
+  },
+  "sailor-moon-otedamako": {
+    "name": "Otedamako",
+    "aliases": []
+  },
+  "sailor-moon-pallapalla": {
+    "name": "PallaPalla",
+    "aliases": []
+  },
+  "sailor-moon-peruru": {
+    "name": "Peruru",
+    "aliases": []
+  },
+  "sailor-moon-petasos": {
+    "name": "Petasos",
+    "aliases": []
+  },
+  "sailor-moon-petz": {
+    "name": "Petz",
+    "aliases": []
+  },
+  "sailor-moon-pharmakon": {
+    "name": "Pharmakon",
+    "aliases": []
+  },
+  "sailor-moon-phobos": {
+    "name": "Phobos",
+    "aliases": []
+  },
+  "sailor-moon-police-chief": {
+    "name": "Police Chief",
+    "aliases": []
+  },
+  "sailor-moon-pollux": {
+    "name": "Pollux",
+    "aliases": []
+  },
+  "sailor-moon-ponko": {
+    "name": "Ponko",
+    "aliases": []
+  },
+  "sailor-moon-poupelin": {
+    "name": "Poupelin",
+    "aliases": []
+  },
+  "sailor-moon-priest": {
+    "name": "Priest",
+    "aliases": []
+  },
+  "sailor-moon-prince-dimande": {
+    "name": "Prince Dimande",
+    "aliases": []
+  },
+  "sailor-moon-princess-dia": {
+    "name": "Princess Dia",
+    "aliases": []
+  },
+  "sailor-moon-princess-kakyuu": {
+    "name": "Princess Kakyuu",
+    "aliases": []
+  },
+  "sailor-moon-princess-rubina": {
+    "name": "Princess Rubina",
+    "aliases": []
+  },
+  "sailor-moon-princess-snow-kaguya": {
+    "name": "Princess Snow Kaguya",
+    "aliases": []
+  },
+  "sailor-moon-professor-izono": {
+    "name": "Professor Izono",
+    "aliases": []
+  },
+  "sailor-moon-ptilol": {
+    "name": "Ptilol",
+    "aliases": []
+  },
+  "sailor-moon-puko": {
+    "name": "Puko",
+    "aliases": []
+  },
+  "sailor-moon-queen-badiane": {
+    "name": "Queen Badiane",
+    "aliases": []
+  },
+  "sailor-moon-queen-beryl": {
+    "name": "Queen Beryl",
+    "aliases": []
+  },
+  "sailor-moon-queen-metalia": {
+    "name": "Queen Metalia",
+    "aliases": []
+  },
+  "sailor-moon-queen-nehellenia": {
+    "name": "Queen Nehellenia",
+    "aliases": []
+  },
+  "sailor-moon-queen-serenity": {
+    "name": "Queen Serenity",
+    "aliases": []
+  },
+  "sailor-moon-ramua": {
+    "name": "Ramua",
+    "aliases": []
+  },
+  "sailor-moon-reci": {
+    "name": "Reci",
+    "aliases": []
+  },
+  "sailor-moon-redman": {
+    "name": "Redman",
+    "aliases": []
+  },
+  "sailor-moon-reika-nishimura": {
+    "name": "Reika Nishimura",
+    "aliases": []
+  },
+  "sailor-moon-reiko-kanagawa": {
+    "name": "Reiko Kanagawa",
+    "aliases": []
+  },
+  "sailor-moon-renji": {
+    "name": "Renji",
+    "aliases": []
+  },
+  "sailor-moon-rhett-butler": {
+    "name": "Rhett Butler",
+    "aliases": []
+  },
+  "sailor-moon-robert": {
+    "name": "Robert",
+    "aliases": []
+  },
+  "sailor-moon-rui-saionji": {
+    "name": "Rui Saionji",
+    "aliases": []
+  },
+  "sailor-moon-ryo-urawa": {
+    "name": "Ryo Urawa",
+    "aliases": []
+  },
+  "sailor-moon-ryuax": {
+    "name": "Ryuax",
+    "aliases": []
+  },
+  "sailor-moon-saeko-mizuno": {
+    "name": "Saeko Mizuno",
+    "aliases": []
+  },
+  "sailor-moon-saeko-yamamoto": {
+    "name": "Saeko Yamamoto",
+    "aliases": []
+  },
+  "sailor-moon-sailor-aluminum-siren": {
+    "name": "Sailor Aluminum Siren",
+    "aliases": []
+  },
+  "sailor-moon-sailor-buri": {
+    "name": "Sailor Buri",
+    "aliases": []
+  },
+  "sailor-moon-sailor-chi": {
+    "name": "Sailor Chi",
+    "aliases": []
+  },
+  "sailor-moon-sailor-cosmos": {
+    "name": "Sailor Cosmos",
+    "aliases": []
+  },
+  "sailor-moon-sailor-galaxia": {
+    "name": "Sailor Galaxia",
+    "aliases": []
+  },
+  "sailor-moon-sailor-heavy-metal-papillon": {
+    "name": "Sailor Heavy Metal Papillon",
+    "aliases": []
+  },
+  "sailor-moon-sailor-iron-mouse": {
+    "name": "Sailor Iron Mouse",
+    "aliases": []
+  },
+  "sailor-moon-sailor-lead-crow": {
+    "name": "Sailor Lead Crow",
+    "aliases": []
+  },
+  "sailor-moon-sailor-lethe": {
+    "name": "Sailor Lethe",
+    "aliases": []
+  },
+  "sailor-moon-sailor-mnemosyne": {
+    "name": "Sailor Mnemosyne",
+    "aliases": []
+  },
+  "sailor-moon-sailor-phi": {
+    "name": "Sailor Phi",
+    "aliases": []
+  },
+  "sailor-moon-sailor-stewardess": {
+    "name": "Sailor Stewardess",
+    "aliases": []
+  },
+  "sailor-moon-sailor-tin-nyanko": {
+    "name": "Sailor Tin Nyanko",
+    "aliases": []
+  },
+  "sailor-moon-saki-itabashi": {
+    "name": "Saki Itabashi",
+    "aliases": []
+  },
+  "sailor-moon-sakiko": {
+    "name": "Sakiko",
+    "aliases": []
+  },
+  "sailor-moon-saori": {
+    "name": "Saori",
+    "aliases": []
+  },
+  "sailor-moon-saphir": {
+    "name": "Saphir",
+    "aliases": []
+  },
+  "sailor-moon-seiren": {
+    "name": "Seiren",
+    "aliases": []
+  },
+  "sailor-moon-sergei-azimov": {
+    "name": "Sergei Azimov",
+    "aliases": []
+  },
+  "sailor-moon-shingo-tsukino": {
+    "name": "Shingo Tsukino",
+    "aliases": []
+  },
+  "sailor-moon-shinnosuke": {
+    "name": "Shinnosuke",
+    "aliases": []
+  },
+  "sailor-moon-shinozaki": {
+    "name": "Shinozaki",
+    "aliases": []
+  },
+  "sailor-moon-shuffle-furuo": {
+    "name": "Shuffle Furuo",
+    "aliases": []
+  },
+  "sailor-moon-shun-hayase": {
+    "name": "Shun Hayase",
+    "aliases": []
+  },
+  "sailor-moon-sister-maria": {
+    "name": "Sister Maria",
+    "aliases": []
+  },
+  "sailor-moon-snow-dancer": {
+    "name": "Snow Dancer",
+    "aliases": []
+  },
+  "sailor-moon-sonoko-ijuuin": {
+    "name": "Sonoko Ijuuin",
+    "aliases": []
+  },
+  "sailor-moon-souichi-tomoe": {
+    "name": "Souichi Tomoe",
+    "aliases": []
+  },
+  "sailor-moon-soyer": {
+    "name": "Soyer",
+    "aliases": []
+  },
+  "sailor-moon-steering": {
+    "name": "Steering",
+    "aliases": []
+  },
+  "sailor-moon-suzuran": {
+    "name": "Suzuran",
+    "aliases": []
+  },
+  "sailor-moon-takeo-shiro": {
+    "name": "Takeo Shiro",
+    "aliases": []
+  },
+  "sailor-moon-takuya-moroboshi": {
+    "name": "Takuya Moroboshi",
+    "aliases": []
+  },
+  "sailor-moon-tamasaburou": {
+    "name": "Tamasaburou",
+    "aliases": []
+  },
+  "sailor-moon-tellu": {
+    "name": "Tellu",
+    "aliases": []
+  },
+  "sailor-moon-tenko": {
+    "name": "Tenko",
+    "aliases": []
+  },
+  "sailor-moon-tesuni": {
+    "name": "Tesuni",
+    "aliases": []
+  },
+  "sailor-moon-tetsurou-yoshinogawa": {
+    "name": "Tetsurou Yoshinogawa",
+    "aliases": []
+  },
+  "sailor-moon-the-london-youma": {
+    "name": "The London Youma",
+    "aliases": []
+  },
+  "sailor-moon-thetis": {
+    "name": "Thetis",
+    "aliases": []
+  },
+  "sailor-moon-thomas-harris": {
+    "name": "Thomas Harris",
+    "aliases": []
+  },
+  "sailor-moon-tiger-s-eye": {
+    "name": "Tiger's Eye",
+    "aliases": []
+  },
+  "sailor-moon-tiren": {
+    "name": "Tiren",
+    "aliases": []
+  },
+  "sailor-moon-tobihaneru": {
+    "name": "Tobihaneru",
+    "aliases": []
+  },
+  "sailor-moon-toden": {
+    "name": "Toden",
+    "aliases": []
+  },
+  "sailor-moon-tomokazu-ichinose": {
+    "name": "Tomokazu Ichinose",
+    "aliases": []
+  },
+  "sailor-moon-tomoko-takase": {
+    "name": "Tomoko Takase",
+    "aliases": []
+  },
+  "sailor-moon-toshiyuki-nishino": {
+    "name": "Toshiyuki Nishino",
+    "aliases": []
+  },
+  "sailor-moon-tsunawatarou": {
+    "name": "Tsunawatarou",
+    "aliases": []
+  },
+  "sailor-moon-tsutomu-asai": {
+    "name": "Tsutomu Asai",
+    "aliases": []
+  },
+  "sailor-moon-u-baulla": {
+    "name": "U-Baulla",
+    "aliases": []
+  },
+  "sailor-moon-u-chouten": {
+    "name": "U-Chouten",
+    "aliases": []
+  },
+  "sailor-moon-u-henhsu": {
+    "name": "U-Henhsu",
+    "aliases": []
+  },
+  "sailor-moon-u-ikasaman": {
+    "name": "U-Ikasaman",
+    "aliases": []
+  },
+  "sailor-moon-u-ndokai": {
+    "name": "U-Ndokai",
+    "aliases": []
+  },
+  "sailor-moon-u-pasokon": {
+    "name": "U-Pasokon",
+    "aliases": []
+  },
+  "sailor-moon-u-tahime": {
+    "name": "U-Tahime",
+    "aliases": []
+  },
+  "sailor-moon-u-tomodachi": {
+    "name": "U-tomodachi",
+    "aliases": []
+  },
+  "sailor-moon-udering": {
+    "name": "Udering",
+    "aliases": []
+  },
+  "sailor-moon-ukon-katakuri": {
+    "name": "Ukon Katakuri",
+    "aliases": []
+  },
+  "sailor-moon-unazuki-furuhata": {
+    "name": "Unazuki Furuhata",
+    "aliases": []
+  },
+  "sailor-moon-usagi-s-friend": {
+    "name": "Usagi's Friend",
+    "aliases": []
+  },
+  "sailor-moon-utonberino": {
+    "name": "Utonberino",
+    "aliases": []
+  },
+  "sailor-moon-vampire": {
+    "name": "Vampire",
+    "aliases": []
+  },
+  "sailor-moon-ventriloquist": {
+    "name": "Ventriloquist",
+    "aliases": []
+  },
+  "sailor-moon-vesves": {
+    "name": "VesVes",
+    "aliases": []
+  },
+  "sailor-moon-viluy": {
+    "name": "Viluy",
+    "aliases": []
+  },
+  "sailor-moon-wataru-amanogawa": {
+    "name": "Wataru Amanogawa",
+    "aliases": []
+  },
+  "sailor-moon-widow": {
+    "name": "Widow",
+    "aliases": []
+  },
+  "sailor-moon-wiseman": {
+    "name": "Wiseman",
+    "aliases": []
+  },
+  "sailor-moon-xenotime": {
+    "name": "Xenotime",
+    "aliases": []
+  },
+  "sailor-moon-yamada-katsutoshi": {
+    "name": "Yamada Katsutoshi",
+    "aliases": []
+  },
+  "sailor-moon-yamagishi": {
+    "name": "Yamagishi",
+    "aliases": []
+  },
+  "sailor-moon-yamandakka": {
+    "name": "Yamandakka",
+    "aliases": []
+  },
+  "sailor-moon-yasha": {
+    "name": "Yasha",
+    "aliases": []
+  },
+  "sailor-moon-yoshiki-kurebayashi": {
+    "name": "Yoshiki Kurebayashi",
+    "aliases": []
+  },
+  "sailor-moon-yoshiki-usui": {
+    "name": "Yoshiki Usui",
+    "aliases": []
+  },
+  "sailor-moon-yousaku-eda": {
+    "name": "Yousaku Eda",
+    "aliases": []
+  },
+  "sailor-moon-yuji-kayama": {
+    "name": "Yuji Kayama",
+    "aliases": []
+  },
+  "sailor-moon-yukihide-ohbayashi": {
+    "name": "Yukihide Ohbayashi",
+    "aliases": []
+  },
+  "sailor-moon-yumemi-yumeno": {
+    "name": "Yumemi Yumeno",
+    "aliases": []
+  },
+  "sailor-moon-yumiko": {
+    "name": "Yumiko",
+    "aliases": []
+  },
+  "sailor-moon-yusuke-amade": {
+    "name": "Yusuke Amade",
+    "aliases": []
+  },
+  "sailor-moon-yuu-kazama": {
+    "name": "Yuu Kazama",
+    "aliases": []
+  },
+  "sailor-moon-yuuichirou-kumada": {
+    "name": "Yuuichirou Kumada",
+    "aliases": []
+  },
+  "sailor-moon-yuuji-kimura": {
+    "name": "Yuuji Kimura",
+    "aliases": []
+  },
+  "sailor-moon-zeolite": {
+    "name": "Zeolite",
+    "aliases": []
+  },
+  "sailor-moon-zircon": {
+    "name": "Zircon",
+    "aliases": []
+  },
+  "sailor-moon-zirconia": {
+    "name": "Zirconia",
+    "aliases": []
+  },
+  "sailor-moon-zoisite": {
+    "name": "Zoisite",
+    "aliases": []
   }
 }

@@ -1,0 +1,390 @@
+{
+  "kuroko-basket-tetsuya-kuroko": {
+    "name": "Tetsuya Kuroko",
+    "aliases": []
+  },
+  "kuroko-basket-daiki-aomine": {
+    "name": "Daiki Aomine",
+    "aliases": []
+  },
+  "kuroko-basket-seijuurou-akashi": {
+    "name": "Seijuurou Akashi",
+    "aliases": []
+  },
+  "kuroko-basket-ryouta-kise": {
+    "name": "Ryouta Kise",
+    "aliases": []
+  },
+  "kuroko-basket-taiga-kagami": {
+    "name": "Taiga Kagami",
+    "aliases": []
+  },
+  "kuroko-basket-shintarou-midorima": {
+    "name": "Shintarou Midorima",
+    "aliases": []
+  },
+  "kuroko-basket-atsushi-murasakibara": {
+    "name": "Atsushi Murasakibara",
+    "aliases": []
+  },
+  "kuroko-basket-teppei-kiyoshi": {
+    "name": "Teppei Kiyoshi",
+    "aliases": []
+  },
+  "kuroko-basket-kazunari-takao": {
+    "name": "Kazunari Takao",
+    "aliases": []
+  },
+  "kuroko-basket-satsuki-momoi": {
+    "name": "Satsuki Momoi",
+    "aliases": []
+  },
+  "kuroko-basket-junpei-hyuuga": {
+    "name": "Junpei Hyuuga",
+    "aliases": []
+  },
+  "kuroko-basket-riko-aida": {
+    "name": "Riko Aida",
+    "aliases": []
+  },
+  "kuroko-basket-kagetora-aida": {
+    "name": "Kagetora Aida",
+    "aliases": []
+  },
+  "kuroko-basket-hiroshi-fukuda": {
+    "name": "Hiroshi Fukuda",
+    "aliases": []
+  },
+  "kuroko-basket-kensuke-fukui": {
+    "name": "Kensuke Fukui",
+    "aliases": []
+  },
+  "kuroko-basket-kouki-furihata": {
+    "name": "Kouki Furihata",
+    "aliases": []
+  },
+  "kuroko-basket-koujirou-furuhashi": {
+    "name": "Koujirou Furuhashi",
+    "aliases": []
+  },
+  "kuroko-basket-alexandra-garcia": {
+    "name": "Alexandra Garcia",
+    "aliases": []
+  },
+  "kuroko-basket-shougo-haizaki": {
+    "name": "Shougo Haizaki",
+    "aliases": []
+  },
+  "kuroko-basket-makoto-hanamiya": {
+    "name": "Makoto Hanamiya",
+    "aliases": []
+  },
+  "kuroko-basket-kazuya-hara": {
+    "name": "Kazuya Hara",
+    "aliases": []
+  },
+  "kuroko-basket-mitsuhiro-hayakawa": {
+    "name": "Mitsuhiro Hayakawa",
+    "aliases": []
+  },
+  "kuroko-basket-kotarou-hayama": {
+    "name": "Kotarou Hayama",
+    "aliases": []
+  },
+  "kuroko-basket-shouta-higuchi": {
+    "name": "Shouta Higuchi",
+    "aliases": []
+  },
+  "kuroko-basket-tatsuya-himuro": {
+    "name": "Tatsuya Himuro",
+    "aliases": []
+  },
+  "kuroko-basket-shoichi-imayoshi": {
+    "name": "Shoichi Imayoshi",
+    "aliases": []
+  },
+  "kuroko-basket-tomoya-inoue": {
+    "name": "Tomoya Inoue",
+    "aliases": []
+  },
+  "kuroko-basket-hideki-ishida": {
+    "name": "Hideki Ishida",
+    "aliases": []
+  },
+  "kuroko-basket-mai-izuki": {
+    "name": "Mai Izuki",
+    "aliases": []
+  },
+  "kuroko-basket-shun-izuki": {
+    "name": "Shun Izuki",
+    "aliases": []
+  },
+  "kuroko-basket-aya-izuki": {
+    "name": "Aya Izuki",
+    "aliases": []
+  },
+  "kuroko-basket-yukio-kasamatsu": {
+    "name": "Yukio Kasamatsu",
+    "aliases": []
+  },
+  "kuroko-basket-kouichi-kawahara": {
+    "name": "Kouichi Kawahara",
+    "aliases": []
+  },
+  "kuroko-basket-shinsuke-kimura": {
+    "name": "Shinsuke Kimura",
+    "aliases": []
+  },
+  "kuroko-basket-kouji-kobori": {
+    "name": "Kouji Kobori",
+    "aliases": []
+  },
+  "kuroko-basket-shinji-koganei": {
+    "name": "Shinji Koganei",
+    "aliases": []
+  },
+  "kuroko-basket-akane-koganei": {
+    "name": "Akane Koganei",
+    "aliases": []
+  },
+  "kuroko-basket-masaya-kubota": {
+    "name": "Masaya Kubota",
+    "aliases": []
+  },
+  "kuroko-basket-wei-liu": {
+    "name": "Wei Liu",
+    "aliases": []
+  },
+  "kuroko-basket-itsuki-matsumoto": {
+    "name": "Itsuki Matsumoto",
+    "aliases": []
+  },
+  "kuroko-basket-daigo-matsuoka": {
+    "name": "Daigo Matsuoka",
+    "aliases": []
+  },
+  "kuroko-basket-chihiro-mayuzumi": {
+    "name": "Chihiro Mayuzumi",
+    "aliases": []
+  },
+  "kuroko-basket-masami-meguro": {
+    "name": "Masami Meguro",
+    "aliases": []
+  },
+  "kuroko-basket-reo-mibuchi": {
+    "name": "Reo Mibuchi",
+    "aliases": []
+  },
+  "kuroko-basket-rinnosuke-mitobe": {
+    "name": "Rinnosuke Mitobe",
+    "aliases": []
+  },
+  "kuroko-basket-yuuya-miyaji": {
+    "name": "Yuuya Miyaji",
+    "aliases": []
+  },
+  "kuroko-basket-kiyoshi-miyaji": {
+    "name": "Kiyoshi Miyaji",
+    "aliases": []
+  },
+  "kuroko-basket-reiji-mochida": {
+    "name": "Reiji Mochida",
+    "aliases": []
+  },
+  "kuroko-basket-kazuhiro-mochizuki": {
+    "name": "Kazuhiro Mochizuki",
+    "aliases": []
+  },
+  "kuroko-basket-yoshitaka-moriyama": {
+    "name": "Yoshitaka Moriyama",
+    "aliases": []
+  },
+  "kuroko-basket-shinya-nakamura": {
+    "name": "Shinya Nakamura",
+    "aliases": []
+  },
+  "kuroko-basket-masaaki-nakatani": {
+    "name": "Masaaki Nakatani",
+    "aliases": []
+  },
+  "kuroko-basket-eikichi-nebuya": {
+    "name": "Eikichi Nebuya",
+    "aliases": []
+  },
+  "kuroko-basket-shuuzou-nijimura": {
+    "name": "Shuuzou Nijimura",
+    "aliases": []
+  },
+  "kuroko-basket-shigehiro-ogiwara": {
+    "name": "Shigehiro Ogiwara",
+    "aliases": []
+  },
+  "kuroko-basket-kenichi-okamura": {
+    "name": "Kenichi Okamura",
+    "aliases": []
+  },
+  "kuroko-basket-taisuke-ootsubo": {
+    "name": "Taisuke Ootsubo",
+    "aliases": []
+  },
+  "kuroko-basket-takuma-ootsuka": {
+    "name": "Takuma Ootsuka",
+    "aliases": []
+  },
+  "kuroko-basket-ryou-sakurai": {
+    "name": "Ryou Sakurai",
+    "aliases": []
+  },
+  "kuroko-basket-naoto-sanada": {
+    "name": "Naoto Sanada",
+    "aliases": []
+  },
+  "kuroko-basket-tooru-sekiguchi": {
+    "name": "Tooru Sekiguchi",
+    "aliases": []
+  },
+  "kuroko-basket-kentarou-seto": {
+    "name": "Kentarou Seto",
+    "aliases": []
+  },
+  "kuroko-basket-kazuma-shinagawa": {
+    "name": "Kazuma Shinagawa",
+    "aliases": []
+  },
+  "kuroko-basket-eiji-shirogane": {
+    "name": "Eiji Shirogane",
+    "aliases": []
+  },
+  "kuroko-basket-kouzou-shirogane": {
+    "name": "Kouzou Shirogane",
+    "aliases": []
+  },
+  "kuroko-basket-papa-mbai-siki": {
+    "name": "Papa Mbai Siki",
+    "aliases": []
+  },
+  "kuroko-basket-yoshinori-susa": {
+    "name": "Yoshinori Susa",
+    "aliases": []
+  },
+  "kuroko-basket-yuu-tabata": {
+    "name": "Yuu Tabata",
+    "aliases": []
+  },
+  "kuroko-basket-kenji-takeda": {
+    "name": "Kenji Takeda",
+    "aliases": []
+  },
+  "kuroko-basket-genta-takeuchi": {
+    "name": "Genta Takeuchi",
+    "aliases": []
+  },
+  "kuroko-basket-satoshi-tsuchida": {
+    "name": "Satoshi Tsuchida",
+    "aliases": []
+  },
+  "kuroko-basket-daichi-ueno": {
+    "name": "Daichi Ueno",
+    "aliases": []
+  },
+  "kuroko-basket-kousuke-wakamatsu": {
+    "name": "Kousuke Wakamatsu",
+    "aliases": []
+  },
+  "kuroko-basket-hiroshi-yamazaki": {
+    "name": "Hiroshi Yamazaki",
+    "aliases": []
+  },
+  "kuroko-basket-masako-araki": {
+    "name": "Masako Araki",
+    "aliases": []
+  },
+  "kuroko-basket-katsunori-harasawa": {
+    "name": "Katsunori Harasawa",
+    "aliases": []
+  },
+  "kuroko-basket-tsutomu-iwamura": {
+    "name": "Tsutomu Iwamura",
+    "aliases": []
+  },
+  "kuroko-basket-ryuuhei-kasuga": {
+    "name": "Ryuuhei Kasuga",
+    "aliases": []
+  },
+  "kuroko-basket-youhei-kawase": {
+    "name": "Youhei Kawase",
+    "aliases": []
+  },
+  "kuroko-basket-keisuke-kobayashi": {
+    "name": "Keisuke Kobayashi",
+    "aliases": []
+  },
+  "kuroko-basket-daisuke-narumi": {
+    "name": "Daisuke Narumi",
+    "aliases": []
+  },
+  "kuroko-basket-hiroshi-sakuma": {
+    "name": "Hiroshi Sakuma",
+    "aliases": []
+  },
+  "kuroko-basket-taichi": {
+    "name": "Taichi",
+    "aliases": []
+  },
+  "kuroko-basket-kazuki-touyama": {
+    "name": "Kazuki Touyama",
+    "aliases": []
+  },
+  "kuroko-basket-masahiro-tsubuku": {
+    "name": "Masahiro Tsubuku",
+    "aliases": []
+  },
+  "kuroko-basket-tomoki-tsugawa": {
+    "name": "Tomoki Tsugawa",
+    "aliases": []
+  },
+  "kuroko-basket-allen": {
+    "name": "Allen",
+    "aliases": []
+  },
+  "kuroko-basket-nash-gold-jr": {
+    "name": "Nash Gold Jr.",
+    "aliases": []
+  },
+  "kuroko-basket-nick": {
+    "name": "Nick",
+    "aliases": []
+  },
+  "kuroko-basket-jason-silver": {
+    "name": "Jason Silver",
+    "aliases": []
+  },
+  "kuroko-basket-zack": {
+    "name": "Zack",
+    "aliases": []
+  },
+  "kuroko-basket-kouji-hiraiwa": {
+    "name": "Kouji Hiraiwa",
+    "aliases": []
+  },
+  "kuroko-basket-yukinori-matsumoto": {
+    "name": "Yukinori Matsumoto",
+    "aliases": []
+  },
+  "kuroko-basket-yoshikazu-oomuro": {
+    "name": "Yoshikazu Oomuro",
+    "aliases": []
+  },
+  "kuroko-basket-kenjirou-sakamoto": {
+    "name": "Kenjirou Sakamoto",
+    "aliases": []
+  },
+  "kuroko-basket-tanaka": {
+    "name": "Tanaka",
+    "aliases": []
+  },
+  "kuroko-basket-yuusuke-tanimura": {
+    "name": "Yuusuke Tanimura",
+    "aliases": []
+  }
+}

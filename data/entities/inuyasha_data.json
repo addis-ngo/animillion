@@ -402,5 +402,549 @@
   "inuyasha-kanna": {
     "name": "Kanna",
     "aliases": []
+  },
+  "inuyasha-kansuke": {
+    "name": "Kansuke",
+    "aliases": []
+  },
+  "inuyasha-kanta": {
+    "name": "Kanta",
+    "aliases": []
+  },
+  "inuyasha-kaou": {
+    "name": "Kaou",
+    "aliases": []
+  },
+  "inuyasha-karan": {
+    "name": "Karan",
+    "aliases": []
+  },
+  "inuyasha-kawaramaru": {
+    "name": "Kawaramaru",
+    "aliases": []
+  },
+  "inuyasha-ken": {
+    "name": "Ken",
+    "aliases": []
+  },
+  "inuyasha-kinka": {
+    "name": "Kinka",
+    "aliases": []
+  },
+  "inuyasha-kisuke": {
+    "name": "Kisuke",
+    "aliases": []
+  },
+  "inuyasha-kochou": {
+    "name": "Kochou",
+    "aliases": []
+  },
+  "inuyasha-koharu": {
+    "name": "Koharu",
+    "aliases": []
+  },
+  "inuyasha-kokichi": {
+    "name": "Kokichi",
+    "aliases": []
+  },
+  "inuyasha-koume": {
+    "name": "Koume",
+    "aliases": []
+  },
+  "inuyasha-kouryuu": {
+    "name": "Kouryuu",
+    "aliases": []
+  },
+  "inuyasha-koutatsu": {
+    "name": "Koutatsu",
+    "aliases": []
+  },
+  "inuyasha-koyuki": {
+    "name": "Koyuki",
+    "aliases": []
+  },
+  "inuyasha-kujaku": {
+    "name": "Kujaku",
+    "aliases": []
+  },
+  "inuyasha-kuranosuke-takeda": {
+    "name": "Kuranosuke Takeda",
+    "aliases": []
+  },
+  "inuyasha-kuroro": {
+    "name": "Kuroro",
+    "aliases": []
+  },
+  "inuyasha-kyoukotsu": {
+    "name": "Kyoukotsu",
+    "aliases": []
+  },
+  "inuyasha-kyoura": {
+    "name": "Kyoura",
+    "aliases": []
+  },
+  "inuyasha-lady-of-the-infant-s-castle": {
+    "name": "Lady of The Infant's Castle",
+    "aliases": []
+  },
+  "inuyasha-lizard-demon": {
+    "name": "Lizard Demon",
+    "aliases": []
+  },
+  "inuyasha-madame-exorcist": {
+    "name": "Madame Exorcist",
+    "aliases": []
+  },
+  "inuyasha-magatsuhi": {
+    "name": "Magatsuhi",
+    "aliases": []
+  },
+  "inuyasha-mama-higurashi": {
+    "name": "Mama Higurashi",
+    "aliases": []
+  },
+  "inuyasha-manten-raijou": {
+    "name": "Manten Raijou",
+    "aliases": []
+  },
+  "inuyasha-mantis-youkai": {
+    "name": "Mantis Youkai",
+    "aliases": []
+  },
+  "inuyasha-mayu-ikeda": {
+    "name": "Mayu Ikeda",
+    "aliases": []
+  },
+  "inuyasha-meioju": {
+    "name": "Meioju",
+    "aliases": []
+  },
+  "inuyasha-menoumaru-hyouga": {
+    "name": "Menoumaru Hyouga",
+    "aliases": []
+  },
+  "inuyasha-mezu": {
+    "name": "Mezu",
+    "aliases": []
+  },
+  "inuyasha-midoriko": {
+    "name": "Midoriko",
+    "aliases": []
+  },
+  "inuyasha-mimisenri": {
+    "name": "Mimisenri",
+    "aliases": []
+  },
+  "inuyasha-mistress-centipede": {
+    "name": "Mistress Centipede",
+    "aliases": []
+  },
+  "inuyasha-moegi": {
+    "name": "Moegi",
+    "aliases": []
+  },
+  "inuyasha-momiji": {
+    "name": "Momiji",
+    "aliases": []
+  },
+  "inuyasha-mouryoumaru": {
+    "name": "Mouryoumaru",
+    "aliases": []
+  },
+  "inuyasha-mu-onna": {
+    "name": "Mu-onna",
+    "aliases": []
+  },
+  "inuyasha-mu-otoko": {
+    "name": "Mu-otoko",
+    "aliases": []
+  },
+  "inuyasha-mujina": {
+    "name": "Mujina",
+    "aliases": []
+  },
+  "inuyasha-mukotsu": {
+    "name": "Mukotsu",
+    "aliases": []
+  },
+  "inuyasha-muso": {
+    "name": "Muso",
+    "aliases": []
+  },
+  "inuyasha-musou": {
+    "name": "Musou",
+    "aliases": []
+  },
+  "inuyasha-myouga": {
+    "name": "Myouga",
+    "aliases": []
+  },
+  "inuyasha-nagasaki-hitomi": {
+    "name": "Nagasaki Hitomi",
+    "aliases": []
+  },
+  "inuyasha-nazuna": {
+    "name": "Nazuna",
+    "aliases": []
+  },
+  "inuyasha-nazuna-s-master": {
+    "name": "Nazuna's Master",
+    "aliases": []
+  },
+  "inuyasha-ninmeka": {
+    "name": "Ninmeka",
+    "aliases": []
+  },
+  "inuyasha-nobunaga-amari": {
+    "name": "Nobunaga Amari",
+    "aliases": []
+  },
+  "inuyasha-noh-mask": {
+    "name": "Noh Mask",
+    "aliases": []
+  },
+  "inuyasha-nushi": {
+    "name": "Nushi",
+    "aliases": []
+  },
+  "inuyasha-o-yakata": {
+    "name": "O-Yakata",
+    "aliases": []
+  },
+  "inuyasha-ongokuki": {
+    "name": "Ongokuki",
+    "aliases": []
+  },
+  "inuyasha-oni-s-head": {
+    "name": "Oni's Head",
+    "aliases": []
+  },
+  "inuyasha-onigumo": {
+    "name": "Onigumo",
+    "aliases": []
+  },
+  "inuyasha-orochidayuu": {
+    "name": "Orochidayuu",
+    "aliases": []
+  },
+  "inuyasha-panther-king": {
+    "name": "Panther King",
+    "aliases": []
+  },
+  "inuyasha-princess-tsuyu": {
+    "name": "Princess Tsuyu",
+    "aliases": []
+  },
+  "inuyasha-rengokuki": {
+    "name": "Rengokuki",
+    "aliases": []
+  },
+  "inuyasha-renkotsu": {
+    "name": "Renkotsu",
+    "aliases": []
+  },
+  "inuyasha-rikichi": {
+    "name": "Rikichi",
+    "aliases": []
+  },
+  "inuyasha-roku": {
+    "name": "Roku",
+    "aliases": []
+  },
+  "inuyasha-rouyou": {
+    "name": "Rouyou",
+    "aliases": []
+  },
+  "inuyasha-royakan": {
+    "name": "Royakan",
+    "aliases": []
+  },
+  "inuyasha-ruri": {
+    "name": "Ruri",
+    "aliases": []
+  },
+  "inuyasha-ryujin": {
+    "name": "Ryujin",
+    "aliases": []
+  },
+  "inuyasha-ryuukotsusei": {
+    "name": "Ryuukotsusei",
+    "aliases": []
+  },
+  "inuyasha-ryuura": {
+    "name": "Ryuura",
+    "aliases": []
+  },
+  "inuyasha-saki": {
+    "name": "Saki",
+    "aliases": []
+  },
+  "inuyasha-salamander": {
+    "name": "Salamander",
+    "aliases": []
+  },
+  "inuyasha-sanpou": {
+    "name": "Sanpou",
+    "aliases": []
+  },
+  "inuyasha-sara-asano": {
+    "name": "Sara Asano",
+    "aliases": []
+  },
+  "inuyasha-sarugami": {
+    "name": "Sarugami",
+    "aliases": []
+  },
+  "inuyasha-satoru-ikeda": {
+    "name": "Satoru Ikeda",
+    "aliases": []
+  },
+  "inuyasha-satsuki": {
+    "name": "Satsuki",
+    "aliases": []
+  },
+  "inuyasha-sayo": {
+    "name": "Sayo",
+    "aliases": []
+  },
+  "inuyasha-sayo-the-apprentice": {
+    "name": "Sayo the Apprentice",
+    "aliases": []
+  },
+  "inuyasha-scroll-youkai": {
+    "name": "Scroll Youkai",
+    "aliases": []
+  },
+  "inuyasha-seikai": {
+    "name": "Seikai",
+    "aliases": []
+  },
+  "inuyasha-seiryu": {
+    "name": "Seiryu",
+    "aliases": []
+  },
+  "inuyasha-seiten": {
+    "name": "Seiten",
+    "aliases": []
+  },
+  "inuyasha-sennin": {
+    "name": "Sennin",
+    "aliases": []
+  },
+  "inuyasha-serina": {
+    "name": "Serina",
+    "aliases": []
+  },
+  "inuyasha-seukichi": {
+    "name": "Seukichi",
+    "aliases": []
+  },
+  "inuyasha-shihou": {
+    "name": "Shihou",
+    "aliases": []
+  },
+  "inuyasha-shima": {
+    "name": "Shima",
+    "aliases": []
+  },
+  "inuyasha-shinosuke": {
+    "name": "Shinosuke",
+    "aliases": []
+  },
+  "inuyasha-shinsen": {
+    "name": "Shinsen",
+    "aliases": []
+  },
+  "inuyasha-shinta": {
+    "name": "Shinta",
+    "aliases": []
+  },
+  "inuyasha-shintarou": {
+    "name": "Shintarou",
+    "aliases": []
+  },
+  "inuyasha-shiori": {
+    "name": "Shiori",
+    "aliases": []
+  },
+  "inuyasha-shishinki": {
+    "name": "Shishinki",
+    "aliases": []
+  },
+  "inuyasha-shizu": {
+    "name": "Shizu",
+    "aliases": []
+  },
+  "inuyasha-shoga": {
+    "name": "Shoga",
+    "aliases": []
+  },
+  "inuyasha-shousuke": {
+    "name": "Shousuke",
+    "aliases": []
+  },
+  "inuyasha-shunran": {
+    "name": "Shunran",
+    "aliases": []
+  },
+  "inuyasha-shuran": {
+    "name": "Shuran",
+    "aliases": []
+  },
+  "inuyasha-soten": {
+    "name": "Soten",
+    "aliases": []
+  },
+  "inuyasha-souju-asano": {
+    "name": "Souju Asano",
+    "aliases": []
+  },
+  "inuyasha-sounga": {
+    "name": "Sounga",
+    "aliases": []
+  },
+  "inuyasha-souta-higurashi": {
+    "name": "Souta Higurashi",
+    "aliases": []
+  },
+  "inuyasha-spirit-of-mount-azusa": {
+    "name": "Spirit of Mount Azusa",
+    "aliases": []
+  },
+  "inuyasha-suijin": {
+    "name": "Suijin",
+    "aliases": []
+  },
+  "inuyasha-suikotsu": {
+    "name": "Suikotsu",
+    "aliases": []
+  },
+  "inuyasha-suzaku-of-the-flower": {
+    "name": "Suzaku of the Flower",
+    "aliases": []
+  },
+  "inuyasha-suzuna": {
+    "name": "Suzuna",
+    "aliases": []
+  },
+  "inuyasha-taichi": {
+    "name": "Taichi",
+    "aliases": []
+  },
+  "inuyasha-taigokumaru": {
+    "name": "Taigokumaru",
+    "aliases": []
+  },
+  "inuyasha-takemaru": {
+    "name": "Takemaru",
+    "aliases": []
+  },
+  "inuyasha-taromaru": {
+    "name": "Taromaru",
+    "aliases": []
+  },
+  "inuyasha-tekkei": {
+    "name": "Tekkei",
+    "aliases": []
+  },
+  "inuyasha-tesso": {
+    "name": "Tesso",
+    "aliases": []
+  },
+  "inuyasha-toran": {
+    "name": "Toran",
+    "aliases": []
+  },
+  "inuyasha-toshu": {
+    "name": "Toshu",
+    "aliases": []
+  },
+  "inuyasha-toukajin": {
+    "name": "Toukajin",
+    "aliases": []
+  },
+  "inuyasha-toutousai": {
+    "name": "Toutousai",
+    "aliases": []
+  },
+  "inuyasha-tsubaki": {
+    "name": "Tsubaki",
+    "aliases": []
+  },
+  "inuyasha-tsubaki-s-master": {
+    "name": "Tsubaki's Master",
+    "aliases": []
+  },
+  "inuyasha-tsukiyomi": {
+    "name": "Tsukiyomi",
+    "aliases": []
+  },
+  "inuyasha-tsukuyomaru": {
+    "name": "Tsukuyomaru",
+    "aliases": []
+  },
+  "inuyasha-tsuyu-s-husband": {
+    "name": "Tsuyu's Husband",
+    "aliases": []
+  },
+  "inuyasha-ungai": {
+    "name": "Ungai",
+    "aliases": []
+  },
+  "inuyasha-urasue": {
+    "name": "Urasue",
+    "aliases": []
+  },
+  "inuyasha-vixen": {
+    "name": "Vixen",
+    "aliases": []
+  },
+  "inuyasha-wakana": {
+    "name": "Wakana",
+    "aliases": []
+  },
+  "inuyasha-water-goddess": {
+    "name": "Water Goddess",
+    "aliases": []
+  },
+  "inuyasha-weasel-youkai": {
+    "name": "Weasel Youkai",
+    "aliases": []
+  },
+  "inuyasha-wolf-elder": {
+    "name": "Wolf Elder",
+    "aliases": []
+  },
+  "inuyasha-yakuroudokusen": {
+    "name": "Yakuroudokusen",
+    "aliases": []
+  },
+  "inuyasha-yomeiju": {
+    "name": "Yomeiju",
+    "aliases": []
+  },
+  "inuyasha-yoreitaisei": {
+    "name": "Yoreitaisei",
+    "aliases": []
+  },
+  "inuyasha-yuka": {
+    "name": "Yuka",
+    "aliases": []
+  },
+  "inuyasha-yuki-onna": {
+    "name": "Yuki-onna",
+    "aliases": []
+  },
+  "inuyasha-yura": {
+    "name": "Yura",
+    "aliases": []
+  },
+  "inuyasha-yuuta": {
+    "name": "Yuuta",
+    "aliases": []
+  },
+  "inuyasha-zushinezumi": {
+    "name": "Zushinezumi",
+    "aliases": []
   }
 }

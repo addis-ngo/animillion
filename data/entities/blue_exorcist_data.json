@@ -398,5 +398,61 @@
   "blue-exorcist-torako-suguro": {
     "name": "Torako Suguro",
     "aliases": []
+  },
+  "blue-exorcist-tsukumo-kamiki": {
+    "name": "Tsukumo Kamiki",
+    "aliases": []
+  },
+  "blue-exorcist-ucchusma": {
+    "name": "Ucchusma",
+    "aliases": []
+  },
+  "blue-exorcist-ukemochi": {
+    "name": "Ukemochi",
+    "aliases": []
+  },
+  "blue-exorcist-ukobach": {
+    "name": "Ukobach",
+    "aliases": []
+  },
+  "blue-exorcist-usamaro": {
+    "name": "Usamaro",
+    "aliases": []
+  },
+  "blue-exorcist-uwabami-houjou": {
+    "name": "Uwabami Houjou",
+    "aliases": []
+  },
+  "blue-exorcist-yamantaka": {
+    "name": "Yamantaka",
+    "aliases": []
+  },
+  "blue-exorcist-yaozou-shima": {
+    "name": "Yaozou Shima",
+    "aliases": []
+  },
+  "blue-exorcist-yoshi-miwa": {
+    "name": "Yoshi Miwa",
+    "aliases": []
+  },
+  "blue-exorcist-yoshikuni-xi": {
+    "name": "Yoshikuni XI",
+    "aliases": []
+  },
+  "blue-exorcist-youhei": {
+    "name": "Youhei",
+    "aliases": []
+  },
+  "blue-exorcist-yui-sakamoto": {
+    "name": "Yui Sakamoto",
+    "aliases": []
+  },
+  "blue-exorcist-yumi-shima": {
+    "name": "Yumi Shima",
+    "aliases": []
+  },
+  "blue-exorcist-yuri-frederick-egin": {
+    "name": "Yuri Frederick Egin",
+    "aliases": []
   }
 }

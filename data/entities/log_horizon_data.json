@@ -1,0 +1,554 @@
+{
+  "log-horizon-shiroe": {
+    "name": "Shiroe",
+    "aliases": []
+  },
+  "log-horizon-akatsuki": {
+    "name": "Akatsuki",
+    "aliases": []
+  },
+  "log-horizon-nyanta": {
+    "name": "Nyanta",
+    "aliases": []
+  },
+  "log-horizon-naotsugu": {
+    "name": "Naotsugu",
+    "aliases": []
+  },
+  "log-horizon-ichimonjinosuke-akaneya": {
+    "name": "Ichimonjinosuke Akaneya",
+    "aliases": []
+  },
+  "log-horizon-arumi": {
+    "name": "Arumi",
+    "aliases": []
+  },
+  "log-horizon-ashlynn": {
+    "name": "Ashlynn",
+    "aliases": []
+  },
+  "log-horizon-asuka": {
+    "name": "Asuka",
+    "aliases": []
+  },
+  "log-horizon-baron-krendit": {
+    "name": "Baron Krendit",
+    "aliases": []
+  },
+  "log-horizon-constantan": {
+    "name": "Constantan",
+    "aliases": []
+  },
+  "log-horizon-feynail-corwen": {
+    "name": "Feynail Corwen",
+    "aliases": []
+  },
+  "log-horizon-rayneshia-el-arte-corwen": {
+    "name": "Rayneshia El-Arte Corwen",
+    "aliases": []
+  },
+  "log-horizon-serjiad-corwen": {
+    "name": "Serjiad Corwen",
+    "aliases": []
+  },
+  "log-horizon-daimonji": {
+    "name": "Daimonji",
+    "aliases": []
+  },
+  "log-horizon-dariella": {
+    "name": "Dariella",
+    "aliases": []
+  },
+  "log-horizon-demiqas": {
+    "name": "Demiqas",
+    "aliases": []
+  },
+  "log-horizon-dolce": {
+    "name": "Dolce",
+    "aliases": []
+  },
+  "log-horizon-eijiro": {
+    "name": "Eijiro",
+    "aliases": []
+  },
+  "log-horizon-eins": {
+    "name": "Eins",
+    "aliases": []
+  },
+  "log-horizon-eisel": {
+    "name": "Eisel",
+    "aliases": []
+  },
+  "log-horizon-elissa": {
+    "name": "Elissa",
+    "aliases": []
+  },
+  "log-horizon-fedor": {
+    "name": "Fedor",
+    "aliases": []
+  },
+  "log-horizon-fuevel": {
+    "name": "Fuevel",
+    "aliases": []
+  },
+  "log-horizon-girov": {
+    "name": "Girov",
+    "aliases": []
+  },
+  "log-horizon-henrietta": {
+    "name": "Henrietta",
+    "aliases": []
+  },
+  "log-horizon-hien": {
+    "name": "Hien",
+    "aliases": []
+  },
+  "log-horizon-isaac": {
+    "name": "Isaac",
+    "aliases": []
+  },
+  "log-horizon-isami": {
+    "name": "Isami",
+    "aliases": []
+  },
+  "log-horizon-isuzu": {
+    "name": "Isuzu",
+    "aliases": []
+  },
+  "log-horizon-ivan": {
+    "name": "Ivan",
+    "aliases": []
+  },
+  "log-horizon-kanako": {
+    "name": "Kanako",
+    "aliases": []
+  },
+  "log-horizon-kanami": {
+    "name": "Kanami",
+    "aliases": []
+  },
+  "log-horizon-karashin": {
+    "name": "Karashin",
+    "aliases": []
+  },
+  "log-horizon-katsuomaru": {
+    "name": "Katsuomaru",
+    "aliases": []
+  },
+  "log-horizon-kawara": {
+    "name": "Kawara",
+    "aliases": []
+  },
+  "log-horizon-kayu": {
+    "name": "Kayu",
+    "aliases": []
+  },
+  "log-horizon-rundellhous-kode": {
+    "name": "Rundellhous Kode",
+    "aliases": []
+  },
+  "log-horizon-krusty": {
+    "name": "Krusty",
+    "aliases": []
+  },
+  "log-horizon-liliana": {
+    "name": "Liliana",
+    "aliases": []
+  },
+  "log-horizon-londark": {
+    "name": "Londark",
+    "aliases": []
+  },
+  "log-horizon-lord-darte": {
+    "name": "Lord Darte",
+    "aliases": []
+  },
+  "log-horizon-lord-kiliva": {
+    "name": "Lord Kiliva",
+    "aliases": []
+  },
+  "log-horizon-lord-marves": {
+    "name": "Lord Marves",
+    "aliases": []
+  },
+  "log-horizon-lycopene": {
+    "name": "Lycopene",
+    "aliases": []
+  },
+  "log-horizon-marielle": {
+    "name": "Marielle",
+    "aliases": []
+  },
+  "log-horizon-william-massachusetts": {
+    "name": "William Massachusetts",
+    "aliases": []
+  },
+  "log-horizon-michitaka": {
+    "name": "Michitaka",
+    "aliases": []
+  },
+  "log-horizon-minori": {
+    "name": "Minori",
+    "aliases": []
+  },
+  "log-horizon-mischa": {
+    "name": "Mischa",
+    "aliases": []
+  },
+  "log-horizon-nazuna": {
+    "name": "Nazuna",
+    "aliases": []
+  },
+  "log-horizon-nemimi": {
+    "name": "Nemimi",
+    "aliases": []
+  },
+  "log-horizon-nureha": {
+    "name": "Nureha",
+    "aliases": []
+  },
+  "log-horizon-regan": {
+    "name": "Regan",
+    "aliases": []
+  },
+  "log-horizon-rezarick": {
+    "name": "Rezarick",
+    "aliases": []
+  },
+  "log-horizon-roderick": {
+    "name": "Roderick",
+    "aliases": []
+  },
+  "log-horizon-schreider": {
+    "name": "Schreider",
+    "aliases": []
+  },
+  "log-horizon-second": {
+    "name": "Second",
+    "aliases": []
+  },
+  "log-horizon-serara": {
+    "name": "Serara",
+    "aliases": []
+  },
+  "log-horizon-soujirou-seta": {
+    "name": "Soujirou Seta",
+    "aliases": []
+  },
+  "log-horizon-shigeru": {
+    "name": "Shigeru",
+    "aliases": []
+  },
+  "log-horizon-shouryuu": {
+    "name": "Shouryuu",
+    "aliases": []
+  },
+  "log-horizon-smash": {
+    "name": "Smash",
+    "aliases": []
+  },
+  "log-horizon-smoking-lightning": {
+    "name": "Smoking Lightning",
+    "aliases": []
+  },
+  "log-horizon-stroganopp": {
+    "name": "Stroganopp",
+    "aliases": []
+  },
+  "log-horizon-misa-takayama": {
+    "name": "Misa Takayama",
+    "aliases": []
+  },
+  "log-horizon-taro": {
+    "name": "Taro",
+    "aliases": []
+  },
+  "log-horizon-touya": {
+    "name": "Touya",
+    "aliases": []
+  },
+  "log-horizon-woodstock-w": {
+    "name": "Woodstock W",
+    "aliases": []
+  },
+  "log-horizon-aomori": {
+    "name": "Aomori",
+    "aliases": []
+  },
+  "log-horizon-azalea": {
+    "name": "Azalea",
+    "aliases": []
+  },
+  "log-horizon-azuki-ko": {
+    "name": "Azuki-ko",
+    "aliases": []
+  },
+  "log-horizon-boss-bolognese": {
+    "name": "Boss Bolognese",
+    "aliases": []
+  },
+  "log-horizon-camaysar": {
+    "name": "Camaysar",
+    "aliases": []
+  },
+  "log-horizon-chika": {
+    "name": "Chika",
+    "aliases": []
+  },
+  "log-horizon-chun-lu": {
+    "name": "Chun-Lu",
+    "aliases": []
+  },
+  "log-horizon-coppelia": {
+    "name": "Coppelia",
+    "aliases": []
+  },
+  "log-horizon-icelus-el-arde-corwen": {
+    "name": "Icelus El-Arde Corwen",
+    "aliases": []
+  },
+  "log-horizon-roreil-dawn": {
+    "name": "Roreil Dawn",
+    "aliases": []
+  },
+  "log-horizon-dinkuron": {
+    "name": "Dinkuron",
+    "aliases": []
+  },
+  "log-horizon-eltendiska": {
+    "name": "Eltendiska",
+    "aliases": []
+  },
+  "log-horizon-enkaatanto": {
+    "name": "Enkaatanto",
+    "aliases": []
+  },
+  "log-horizon-federico": {
+    "name": "Federico",
+    "aliases": []
+  },
+  "log-horizon-jered-gan": {
+    "name": "Jered Gan",
+    "aliases": []
+  },
+  "log-horizon-elias-hackblade": {
+    "name": "Elias Hackblade",
+    "aliases": []
+  },
+  "log-horizon-haruharu": {
+    "name": "Haruharu",
+    "aliases": []
+  },
+  "log-horizon-highlandsky": {
+    "name": "HighlandSky",
+    "aliases": []
+  },
+  "log-horizon-hisako": {
+    "name": "Hisako",
+    "aliases": []
+  },
+  "log-horizon-indicus": {
+    "name": "Indicus",
+    "aliases": []
+  },
+  "log-horizon-junzou": {
+    "name": "Junzou",
+    "aliases": []
+  },
+  "log-horizon-kazuhiko": {
+    "name": "Kazuhiko",
+    "aliases": []
+  },
+  "log-horizon-kinjou": {
+    "name": "Kinjou",
+    "aliases": []
+  },
+  "log-horizon-kitsunezaru": {
+    "name": "Kitsunezaru",
+    "aliases": []
+  },
+  "log-horizon-kurinon": {
+    "name": "Kurinon",
+    "aliases": []
+  },
+  "log-horizon-kyouko": {
+    "name": "Kyouko",
+    "aliases": []
+  },
+  "log-horizon-lasphere": {
+    "name": "Lasphere",
+    "aliases": []
+  },
+  "log-horizon-leonardo": {
+    "name": "Leonardo",
+    "aliases": []
+  },
+  "log-horizon-mikakage": {
+    "name": "Mikakage",
+    "aliases": []
+  },
+  "log-horizon-kawatarou-nakai": {
+    "name": "Kawatarou Nakai",
+    "aliases": []
+  },
+  "log-horizon-nakarunado": {
+    "name": "Nakarunado",
+    "aliases": []
+  },
+  "log-horizon-nantakei-akiba": {
+    "name": "Nantakei@Akiba",
+    "aliases": []
+  },
+  "log-horizon-enheart-nelreth": {
+    "name": "Enheart Nelreth",
+    "aliases": []
+  },
+  "log-horizon-odiso": {
+    "name": "Odiso",
+    "aliases": []
+  },
+  "log-horizon-fragrant-olive": {
+    "name": "Fragrant Olive",
+    "aliases": []
+  },
+  "log-horizon-papus": {
+    "name": "Papus",
+    "aliases": []
+  },
+  "log-horizon-pianississimo": {
+    "name": "Pianississimo",
+    "aliases": []
+  },
+  "log-horizon-pororoca": {
+    "name": "Pororoca",
+    "aliases": []
+  },
+  "log-horizon-prometheus": {
+    "name": "Prometheus",
+    "aliases": []
+  },
+  "log-horizon-quon": {
+    "name": "Quon",
+    "aliases": []
+  },
+  "log-horizon-ragoumaru": {
+    "name": "Ragoumaru",
+    "aliases": []
+  },
+  "log-horizon-richou": {
+    "name": "Richou",
+    "aliases": []
+  },
+  "log-horizon-rieze": {
+    "name": "Rieze",
+    "aliases": []
+  },
+  "log-horizon-sandy": {
+    "name": "Sandy",
+    "aliases": []
+  },
+  "log-horizon-sasameyuki": {
+    "name": "Sasameyuki",
+    "aliases": []
+  },
+  "log-horizon-seine": {
+    "name": "Seine",
+    "aliases": []
+  },
+  "log-horizon-shironiji": {
+    "name": "Shironiji",
+    "aliases": []
+  },
+  "log-horizon-shunichi": {
+    "name": "Shunichi",
+    "aliases": []
+  },
+  "log-horizon-taliktan": {
+    "name": "Taliktan",
+    "aliases": []
+  },
+  "log-horizon-tatara": {
+    "name": "Tatara",
+    "aliases": []
+  },
+  "log-horizon-tetora": {
+    "name": "Tetora",
+    "aliases": []
+  },
+  "log-horizon-toshi": {
+    "name": "Toshi",
+    "aliases": []
+  },
+  "log-horizon-touko": {
+    "name": "Touko",
+    "aliases": []
+  },
+  "log-horizon-towa": {
+    "name": "Towa",
+    "aliases": []
+  },
+  "log-horizon-mizufa-trude": {
+    "name": "Mizufa Trude",
+    "aliases": []
+  },
+  "log-horizon-ukiyo": {
+    "name": "Ukiyo",
+    "aliases": []
+  },
+  "log-horizon-upashi": {
+    "name": "Upashi",
+    "aliases": []
+  },
+  "log-horizon-vuorinen": {
+    "name": "Vuorinen",
+    "aliases": []
+  },
+  "log-horizon-yaezakura": {
+    "name": "Yaezakura",
+    "aliases": []
+  },
+  "log-horizon-kushi-yatama": {
+    "name": "Kushi Yatama",
+    "aliases": []
+  },
+  "log-horizon-yuta": {
+    "name": "Yuta",
+    "aliases": []
+  },
+  "log-horizon-yuzuko": {
+    "name": "Yuzuko",
+    "aliases": []
+  },
+  "log-horizon-zeldys": {
+    "name": "Zeldys",
+    "aliases": []
+  },
+  "log-horizon-frederica": {
+    "name": "Frederica",
+    "aliases": []
+  },
+  "log-horizon-haren-sennyo": {
+    "name": "Haren Sennyo",
+    "aliases": []
+  },
+  "log-horizon-hua-diao": {
+    "name": "Hua Diao",
+    "aliases": []
+  },
+  "log-horizon-litka-mofur": {
+    "name": "Litka Mofur",
+    "aliases": []
+  },
+  "log-horizon-lelia-mofur": {
+    "name": "Lelia Mofur",
+    "aliases": []
+  },
+  "log-horizon-touri-saiguu": {
+    "name": "Touri Saiguu",
+    "aliases": []
+  },
+  "log-horizon-saraliya": {
+    "name": "Saraliya",
+    "aliases": []
+  }
+}

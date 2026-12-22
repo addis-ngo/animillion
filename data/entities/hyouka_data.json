@@ -1,0 +1,234 @@
+{
+  "hyouka-houtarou-oreki": {
+    "name": "Houtarou Oreki",
+    "aliases": []
+  },
+  "hyouka-eru-chitanda": {
+    "name": "Eru Chitanda",
+    "aliases": []
+  },
+  "hyouka-satoshi-fukube": {
+    "name": "Satoshi Fukube",
+    "aliases": []
+  },
+  "hyouka-mayaka-ibara": {
+    "name": "Mayaka Ibara",
+    "aliases": []
+  },
+  "hyouka-ariyoshi": {
+    "name": "Ariyoshi",
+    "aliases": []
+  },
+  "hyouka-cooking-research-society-president": {
+    "name": "Cooking Research Society President",
+    "aliases": []
+  },
+  "hyouka-cooking-research-society-vice-president": {
+    "name": "Cooking Research Society Vice-President",
+    "aliases": []
+  },
+  "hyouka-kurako-eba": {
+    "name": "Kurako Eba",
+    "aliases": []
+  },
+  "hyouka-engei-buin": {
+    "name": "Engei Buin",
+    "aliases": []
+  },
+  "hyouka-fukiya": {
+    "name": "Fukiya",
+    "aliases": []
+  },
+  "hyouka-naoki-gotou": {
+    "name": "Naoki Gotou",
+    "aliases": []
+  },
+  "hyouka-tomohiro-haba": {
+    "name": "Tomohiro Haba",
+    "aliases": []
+  },
+  "hyouka-hanai": {
+    "name": "Hanai",
+    "aliases": []
+  },
+  "hyouka-henmi": {
+    "name": "Henmi",
+    "aliases": []
+  },
+  "hyouka-iizuka": {
+    "name": "Iizuka",
+    "aliases": []
+  },
+  "hyouka-inoue": {
+    "name": "Inoue",
+    "aliases": []
+  },
+  "hyouka-fuyumi-irisu": {
+    "name": "Fuyumi Irisu",
+    "aliases": []
+  },
+  "hyouka-youko-itoigawa": {
+    "name": "Youko Itoigawa",
+    "aliases": []
+  },
+  "hyouka-kaho-juumonji": {
+    "name": "Kaho Juumonji",
+    "aliases": []
+  },
+  "hyouka-takeo-kaitou": {
+    "name": "Takeo Kaitou",
+    "aliases": []
+  },
+  "hyouka-kanda": {
+    "name": "Kanda",
+    "aliases": []
+  },
+  "hyouka-takeo-katsuta": {
+    "name": "Takeo Katsuta",
+    "aliases": []
+  },
+  "hyouka-kimura": {
+    "name": "Kimura",
+    "aliases": []
+  },
+  "hyouka-konari": {
+    "name": "Konari",
+    "aliases": []
+  },
+  "hyouka-ayako-kouchi": {
+    "name": "Ayako Kouchi",
+    "aliases": []
+  },
+  "hyouka-yuri-kounosu": {
+    "name": "Yuri Kounosu",
+    "aliases": []
+  },
+  "hyouka-muneyoshi-kugayama": {
+    "name": "Muneyoshi Kugayama",
+    "aliases": []
+  },
+  "hyouka-matsushiro": {
+    "name": "Matsushiro",
+    "aliases": []
+  },
+  "hyouka-mitsuishi": {
+    "name": "Mitsuishi",
+    "aliases": []
+  },
+  "hyouka-mori": {
+    "name": "Mori",
+    "aliases": []
+  },
+  "hyouka-junya-nakajou": {
+    "name": "Junya Nakajou",
+    "aliases": []
+  },
+  "hyouka-nakatake": {
+    "name": "Nakatake",
+    "aliases": []
+  },
+  "hyouka-nakayama": {
+    "name": "Nakayama",
+    "aliases": []
+  },
+  "hyouka-omichi": {
+    "name": "Omichi",
+    "aliases": []
+  },
+  "hyouka-onodera": {
+    "name": "Onodera",
+    "aliases": []
+  },
+  "hyouka-tomoe-oreki": {
+    "name": "Tomoe Oreki",
+    "aliases": []
+  },
+  "hyouka-punk": {
+    "name": "Punk",
+    "aliases": []
+  },
+  "hyouka-quiz-research-society-president": {
+    "name": "Quiz Research Society President",
+    "aliases": []
+  },
+  "hyouka-quiz-research-society-vice-president": {
+    "name": "Quiz Research Society Vice-President",
+    "aliases": []
+  },
+  "hyouka-sawai": {
+    "name": "Sawai",
+    "aliases": []
+  },
+  "hyouka-misaki-sawakiguchi": {
+    "name": "Misaki Sawakiguchi",
+    "aliases": []
+  },
+  "hyouka-sayama": {
+    "name": "Sayama",
+    "aliases": []
+  },
+  "hyouka-mamiko-senoue": {
+    "name": "Mamiko Senoue",
+    "aliases": []
+  },
+  "hyouka-noriko-shimizu": {
+    "name": "Noriko Shimizu",
+    "aliases": []
+  },
+  "hyouka-sono": {
+    "name": "Sono",
+    "aliases": []
+  },
+  "hyouka-jirou-sugimura": {
+    "name": "Jirou Sugimura",
+    "aliases": []
+  },
+  "hyouka-jirou-tanabe": {
+    "name": "Jirou Tanabe",
+    "aliases": []
+  },
+  "hyouka-koreyuki-tani": {
+    "name": "Koreyuki Tani",
+    "aliases": []
+  },
+  "hyouka-tanimoto": {
+    "name": "Tanimoto",
+    "aliases": []
+  },
+  "hyouka-tayama": {
+    "name": "Tayama",
+    "aliases": []
+  },
+  "hyouka-masashi-toogaito": {
+    "name": "Masashi Toogaito",
+    "aliases": []
+  },
+  "hyouka-midori-yamanishi": {
+    "name": "Midori Yamanishi",
+    "aliases": []
+  },
+  "hyouka-yamauchi": {
+    "name": "Yamauchi",
+    "aliases": []
+  },
+  "hyouka-takezou-yoshida": {
+    "name": "Takezou Yoshida",
+    "aliases": []
+  },
+  "hyouka-yasukuni-yoshino": {
+    "name": "Yasukuni Yoshino",
+    "aliases": []
+  },
+  "hyouka-shouko-yuasa": {
+    "name": "Shouko Yuasa",
+    "aliases": []
+  },
+  "hyouka-kayo-zenna": {
+    "name": "Kayo Zenna",
+    "aliases": []
+  },
+  "hyouka-rie-zenna": {
+    "name": "Rie Zenna",
+    "aliases": []
+  }
+}

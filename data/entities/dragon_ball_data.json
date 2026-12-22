@@ -427,5 +427,1481 @@
   "dragon-ball-chapa-o": {
     "name": "Chapa-O",
     "aliases": []
+  },
+  "dragon-ball-chappil": {
+    "name": "Chappil",
+    "aliases": []
+  },
+  "dragon-ball-cheelai": {
+    "name": "Cheelai",
+    "aliases": []
+  },
+  "dragon-ball-chi-chi": {
+    "name": "Chi-Chi",
+    "aliases": []
+  },
+  "dragon-ball-chibi": {
+    "name": "Chibi",
+    "aliases": []
+  },
+  "dragon-ball-chico": {
+    "name": "Chico",
+    "aliases": []
+  },
+  "dragon-ball-chilled": {
+    "name": "Chilled",
+    "aliases": []
+  },
+  "dragon-ball-choco": {
+    "name": "Choco",
+    "aliases": []
+  },
+  "dragon-ball-chuu-lee": {
+    "name": "Chuu Lee",
+    "aliases": []
+  },
+  "dragon-ball-cocoa-amaguri": {
+    "name": "Cocoa Amaguri",
+    "aliases": []
+  },
+  "dragon-ball-cocotte": {
+    "name": "Cocotte",
+    "aliases": []
+  },
+  "dragon-ball-cognac": {
+    "name": "Cognac",
+    "aliases": []
+  },
+  "dragon-ball-colonel-silver": {
+    "name": "Colonel Silver",
+    "aliases": []
+  },
+  "dragon-ball-colonel-violet": {
+    "name": "Colonel Violet",
+    "aliases": []
+  },
+  "dragon-ball-colonel-yellow": {
+    "name": "Colonel Yellow",
+    "aliases": []
+  },
+  "dragon-ball-comfrey": {
+    "name": "Comfrey",
+    "aliases": []
+  },
+  "dragon-ball-commander-red": {
+    "name": "Commander Red",
+    "aliases": []
+  },
+  "dragon-ball-cookie": {
+    "name": "Cookie",
+    "aliases": []
+  },
+  "dragon-ball-cooler": {
+    "name": "Cooler",
+    "aliases": []
+  },
+  "dragon-ball-copy-gryll": {
+    "name": "Copy Gryll",
+    "aliases": []
+  },
+  "dragon-ball-copy-vegeta": {
+    "name": "Copy Vegeta",
+    "aliases": []
+  },
+  "dragon-ball-cranberry": {
+    "name": "Cranberry",
+    "aliases": []
+  },
+  "dragon-ball-crepe": {
+    "name": "Crepe",
+    "aliases": []
+  },
+  "dragon-ball-cui": {
+    "name": "Cui",
+    "aliases": []
+  },
+  "dragon-ball-cukatail": {
+    "name": "Cukatail",
+    "aliases": []
+  },
+  "dragon-ball-cus": {
+    "name": "Cus",
+    "aliases": []
+  },
+  "dragon-ball-cymbal": {
+    "name": "Cymbal",
+    "aliases": []
+  },
+  "dragon-ball-cynthia": {
+    "name": "Cynthia",
+    "aliases": []
+  },
+  "dragon-ball-dabura": {
+    "name": "Dabura",
+    "aliases": []
+  },
+  "dragon-ball-dai-kaio": {
+    "name": "Dai Kaio",
+    "aliases": []
+  },
+  "dragon-ball-dai-kaioshin": {
+    "name": "Dai Kaioshin",
+    "aliases": []
+  },
+  "dragon-ball-daishinkan": {
+    "name": "Daishinkan",
+    "aliases": []
+  },
+  "dragon-ball-damon": {
+    "name": "Damon",
+    "aliases": []
+  },
+  "dragon-ball-debu": {
+    "name": "Debu",
+    "aliases": []
+  },
+  "dragon-ball-degesu": {
+    "name": "Degesu",
+    "aliases": []
+  },
+  "dragon-ball-demon-realm-porunga": {
+    "name": "Demon Realm Porunga",
+    "aliases": []
+  },
+  "dragon-ball-dercori": {
+    "name": "Dercori",
+    "aliases": []
+  },
+  "dragon-ball-dictator": {
+    "name": "Dictator",
+    "aliases": []
+  },
+  "dragon-ball-dock": {
+    "name": "Dock",
+    "aliases": []
+  },
+  "dragon-ball-dodoria": {
+    "name": "Dodoria",
+    "aliases": []
+  },
+  "dragon-ball-dollar-money": {
+    "name": "Dollar Money",
+    "aliases": []
+  },
+  "dragon-ball-dolphin": {
+    "name": "Dolphin",
+    "aliases": []
+  },
+  "dragon-ball-donuts": {
+    "name": "Donuts",
+    "aliases": []
+  },
+  "dragon-ball-dore": {
+    "name": "Dore",
+    "aliases": []
+  },
+  "dragon-ball-dosukoi": {
+    "name": "Dosukoi",
+    "aliases": []
+  },
+  "dragon-ball-dr-arinsu": {
+    "name": "Dr. Arinsu",
+    "aliases": []
+  },
+  "dragon-ball-dr-briefs": {
+    "name": "Dr. Briefs",
+    "aliases": []
+  },
+  "dragon-ball-dr-flappe": {
+    "name": "Dr. Flappe",
+    "aliases": []
+  },
+  "dragon-ball-dr-gero": {
+    "name": "Dr. Gero",
+    "aliases": []
+  },
+  "dragon-ball-dr-hedo": {
+    "name": "Dr. Hedo",
+    "aliases": []
+  },
+  "dragon-ball-dr-mashirito": {
+    "name": "Dr. Mashirito",
+    "aliases": []
+  },
+  "dragon-ball-dr-rota": {
+    "name": "Dr. Rota",
+    "aliases": []
+  },
+  "dragon-ball-drum": {
+    "name": "Drum",
+    "aliases": []
+  },
+  "dragon-ball-dyspo": {
+    "name": "Dyspo",
+    "aliases": []
+  },
+  "dragon-ball-east-kaio": {
+    "name": "East Kaio",
+    "aliases": []
+  },
+  "dragon-ball-eclair": {
+    "name": "Eclair",
+    "aliases": []
+  },
+  "dragon-ball-enma-dai-ou": {
+    "name": "Enma Dai-Ou",
+    "aliases": []
+  },
+  "dragon-ball-erasa": {
+    "name": "Erasa",
+    "aliases": []
+  },
+  "dragon-ball-fanfan": {
+    "name": "Fanfan",
+    "aliases": []
+  },
+  "dragon-ball-farmer": {
+    "name": "Farmer",
+    "aliases": []
+  },
+  "dragon-ball-frost": {
+    "name": "Frost",
+    "aliases": []
+  },
+  "dragon-ball-future-mai": {
+    "name": "Future Mai",
+    "aliases": []
+  },
+  "dragon-ball-fuwa": {
+    "name": "Fuwa",
+    "aliases": []
+  },
+  "dragon-ball-fuwa-s-attendant": {
+    "name": "Fuwa's Attendant",
+    "aliases": []
+  },
+  "dragon-ball-gajira-norimaki": {
+    "name": "Gajira Norimaki",
+    "aliases": []
+  },
+  "dragon-ball-gala": {
+    "name": "Gala",
+    "aliases": []
+  },
+  "dragon-ball-galbi": {
+    "name": "Galbi",
+    "aliases": []
+  },
+  "dragon-ball-gamisaras": {
+    "name": "Gamisaras",
+    "aliases": []
+  },
+  "dragon-ball-ganos": {
+    "name": "Ganos",
+    "aliases": []
+  },
+  "dragon-ball-garlic-junior": {
+    "name": "Garlic Junior",
+    "aliases": []
+  },
+  "dragon-ball-gasshu": {
+    "name": "Gasshu",
+    "aliases": []
+  },
+  "dragon-ball-gattai-zamasu": {
+    "name": "Gattai Zamasu",
+    "aliases": []
+  },
+  "dragon-ball-geene": {
+    "name": "Geene",
+    "aliases": []
+  },
+  "dragon-ball-general-blue": {
+    "name": "General Blue",
+    "aliases": []
+  },
+  "dragon-ball-general-white": {
+    "name": "General White",
+    "aliases": []
+  },
+  "dragon-ball-geppuman": {
+    "name": "Geppuman",
+    "aliases": []
+  },
+  "dragon-ball-gine": {
+    "name": "Gine",
+    "aliases": []
+  },
+  "dragon-ball-gingaou": {
+    "name": "Gingaou",
+    "aliases": []
+  },
+  "dragon-ball-ginkaku": {
+    "name": "Ginkaku",
+    "aliases": []
+  },
+  "dragon-ball-ginyu": {
+    "name": "Ginyu",
+    "aliases": []
+  },
+  "dragon-ball-giran": {
+    "name": "Giran",
+    "aliases": []
+  },
+  "dragon-ball-glorio": {
+    "name": "Glorio",
+    "aliases": []
+  },
+  "dragon-ball-gokua": {
+    "name": "Gokua",
+    "aliases": []
+  },
+  "dragon-ball-gomah": {
+    "name": "Gomah",
+    "aliases": []
+  },
+  "dragon-ball-gora": {
+    "name": "Gora",
+    "aliases": []
+  },
+  "dragon-ball-gotenks": {
+    "name": "Gotenks",
+    "aliases": []
+  },
+  "dragon-ball-gowasu": {
+    "name": "Gowasu",
+    "aliases": []
+  },
+  "dragon-ball-gozu": {
+    "name": "Gozu",
+    "aliases": []
+  },
+  "dragon-ball-grandma-hakkake": {
+    "name": "Grandma Hakkake",
+    "aliases": []
+  },
+  "dragon-ball-grandma-oharu": {
+    "name": "Grandma Oharu",
+    "aliases": []
+  },
+  "dragon-ball-grandma-paozu": {
+    "name": "Grandma Paozu",
+    "aliases": []
+  },
+  "dragon-ball-gregory": {
+    "name": "Gregory",
+    "aliases": []
+  },
+  "dragon-ball-gryll": {
+    "name": "Gryll",
+    "aliases": []
+  },
+  "dragon-ball-guldo": {
+    "name": "Guldo",
+    "aliases": []
+  },
+  "dragon-ball-gyousan-money": {
+    "name": "Gyousan Money",
+    "aliases": []
+  },
+  "dragon-ball-gyumao": {
+    "name": "Gyumao",
+    "aliases": []
+  },
+  "dragon-ball-haiya-dragon": {
+    "name": "Haiya Dragon",
+    "aliases": []
+  },
+  "dragon-ball-hasky": {
+    "name": "Hasky",
+    "aliases": []
+  },
+  "dragon-ball-helles": {
+    "name": "Helles",
+    "aliases": []
+  },
+  "dragon-ball-hermila": {
+    "name": "Hermila",
+    "aliases": []
+  },
+  "dragon-ball-higashi-no-kaioshin": {
+    "name": "Higashi no Kaioshin",
+    "aliases": []
+  },
+  "dragon-ball-hildegarn": {
+    "name": "Hildegarn",
+    "aliases": []
+  },
+  "dragon-ball-hit": {
+    "name": "Hit",
+    "aliases": []
+  },
+  "dragon-ball-hoi": {
+    "name": "Hoi",
+    "aliases": []
+  },
+  "dragon-ball-hopp": {
+    "name": "Hopp",
+    "aliases": []
+  },
+  "dragon-ball-hybis": {
+    "name": "Hybis",
+    "aliases": []
+  },
+  "dragon-ball-hyssop": {
+    "name": "Hyssop",
+    "aliases": []
+  },
+  "dragon-ball-idasa": {
+    "name": "Idasa",
+    "aliases": []
+  },
+  "dragon-ball-idasamama": {
+    "name": "Idasamama",
+    "aliases": []
+  },
+  "dragon-ball-ikose": {
+    "name": "Ikose",
+    "aliases": []
+  },
+  "dragon-ball-ill": {
+    "name": "Ill",
+    "aliases": []
+  },
+  "dragon-ball-ipana": {
+    "name": "Ipana",
+    "aliases": []
+  },
+  "dragon-ball-iwne": {
+    "name": "Iwne",
+    "aliases": []
+  },
+  "dragon-ball-jaco-teirimentenpibosshi": {
+    "name": "Jaco Teirimentenpibosshi",
+    "aliases": []
+  },
+  "dragon-ball-janemba": {
+    "name": "Janemba",
+    "aliases": []
+  },
+  "dragon-ball-jasmine": {
+    "name": "Jasmine",
+    "aliases": []
+  },
+  "dragon-ball-jeice": {
+    "name": "Jeice",
+    "aliases": []
+  },
+  "dragon-ball-jewel": {
+    "name": "Jewel",
+    "aliases": []
+  },
+  "dragon-ball-jilcol": {
+    "name": "Jilcol",
+    "aliases": []
+  },
+  "dragon-ball-jimeze": {
+    "name": "Jimeze",
+    "aliases": []
+  },
+  "dragon-ball-jirasen": {
+    "name": "Jirasen",
+    "aliases": []
+  },
+  "dragon-ball-juliano": {
+    "name": "Juliano",
+    "aliases": []
+  },
+  "dragon-ball-kahseral": {
+    "name": "Kahseral",
+    "aliases": []
+  },
+  "dragon-ball-kale": {
+    "name": "Kale",
+    "aliases": []
+  },
+  "dragon-ball-kami": {
+    "name": "Kami",
+    "aliases": []
+  },
+  "dragon-ball-karin": {
+    "name": "Karin",
+    "aliases": []
+  },
+  "dragon-ball-karoni": {
+    "name": "Karoni",
+    "aliases": []
+  },
+  "dragon-ball-katopesla": {
+    "name": "Katopesla",
+    "aliases": []
+  },
+  "dragon-ball-kefla": {
+    "name": "Kefla",
+    "aliases": []
+  },
+  "dragon-ball-kettol": {
+    "name": "Kettol",
+    "aliases": []
+  },
+  "dragon-ball-khai": {
+    "name": "Khai",
+    "aliases": []
+  },
+  "dragon-ball-kibito": {
+    "name": "Kibito",
+    "aliases": []
+  },
+  "dragon-ball-kibitoshin": {
+    "name": "Kibitoshin",
+    "aliases": []
+  },
+  "dragon-ball-kikono": {
+    "name": "Kikono",
+    "aliases": []
+  },
+  "dragon-ball-killa": {
+    "name": "Killa",
+    "aliases": []
+  },
+  "dragon-ball-king-cold": {
+    "name": "King Cold",
+    "aliases": []
+  },
+  "dragon-ball-king-kadan": {
+    "name": "King Kadan",
+    "aliases": []
+  },
+  "dragon-ball-king-kress": {
+    "name": "King Kress",
+    "aliases": []
+  },
+  "dragon-ball-king-vegeta": {
+    "name": "King Vegeta",
+    "aliases": []
+  },
+  "dragon-ball-kinkaku": {
+    "name": "Kinkaku",
+    "aliases": []
+  },
+  "dragon-ball-kinoko-sarada": {
+    "name": "Kinoko Sarada",
+    "aliases": []
+  },
+  "dragon-ball-kita-no-kaioushin": {
+    "name": "Kita no Kaioushin",
+    "aliases": []
+  },
+  "dragon-ball-koichiarator": {
+    "name": "Koichiarator",
+    "aliases": []
+  },
+  "dragon-ball-koitsukai": {
+    "name": "Koitsukai",
+    "aliases": []
+  },
+  "dragon-ball-koku-ou": {
+    "name": "Koku-Ou",
+    "aliases": []
+  },
+  "dragon-ball-konkichi": {
+    "name": "Konkichi",
+    "aliases": []
+  },
+  "dragon-ball-korinto": {
+    "name": "Korinto",
+    "aliases": []
+  },
+  "dragon-ball-korn": {
+    "name": "Korn",
+    "aliases": []
+  },
+  "dragon-ball-kunshi": {
+    "name": "Kunshi",
+    "aliases": []
+  },
+  "dragon-ball-kurikinton-soramame": {
+    "name": "Kurikinton Soramame",
+    "aliases": []
+  },
+  "dragon-ball-kuru": {
+    "name": "Kuru",
+    "aliases": []
+  },
+  "dragon-ball-lavender": {
+    "name": "Lavender",
+    "aliases": []
+  },
+  "dragon-ball-leek": {
+    "name": "Leek",
+    "aliases": []
+  },
+  "dragon-ball-lemo": {
+    "name": "Lemo",
+    "aliases": []
+  },
+  "dragon-ball-lemuria": {
+    "name": "Lemuria",
+    "aliases": []
+  },
+  "dragon-ball-lilibeu": {
+    "name": "Lilibeu",
+    "aliases": []
+  },
+  "dragon-ball-lime": {
+    "name": "Lime",
+    "aliases": []
+  },
+  "dragon-ball-liquiir": {
+    "name": "Liquiir",
+    "aliases": []
+  },
+  "dragon-ball-magenta": {
+    "name": "Magenta",
+    "aliases": []
+  },
+  "dragon-ball-magetta": {
+    "name": "Magetta",
+    "aliases": []
+  },
+  "dragon-ball-mai": {
+    "name": "Mai",
+    "aliases": []
+  },
+  "dragon-ball-maji-kayo": {
+    "name": "Maji Kayo",
+    "aliases": []
+  },
+  "dragon-ball-majin-duu": {
+    "name": "Majin Duu",
+    "aliases": []
+  },
+  "dragon-ball-majin-kuu": {
+    "name": "Majin Kuu",
+    "aliases": []
+  },
+  "dragon-ball-majora": {
+    "name": "Majora",
+    "aliases": []
+  },
+  "dragon-ball-maki": {
+    "name": "Maki",
+    "aliases": []
+  },
+  "dragon-ball-maraikoh": {
+    "name": "Maraikoh",
+    "aliases": []
+  },
+  "dragon-ball-marba": {
+    "name": "Marba",
+    "aliases": []
+  },
+  "dragon-ball-marcarita": {
+    "name": "Marcarita",
+    "aliases": []
+  },
+  "dragon-ball-maron": {
+    "name": "Maron",
+    "aliases": []
+  },
+  "dragon-ball-marron": {
+    "name": "Marron",
+    "aliases": []
+  },
+  "dragon-ball-martinu": {
+    "name": "Martinu",
+    "aliases": []
+  },
+  "dragon-ball-mera": {
+    "name": "Mera",
+    "aliases": []
+  },
+  "dragon-ball-mermaid": {
+    "name": "Mermaid",
+    "aliases": []
+  },
+  "dragon-ball-methiop": {
+    "name": "Methiop",
+    "aliases": []
+  },
+  "dragon-ball-mezu": {
+    "name": "Mezu",
+    "aliases": []
+  },
+  "dragon-ball-midori-yamabuki": {
+    "name": "Midori Yamabuki",
+    "aliases": []
+  },
+  "dragon-ball-mighty-mask": {
+    "name": "Mighty Mask",
+    "aliases": []
+  },
+  "dragon-ball-milkman": {
+    "name": "Milkman",
+    "aliases": []
+  },
+  "dragon-ball-minami-no-kaioushin": {
+    "name": "Minami no Kaioushin",
+    "aliases": []
+  },
+  "dragon-ball-minoshia": {
+    "name": "Minoshia",
+    "aliases": []
+  },
+  "dragon-ball-minotaur": {
+    "name": "Minotaur",
+    "aliases": []
+  },
+  "dragon-ball-mint": {
+    "name": "Mint",
+    "aliases": []
+  },
+  "dragon-ball-mira-kun": {
+    "name": "Mira-kun",
+    "aliases": []
+  },
+  "dragon-ball-mojito": {
+    "name": "Mojito",
+    "aliases": []
+  },
+  "dragon-ball-monaka": {
+    "name": "Monaka",
+    "aliases": []
+  },
+  "dragon-ball-monna": {
+    "name": "Monna",
+    "aliases": []
+  },
+  "dragon-ball-mosco": {
+    "name": "Mosco",
+    "aliases": []
+  },
+  "dragon-ball-motorcycle-police-officer": {
+    "name": "Motorcycle Police Officer",
+    "aliases": []
+  },
+  "dragon-ball-mousse": {
+    "name": "Mousse",
+    "aliases": []
+  },
+  "dragon-ball-mr-shu": {
+    "name": "Mr. Shu",
+    "aliases": []
+  },
+  "dragon-ball-murichim": {
+    "name": "Murichim",
+    "aliases": []
+  },
+  "dragon-ball-murisarm": {
+    "name": "Murisarm",
+    "aliases": []
+  },
+  "dragon-ball-mustard": {
+    "name": "Mustard",
+    "aliases": []
+  },
+  "dragon-ball-musuka": {
+    "name": "Musuka",
+    "aliases": []
+  },
+  "dragon-ball-mutaito": {
+    "name": "Mutaito",
+    "aliases": []
+  },
+  "dragon-ball-muuri": {
+    "name": "Muuri",
+    "aliases": []
+  },
+  "dragon-ball-nail": {
+    "name": "Nail",
+    "aliases": []
+  },
+  "dragon-ball-namu": {
+    "name": "Namu",
+    "aliases": []
+  },
+  "dragon-ball-napapa": {
+    "name": "Napapa",
+    "aliases": []
+  },
+  "dragon-ball-nappa": {
+    "name": "Nappa",
+    "aliases": []
+  },
+  "dragon-ball-narirama": {
+    "name": "Narirama",
+    "aliases": []
+  },
+  "dragon-ball-neiz": {
+    "name": "Neiz",
+    "aliases": []
+  },
+  "dragon-ball-neva": {
+    "name": "Neva",
+    "aliases": []
+  },
+  "dragon-ball-nigrisshi": {
+    "name": "Nigrisshi",
+    "aliases": []
+  },
+  "dragon-ball-nikochan-daiou": {
+    "name": "Nikochan Daiou",
+    "aliases": []
+  },
+  "dragon-ball-nikochan-s-servant": {
+    "name": "Nikochan's Servant",
+    "aliases": []
+  },
+  "dragon-ball-nink": {
+    "name": "Nink",
+    "aliases": []
+  },
+  "dragon-ball-nishi-no-kaioushin": {
+    "name": "Nishi no Kaioushin",
+    "aliases": []
+  },
+  "dragon-ball-nok": {
+    "name": "Nok",
+    "aliases": []
+  },
+  "dragon-ball-noppo": {
+    "name": "Noppo",
+    "aliases": []
+  },
+  "dragon-ball-north-kaio": {
+    "name": "North Kaio",
+    "aliases": []
+  },
+  "dragon-ball-obake": {
+    "name": "Obake",
+    "aliases": []
+  },
+  "dragon-ball-obotchaman": {
+    "name": "Obotchaman",
+    "aliases": []
+  },
+  "dragon-ball-obuni": {
+    "name": "Obuni",
+    "aliases": []
+  },
+  "dragon-ball-octopus-scientist": {
+    "name": "Octopus Scientist",
+    "aliases": []
+  },
+  "dragon-ball-ogma": {
+    "name": "Ogma",
+    "aliases": []
+  },
+  "dragon-ball-okkane-money": {
+    "name": "Okkane Money",
+    "aliases": []
+  },
+  "dragon-ball-old-witch": {
+    "name": "Old Witch",
+    "aliases": []
+  },
+  "dragon-ball-olibu": {
+    "name": "Olibu",
+    "aliases": []
+  },
+  "dragon-ball-oolong": {
+    "name": "Oolong",
+    "aliases": []
+  },
+  "dragon-ball-oonaan": {
+    "name": "Oonaan",
+    "aliases": []
+  },
+  "dragon-ball-oregano": {
+    "name": "Oregano",
+    "aliases": []
+  },
+  "dragon-ball-orlen": {
+    "name": "Orlen",
+    "aliases": []
+  },
+  "dragon-ball-other-world-budokai-announcer": {
+    "name": "Other World Budokai Announcer",
+    "aliases": []
+  },
+  "dragon-ball-otokosuki": {
+    "name": "Otokosuki",
+    "aliases": []
+  },
+  "dragon-ball-pagos": {
+    "name": "Pagos",
+    "aliases": []
+  },
+  "dragon-ball-paikuhan": {
+    "name": "Paikuhan",
+    "aliases": []
+  },
+  "dragon-ball-pan": {
+    "name": "Pan",
+    "aliases": []
+  },
+  "dragon-ball-panbukin": {
+    "name": "Panbukin",
+    "aliases": []
+  },
+  "dragon-ball-panchia": {
+    "name": "Panchia",
+    "aliases": []
+  },
+  "dragon-ball-panput": {
+    "name": "Panput",
+    "aliases": []
+  },
+  "dragon-ball-panzy": {
+    "name": "Panzy",
+    "aliases": []
+  },
+  "dragon-ball-paparoni": {
+    "name": "Paparoni",
+    "aliases": []
+  },
+  "dragon-ball-papoi": {
+    "name": "Papoi",
+    "aliases": []
+  },
+  "dragon-ball-paragus": {
+    "name": "Paragus",
+    "aliases": []
+  },
+  "dragon-ball-parzan": {
+    "name": "Parzan",
+    "aliases": []
+  },
+  "dragon-ball-paul": {
+    "name": "Paul",
+    "aliases": []
+  },
+  "dragon-ball-peasuke-soramame": {
+    "name": "Peasuke Soramame",
+    "aliases": []
+  },
+  "dragon-ball-pell": {
+    "name": "Pell",
+    "aliases": []
+  },
+  "dragon-ball-penguin-village-junior-high-principal": {
+    "name": "Penguin Village Junior High Principal",
+    "aliases": []
+  },
+  "dragon-ball-piano": {
+    "name": "Piano",
+    "aliases": []
+  },
+  "dragon-ball-piccolo-daimao": {
+    "name": "Piccolo Daimao",
+    "aliases": []
+  },
+  "dragon-ball-piegero": {
+    "name": "Piegero",
+    "aliases": []
+  },
+  "dragon-ball-piiza": {
+    "name": "Piiza",
+    "aliases": []
+  },
+  "dragon-ball-pilaf": {
+    "name": "Pilaf",
+    "aliases": []
+  },
+  "dragon-ball-pirina": {
+    "name": "Pirina",
+    "aliases": []
+  },
+  "dragon-ball-pirozhki": {
+    "name": "Pirozhki",
+    "aliases": []
+  },
+  "dragon-ball-pochawompa": {
+    "name": "Pochawompa",
+    "aliases": []
+  },
+  "dragon-ball-polly-buckets": {
+    "name": "Polly Buckets",
+    "aliases": []
+  },
+  "dragon-ball-porunga": {
+    "name": "Porunga",
+    "aliases": []
+  },
+  "dragon-ball-potage": {
+    "name": "Potage",
+    "aliases": []
+  },
+  "dragon-ball-princess-misa": {
+    "name": "Princess Misa",
+    "aliases": []
+  },
+  "dragon-ball-princess-snake": {
+    "name": "Princess Snake",
+    "aliases": []
+  },
+  "dragon-ball-producer": {
+    "name": "Producer",
+    "aliases": []
+  },
+  "dragon-ball-prum": {
+    "name": "Prum",
+    "aliases": []
+  },
+  "dragon-ball-pteranodon": {
+    "name": "Pteranodon",
+    "aliases": []
+  },
+  "dragon-ball-pu-ar": {
+    "name": "Pu'ar",
+    "aliases": []
+  },
+  "dragon-ball-pudding": {
+    "name": "Pudding",
+    "aliases": []
+  },
+  "dragon-ball-punta": {
+    "name": "Punta",
+    "aliases": []
+  },
+  "dragon-ball-quitela": {
+    "name": "Quitela",
+    "aliases": []
+  },
+  "dragon-ball-rabanra": {
+    "name": "Rabanra",
+    "aliases": []
+  },
+  "dragon-ball-raditz": {
+    "name": "Raditz",
+    "aliases": []
+  },
+  "dragon-ball-ran-fuan": {
+    "name": "Ran Fuan",
+    "aliases": []
+  },
+  "dragon-ball-raspberry": {
+    "name": "Raspberry",
+    "aliases": []
+  },
+  "dragon-ball-recoome": {
+    "name": "Recoome",
+    "aliases": []
+  },
+  "dragon-ball-referee": {
+    "name": "Referee",
+    "aliases": []
+  },
+  "dragon-ball-renso": {
+    "name": "Renso",
+    "aliases": []
+  },
+  "dragon-ball-rock": {
+    "name": "Rock",
+    "aliases": []
+  },
+  "dragon-ball-roh": {
+    "name": "Roh",
+    "aliases": []
+  },
+  "dragon-ball-rom": {
+    "name": "Rom",
+    "aliases": []
+  },
+  "dragon-ball-romeo": {
+    "name": "Romeo",
+    "aliases": []
+  },
+  "dragon-ball-rou-kaioshin": {
+    "name": "Rou Kaioshin",
+    "aliases": []
+  },
+  "dragon-ball-rozel": {
+    "name": "Rozel",
+    "aliases": []
+  },
+  "dragon-ball-rubalt": {
+    "name": "Rubalt",
+    "aliases": []
+  },
+  "dragon-ball-rumsshi": {
+    "name": "Rumsshi",
+    "aliases": []
+  },
+  "dragon-ball-saichourou": {
+    "name": "Saichourou",
+    "aliases": []
+  },
+  "dragon-ball-sanka-ku": {
+    "name": "Sanka Ku",
+    "aliases": []
+  },
+  "dragon-ball-sanzoku-kuma": {
+    "name": "Sanzoku Kuma",
+    "aliases": []
+  },
+  "dragon-ball-saonel": {
+    "name": "Saonel",
+    "aliases": []
+  },
+  "dragon-ball-sauzer": {
+    "name": "Sauzer",
+    "aliases": []
+  },
+  "dragon-ball-senbei-norimaki": {
+    "name": "Senbei Norimaki",
+    "aliases": []
+  },
+  "dragon-ball-sergeant-metallic": {
+    "name": "Sergeant Metallic",
+    "aliases": []
+  },
+  "dragon-ball-sergeant-murasaki": {
+    "name": "Sergeant Murasaki",
+    "aliases": []
+  },
+  "dragon-ball-seripa": {
+    "name": "Seripa",
+    "aliases": []
+  },
+  "dragon-ball-shantza": {
+    "name": "Shantza",
+    "aliases": []
+  },
+  "dragon-ball-shao-long-hyoga": {
+    "name": "Shao Long Hyoga",
+    "aliases": []
+  },
+  "dragon-ball-sharpner": {
+    "name": "Sharpner",
+    "aliases": []
+  },
+  "dragon-ball-shen": {
+    "name": "Shen",
+    "aliases": []
+  },
+  "dragon-ball-shen-long": {
+    "name": "Shen Long",
+    "aliases": []
+  },
+  "dragon-ball-sherman-priest": {
+    "name": "Sherman Priest",
+    "aliases": []
+  },
+  "dragon-ball-shi-buta": {
+    "name": "Shi-Buta",
+    "aliases": []
+  },
+  "dragon-ball-shisami": {
+    "name": "Shisami",
+    "aliases": []
+  },
+  "dragon-ball-shoken-chin": {
+    "name": "Shoken Chin",
+    "aliases": []
+  },
+  "dragon-ball-shosa": {
+    "name": "Shosa",
+    "aliases": []
+  },
+  "dragon-ball-shura": {
+    "name": "Shura",
+    "aliases": []
+  },
+  "dragon-ball-shuu": {
+    "name": "Shuu",
+    "aliases": []
+  },
+  "dragon-ball-shuuku": {
+    "name": "Shuuku",
+    "aliases": []
+  },
+  "dragon-ball-sidra": {
+    "name": "Sidra",
+    "aliases": []
+  },
+  "dragon-ball-singer": {
+    "name": "Singer",
+    "aliases": []
+  },
+  "dragon-ball-snake-way-guide": {
+    "name": "Snake Way Guide",
+    "aliases": []
+  },
+  "dragon-ball-sorbet": {
+    "name": "Sorbet",
+    "aliases": []
+  },
+  "dragon-ball-sorrel": {
+    "name": "Sorrel",
+    "aliases": []
+  },
+  "dragon-ball-sour": {
+    "name": "Sour",
+    "aliases": []
+  },
+  "dragon-ball-south-kaio": {
+    "name": "South Kaio",
+    "aliases": []
+  },
+  "dragon-ball-spopovitch": {
+    "name": "Spopovitch",
+    "aliases": []
+  },
+  "dragon-ball-staff-officer-black": {
+    "name": "Staff Officer Black",
+    "aliases": []
+  },
+  "dragon-ball-su-roas": {
+    "name": "Su Roas",
+    "aliases": []
+  },
+  "dragon-ball-suke-san": {
+    "name": "Suke-san",
+    "aliases": []
+  },
+  "dragon-ball-suno": {
+    "name": "Suno",
+    "aliases": []
+  },
+  "dragon-ball-super-shen-long": {
+    "name": "Super Shen Long",
+    "aliases": []
+  },
+  "dragon-ball-suppaman": {
+    "name": "Suppaman",
+    "aliases": []
+  },
+  "dragon-ball-tagoma": {
+    "name": "Tagoma",
+    "aliases": []
+  },
+  "dragon-ball-taiken-chin": {
+    "name": "Taiken Chin",
+    "aliases": []
+  },
+  "dragon-ball-tamagami-number-one": {
+    "name": "Tamagami Number One",
+    "aliases": []
+  },
+  "dragon-ball-tamagami-number-three": {
+    "name": "Tamagami Number Three",
+    "aliases": []
+  },
+  "dragon-ball-tamagami-number-two": {
+    "name": "Tamagami Number Two",
+    "aliases": []
+  },
+  "dragon-ball-tambourine": {
+    "name": "Tambourine",
+    "aliases": []
+  },
+  "dragon-ball-tanmen": {
+    "name": "Tanmen",
+    "aliases": []
+  },
+  "dragon-ball-tao-pai-pai": {
+    "name": "Tao Pai Pai",
+    "aliases": []
+  },
+  "dragon-ball-tapion": {
+    "name": "Tapion",
+    "aliases": []
+  },
+  "dragon-ball-tarou-soramame": {
+    "name": "Tarou Soramame",
+    "aliases": []
+  },
+  "dragon-ball-ten-long-hyoga": {
+    "name": "Ten Long Hyoga",
+    "aliases": []
+  },
+  "dragon-ball-tenkaichi-budokai-announcer": {
+    "name": "Tenkaichi Budokai Announcer",
+    "aliases": []
+  },
+  "dragon-ball-the-preecho": {
+    "name": "The Preecho",
+    "aliases": []
+  },
+  "dragon-ball-third-eye-narration": {
+    "name": "Third Eye Narration",
+    "aliases": []
+  },
+  "dragon-ball-tights": {
+    "name": "Tights",
+    "aliases": []
+  },
+  "dragon-ball-toma": {
+    "name": "Toma",
+    "aliases": []
+  },
+  "dragon-ball-toninjinka": {
+    "name": "Toninjinka",
+    "aliases": []
+  },
+  "dragon-ball-tooro": {
+    "name": "Tooro",
+    "aliases": []
+  },
+  "dragon-ball-toppo": {
+    "name": "Toppo",
+    "aliases": []
+  },
+  "dragon-ball-totepo": {
+    "name": "Totepo",
+    "aliases": []
+  },
+  "dragon-ball-trampire": {
+    "name": "Trampire",
+    "aliases": []
+  },
+  "dragon-ball-tsukutsun-tsun": {
+    "name": "Tsukutsun Tsun",
+    "aliases": []
+  },
+  "dragon-ball-tsuru-sennin": {
+    "name": "Tsuru-Sennin",
+    "aliases": []
+  },
+  "dragon-ball-tupper": {
+    "name": "Tupper",
+    "aliases": []
+  },
+  "dragon-ball-turbo-norimaki": {
+    "name": "Turbo Norimaki",
+    "aliases": []
+  },
+  "dragon-ball-udo": {
+    "name": "Udo",
+    "aliases": []
+  },
+  "dragon-ball-ugg": {
+    "name": "Ugg",
+    "aliases": []
+  },
+  "dragon-ball-umigame": {
+    "name": "Umigame",
+    "aliases": []
+  },
+  "dragon-ball-upa": {
+    "name": "Upa",
+    "aliases": []
+  },
+  "dragon-ball-uranai-baba": {
+    "name": "Uranai Baba",
+    "aliases": []
+  },
+  "dragon-ball-uub": {
+    "name": "Uub",
+    "aliases": []
+  },
+  "dragon-ball-vados": {
+    "name": "Vados",
+    "aliases": []
+  },
+  "dragon-ball-van-zant": {
+    "name": "Van Zant",
+    "aliases": []
+  },
+  "dragon-ball-vermoud": {
+    "name": "Vermoud",
+    "aliases": []
+  },
+  "dragon-ball-viara": {
+    "name": "Viara",
+    "aliases": []
+  },
+  "dragon-ball-vikal": {
+    "name": "Vikal",
+    "aliases": []
+  },
+  "dragon-ball-vinegar": {
+    "name": "Vinegar",
+    "aliases": []
+  },
+  "dragon-ball-vodka": {
+    "name": "Vodka",
+    "aliases": []
+  },
+  "dragon-ball-vomi": {
+    "name": "Vomi",
+    "aliases": []
+  },
+  "dragon-ball-vuon": {
+    "name": "Vuon",
+    "aliases": []
+  },
+  "dragon-ball-warp": {
+    "name": "Warp",
+    "aliases": []
+  },
+  "dragon-ball-watagash": {
+    "name": "Watagash",
+    "aliases": []
+  },
+  "dragon-ball-west-kaio": {
+    "name": "West Kaio",
+    "aliases": []
+  },
+  "dragon-ball-yajirobe": {
+    "name": "Yajirobe",
+    "aliases": []
+  },
+  "dragon-ball-yamu": {
+    "name": "Yamu",
+    "aliases": []
+  },
+  "dragon-ball-yaochun": {
+    "name": "Yaochun",
+    "aliases": []
+  },
+  "dragon-ball-yogengyo": {
+    "name": "Yogengyo",
+    "aliases": []
+  },
+  "dragon-ball-yurin": {
+    "name": "Yurin",
+    "aliases": []
+  },
+  "dragon-ball-zald": {
+    "name": "Zald",
+    "aliases": []
+  },
+  "dragon-ball-zangya": {
+    "name": "Zangya",
+    "aliases": []
+  },
+  "dragon-ball-zarbon": {
+    "name": "Zarbon",
+    "aliases": []
+  },
+  "dragon-ball-zarbuto": {
+    "name": "Zarbuto",
+    "aliases": []
+  },
+  "dragon-ball-zenou": {
+    "name": "Zenou",
+    "aliases": []
+  },
+  "dragon-ball-zeri": {
+    "name": "Zeri",
+    "aliases": []
+  },
+  "dragon-ball-zirloin": {
+    "name": "Zirloin",
+    "aliases": []
+  },
+  "dragon-ball-zium": {
+    "name": "Zium",
+    "aliases": []
+  },
+  "dragon-ball-zoiray": {
+    "name": "Zoiray",
+    "aliases": []
+  },
+  "dragon-ball-zunoo": {
+    "name": "Zunoo",
+    "aliases": []
   }
 }

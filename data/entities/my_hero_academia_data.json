@@ -519,5 +519,801 @@
   "my-hero-academia-bruno-gorini": {
     "name": "Bruno Gorini",
     "aliases": []
+  },
+  "my-hero-academia-camie-utsushimi": {
+    "name": "Camie Utsushimi",
+    "aliases": []
+  },
+  "my-hero-academia-camille-gorini": {
+    "name": "Camille Gorini",
+    "aliases": []
+  },
+  "my-hero-academia-cathleen-bate": {
+    "name": "Cathleen Bate",
+    "aliases": []
+  },
+  "my-hero-academia-chikuchi-togeike": {
+    "name": "Chikuchi Togeike",
+    "aliases": []
+  },
+  "my-hero-academia-chitose-kizuki": {
+    "name": "Chitose Kizuki",
+    "aliases": []
+  },
+  "my-hero-academia-chiyo-shuuzenji": {
+    "name": "Chiyo Shuuzenji",
+    "aliases": []
+  },
+  "my-hero-academia-chojuro-kon": {
+    "name": "Chojuro Kon",
+    "aliases": []
+  },
+  "my-hero-academia-clair-voyance": {
+    "name": "Clair Voyance",
+    "aliases": []
+  },
+  "my-hero-academia-clair-s-sidekick": {
+    "name": "Clair's Sidekick",
+    "aliases": []
+  },
+  "my-hero-academia-commissioner-general": {
+    "name": "Commissioner General",
+    "aliases": []
+  },
+  "my-hero-academia-cow-lady": {
+    "name": "Cow Lady",
+    "aliases": []
+  },
+  "my-hero-academia-crimson-riot": {
+    "name": "Crimson Riot",
+    "aliases": []
+  },
+  "my-hero-academia-crust": {
+    "name": "Crust",
+    "aliases": []
+  },
+  "my-hero-academia-dadan-tadan": {
+    "name": "Dadan Tadan",
+    "aliases": []
+  },
+  "my-hero-academia-daigorou-banjou": {
+    "name": "Daigorou Banjou",
+    "aliases": []
+  },
+  "my-hero-academia-daikaku-miyagi": {
+    "name": "Daikaku Miyagi",
+    "aliases": []
+  },
+  "my-hero-academia-dark-might": {
+    "name": "Dark Might",
+    "aliases": []
+  },
+  "my-hero-academia-daruma-ujiko": {
+    "name": "Daruma Ujiko",
+    "aliases": []
+  },
+  "my-hero-academia-david-shield": {
+    "name": "David Shield",
+    "aliases": []
+  },
+  "my-hero-academia-deborah-gollini": {
+    "name": "Deborah Gollini",
+    "aliases": []
+  },
+  "my-hero-academia-deidoro-sakaki": {
+    "name": "Deidoro Sakaki",
+    "aliases": []
+  },
+  "my-hero-academia-desutegoro": {
+    "name": "Desutegoro",
+    "aliases": []
+  },
+  "my-hero-academia-ectoplasm": {
+    "name": "Ectoplasm",
+    "aliases": []
+  },
+  "my-hero-academia-eddy-soul": {
+    "name": "Eddy Soul",
+    "aliases": []
+  },
+  "my-hero-academia-electoplant": {
+    "name": "Electoplant",
+    "aliases": []
+  },
+  "my-hero-academia-emi-fukukado": {
+    "name": "Emi Fukukado",
+    "aliases": []
+  },
+  "my-hero-academia-en-tayutai": {
+    "name": "En Tayutai",
+    "aliases": []
+  },
+  "my-hero-academia-ending": {
+    "name": "Ending",
+    "aliases": []
+  },
+  "my-hero-academia-enma-kannagi": {
+    "name": "Enma Kannagi",
+    "aliases": []
+  },
+  "my-hero-academia-female-reporter": {
+    "name": "Female Reporter",
+    "aliases": []
+  },
+  "my-hero-academia-flect-turn": {
+    "name": "Flect Turn",
+    "aliases": []
+  },
+  "my-hero-academia-fourth-kind": {
+    "name": "Fourth Kind",
+    "aliases": []
+  },
+  "my-hero-academia-futo-nagashira": {
+    "name": "Futo Nagashira",
+    "aliases": []
+  },
+  "my-hero-academia-fuyumi-todoroki": {
+    "name": "Fuyumi Todoroki",
+    "aliases": []
+  },
+  "my-hero-academia-ganma-asui": {
+    "name": "Ganma Asui",
+    "aliases": []
+  },
+  "my-hero-academia-geten": {
+    "name": "Geten",
+    "aliases": []
+  },
+  "my-hero-academia-giant-villain": {
+    "name": "Giant Villain",
+    "aliases": []
+  },
+  "my-hero-academia-gigantomachia": {
+    "name": "Gigantomachia",
+    "aliases": []
+  },
+  "my-hero-academia-gilles-gorini": {
+    "name": "Gilles Gorini",
+    "aliases": []
+  },
+  "my-hero-academia-giran": {
+    "name": "Giran",
+    "aliases": []
+  },
+  "my-hero-academia-giulio-gandini": {
+    "name": "Giulio Gandini",
+    "aliases": []
+  },
+  "my-hero-academia-gunhead": {
+    "name": "Gunhead",
+    "aliases": []
+  },
+  "my-hero-academia-habuko-mongoose": {
+    "name": "Habuko Mongoose",
+    "aliases": []
+  },
+  "my-hero-academia-hana-shimura": {
+    "name": "Hana Shimura",
+    "aliases": []
+  },
+  "my-hero-academia-hari-kurono": {
+    "name": "Hari Kurono",
+    "aliases": []
+  },
+  "my-hero-academia-hassaikai-boss": {
+    "name": "Hassaikai Boss",
+    "aliases": []
+  },
+  "my-hero-academia-hekiji-tengai": {
+    "name": "Hekiji Tengai",
+    "aliases": []
+  },
+  "my-hero-academia-higari-maijima": {
+    "name": "Higari Maijima",
+    "aliases": []
+  },
+  "my-hero-academia-hikage-shinomori": {
+    "name": "Hikage Shinomori",
+    "aliases": []
+  },
+  "my-hero-academia-hiroshi-tameda": {
+    "name": "Hiroshi Tameda",
+    "aliases": []
+  },
+  "my-hero-academia-hiryuu-rin": {
+    "name": "Hiryuu Rin",
+    "aliases": []
+  },
+  "my-hero-academia-hood": {
+    "name": "Hood",
+    "aliases": []
+  },
+  "my-hero-academia-hoyo-makihara": {
+    "name": "Hoyo Makihara",
+    "aliases": []
+  },
+  "my-hero-academia-hugo-gorini": {
+    "name": "Hugo Gorini",
+    "aliases": []
+  },
+  "my-hero-academia-ibara-shiozaki": {
+    "name": "Ibara Shiozaki",
+    "aliases": []
+  },
+  "my-hero-academia-inasa-yoarashi": {
+    "name": "Inasa Yoarashi",
+    "aliases": []
+  },
+  "my-hero-academia-inko-midoriya": {
+    "name": "Inko Midoriya",
+    "aliases": []
+  },
+  "my-hero-academia-innsmouth": {
+    "name": "Innsmouth",
+    "aliases": []
+  },
+  "my-hero-academia-itejirou-toteki": {
+    "name": "Itejirou Toteki",
+    "aliases": []
+  },
+  "my-hero-academia-itsuka-kendou": {
+    "name": "Itsuka Kendou",
+    "aliases": []
+  },
+  "my-hero-academia-joi-irinaka": {
+    "name": "Joi Irinaka",
+    "aliases": []
+  },
+  "my-hero-academia-juso-moashi": {
+    "name": "Juso Moashi",
+    "aliases": []
+  },
+  "my-hero-academia-juurouta-shishida": {
+    "name": "Juurouta Shishida",
+    "aliases": []
+  },
+  "my-hero-academia-juuzou-honenuki": {
+    "name": "Juuzou Honenuki",
+    "aliases": []
+  },
+  "my-hero-academia-kaoruko-awata": {
+    "name": "Kaoruko Awata",
+    "aliases": []
+  },
+  "my-hero-academia-kashi-kashiko": {
+    "name": "Kashi Kashiko",
+    "aliases": []
+  },
+  "my-hero-academia-kashiko-sekigai": {
+    "name": "Kashiko Sekigai",
+    "aliases": []
+  },
+  "my-hero-academia-katsuma-shimano": {
+    "name": "Katsuma Shimano",
+    "aliases": []
+  },
+  "my-hero-academia-ken-ishiyama": {
+    "name": "Ken Ishiyama",
+    "aliases": []
+  },
+  "my-hero-academia-ken-takagi": {
+    "name": "Ken Takagi",
+    "aliases": []
+  },
+  "my-hero-academia-kendo-rappa": {
+    "name": "Kendo Rappa",
+    "aliases": []
+  },
+  "my-hero-academia-kenji-hikiishi": {
+    "name": "Kenji Hikiishi",
+    "aliases": []
+  },
+  "my-hero-academia-kenji-tsuragamae": {
+    "name": "Kenji Tsuragamae",
+    "aliases": []
+  },
+  "my-hero-academia-kesagiriman": {
+    "name": "Kesagiriman",
+    "aliases": []
+  },
+  "my-hero-academia-kiruka-hasaki": {
+    "name": "Kiruka Hasaki",
+    "aliases": []
+  },
+  "my-hero-academia-kojirou-bondo": {
+    "name": "Kojirou Bondo",
+    "aliases": []
+  },
+  "my-hero-academia-komari-ikoma": {
+    "name": "Komari Ikoma",
+    "aliases": []
+  },
+  "my-hero-academia-kouji-kouda": {
+    "name": "Kouji Kouda",
+    "aliases": []
+  },
+  "my-hero-academia-koukuu-hanabata": {
+    "name": "Koukuu Hanabata",
+    "aliases": []
+  },
+  "my-hero-academia-kousei-tsuburaba": {
+    "name": "Kousei Tsuburaba",
+    "aliases": []
+  },
+  "my-hero-academia-kouta-izumi": {
+    "name": "Kouta Izumi",
+    "aliases": []
+  },
+  "my-hero-academia-koutarou-shimura": {
+    "name": "Koutarou Shimura",
+    "aliases": []
+  },
+  "my-hero-academia-kudou": {
+    "name": "Kudou",
+    "aliases": []
+  },
+  "my-hero-academia-kunieda": {
+    "name": "Kunieda",
+    "aliases": []
+  },
+  "my-hero-academia-kurogiri": {
+    "name": "Kurogiri",
+    "aliases": []
+  },
+  "my-hero-academia-kurozukin-kanbu": {
+    "name": "Kurozukin Kanbu",
+    "aliases": []
+  },
+  "my-hero-academia-kuugo-sakamata": {
+    "name": "Kuugo Sakamata",
+    "aliases": []
+  },
+  "my-hero-academia-kyoutoku-jirou": {
+    "name": "Kyoutoku Jirou",
+    "aliases": []
+  },
+  "my-hero-academia-lala-soul": {
+    "name": "Lala Soul",
+    "aliases": []
+  },
+  "my-hero-academia-mahoro-shimano": {
+    "name": "Mahoro Shimano",
+    "aliases": []
+  },
+  "my-hero-academia-maina-furasu": {
+    "name": "Maina Furasu",
+    "aliases": []
+  },
+  "my-hero-academia-manami-aiba": {
+    "name": "Manami Aiba",
+    "aliases": []
+  },
+  "my-hero-academia-manga-fukidashi": {
+    "name": "Manga Fukidashi",
+    "aliases": []
+  },
+  "my-hero-academia-masaki-mizushima": {
+    "name": "Masaki Mizushima",
+    "aliases": []
+  },
+  "my-hero-academia-masaru-bakugou": {
+    "name": "Masaru Bakugou",
+    "aliases": []
+  },
+  "my-hero-academia-mawata-fuwa": {
+    "name": "Mawata Fuwa",
+    "aliases": []
+  },
+  "my-hero-academia-melissa-shield": {
+    "name": "Melissa Shield",
+    "aliases": []
+  },
+  "my-hero-academia-meryl": {
+    "name": "Meryl",
+    "aliases": []
+  },
+  "my-hero-academia-mezou-shouji": {
+    "name": "Mezou Shouji",
+    "aliases": []
+  },
+  "my-hero-academia-mihaera": {
+    "name": "Mihaera",
+    "aliases": []
+  },
+  "my-hero-academia-mika-jirou": {
+    "name": "Mika Jirou",
+    "aliases": []
+  },
+  "my-hero-academia-mirai-sasaki": {
+    "name": "Mirai Sasaki",
+    "aliases": []
+  },
+  "my-hero-academia-mitsuki-bakugou": {
+    "name": "Mitsuki Bakugou",
+    "aliases": []
+  },
+  "my-hero-academia-moe-kamiji": {
+    "name": "Moe Kamiji",
+    "aliases": []
+  },
+  "my-hero-academia-moonfish": {
+    "name": "Moonfish",
+    "aliases": []
+  },
+  "my-hero-academia-mr-brave": {
+    "name": "Mr. Brave",
+    "aliases": []
+  },
+  "my-hero-academia-mr-plastic": {
+    "name": "Mr. Plastic",
+    "aliases": []
+  },
+  "my-hero-academia-muscular": {
+    "name": "Muscular",
+    "aliases": []
+  },
+  "my-hero-academia-mustard": {
+    "name": "Mustard",
+    "aliases": []
+  },
+  "my-hero-academia-nagamasa-moura": {
+    "name": "Nagamasa Moura",
+    "aliases": []
+  },
+  "my-hero-academia-nana-shimura": {
+    "name": "Nana Shimura",
+    "aliases": []
+  },
+  "my-hero-academia-nao-shimura": {
+    "name": "Nao Shimura",
+    "aliases": []
+  },
+  "my-hero-academia-naomasa-tsukauchi": {
+    "name": "Naomasa Tsukauchi",
+    "aliases": []
+  },
+  "my-hero-academia-native": {
+    "name": "Native",
+    "aliases": []
+  },
+  "my-hero-academia-natsuo-todoroki": {
+    "name": "Natsuo Todoroki",
+    "aliases": []
+  },
+  "my-hero-academia-nezu": {
+    "name": "Nezu",
+    "aliases": []
+  },
+  "my-hero-academia-nirengeki-shouda": {
+    "name": "Nirengeki Shouda",
+    "aliases": []
+  },
+  "my-hero-academia-noumu": {
+    "name": "Noumu",
+    "aliases": []
+  },
+  "my-hero-academia-oboro-shirakumo": {
+    "name": "Oboro Shirakumo",
+    "aliases": []
+  },
+  "my-hero-academia-onima": {
+    "name": "Onima",
+    "aliases": []
+  },
+  "my-hero-academia-paulo-gorini": {
+    "name": "Paulo Gorini",
+    "aliases": []
+  },
+  "my-hero-academia-pony-tsunotori": {
+    "name": "Pony Tsunotori",
+    "aliases": []
+  },
+  "my-hero-academia-public-safety-commission-president": {
+    "name": "Public Safety Commission President",
+    "aliases": []
+  },
+  "my-hero-academia-public-safety-great-president": {
+    "name": "Public Safety Great President",
+    "aliases": []
+  },
+  "my-hero-academia-rei-todoroki": {
+    "name": "Rei Todoroki",
+    "aliases": []
+  },
+  "my-hero-academia-reiko-yanagi": {
+    "name": "Reiko Yanagi",
+    "aliases": []
+  },
+  "my-hero-academia-rikidou-satou": {
+    "name": "Rikidou Satou",
+    "aliases": []
+  },
+  "my-hero-academia-rikiya-katsukame": {
+    "name": "Rikiya Katsukame",
+    "aliases": []
+  },
+  "my-hero-academia-rikiya-yotsubashi": {
+    "name": "Rikiya Yotsubashi",
+    "aliases": []
+  },
+  "my-hero-academia-rock-lock-s-wife": {
+    "name": "Rock Lock's Wife",
+    "aliases": []
+  },
+  "my-hero-academia-rody-soul": {
+    "name": "Rody Soul",
+    "aliases": []
+  },
+  "my-hero-academia-rogone": {
+    "name": "Rogone",
+    "aliases": []
+  },
+  "my-hero-academia-romero-fujimi": {
+    "name": "Romero Fujimi",
+    "aliases": []
+  },
+  "my-hero-academia-roro-soul": {
+    "name": "Roro Soul",
+    "aliases": []
+  },
+  "my-hero-academia-ryou-inui": {
+    "name": "Ryou Inui",
+    "aliases": []
+  },
+  "my-hero-academia-ryuuko-tatsuma": {
+    "name": "Ryuuko Tatsuma",
+    "aliases": []
+  },
+  "my-hero-academia-ryuuko-tsuchikawa": {
+    "name": "Ryuuko Tsuchikawa",
+    "aliases": []
+  },
+  "my-hero-academia-saiko-intelli": {
+    "name": "Saiko Intelli",
+    "aliases": []
+  },
+  "my-hero-academia-sajin-higawara": {
+    "name": "Sajin Higawara",
+    "aliases": []
+  },
+  "my-hero-academia-salaam": {
+    "name": "Salaam",
+    "aliases": []
+  },
+  "my-hero-academia-samidare-asui": {
+    "name": "Samidare Asui",
+    "aliases": []
+  },
+  "my-hero-academia-samuel-abraham": {
+    "name": "Samuel Abraham",
+    "aliases": []
+  },
+  "my-hero-academia-sansa-tamagawa": {
+    "name": "Sansa Tamagawa",
+    "aliases": []
+  },
+  "my-hero-academia-satsuki-asui": {
+    "name": "Satsuki Asui",
+    "aliases": []
+  },
+  "my-hero-academia-seiji-shishikura": {
+    "name": "Seiji Shishikura",
+    "aliases": []
+  },
+  "my-hero-academia-sekijirou-kan": {
+    "name": "Sekijirou Kan",
+    "aliases": []
+  },
+  "my-hero-academia-selkie": {
+    "name": "Selkie",
+    "aliases": []
+  },
+  "my-hero-academia-serpenters": {
+    "name": "Serpenters",
+    "aliases": []
+  },
+  "my-hero-academia-setsuna-tokage": {
+    "name": "Setsuna Tokage",
+    "aliases": []
+  },
+  "my-hero-academia-shark-vilain": {
+    "name": "Shark Vilain",
+    "aliases": []
+  },
+  "my-hero-academia-shihai-kuroiro": {
+    "name": "Shihai Kuroiro",
+    "aliases": []
+  },
+  "my-hero-academia-shikkui-makabe": {
+    "name": "Shikkui Makabe",
+    "aliases": []
+  },
+  "my-hero-academia-shin-nemoto": {
+    "name": "Shin Nemoto",
+    "aliases": []
+  },
+  "my-hero-academia-shinji-nishiya": {
+    "name": "Shinji Nishiya",
+    "aliases": []
+  },
+  "my-hero-academia-shino-sousaki": {
+    "name": "Shino Sousaki",
+    "aliases": []
+  },
+  "my-hero-academia-shinsuke-tajima": {
+    "name": "Shinsuke Tajima",
+    "aliases": []
+  },
+  "my-hero-academia-shinya-kamihara": {
+    "name": "Shinya Kamihara",
+    "aliases": []
+  },
+  "my-hero-academia-shishido": {
+    "name": "Shishido",
+    "aliases": []
+  },
+  "my-hero-academia-shuuichi-iguchi": {
+    "name": "Shuuichi Iguchi",
+    "aliases": []
+  },
+  "my-hero-academia-sidero": {
+    "name": "Sidero",
+    "aliases": []
+  },
+  "my-hero-academia-simon-gorini": {
+    "name": "Simon Gorini",
+    "aliases": []
+  },
+  "my-hero-academia-sirius": {
+    "name": "Sirius",
+    "aliases": []
+  },
+  "my-hero-academia-sludge-villain": {
+    "name": "Sludge Villain",
+    "aliases": []
+  },
+  "my-hero-academia-snipe": {
+    "name": "Snipe",
+    "aliases": []
+  },
+  "my-hero-academia-sorahiko-torino": {
+    "name": "Sorahiko Torino",
+    "aliases": []
+  },
+  "my-hero-academia-soramitsu-tabe": {
+    "name": "Soramitsu Tabe",
+    "aliases": []
+  },
+  "my-hero-academia-starservant": {
+    "name": "Starservant",
+    "aliases": []
+  },
+  "my-hero-academia-taneo-tokuda": {
+    "name": "Taneo Tokuda",
+    "aliases": []
+  },
+  "my-hero-academia-taser-vilain": {
+    "name": "Taser Vilain",
+    "aliases": []
+  },
+  "my-hero-academia-tatami-nakagame": {
+    "name": "Tatami Nakagame",
+    "aliases": []
+  },
+  "my-hero-academia-tatsuyuki-tokoname": {
+    "name": "Tatsuyuki Tokoname",
+    "aliases": []
+  },
+  "my-hero-academia-tensei-iida": {
+    "name": "Tensei Iida",
+    "aliases": []
+  },
+  "my-hero-academia-teruo-hazukashi": {
+    "name": "Teruo Hazukashi",
+    "aliases": []
+  },
+  "my-hero-academia-tesla": {
+    "name": "Tesla",
+    "aliases": []
+  },
+  "my-hero-academia-tetsutetsu-tetsutetsu": {
+    "name": "Tetsutetsu Tetsutetsu",
+    "aliases": []
+  },
+  "my-hero-academia-togaru-kamakiri": {
+    "name": "Togaru Kamakiri",
+    "aliases": []
+  },
+  "my-hero-academia-tomoko-shiretoko": {
+    "name": "Tomoko Shiretoko",
+    "aliases": []
+  },
+  "my-hero-academia-tomoyasu-chikazoku": {
+    "name": "Tomoyasu Chikazoku",
+    "aliases": []
+  },
+  "my-hero-academia-tooru-hagakure": {
+    "name": "Tooru Hagakure",
+    "aliases": []
+  },
+  "my-hero-academia-toya-setsuno": {
+    "name": "Toya Setsuno",
+    "aliases": []
+  },
+  "my-hero-academia-tsunagu-hakamada": {
+    "name": "Tsunagu Hakamada",
+    "aliases": []
+  },
+  "my-hero-academia-tsutsutaka-agoyamato": {
+    "name": "Tsutsutaka Agoyamato",
+    "aliases": []
+  },
+  "my-hero-academia-untenmaru-kurumada": {
+    "name": "Untenmaru Kurumada",
+    "aliases": []
+  },
+  "my-hero-academia-usa-president": {
+    "name": "USA President",
+    "aliases": []
+  },
+  "my-hero-academia-uwabami": {
+    "name": "Uwabami",
+    "aliases": []
+  },
+  "my-hero-academia-wash": {
+    "name": "Wash",
+    "aliases": []
+  },
+  "my-hero-academia-water-claw-vilain": {
+    "name": "Water Claw Vilain",
+    "aliases": []
+  },
+  "my-hero-academia-water-vilain": {
+    "name": "Water Vilain",
+    "aliases": []
+  },
+  "my-hero-academia-wolfram": {
+    "name": "Wolfram",
+    "aliases": []
+  },
+  "my-hero-academia-yawara-chatora": {
+    "name": "Yawara Chatora",
+    "aliases": []
+  },
+  "my-hero-academia-yoichi-shigaraki": {
+    "name": "Yoichi Shigaraki",
+    "aliases": []
+  },
+  "my-hero-academia-yokumiru-mera": {
+    "name": "Yokumiru Mera",
+    "aliases": []
+  },
+  "my-hero-academia-yoroi-musha": {
+    "name": "Yoroi Musha",
+    "aliases": []
+  },
+  "my-hero-academia-you-shindou": {
+    "name": "You Shindou",
+    "aliases": []
+  },
+  "my-hero-academia-yousetsu-awase": {
+    "name": "Yousetsu Awase",
+    "aliases": []
+  },
+  "my-hero-academia-yu-hojo": {
+    "name": "Yu Hojo",
+    "aliases": []
+  },
+  "my-hero-academia-yui-kodai": {
+    "name": "Yui Kodai",
+    "aliases": []
+  },
+  "my-hero-academia-yuu-takeyama": {
+    "name": "Yuu Takeyama",
+    "aliases": []
+  },
+  "my-hero-academia-yuyu-haya": {
+    "name": "Yuyu Haya",
+    "aliases": []
   }
 }

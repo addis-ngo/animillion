@@ -434,5 +434,1045 @@
   "fairy-tail-deneb": {
     "name": "Deneb",
     "aliases": []
+  },
+  "fairy-tail-dimaria-yesta": {
+    "name": "Dimaria Yesta",
+    "aliases": []
+  },
+  "fairy-tail-dobengal": {
+    "name": "Dobengal",
+    "aliases": []
+  },
+  "fairy-tail-doll": {
+    "name": "Doll",
+    "aliases": []
+  },
+  "fairy-tail-doom-godseed": {
+    "name": "Doom Godseed",
+    "aliases": []
+  },
+  "fairy-tail-doranbalt": {
+    "name": "Doranbalt",
+    "aliases": []
+  },
+  "fairy-tail-doriate": {
+    "name": "Doriate",
+    "aliases": []
+  },
+  "fairy-tail-draculos-hyberion": {
+    "name": "Draculos Hyberion",
+    "aliases": []
+  },
+  "fairy-tail-drake": {
+    "name": "Drake",
+    "aliases": []
+  },
+  "fairy-tail-droy": {
+    "name": "Droy",
+    "aliases": []
+  },
+  "fairy-tail-droy-edolas": {
+    "name": "Droy (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-dyst": {
+    "name": "Dyst",
+    "aliases": []
+  },
+  "fairy-tail-eido": {
+    "name": "Eido",
+    "aliases": []
+  },
+  "fairy-tail-eisenwald-chicken": {
+    "name": "Eisenwald Chicken",
+    "aliases": []
+  },
+  "fairy-tail-eisenwald-fortune-teller": {
+    "name": "Eisenwald Fortune Teller",
+    "aliases": []
+  },
+  "fairy-tail-eisenwald-twins": {
+    "name": "Eisenwald Twins",
+    "aliases": []
+  },
+  "fairy-tail-elefseria": {
+    "name": "Elefseria",
+    "aliases": []
+  },
+  "fairy-tail-elfman-edolas": {
+    "name": "Elfman (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-elfman-strauss": {
+    "name": "Elfman Strauss",
+    "aliases": []
+  },
+  "fairy-tail-erigor": {
+    "name": "Erigor",
+    "aliases": []
+  },
+  "fairy-tail-eve-tilm": {
+    "name": "Eve Tilm",
+    "aliases": []
+  },
+  "fairy-tail-evergreen": {
+    "name": "Evergreen",
+    "aliases": []
+  },
+  "fairy-tail-everlue": {
+    "name": "Everlue",
+    "aliases": []
+  },
+  "fairy-tail-ezel": {
+    "name": "Ezel",
+    "aliases": []
+  },
+  "fairy-tail-faust": {
+    "name": "Faust",
+    "aliases": []
+  },
+  "fairy-tail-flare-corona": {
+    "name": "Flare Corona",
+    "aliases": []
+  },
+  "fairy-tail-franmalth": {
+    "name": "Franmalth",
+    "aliases": []
+  },
+  "fairy-tail-fukurou": {
+    "name": "Fukurou",
+    "aliases": []
+  },
+  "fairy-tail-future-rogue": {
+    "name": "Future Rogue",
+    "aliases": []
+  },
+  "fairy-tail-gajeel-edolas": {
+    "name": "Gajeel (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-gapri": {
+    "name": "Gapri",
+    "aliases": []
+  },
+  "fairy-tail-gato": {
+    "name": "Gato",
+    "aliases": []
+  },
+  "fairy-tail-gears": {
+    "name": "Gears",
+    "aliases": []
+  },
+  "fairy-tail-geese": {
+    "name": "Geese",
+    "aliases": []
+  },
+  "fairy-tail-gemi": {
+    "name": "Gemi",
+    "aliases": []
+  },
+  "fairy-tail-geoffrey": {
+    "name": "Geoffrey",
+    "aliases": []
+  },
+  "fairy-tail-god-serena": {
+    "name": "God Serena",
+    "aliases": []
+  },
+  "fairy-tail-gogotora": {
+    "name": "Gogotora",
+    "aliases": []
+  },
+  "fairy-tail-goldmine": {
+    "name": "Goldmine",
+    "aliases": []
+  },
+  "fairy-tail-goumon": {
+    "name": "Goumon",
+    "aliases": []
+  },
+  "fairy-tail-grammi": {
+    "name": "Grammi",
+    "aliases": []
+  },
+  "fairy-tail-gran-doma": {
+    "name": "Gran Doma",
+    "aliases": []
+  },
+  "fairy-tail-grandeeney": {
+    "name": "Grandeeney",
+    "aliases": []
+  },
+  "fairy-tail-gray-surge": {
+    "name": "Gray Surge",
+    "aliases": []
+  },
+  "fairy-tail-greige": {
+    "name": "Greige",
+    "aliases": []
+  },
+  "fairy-tail-guttman-kubrick": {
+    "name": "Guttman Kubrick",
+    "aliases": []
+  },
+  "fairy-tail-hakune": {
+    "name": "Hakune",
+    "aliases": []
+  },
+  "fairy-tail-heine-lunasea": {
+    "name": "Heine Lunasea",
+    "aliases": []
+  },
+  "fairy-tail-hibiki-laytis": {
+    "name": "Hibiki Laytis",
+    "aliases": []
+  },
+  "fairy-tail-hikaru-kain": {
+    "name": "Hikaru Kain",
+    "aliases": []
+  },
+  "fairy-tail-hilda": {
+    "name": "Hilda",
+    "aliases": []
+  },
+  "fairy-tail-hiroshi": {
+    "name": "Hiroshi",
+    "aliases": []
+  },
+  "fairy-tail-hisui-e-fiore": {
+    "name": "Hisui E. Fiore",
+    "aliases": []
+  },
+  "fairy-tail-horologium": {
+    "name": "Horologium",
+    "aliases": []
+  },
+  "fairy-tail-hoteye": {
+    "name": "Hoteye",
+    "aliases": []
+  },
+  "fairy-tail-hughes": {
+    "name": "Hughes",
+    "aliases": []
+  },
+  "fairy-tail-ichiya-vandalay-kotobuki": {
+    "name": "Ichiya Vandalay Kotobuki",
+    "aliases": []
+  },
+  "fairy-tail-igneel": {
+    "name": "Igneel",
+    "aliases": []
+  },
+  "fairy-tail-ignia": {
+    "name": "Ignia",
+    "aliases": []
+  },
+  "fairy-tail-ikaruga": {
+    "name": "Ikaruga",
+    "aliases": []
+  },
+  "fairy-tail-invel-yura": {
+    "name": "Invel Yura",
+    "aliases": []
+  },
+  "fairy-tail-irene-belserion": {
+    "name": "Irene Belserion",
+    "aliases": []
+  },
+  "fairy-tail-ivan-dreyar": {
+    "name": "Ivan Dreyar",
+    "aliases": []
+  },
+  "fairy-tail-jackal": {
+    "name": "Jackal",
+    "aliases": []
+  },
+  "fairy-tail-jacob-lessio": {
+    "name": "Jacob Lessio",
+    "aliases": []
+  },
+  "fairy-tail-jason": {
+    "name": "Jason",
+    "aliases": []
+  },
+  "fairy-tail-jenny-realight": {
+    "name": "Jenny Realight",
+    "aliases": []
+  },
+  "fairy-tail-jerome": {
+    "name": "Jerome",
+    "aliases": []
+  },
+  "fairy-tail-jeself": {
+    "name": "Jeself",
+    "aliases": []
+  },
+  "fairy-tail-jet": {
+    "name": "Jet",
+    "aliases": []
+  },
+  "fairy-tail-jet-edolas": {
+    "name": "Jet (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-jiemma": {
+    "name": "Jiemma",
+    "aliases": []
+  },
+  "fairy-tail-joey-fullborn": {
+    "name": "Joey Fullborn",
+    "aliases": []
+  },
+  "fairy-tail-jose-porla": {
+    "name": "Jose Porla",
+    "aliases": []
+  },
+  "fairy-tail-jude-heartfilia": {
+    "name": "Jude Heartfilia",
+    "aliases": []
+  },
+  "fairy-tail-julia-line-dragoon": {
+    "name": "Julia Line Dragoon",
+    "aliases": []
+  },
+  "fairy-tail-juliet-sun": {
+    "name": "Juliet Sun",
+    "aliases": []
+  },
+  "fairy-tail-jura-nekis": {
+    "name": "Jura Nekis",
+    "aliases": []
+  },
+  "fairy-tail-juvia-edolas": {
+    "name": "Juvia (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-kaby-melon": {
+    "name": "Kaby Melon",
+    "aliases": []
+  },
+  "fairy-tail-kageyama": {
+    "name": "Kageyama",
+    "aliases": []
+  },
+  "fairy-tail-kagura-mikazuchi": {
+    "name": "Kagura Mikazuchi",
+    "aliases": []
+  },
+  "fairy-tail-kalard": {
+    "name": "Kalard",
+    "aliases": []
+  },
+  "fairy-tail-kalen-berg": {
+    "name": "Kalen Berg",
+    "aliases": []
+  },
+  "fairy-tail-kama": {
+    "name": "Kama",
+    "aliases": []
+  },
+  "fairy-tail-kamika": {
+    "name": "Kamika",
+    "aliases": []
+  },
+  "fairy-tail-karakka": {
+    "name": "Karakka",
+    "aliases": []
+  },
+  "fairy-tail-karameel": {
+    "name": "Karameel",
+    "aliases": []
+  },
+  "fairy-tail-kareem": {
+    "name": "Kareem",
+    "aliases": []
+  },
+  "fairy-tail-karen-lilica": {
+    "name": "Karen Lilica",
+    "aliases": []
+  },
+  "fairy-tail-kashima": {
+    "name": "Kashima",
+    "aliases": []
+  },
+  "fairy-tail-katja": {
+    "name": "Katja",
+    "aliases": []
+  },
+  "fairy-tail-kawazu": {
+    "name": "Kawazu",
+    "aliases": []
+  },
+  "fairy-tail-kemokemo": {
+    "name": "Kemokemo",
+    "aliases": []
+  },
+  "fairy-tail-keyes": {
+    "name": "Keyes",
+    "aliases": []
+  },
+  "fairy-tail-kinana": {
+    "name": "Kinana",
+    "aliases": []
+  },
+  "fairy-tail-kiria": {
+    "name": "Kiria",
+    "aliases": []
+  },
+  "fairy-tail-klodoa": {
+    "name": "Klodoa",
+    "aliases": []
+  },
+  "fairy-tail-kurohebi": {
+    "name": "Kurohebi",
+    "aliases": []
+  },
+  "fairy-tail-kurubushi": {
+    "name": "Kurubushi",
+    "aliases": []
+  },
+  "fairy-tail-kyouka": {
+    "name": "Kyouka",
+    "aliases": []
+  },
+  "fairy-tail-lahar": {
+    "name": "Lahar",
+    "aliases": []
+  },
+  "fairy-tail-laki-olietta": {
+    "name": "Laki Olietta",
+    "aliases": []
+  },
+  "fairy-tail-lamy": {
+    "name": "Lamy",
+    "aliases": []
+  },
+  "fairy-tail-lapointe": {
+    "name": "Lapointe",
+    "aliases": []
+  },
+  "fairy-tail-larcade-dragneel": {
+    "name": "Larcade Dragneel",
+    "aliases": []
+  },
+  "fairy-tail-layla-heartfilia": {
+    "name": "Layla Heartfilia",
+    "aliases": []
+  },
+  "fairy-tail-lazenby": {
+    "name": "Lazenby",
+    "aliases": []
+  },
+  "fairy-tail-lector": {
+    "name": "Lector",
+    "aliases": []
+  },
+  "fairy-tail-leiji": {
+    "name": "Leiji",
+    "aliases": []
+  },
+  "fairy-tail-levy-edolas": {
+    "name": "Levy (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-libra": {
+    "name": "Libra",
+    "aliases": []
+  },
+  "fairy-tail-lisanna-strauss": {
+    "name": "Lisanna Strauss",
+    "aliases": []
+  },
+  "fairy-tail-lucky": {
+    "name": "Lucky",
+    "aliases": []
+  },
+  "fairy-tail-lucy-ashley": {
+    "name": "Lucy Ashley",
+    "aliases": []
+  },
+  "fairy-tail-lullaby": {
+    "name": "Lullaby",
+    "aliases": []
+  },
+  "fairy-tail-lulu": {
+    "name": "Lulu",
+    "aliases": []
+  },
+  "fairy-tail-lyon-vastia": {
+    "name": "Lyon Vastia",
+    "aliases": []
+  },
+  "fairy-tail-lyra": {
+    "name": "Lyra",
+    "aliases": []
+  },
+  "fairy-tail-macao-edolas": {
+    "name": "Macao (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-macao-conbolt": {
+    "name": "Macao Conbolt",
+    "aliases": []
+  },
+  "fairy-tail-madmole": {
+    "name": "Madmole",
+    "aliases": []
+  },
+  "fairy-tail-magnolia-baker": {
+    "name": "Magnolia Baker",
+    "aliases": []
+  },
+  "fairy-tail-mako": {
+    "name": "Mako",
+    "aliases": []
+  },
+  "fairy-tail-marco-belunjay": {
+    "name": "Marco Belunjay",
+    "aliases": []
+  },
+  "fairy-tail-mard-geer": {
+    "name": "Mard Geer",
+    "aliases": []
+  },
+  "fairy-tail-marin-hollow": {
+    "name": "Marin Hollow",
+    "aliases": []
+  },
+  "fairy-tail-marl": {
+    "name": "Marl",
+    "aliases": []
+  },
+  "fairy-tail-martam": {
+    "name": "Martam",
+    "aliases": []
+  },
+  "fairy-tail-mary": {
+    "name": "Mary",
+    "aliases": []
+  },
+  "fairy-tail-mary-hughes": {
+    "name": "Mary Hughes",
+    "aliases": []
+  },
+  "fairy-tail-mato": {
+    "name": "Mato",
+    "aliases": []
+  },
+  "fairy-tail-max-edolas": {
+    "name": "Max (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-mejeer": {
+    "name": "Mejeer",
+    "aliases": []
+  },
+  "fairy-tail-mercphobia": {
+    "name": "Mercphobia",
+    "aliases": []
+  },
+  "fairy-tail-meredy": {
+    "name": "Meredy",
+    "aliases": []
+  },
+  "fairy-tail-metalicana": {
+    "name": "Metalicana",
+    "aliases": []
+  },
+  "fairy-tail-michelia": {
+    "name": "Michelia",
+    "aliases": []
+  },
+  "fairy-tail-michelle-lobster": {
+    "name": "Michelle Lobster",
+    "aliases": []
+  },
+  "fairy-tail-michello": {
+    "name": "Michello",
+    "aliases": []
+  },
+  "fairy-tail-midnight": {
+    "name": "Midnight",
+    "aliases": []
+  },
+  "fairy-tail-miko": {
+    "name": "Miko",
+    "aliases": []
+  },
+  "fairy-tail-millianna": {
+    "name": "Millianna",
+    "aliases": []
+  },
+  "fairy-tail-mimi": {
+    "name": "Mimi",
+    "aliases": []
+  },
+  "fairy-tail-minerva-orland": {
+    "name": "Minerva Orland",
+    "aliases": []
+  },
+  "fairy-tail-mini": {
+    "name": "Mini",
+    "aliases": []
+  },
+  "fairy-tail-mirajane-edolas": {
+    "name": "Mirajane (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-moka": {
+    "name": "Moka",
+    "aliases": []
+  },
+  "fairy-tail-momon": {
+    "name": "Momon",
+    "aliases": []
+  },
+  "fairy-tail-monmo": {
+    "name": "Monmo",
+    "aliases": []
+  },
+  "fairy-tail-muganto": {
+    "name": "Muganto",
+    "aliases": []
+  },
+  "fairy-tail-mysdroy": {
+    "name": "Mysdroy",
+    "aliases": []
+  },
+  "fairy-tail-nab-edolas": {
+    "name": "Nab (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-nab-lasaro": {
+    "name": "Nab Lasaro",
+    "aliases": []
+  },
+  "fairy-tail-nadi": {
+    "name": "Nadi",
+    "aliases": []
+  },
+  "fairy-tail-naked-mummy-mage": {
+    "name": "Naked Mummy Mage",
+    "aliases": []
+  },
+  "fairy-tail-nalpudding": {
+    "name": "Nalpudding",
+    "aliases": []
+  },
+  "fairy-tail-nasha": {
+    "name": "Nasha",
+    "aliases": []
+  },
+  "fairy-tail-natsu-dragion": {
+    "name": "Natsu Dragion",
+    "aliases": []
+  },
+  "fairy-tail-nebaru": {
+    "name": "Nebaru",
+    "aliases": []
+  },
+  "fairy-tail-neinhart": {
+    "name": "Neinhart",
+    "aliases": []
+  },
+  "fairy-tail-neppa": {
+    "name": "Neppa",
+    "aliases": []
+  },
+  "fairy-tail-nichiya": {
+    "name": "Nichiya",
+    "aliases": []
+  },
+  "fairy-tail-novali": {
+    "name": "Novali",
+    "aliases": []
+  },
+  "fairy-tail-obra": {
+    "name": "Obra",
+    "aliases": []
+  },
+  "fairy-tail-older-vanish-brother": {
+    "name": "Older Vanish Brother",
+    "aliases": []
+  },
+  "fairy-tail-ooba-babasaama": {
+    "name": "Ooba Babasaama",
+    "aliases": []
+  },
+  "fairy-tail-ophiuchus": {
+    "name": "Ophiuchus",
+    "aliases": []
+  },
+  "fairy-tail-org": {
+    "name": "Org",
+    "aliases": []
+  },
+  "fairy-tail-orga-nanagear": {
+    "name": "Orga Nanagear",
+    "aliases": []
+  },
+  "fairy-tail-orochi-head": {
+    "name": "Orochi Head",
+    "aliases": []
+  },
+  "fairy-tail-pantherlily": {
+    "name": "Pantherlily",
+    "aliases": []
+  },
+  "fairy-tail-porlyusica": {
+    "name": "Porlyusica",
+    "aliases": []
+  },
+  "fairy-tail-precht-gaebolg": {
+    "name": "Precht Gaebolg",
+    "aliases": []
+  },
+  "fairy-tail-pyxis": {
+    "name": "Pyxis",
+    "aliases": []
+  },
+  "fairy-tail-rabian": {
+    "name": "Rabian",
+    "aliases": []
+  },
+  "fairy-tail-racer": {
+    "name": "Racer",
+    "aliases": []
+  },
+  "fairy-tail-rala": {
+    "name": "Rala",
+    "aliases": []
+  },
+  "fairy-tail-rayule": {
+    "name": "Rayule",
+    "aliases": []
+  },
+  "fairy-tail-reedus-edolas": {
+    "name": "Reedus (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-reedus-jonah": {
+    "name": "Reedus Jonah",
+    "aliases": []
+  },
+  "fairy-tail-ren-akatsuki": {
+    "name": "Ren Akatsuki",
+    "aliases": []
+  },
+  "fairy-tail-riana": {
+    "name": "Riana",
+    "aliases": []
+  },
+  "fairy-tail-ribbon": {
+    "name": "Ribbon",
+    "aliases": []
+  },
+  "fairy-tail-risley-law": {
+    "name": "Risley Law",
+    "aliases": []
+  },
+  "fairy-tail-rob": {
+    "name": "Rob",
+    "aliases": []
+  },
+  "fairy-tail-rocker": {
+    "name": "Rocker",
+    "aliases": []
+  },
+  "fairy-tail-romeo-conbolt": {
+    "name": "Romeo Conbolt",
+    "aliases": []
+  },
+  "fairy-tail-roubaul": {
+    "name": "Roubaul",
+    "aliases": []
+  },
+  "fairy-tail-rufus-lore": {
+    "name": "Rufus Lore",
+    "aliases": []
+  },
+  "fairy-tail-rung": {
+    "name": "Rung",
+    "aliases": []
+  },
+  "fairy-tail-rustyrose": {
+    "name": "Rustyrose",
+    "aliases": []
+  },
+  "fairy-tail-sagittarius": {
+    "name": "Sagittarius",
+    "aliases": []
+  },
+  "fairy-tail-salberay": {
+    "name": "Salberay",
+    "aliases": []
+  },
+  "fairy-tail-sameko": {
+    "name": "Sameko",
+    "aliases": []
+  },
+  "fairy-tail-samuel": {
+    "name": "Samuel",
+    "aliases": []
+  },
+  "fairy-tail-scorpio": {
+    "name": "Scorpio",
+    "aliases": []
+  },
+  "fairy-tail-seilah": {
+    "name": "Seilah",
+    "aliases": []
+  },
+  "fairy-tail-selene": {
+    "name": "Selene",
+    "aliases": []
+  },
+  "fairy-tail-semmes": {
+    "name": "Semmes",
+    "aliases": []
+  },
+  "fairy-tail-shagotte": {
+    "name": "Shagotte",
+    "aliases": []
+  },
+  "fairy-tail-sherry-blendy": {
+    "name": "Sherry Blendy",
+    "aliases": []
+  },
+  "fairy-tail-shou": {
+    "name": "Shou",
+    "aliases": []
+  },
+  "fairy-tail-silver": {
+    "name": "Silver",
+    "aliases": []
+  },
+  "fairy-tail-skiadrum": {
+    "name": "Skiadrum",
+    "aliases": []
+  },
+  "fairy-tail-skullion-raider": {
+    "name": "Skullion Raider",
+    "aliases": []
+  },
+  "fairy-tail-snarl": {
+    "name": "Snarl",
+    "aliases": []
+  },
+  "fairy-tail-sol": {
+    "name": "Sol",
+    "aliases": []
+  },
+  "fairy-tail-son-pisces": {
+    "name": "Son Pisces",
+    "aliases": []
+  },
+  "fairy-tail-sonya": {
+    "name": "Sonya",
+    "aliases": []
+  },
+  "fairy-tail-spetto": {
+    "name": "Spetto",
+    "aliases": []
+  },
+  "fairy-tail-sue": {
+    "name": "Sue",
+    "aliases": []
+  },
+  "fairy-tail-sugarboy": {
+    "name": "Sugarboy",
+    "aliases": []
+  },
+  "fairy-tail-sugarboy-earth-land": {
+    "name": "Sugarboy (Earth Land)",
+    "aliases": []
+  },
+  "fairy-tail-suzaku": {
+    "name": "Suzaku",
+    "aliases": []
+  },
+  "fairy-tail-swan": {
+    "name": "Swan",
+    "aliases": []
+  },
+  "fairy-tail-taurus": {
+    "name": "Taurus",
+    "aliases": []
+  },
+  "fairy-tail-tempesta": {
+    "name": "Tempesta",
+    "aliases": []
+  },
+  "fairy-tail-toby-horhorta": {
+    "name": "Toby Horhorta",
+    "aliases": []
+  },
+  "fairy-tail-toma-e-fiore": {
+    "name": "Toma E. Fiore",
+    "aliases": []
+  },
+  "fairy-tail-torafuzar": {
+    "name": "Torafuzar",
+    "aliases": []
+  },
+  "fairy-tail-totomaru": {
+    "name": "Totomaru",
+    "aliases": []
+  },
+  "fairy-tail-uosuke": {
+    "name": "Uosuke",
+    "aliases": []
+  },
+  "fairy-tail-velveno": {
+    "name": "Velveno",
+    "aliases": []
+  },
+  "fairy-tail-vidaldus-taka": {
+    "name": "Vidaldus Taka",
+    "aliases": []
+  },
+  "fairy-tail-vijeeter-ecor": {
+    "name": "Vijeeter Ecor",
+    "aliases": []
+  },
+  "fairy-tail-virgo": {
+    "name": "Virgo",
+    "aliases": []
+  },
+  "fairy-tail-vulcan": {
+    "name": "Vulcan",
+    "aliases": []
+  },
+  "fairy-tail-wahl-icht": {
+    "name": "Wahl Icht",
+    "aliases": []
+  },
+  "fairy-tail-wakaba-edolas": {
+    "name": "Wakaba (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-wakaba-mine": {
+    "name": "Wakaba Mine",
+    "aliases": []
+  },
+  "fairy-tail-wally-buchanan": {
+    "name": "Wally Buchanan",
+    "aliases": []
+  },
+  "fairy-tail-wan-chanzi": {
+    "name": "Wan Chanzi",
+    "aliases": []
+  },
+  "fairy-tail-warcry": {
+    "name": "Warcry",
+    "aliases": []
+  },
+  "fairy-tail-warren-edolas": {
+    "name": "Warren (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-warrod-sequen": {
+    "name": "Warrod Sequen",
+    "aliases": []
+  },
+  "fairy-tail-weisslogia": {
+    "name": "Weisslogia",
+    "aliases": []
+  },
+  "fairy-tail-wendy-edolas": {
+    "name": "Wendy (Edolas)",
+    "aliases": []
+  },
+  "fairy-tail-wolfheim": {
+    "name": "Wolfheim",
+    "aliases": []
+  },
+  "fairy-tail-wonderful-gocche": {
+    "name": "Wonderful Gocche",
+    "aliases": []
+  },
+  "fairy-tail-wraith": {
+    "name": "Wraith",
+    "aliases": []
+  },
+  "fairy-tail-writer": {
+    "name": "Writer",
+    "aliases": []
+  },
+  "fairy-tail-yajeel": {
+    "name": "Yajeel",
+    "aliases": []
+  },
+  "fairy-tail-yajima": {
+    "name": "Yajima",
+    "aliases": []
+  },
+  "fairy-tail-yeagar": {
+    "name": "Yeagar",
+    "aliases": []
+  },
+  "fairy-tail-yoko": {
+    "name": "Yoko",
+    "aliases": []
+  },
+  "fairy-tail-yomazu": {
+    "name": "Yomazu",
+    "aliases": []
+  },
+  "fairy-tail-younger-vanish-brother": {
+    "name": "Younger Vanish Brother",
+    "aliases": []
+  },
+  "fairy-tail-yuka-suzuki": {
+    "name": "Yuka Suzuki",
+    "aliases": []
+  },
+  "fairy-tail-yukino-aguria": {
+    "name": "Yukino Aguria",
+    "aliases": []
+  },
+  "fairy-tail-yury-dreyar": {
+    "name": "Yury Dreyar",
+    "aliases": []
+  },
+  "fairy-tail-zalty": {
+    "name": "Zalty",
+    "aliases": []
+  },
+  "fairy-tail-zancrow": {
+    "name": "Zancrow",
+    "aliases": []
+  },
+  "fairy-tail-zash-caine": {
+    "name": "Zash Caine",
+    "aliases": []
+  },
+  "fairy-tail-zato": {
+    "name": "Zato",
+    "aliases": []
+  },
+  "fairy-tail-zekua-melon": {
+    "name": "Zekua Melon",
+    "aliases": []
+  },
+  "fairy-tail-zera": {
+    "name": "Zera",
+    "aliases": []
+  },
+  "fairy-tail-zirconis": {
+    "name": "Zirconis",
+    "aliases": []
+  },
+  "fairy-tail-zoldeo": {
+    "name": "Zoldeo",
+    "aliases": []
+  },
+  "fairy-tail-clair": {
+    "name": "Éclair",
+    "aliases": []
+  },
+  "fairy-tail-haru-glory": {
+    "name": "Haru Glory",
+    "aliases": []
   }
 }

@@ -1,0 +1,550 @@
+{
+  "saiki-k-gintoki-sakata": {
+    "name": "Gintoki Sakata",
+    "aliases": []
+  },
+  "saiki-k-kusuo-saiki": {
+    "name": "Kusuo Saiki",
+    "aliases": []
+  },
+  "saiki-k-kagura": {
+    "name": "Kagura",
+    "aliases": []
+  },
+  "saiki-k-shun-kaidou": {
+    "name": "Shun Kaidou",
+    "aliases": []
+  },
+  "saiki-k-riki-nendou": {
+    "name": "Riki Nendou",
+    "aliases": []
+  },
+  "saiki-k-shinpachi-shimura": {
+    "name": "Shinpachi Shimura",
+    "aliases": []
+  },
+  "saiki-k-kokomi-teruhashi": {
+    "name": "Kokomi Teruhashi",
+    "aliases": []
+  },
+  "saiki-k-elizabeth": {
+    "name": "Elizabeth",
+    "aliases": []
+  },
+  "saiki-k-aren-kuboyasu": {
+    "name": "Aren Kuboyasu",
+    "aliases": []
+  },
+  "saiki-k-mikoto-aiura": {
+    "name": "Mikoto Aiura",
+    "aliases": []
+  },
+  "saiki-k-kineshi-hairo": {
+    "name": "Kineshi Hairo",
+    "aliases": []
+  },
+  "saiki-k-actor": {
+    "name": "Actor",
+    "aliases": []
+  },
+  "saiki-k-actress": {
+    "name": "Actress",
+    "aliases": []
+  },
+  "saiki-k-anpu": {
+    "name": "Anpu",
+    "aliases": []
+  },
+  "saiki-k-assistant": {
+    "name": "Assistant",
+    "aliases": []
+  },
+  "saiki-k-bruscorpion-jr": {
+    "name": "Bruscorpion Jr.",
+    "aliases": []
+  },
+  "saiki-k-susumu-busujima": {
+    "name": "Susumu Busujima",
+    "aliases": []
+  },
+  "saiki-k-uryoku-chouno": {
+    "name": "Uryoku Chouno",
+    "aliases": []
+  },
+  "saiki-k-clairvoyance-mikiko": {
+    "name": "Clairvoyance☆Mikiko",
+    "aliases": []
+  },
+  "saiki-k-cyborg-ciderman-ramune": {
+    "name": "Cyborg Ciderman Ramune",
+    "aliases": []
+  },
+  "saiki-k-akio-haruno": {
+    "name": "Akio Haruno",
+    "aliases": []
+  },
+  "saiki-k-hatakeyama-sensei": {
+    "name": "Hatakeyama-sensei",
+    "aliases": []
+  },
+  "saiki-k-kinsuke-honekawa": {
+    "name": "Kinsuke Honekawa",
+    "aliases": []
+  },
+  "saiki-k-hyakkimaru": {
+    "name": "Hyakkimaru",
+    "aliases": []
+  },
+  "saiki-k-kazuya-ikemi": {
+    "name": "Kazuya Ikemi",
+    "aliases": []
+  },
+  "saiki-k-yuuta-iridatsu": {
+    "name": "Yuuta Iridatsu",
+    "aliases": []
+  },
+  "saiki-k-yoriko-itano": {
+    "name": "Yoriko Itano",
+    "aliases": []
+  },
+  "saiki-k-jamie": {
+    "name": "Jamie",
+    "aliases": []
+  },
+  "saiki-k-janken-kid": {
+    "name": "Janken Kid",
+    "aliases": []
+  },
+  "saiki-k-hinsuke-kanda": {
+    "name": "Hinsuke Kanda",
+    "aliases": []
+  },
+  "saiki-k-bunta-kihachi": {
+    "name": "Bunta Kihachi",
+    "aliases": []
+  },
+  "saiki-k-kindergartener-a": {
+    "name": "Kindergartener A",
+    "aliases": []
+  },
+  "saiki-k-kindergartener-b": {
+    "name": "Kindergartener B",
+    "aliases": []
+  },
+  "saiki-k-kindergartener-c": {
+    "name": "Kindergartener C",
+    "aliases": []
+  },
+  "saiki-k-john-komatsu": {
+    "name": "John Komatsu",
+    "aliases": []
+  },
+  "saiki-k-tsuyoshi-kongou": {
+    "name": "Tsuyoshi Kongou",
+    "aliases": []
+  },
+  "saiki-k-takayuki-maeda": {
+    "name": "Takayuki Maeda",
+    "aliases": []
+  },
+  "saiki-k-maimai": {
+    "name": "Maimai",
+    "aliases": []
+  },
+  "saiki-k-arisu-makino": {
+    "name": "Arisu Makino",
+    "aliases": []
+  },
+  "saiki-k-mami-manager": {
+    "name": "Mami Manager",
+    "aliases": []
+  },
+  "saiki-k-baiku-manabe": {
+    "name": "Baiku Manabe",
+    "aliases": []
+  },
+  "saiki-k-ippei-matsuda": {
+    "name": "Ippei Matsuda",
+    "aliases": []
+  },
+  "saiki-k-matsuzaki": {
+    "name": "Matsuzaki",
+    "aliases": []
+  },
+  "saiki-k-john-mcmahon": {
+    "name": "John McMahon",
+    "aliases": []
+  },
+  "saiki-k-chisato-mera": {
+    "name": "Chisato Mera",
+    "aliases": []
+  },
+  "saiki-k-miiko": {
+    "name": "Miiko",
+    "aliases": []
+  },
+  "saiki-k-monster-l-ginger": {
+    "name": "Monster L. Ginger",
+    "aliases": []
+  },
+  "saiki-k-shuuji-murata": {
+    "name": "Shuuji Murata",
+    "aliases": []
+  },
+  "saiki-k-kousaku-nakamaru": {
+    "name": "Kousaku Nakamaru",
+    "aliases": []
+  },
+  "saiki-k-midori-nendou": {
+    "name": "Midori Nendou",
+    "aliases": []
+  },
+  "saiki-k-gokuya-onimatsu": {
+    "name": "Gokuya Onimatsu",
+    "aliases": []
+  },
+  "saiki-k-yuuji-ooshima": {
+    "name": "Yuuji Ooshima",
+    "aliases": []
+  },
+  "saiki-k-opening-act": {
+    "name": "Opening Act",
+    "aliases": []
+  },
+  "saiki-k-pushii": {
+    "name": "Pushii",
+    "aliases": []
+  },
+  "saiki-k-ramen-shop-manager": {
+    "name": "Ramen Shop Manager",
+    "aliases": []
+  },
+  "saiki-k-rinati": {
+    "name": "Rinati",
+    "aliases": []
+  },
+  "saiki-k-kumagorou-saiki": {
+    "name": "Kumagorou Saiki",
+    "aliases": []
+  },
+  "saiki-k-kuniharu-saiki": {
+    "name": "Kuniharu Saiki",
+    "aliases": []
+  },
+  "saiki-k-kumi-saiki": {
+    "name": "Kumi Saiki",
+    "aliases": []
+  },
+  "saiki-k-kuusuke-saiki": {
+    "name": "Kuusuke Saiki",
+    "aliases": []
+  },
+  "saiki-k-kurumi-saiki": {
+    "name": "Kurumi Saiki",
+    "aliases": []
+  },
+  "saiki-k-metori-saiko": {
+    "name": "Metori Saiko",
+    "aliases": []
+  },
+  "saiki-k-kouki-sawakita": {
+    "name": "Kouki Sawakita",
+    "aliases": []
+  },
+  "saiki-k-michael-scofield": {
+    "name": "Michael Scofield",
+    "aliases": []
+  },
+  "saiki-k-kyouka-shima": {
+    "name": "Kyouka Shima",
+    "aliases": []
+  },
+  "saiki-k-takeru-shinoda": {
+    "name": "Takeru Shinoda",
+    "aliases": []
+  },
+  "saiki-k-haruo-sugiyama": {
+    "name": "Haruo Sugiyama",
+    "aliases": []
+  },
+  "saiki-k-takahashi": {
+    "name": "Takahashi",
+    "aliases": []
+  },
+  "saiki-k-riki-takeuchi": {
+    "name": "Riki Takeuchi",
+    "aliases": []
+  },
+  "saiki-k-kenji-tanihara": {
+    "name": "Kenji Tanihara",
+    "aliases": []
+  },
+  "saiki-k-tennis-club-coach": {
+    "name": "Tennis Club Coach",
+    "aliases": []
+  },
+  "saiki-k-makoto-teruhashi": {
+    "name": "Makoto Teruhashi",
+    "aliases": []
+  },
+  "saiki-k-tom": {
+    "name": "Tom",
+    "aliases": []
+  },
+  "saiki-k-reita-toritsuka": {
+    "name": "Reita Toritsuka",
+    "aliases": []
+  },
+  "saiki-k-tv-host": {
+    "name": "TV Host",
+    "aliases": []
+  },
+  "saiki-k-voice-from-the-sky": {
+    "name": "Voice from the Sky",
+    "aliases": []
+  },
+  "saiki-k-kenta-yamagishi": {
+    "name": "Kenta Yamagishi",
+    "aliases": []
+  },
+  "saiki-k-jaga-yokota": {
+    "name": "Jaga Yokota",
+    "aliases": []
+  },
+  "saiki-k-young-lady": {
+    "name": "Young Lady",
+    "aliases": []
+  },
+  "saiki-k-chiyo-yumehara": {
+    "name": "Chiyo Yumehara",
+    "aliases": []
+  },
+  "saiki-k-zorube": {
+    "name": "Zorube",
+    "aliases": []
+  },
+  "saiki-k-abe": {
+    "name": "Abe",
+    "aliases": []
+  },
+  "saiki-k-agawa": {
+    "name": "Agawa",
+    "aliases": []
+  },
+  "saiki-k-touma-akechi": {
+    "name": "Touma Akechi",
+    "aliases": []
+  },
+  "saiki-k-byakuya-amagi": {
+    "name": "Byakuya Amagi",
+    "aliases": []
+  },
+  "saiki-k-andou": {
+    "name": "Andou",
+    "aliases": []
+  },
+  "saiki-k-broom-user": {
+    "name": "Broom User",
+    "aliases": []
+  },
+  "saiki-k-debt-collector": {
+    "name": "Debt Collector",
+    "aliases": []
+  },
+  "saiki-k-eland": {
+    "name": "Eland",
+    "aliases": []
+  },
+  "saiki-k-enokida": {
+    "name": "Enokida",
+    "aliases": []
+  },
+  "saiki-k-fukutoku": {
+    "name": "Fukutoku",
+    "aliases": []
+  },
+  "saiki-k-hiroshi-gomi": {
+    "name": "Hiroshi Gomi",
+    "aliases": []
+  },
+  "saiki-k-ken-haganeno": {
+    "name": "Ken Haganeno",
+    "aliases": []
+  },
+  "saiki-k-bungo-higashino": {
+    "name": "Bungo Higashino",
+    "aliases": []
+  },
+  "saiki-k-izumi": {
+    "name": "Izumi",
+    "aliases": []
+  },
+  "saiki-k-manako-jouten": {
+    "name": "Manako Jouten",
+    "aliases": []
+  },
+  "saiki-k-sora-kaidou": {
+    "name": "Sora Kaidou",
+    "aliases": []
+  },
+  "saiki-k-toki-kaidou": {
+    "name": "Toki Kaidou",
+    "aliases": []
+  },
+  "saiki-k-shouzou-kameima": {
+    "name": "Shouzou Kameima",
+    "aliases": []
+  },
+  "saiki-k-kazunao-kanno": {
+    "name": "Kazunao Kanno",
+    "aliases": []
+  },
+  "saiki-k-fumi-kasai": {
+    "name": "Fumi Kasai",
+    "aliases": []
+  },
+  "saiki-k-kasamatsu": {
+    "name": "Kasamatsu",
+    "aliases": []
+  },
+  "saiki-k-ken": {
+    "name": "Ken",
+    "aliases": []
+  },
+  "saiki-k-takurou-kimura": {
+    "name": "Takurou Kimura",
+    "aliases": []
+  },
+  "saiki-k-mitsuru-kongouchi": {
+    "name": "Mitsuru Kongouchi",
+    "aliases": []
+  },
+  "saiki-k-kumiko": {
+    "name": "Kumiko",
+    "aliases": []
+  },
+  "saiki-k-jouji-kumogata": {
+    "name": "Jouji Kumogata",
+    "aliases": []
+  },
+  "saiki-k-kuramochi": {
+    "name": "Kuramochi",
+    "aliases": []
+  },
+  "saiki-k-kurisu": {
+    "name": "Kurisu",
+    "aliases": []
+  },
+  "saiki-k-matsumura": {
+    "name": "Matsumura",
+    "aliases": []
+  },
+  "saiki-k-matsutani": {
+    "name": "Matsutani",
+    "aliases": []
+  },
+  "saiki-k-kiyoshi-mera": {
+    "name": "Kiyoshi Mera",
+    "aliases": []
+  },
+  "saiki-k-aiko-mikami": {
+    "name": "Aiko Mikami",
+    "aliases": []
+  },
+  "saiki-k-miyabe": {
+    "name": "Miyabe",
+    "aliases": []
+  },
+  "saiki-k-shouko-murakami": {
+    "name": "Shouko Murakami",
+    "aliases": []
+  },
+  "saiki-k-namekawa": {
+    "name": "Namekawa",
+    "aliases": []
+  },
+  "saiki-k-okajima": {
+    "name": "Okajima",
+    "aliases": []
+  },
+  "saiki-k-organizer": {
+    "name": "Organizer",
+    "aliases": []
+  },
+  "saiki-k-peanuts-ueda": {
+    "name": "Peanuts Ueda",
+    "aliases": []
+  },
+  "saiki-k-imu-rifuta": {
+    "name": "Imu Rifuta",
+    "aliases": []
+  },
+  "saiki-k-sacchi": {
+    "name": "Sacchi",
+    "aliases": []
+  },
+  "saiki-k-hiroshi-satou": {
+    "name": "Hiroshi Satou",
+    "aliases": []
+  },
+  "saiki-k-maki-shiiko": {
+    "name": "Maki Shiiko",
+    "aliases": []
+  },
+  "saiki-k-fudekichi-shiragami": {
+    "name": "Fudekichi Shiragami",
+    "aliases": []
+  },
+  "saiki-k-silent-cyborg-protagonist": {
+    "name": "Silent Cyborg Protagonist",
+    "aliases": []
+  },
+  "saiki-k-sugawara": {
+    "name": "Sugawara",
+    "aliases": []
+  },
+  "saiki-k-suzuki": {
+    "name": "Suzuki",
+    "aliases": []
+  },
+  "saiki-k-takamiya": {
+    "name": "Takamiya",
+    "aliases": []
+  },
+  "saiki-k-takashi": {
+    "name": "Takashi",
+    "aliases": []
+  },
+  "saiki-k-takeru": {
+    "name": "Takeru",
+    "aliases": []
+  },
+  "saiki-k-tanaka": {
+    "name": "Tanaka",
+    "aliases": []
+  },
+  "saiki-k-tashiro": {
+    "name": "Tashiro",
+    "aliases": []
+  },
+  "saiki-k-ushimitsu": {
+    "name": "Ushimitsu",
+    "aliases": []
+  },
+  "saiki-k-venus-tsukiko": {
+    "name": "Venus Tsukiko",
+    "aliases": []
+  },
+  "saiki-k-warp": {
+    "name": "Warp",
+    "aliases": []
+  },
+  "saiki-k-takumi-iguchi": {
+    "name": "Takumi Iguchi",
+    "aliases": []
+  },
+  "saiki-k-hii-suzumiya": {
+    "name": "Hii Suzumiya",
+    "aliases": []
+  }
+}
