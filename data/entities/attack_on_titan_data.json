@@ -1,0 +1,128 @@
+{
+  "eren-yeager": {
+    "name": "Eren Yeager",
+    "aliases": [
+      "Eren Jaeger",
+      "Yeager Eren",
+      "Eren"
+    ]
+  },
+  "levi-ackerman": {
+    "name": "Levi Ackerman",
+    "aliases": [
+      "Ackerman Levi",
+      "Levi"
+    ]
+  },
+  "mikasa-ackerman": {
+    "name": "Mikasa Ackerman",
+    "aliases": [
+      "Ackerman Mikasa",
+      "Mikasa"
+    ]
+  },
+  "armin-arlert": {
+    "name": "Armin Arlert",
+    "aliases": [
+      "Arlert Armin",
+      "Armin",
+      "Arlert"
+    ]
+  },
+  "sasha-blouse": {
+    "name": "Sasha Blouse",
+    "aliases": [
+      "Sasha Braus",
+      "Blouse Sasha",
+      "Sasha",
+      "Blouse"
+    ]
+  },
+  "erwin-smith": {
+    "name": "Erwin Smith",
+    "aliases": [
+      "Smith Erwin",
+      "Erwin",
+      "Smith"
+    ]
+  },
+  "marco-bott": {
+    "name": "Marco Bott",
+    "aliases": [
+      "Bott Marco",
+      "Marco",
+      "Bott"
+    ]
+  },
+  "hitch-dreyse": {
+    "name": "Hitch Dreyse",
+    "aliases": [
+      "Dreyse Hitch",
+      "Hitch",
+      "Dreyse"
+    ]
+  },
+  "moblit-berner": {
+    "name": "Moblit Berner",
+    "aliases": [
+      "Berner Moblit",
+      "Moblit",
+      "Berner"
+    ]
+  },
+  "rico-brzenska": {
+    "name": "Rico Brzenska",
+    "aliases": [
+      "Brzenska Rico",
+      "Rico",
+      "Brzenska"
+    ]
+  },
+  "reiner-braun": {
+    "name": "Reiner Braun",
+    "aliases": [
+      "Braun Reiner",
+      "Reiner",
+      "Braun"
+    ]
+  },
+  "annie-leonhart": {
+    "name": "Annie Leonhart",
+    "aliases": [
+      "Leonhart Annie",
+      "Annie",
+      "Leonhart"
+    ]
+  },
+  "hange-zoe": {
+    "name": "Hange Zoe",
+    "aliases": [
+      "Zoe Hange",
+      "Hange",
+      "Zoe"
+    ]
+  },
+  "historia-reiss": {
+    "name": "Historia Reiss",
+    "aliases": [
+      "Reiss Historia",
+      "Historia",
+      "Reiss"
+    ]
+  },
+  "zeke-yeager": {
+    "name": "Zeke Yeager",
+    "aliases": [
+      "Yeager Zeke",
+      "Zeke"
+    ]
+  },
+  "jean-kirstein": {
+    "name": "Jean Kirstein",
+    "aliases": [
+      "Kirstein Jean",
+      "Jean",
+      "Kirstein"
+    ]
+  }
+}

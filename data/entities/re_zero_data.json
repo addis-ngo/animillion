@@ -1,0 +1,87 @@
+{
+  "subaru-natsuki": {
+    "name": "Subaru Natsuki",
+    "aliases": [
+      "Natsuki Subaru",
+      "Subaru",
+      "Natsuki"
+    ]
+  },
+  "rem-re-zero": {
+    "name": "Rem",
+    "aliases": []
+  },
+  "emilia": {
+    "name": "Emilia",
+    "aliases": []
+  },
+  "ram": {
+    "name": "Ram",
+    "aliases": []
+  },
+  "beatrice": {
+    "name": "Beatrice",
+    "aliases": []
+  },
+  "echidna": {
+    "name": "Echidna",
+    "aliases": []
+  },
+  "otto-suwen": {
+    "name": "Otto Suwen",
+    "aliases": [
+      "Suwen Otto",
+      "Otto",
+      "Suwen"
+    ]
+  },
+  "felix-argyle": {
+    "name": "Felix Argyle",
+    "aliases": [
+      "Ferris",
+      "Argyle Felix",
+      "Felix",
+      "Argyle"
+    ]
+  },
+  "petra-leyte": {
+    "name": "Petra Leyte",
+    "aliases": [
+      "Leyte Petra",
+      "Petra",
+      "Leyte"
+    ]
+  },
+  "old-man-rom": {
+    "name": "Old Man Rom",
+    "aliases": [
+      "Rom"
+    ]
+  },
+  "puck": {
+    "name": "Puck",
+    "aliases": []
+  },
+  "roswaal-l-mathers": {
+    "name": "Roswaal L Mathers",
+    "aliases": [
+      "Roswaal"
+    ]
+  },
+  "reinhard-van-astrea": {
+    "name": "Reinhard van Astrea",
+    "aliases": [
+      "Reinhard"
+    ]
+  },
+  "rintaro-okabe": {
+    "name": "Rintaro Okabe",
+    "aliases": [
+      "Okarin",
+      "Hououin Kyouma",
+      "Okabe Rintaro",
+      "Rintaro",
+      "Okabe"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "kurisu-makise": {
+    "name": "Kurisu Makise",
+    "aliases": [
+      "Christina",
+      "Makise Kurisu",
+      "Kurisu",
+      "Makise"
+    ]
+  },
+  "mayuri-shiina": {
+    "name": "Mayuri Shiina",
+    "aliases": [
+      "Shiina Mayuri",
+      "Mayuri",
+      "Shiina"
+    ]
+  },
+  "itaru-hashida": {
+    "name": "Itaru Hashida",
+    "aliases": [
+      "Daru",
+      "Hashida Itaru",
+      "Itaru",
+      "Hashida"
+    ]
+  },
+  "suzuha-amane": {
+    "name": "Suzuha Amane",
+    "aliases": [
+      "Amane Suzuha",
+      "Suzuha",
+      "Amane"
+    ]
+  },
+  "moeka-kiryu": {
+    "name": "Moeka Kiryu",
+    "aliases": [
+      "Kiryu Moeka",
+      "Moeka",
+      "Kiryu"
+    ]
+  },
+  "luka-urushibara": {
+    "name": "Luka Urushibara",
+    "aliases": [
+      "Ruka",
+      "Urushibara Luka",
+      "Luka",
+      "Urushibara"
+    ]
+  },
+  "faris-nyannyan": {
+    "name": "Faris NyanNyan",
+    "aliases": [
+      "Rumiho Akiha",
+      "NyanNyan Faris",
+      "Faris",
+      "NyanNyan"
+    ]
+  },
+  "yugo-tennouji": {
+    "name": "Yugo Tennouji",
+    "aliases": [
+      "Mr Braun",
+      "Tennouji Yugo",
+      "Yugo"
+    ]
+  },
+  "nae-tennouji": {
+    "name": "Nae Tennouji",
+    "aliases": [
+      "Tennouji Nae",
+      "Nae"
+    ]
+  },
+  "shinji-ikari": {
+    "name": "Shinji Ikari",
+    "aliases": [
+      "Ikari Shinji",
+      "Shinji"
+    ]
+  }
+}

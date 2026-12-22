@@ -1,0 +1,46 @@
+{
+  "thorfinn": {
+    "name": "Thorfinn",
+    "aliases": []
+  },
+  "askeladd": {
+    "name": "Askeladd",
+    "aliases": []
+  },
+  "thors": {
+    "name": "Thors",
+    "aliases": []
+  },
+  "canute": {
+    "name": "Canute",
+    "aliases": []
+  },
+  "thorkell": {
+    "name": "Thorkell",
+    "aliases": []
+  },
+  "einar": {
+    "name": "Einar",
+    "aliases": []
+  },
+  "leif-erikson": {
+    "name": "Leif Erikson",
+    "aliases": [
+      "Erikson Leif",
+      "Leif",
+      "Erikson"
+    ]
+  },
+  "bjorn": {
+    "name": "Bjorn",
+    "aliases": []
+  },
+  "arnheid": {
+    "name": "Arnheid",
+    "aliases": []
+  },
+  "snake": {
+    "name": "Snake",
+    "aliases": []
+  }
+}

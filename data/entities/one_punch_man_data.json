@@ -1,0 +1,60 @@
+{
+  "saitama": {
+    "name": "Saitama",
+    "aliases": []
+  },
+  "genos": {
+    "name": "Genos",
+    "aliases": []
+  },
+  "garou": {
+    "name": "Garou",
+    "aliases": [
+      "Garo"
+    ]
+  },
+  "tatsumaki": {
+    "name": "Tatsumaki",
+    "aliases": [
+      "Terrible Tornado"
+    ]
+  },
+  "king": {
+    "name": "King",
+    "aliases": []
+  },
+  "fubuki": {
+    "name": "Fubuki",
+    "aliases": [
+      "Hellish Blizzard"
+    ]
+  },
+  "mumen-rider": {
+    "name": "Mumen Rider",
+    "aliases": [
+      "Rider Mumen",
+      "Mumen",
+      "Rider"
+    ]
+  },
+  "speed-o-sound-sonic": {
+    "name": "Speed-o'-Sound Sonic",
+    "aliases": [
+      "Sonic",
+      "Sonic Speed-o'-Sound",
+      "Speed-o'-Sound"
+    ]
+  },
+  "stinger": {
+    "name": "Stinger",
+    "aliases": []
+  },
+  "lightning-max": {
+    "name": "Lightning Max",
+    "aliases": [
+      "Max Lightning",
+      "Lightning",
+      "Max"
+    ]
+  }
+}

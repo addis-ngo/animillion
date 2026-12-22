@@ -1,0 +1,62 @@
+{
+  "fire-type": {
+    "name": "Fire",
+    "aliases": []
+  },
+  "water-type": {
+    "name": "Water",
+    "aliases": []
+  },
+  "grass-type": {
+    "name": "Grass",
+    "aliases": []
+  },
+  "electric-type": {
+    "name": "Electric",
+    "aliases": []
+  },
+  "psychic-type": {
+    "name": "Psychic",
+    "aliases": []
+  },
+  "dragon-type": {
+    "name": "Dragon",
+    "aliases": []
+  },
+  "normal-type": {
+    "name": "Normal",
+    "aliases": []
+  },
+  "flying-type": {
+    "name": "Flying",
+    "aliases": []
+  },
+  "ice-type": {
+    "name": "Ice",
+    "aliases": []
+  },
+  "ground-type": {
+    "name": "Ground",
+    "aliases": []
+  },
+  "rock-type": {
+    "name": "Rock",
+    "aliases": []
+  },
+  "fighting-type": {
+    "name": "Fighting",
+    "aliases": []
+  },
+  "ghost-type": {
+    "name": "Ghost",
+    "aliases": []
+  },
+  "poison-type": {
+    "name": "Poison",
+    "aliases": []
+  },
+  "bug-type": {
+    "name": "Bug",
+    "aliases": []
+  }
+}

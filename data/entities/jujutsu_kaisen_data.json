@@ -1,0 +1,139 @@
+{
+  "satoru-gojo": {
+    "name": "Satoru Gojo",
+    "aliases": [
+      "Gojou",
+      "Gojo Satoru",
+      "Satoru",
+      "Gojo"
+    ]
+  },
+  "yuji-itadori": {
+    "name": "Yuji Itadori",
+    "aliases": [
+      "Yuuji",
+      "Itadori Yuji",
+      "Yuji",
+      "Itadori"
+    ]
+  },
+  "megumi-fushiguro": {
+    "name": "Megumi Fushiguro",
+    "aliases": [
+      "Fushiguro Megumi",
+      "Megumi"
+    ]
+  },
+  "ryomen-sukuna": {
+    "name": "Ryomen Sukuna",
+    "aliases": [
+      "Sukuna"
+    ]
+  },
+  "nobara-kugisaki": {
+    "name": "Nobara Kugisaki",
+    "aliases": [
+      "Kugisaki Nobara",
+      "Nobara",
+      "Kugisaki"
+    ]
+  },
+  "kento-nanami": {
+    "name": "Kento Nanami",
+    "aliases": [
+      "Nanami Kento",
+      "Kento",
+      "Nanami"
+    ]
+  },
+  "kasumi-miwa": {
+    "name": "Kasumi Miwa",
+    "aliases": [
+      "Miwa Kasumi",
+      "Kasumi",
+      "Miwa"
+    ]
+  },
+  "utahime-iori": {
+    "name": "Utahime Iori",
+    "aliases": [
+      "Iori Utahime",
+      "Utahime",
+      "Iori"
+    ]
+  },
+  "akari-nitta": {
+    "name": "Akari Nitta",
+    "aliases": [
+      "Nitta Akari",
+      "Akari",
+      "Nitta"
+    ]
+  },
+  "takuma-ino": {
+    "name": "Takuma Ino",
+    "aliases": [
+      "Ino Takuma",
+      "Takuma",
+      "Ino"
+    ]
+  },
+  "yuta-okkotsu": {
+    "name": "Yuta Okkotsu",
+    "aliases": [
+      "Okkotsu Yuta",
+      "Yuta",
+      "Okkotsu"
+    ]
+  },
+  "maki-zenin": {
+    "name": "Maki Zenin",
+    "aliases": [
+      "Zenin Maki",
+      "Maki"
+    ]
+  },
+  "suguru-geto": {
+    "name": "Suguru Geto",
+    "aliases": [
+      "Geto Suguru",
+      "Suguru",
+      "Geto"
+    ]
+  },
+  "toji-fushiguro": {
+    "name": "Toji Fushiguro",
+    "aliases": [
+      "Fushiguro Toji",
+      "Toji"
+    ]
+  },
+  "aoi-todo": {
+    "name": "Aoi Todo",
+    "aliases": [
+      "Todo Aoi",
+      "Aoi",
+      "Todo"
+    ]
+  },
+  "toge-inumaki": {
+    "name": "Toge Inumaki",
+    "aliases": [
+      "Inumaki Toge",
+      "Toge",
+      "Inumaki"
+    ]
+  },
+  "panda": {
+    "name": "Panda",
+    "aliases": []
+  },
+  "mahito": {
+    "name": "Mahito",
+    "aliases": []
+  },
+  "choso": {
+    "name": "Choso",
+    "aliases": []
+  }
+}

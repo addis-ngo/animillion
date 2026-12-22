@@ -1,0 +1,81 @@
+{
+  "usagi-tsukino": {
+    "name": "Usagi Tsukino",
+    "aliases": [
+      "Sailor Moon",
+      "Serena",
+      "Tsukino Usagi",
+      "Usagi",
+      "Tsukino"
+    ]
+  },
+  "mamoru-chiba": {
+    "name": "Mamoru Chiba",
+    "aliases": [
+      "Tuxedo Mask",
+      "Chiba Mamoru",
+      "Mamoru",
+      "Chiba"
+    ]
+  },
+  "ami-mizuno": {
+    "name": "Ami Mizuno",
+    "aliases": [
+      "Sailor Mercury",
+      "Mizuno Ami",
+      "Ami",
+      "Mizuno"
+    ]
+  },
+  "rei-hino": {
+    "name": "Rei Hino",
+    "aliases": [
+      "Sailor Mars",
+      "Hino Rei",
+      "Rei",
+      "Hino"
+    ]
+  },
+  "makoto-kino": {
+    "name": "Makoto Kino",
+    "aliases": [
+      "Sailor Jupiter",
+      "Kino Makoto",
+      "Makoto",
+      "Kino"
+    ]
+  },
+  "minako-aino": {
+    "name": "Minako Aino",
+    "aliases": [
+      "Sailor Venus",
+      "Aino Minako",
+      "Minako",
+      "Aino"
+    ]
+  },
+  "luna": {
+    "name": "Luna",
+    "aliases": []
+  },
+  "artemis": {
+    "name": "Artemis",
+    "aliases": []
+  },
+  "naru-osaka": {
+    "name": "Naru Osaka",
+    "aliases": [
+      "Osaka Naru",
+      "Naru",
+      "Osaka"
+    ]
+  },
+  "umino-gurio": {
+    "name": "Umino Gurio",
+    "aliases": [
+      "Gurio Umino",
+      "Umino",
+      "Gurio"
+    ]
+  }
+}

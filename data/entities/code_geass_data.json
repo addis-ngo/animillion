@@ -1,0 +1,71 @@
+{
+  "lelouch-lamperouge": {
+    "name": "Lelouch Lamperouge",
+    "aliases": [
+      "Lelouch vi Britannia",
+      "Zero",
+      "Lamperouge Lelouch",
+      "Lelouch"
+    ]
+  },
+  "c-c": {
+    "name": "C.C.",
+    "aliases": []
+  },
+  "suzaku-kururugi": {
+    "name": "Suzaku Kururugi",
+    "aliases": [
+      "Kururugi Suzaku",
+      "Suzaku",
+      "Kururugi"
+    ]
+  },
+  "kallen-stadtfeld": {
+    "name": "Kallen Stadtfeld",
+    "aliases": [
+      "Kallen Kozuki",
+      "Stadtfeld Kallen",
+      "Kallen",
+      "Stadtfeld"
+    ]
+  },
+  "nunnally-lamperouge": {
+    "name": "Nunnally Lamperouge",
+    "aliases": [
+      "Lamperouge Nunnally",
+      "Nunnally"
+    ]
+  },
+  "euphemia-li-britannia": {
+    "name": "Euphemia li Britannia",
+    "aliases": []
+  },
+  "jeremiah-gottwald": {
+    "name": "Jeremiah Gottwald",
+    "aliases": [
+      "Gottwald Jeremiah",
+      "Jeremiah",
+      "Gottwald"
+    ]
+  },
+  "cornelia-li-britannia": {
+    "name": "Cornelia li Britannia",
+    "aliases": []
+  },
+  "shirley-fenette": {
+    "name": "Shirley Fenette",
+    "aliases": [
+      "Fenette Shirley",
+      "Shirley",
+      "Fenette"
+    ]
+  },
+  "milly-ashford": {
+    "name": "Milly Ashford",
+    "aliases": [
+      "Ashford Milly",
+      "Milly",
+      "Ashford"
+    ]
+  }
+}

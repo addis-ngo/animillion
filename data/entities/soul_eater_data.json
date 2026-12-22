@@ -1,0 +1,65 @@
+{
+  "maka-albarn": {
+    "name": "Maka Albarn",
+    "aliases": [
+      "Albarn Maka",
+      "Maka"
+    ]
+  },
+  "soul-evans": {
+    "name": "Soul Evans",
+    "aliases": [
+      "Soul Eater",
+      "Evans Soul",
+      "Evans"
+    ]
+  },
+  "death-the-kid": {
+    "name": "Death the Kid",
+    "aliases": [
+      "Kid"
+    ]
+  },
+  "black-star": {
+    "name": "Black Star",
+    "aliases": []
+  },
+  "tsubaki-nakatsukasa": {
+    "name": "Tsubaki Nakatsukasa",
+    "aliases": [
+      "Nakatsukasa Tsubaki",
+      "Tsubaki",
+      "Nakatsukasa"
+    ]
+  },
+  "crona": {
+    "name": "Crona",
+    "aliases": []
+  },
+  "liz-thompson": {
+    "name": "Liz Thompson",
+    "aliases": [
+      "Elizabeth Thompson",
+      "Thompson Liz",
+      "Liz"
+    ]
+  },
+  "patty-thompson": {
+    "name": "Patty Thompson",
+    "aliases": [
+      "Patricia Thompson",
+      "Thompson Patty",
+      "Patty"
+    ]
+  },
+  "spirit-albarn": {
+    "name": "Spirit Albarn",
+    "aliases": [
+      "Albarn Spirit"
+    ]
+  },
+  "blair": {
+    "name": "Blair",
+    "aliases": []
+  }
+}

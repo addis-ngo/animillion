@@ -1,0 +1,50 @@
+{
+  "yusuke-urameshi": {
+    "name": "Yusuke Urameshi",
+    "aliases": [
+      "Urameshi Yusuke",
+      "Yusuke",
+      "Urameshi"
+    ]
+  },
+  "hiei": {
+    "name": "Hiei",
+    "aliases": []
+  },
+  "kurama": {
+    "name": "Kurama",
+    "aliases": []
+  },
+  "kazuma-kuwabara": {
+    "name": "Kazuma Kuwabara",
+    "aliases": [
+      "Kuwabara Kazuma",
+      "Kazuma",
+      "Kuwabara"
+    ]
+  },
+  "botan": {
+    "name": "Botan",
+    "aliases": []
+  },
+  "genkai": {
+    "name": "Genkai",
+    "aliases": []
+  },
+  "koenma": {
+    "name": "Koenma",
+    "aliases": []
+  },
+  "yukina": {
+    "name": "Yukina",
+    "aliases": []
+  },
+  "jin": {
+    "name": "Jin",
+    "aliases": []
+  },
+  "chu": {
+    "name": "Chu",
+    "aliases": []
+  }
+}

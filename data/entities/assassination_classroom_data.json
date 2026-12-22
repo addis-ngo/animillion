@@ -1,0 +1,74 @@
+{
+  "koro-sensei": {
+    "name": "Koro-sensei",
+    "aliases": []
+  },
+  "nagisa-shiota": {
+    "name": "Nagisa Shiota",
+    "aliases": [
+      "Shiota Nagisa",
+      "Nagisa",
+      "Shiota"
+    ]
+  },
+  "karma-akabane": {
+    "name": "Karma Akabane",
+    "aliases": [
+      "Akabane Karma",
+      "Karma",
+      "Akabane"
+    ]
+  },
+  "kaede-kayano": {
+    "name": "Kaede Kayano",
+    "aliases": [
+      "Kayano Kaede",
+      "Kaede",
+      "Kayano"
+    ]
+  },
+  "tadaomi-karasuma": {
+    "name": "Tadaomi Karasuma",
+    "aliases": [
+      "Karasuma Tadaomi",
+      "Tadaomi",
+      "Karasuma"
+    ]
+  },
+  "irina-jelavic": {
+    "name": "Irina Jelavic",
+    "aliases": [
+      "Jelavic Irina",
+      "Irina",
+      "Jelavic"
+    ]
+  },
+  "ritsu": {
+    "name": "Ritsu",
+    "aliases": []
+  },
+  "ryunosuke-chiba": {
+    "name": "Ryunosuke Chiba",
+    "aliases": [
+      "Chiba Ryunosuke",
+      "Ryunosuke",
+      "Chiba"
+    ]
+  },
+  "manami-okuda": {
+    "name": "Manami Okuda",
+    "aliases": [
+      "Okuda Manami",
+      "Manami",
+      "Okuda"
+    ]
+  },
+  "hiroto-maehara": {
+    "name": "Hiroto Maehara",
+    "aliases": [
+      "Maehara Hiroto",
+      "Hiroto",
+      "Maehara"
+    ]
+  }
+}

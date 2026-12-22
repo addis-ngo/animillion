@@ -1,0 +1,74 @@
+{
+  "asta": {
+    "name": "Asta",
+    "aliases": []
+  },
+  "yuno": {
+    "name": "Yuno",
+    "aliases": []
+  },
+  "yami-sukehiro": {
+    "name": "Yami Sukehiro",
+    "aliases": [
+      "Sukehiro Yami",
+      "Yami",
+      "Sukehiro"
+    ]
+  },
+  "noelle-silva": {
+    "name": "Noelle Silva",
+    "aliases": [
+      "Silva Noelle",
+      "Noelle",
+      "Silva"
+    ]
+  },
+  "mimosa-vermillion": {
+    "name": "Mimosa Vermillion",
+    "aliases": [
+      "Vermillion Mimosa",
+      "Mimosa",
+      "Vermillion"
+    ]
+  },
+  "julius-novachrono": {
+    "name": "Julius Novachrono",
+    "aliases": [
+      "Novachrono Julius",
+      "Julius",
+      "Novachrono"
+    ]
+  },
+  "finral-roulacase": {
+    "name": "Finral Roulacase",
+    "aliases": [
+      "Roulacase Finral",
+      "Finral",
+      "Roulacase"
+    ]
+  },
+  "gordon-agrippa": {
+    "name": "Gordon Agrippa",
+    "aliases": [
+      "Agrippa Gordon",
+      "Gordon",
+      "Agrippa"
+    ]
+  },
+  "sekke-bronzazza": {
+    "name": "Sekke Bronzazza",
+    "aliases": [
+      "Bronzazza Sekke",
+      "Sekke",
+      "Bronzazza"
+    ]
+  },
+  "magna-swing": {
+    "name": "Magna Swing",
+    "aliases": [
+      "Swing Magna",
+      "Magna",
+      "Swing"
+    ]
+  }
+}

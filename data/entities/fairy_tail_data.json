@@ -1,0 +1,78 @@
+{
+  "natsu-dragneel": {
+    "name": "Natsu Dragneel",
+    "aliases": [
+      "Dragneel Natsu",
+      "Natsu",
+      "Dragneel"
+    ]
+  },
+  "lucy-heartfilia": {
+    "name": "Lucy Heartfilia",
+    "aliases": [
+      "Heartfilia Lucy",
+      "Lucy",
+      "Heartfilia"
+    ]
+  },
+  "erza-scarlet": {
+    "name": "Erza Scarlet",
+    "aliases": [
+      "Scarlet Erza",
+      "Erza",
+      "Scarlet"
+    ]
+  },
+  "gray-fullbuster": {
+    "name": "Gray Fullbuster",
+    "aliases": [
+      "Fullbuster Gray",
+      "Gray",
+      "Fullbuster"
+    ]
+  },
+  "happy": {
+    "name": "Happy",
+    "aliases": []
+  },
+  "wendy-marvell": {
+    "name": "Wendy Marvell",
+    "aliases": [
+      "Marvell Wendy",
+      "Wendy",
+      "Marvell"
+    ]
+  },
+  "gajeel-redfox": {
+    "name": "Gajeel Redfox",
+    "aliases": [
+      "Redfox Gajeel",
+      "Gajeel",
+      "Redfox"
+    ]
+  },
+  "juvia-lockser": {
+    "name": "Juvia Lockser",
+    "aliases": [
+      "Lockser Juvia",
+      "Juvia",
+      "Lockser"
+    ]
+  },
+  "max-alors": {
+    "name": "Max Alors",
+    "aliases": [
+      "Alors Max",
+      "Max",
+      "Alors"
+    ]
+  },
+  "warren-rocko": {
+    "name": "Warren Rocko",
+    "aliases": [
+      "Rocko Warren",
+      "Warren",
+      "Rocko"
+    ]
+  }
+}

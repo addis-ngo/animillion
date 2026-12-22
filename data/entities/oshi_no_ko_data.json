@@ -1,30 +1,6 @@
 {
-  "oshi-no-ko-ai-hoshino": {
-    "name": "Ai Hoshino",
-    "aliases": []
-  },
-  "oshi-no-ko-aqua-hoshino": {
-    "name": "Aqua Hoshino",
-    "aliases": []
-  },
-  "oshi-no-ko-ruby-hoshino": {
-    "name": "Ruby Hoshino",
-    "aliases": []
-  },
-  "oshi-no-ko-kana-arima": {
-    "name": "Kana Arima",
-    "aliases": []
-  },
-  "oshi-no-ko-akane-kurokawa": {
-    "name": "Akane Kurokawa",
-    "aliases": []
-  },
   "oshi-no-ko-mem-cho": {
     "name": "Mem-cho",
-    "aliases": []
-  },
-  "oshi-no-ko-miyako-saito": {
-    "name": "Miyako Saito",
     "aliases": []
   },
   "oshi-no-ko-ichigo-saito": {
@@ -57,14 +33,6 @@
   },
   "oshi-no-ko-sakuya-kamoshida": {
     "name": "Sakuya Kamoshida",
-    "aliases": []
-  },
-  "oshi-no-ko-minami-kotobuki": {
-    "name": "Minami Kotobuki",
-    "aliases": []
-  },
-  "oshi-no-ko-frill-shiranui": {
-    "name": "Frill Shiranui",
     "aliases": []
   },
   "oshi-no-ko-yuki-sumi": {
@@ -102,5 +70,79 @@
   "oshi-no-ko-anemone-monemone": {
     "name": "Anemone Monemone",
     "aliases": []
+  },
+  "ai-hoshino": {
+    "name": "Ai Hoshino",
+    "aliases": [
+      "Hoshino Ai",
+      "Ai"
+    ]
+  },
+  "aqua-hoshino": {
+    "name": "Aqua Hoshino",
+    "aliases": [
+      "Aquamarine Hoshino",
+      "Hoshino Aqua",
+      "Aqua"
+    ]
+  },
+  "ruby-hoshino": {
+    "name": "Ruby Hoshino",
+    "aliases": [
+      "Hoshino Ruby",
+      "Ruby"
+    ]
+  },
+  "kana-arima": {
+    "name": "Kana Arima",
+    "aliases": [
+      "Arima Kana",
+      "Kana",
+      "Arima"
+    ]
+  },
+  "akane-kurokawa": {
+    "name": "Akane Kurokawa",
+    "aliases": [
+      "Kurokawa Akane",
+      "Akane",
+      "Kurokawa"
+    ]
+  },
+  "mem-cho": {
+    "name": "Mem-Cho",
+    "aliases": []
+  },
+  "miyako-saito": {
+    "name": "Miyako Saito",
+    "aliases": [
+      "Saito Miyako",
+      "Miyako",
+      "Saito"
+    ]
+  },
+  "taishi-gotanda": {
+    "name": "Taishi Gotanda",
+    "aliases": [
+      "Gotanda Taishi",
+      "Taishi",
+      "Gotanda"
+    ]
+  },
+  "frill-shiranui": {
+    "name": "Frill Shiranui",
+    "aliases": [
+      "Shiranui Frill",
+      "Frill",
+      "Shiranui"
+    ]
+  },
+  "minami-kotobuki": {
+    "name": "Minami Kotobuki",
+    "aliases": [
+      "Kotobuki Minami",
+      "Minami",
+      "Kotobuki"
+    ]
   }
 }

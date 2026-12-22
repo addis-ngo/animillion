@@ -1,0 +1,83 @@
+{
+  "ken-kaneki": {
+    "name": "Ken Kaneki",
+    "aliases": [
+      "Kaneki Ken",
+      "Ken",
+      "Kaneki"
+    ]
+  },
+  "touka-kirishima": {
+    "name": "Touka Kirishima",
+    "aliases": [
+      "Kirishima Touka",
+      "Touka",
+      "Kirishima"
+    ]
+  },
+  "juuzou-suzuya": {
+    "name": "Juuzou Suzuya",
+    "aliases": [
+      "Suzuya Juuzou",
+      "Juuzou",
+      "Suzuya"
+    ]
+  },
+  "rize-kamishiro": {
+    "name": "Rize Kamishiro",
+    "aliases": [
+      "Kamishiro Rize",
+      "Rize",
+      "Kamishiro"
+    ]
+  },
+  "hideyoshi-nagachika": {
+    "name": "Hideyoshi Nagachika",
+    "aliases": [
+      "Hide",
+      "Nagachika Hideyoshi",
+      "Hideyoshi",
+      "Nagachika"
+    ]
+  },
+  "shu-tsukiyama": {
+    "name": "Shu Tsukiyama",
+    "aliases": [
+      "Tsukiyama Shu",
+      "Shu",
+      "Tsukiyama"
+    ]
+  },
+  "hinami-fueguchi": {
+    "name": "Hinami Fueguchi",
+    "aliases": [
+      "Fueguchi Hinami",
+      "Hinami",
+      "Fueguchi"
+    ]
+  },
+  "renji-yomo": {
+    "name": "Renji Yomo",
+    "aliases": [
+      "Yomo Renji",
+      "Renji",
+      "Yomo"
+    ]
+  },
+  "nishiki-nishio": {
+    "name": "Nishiki Nishio",
+    "aliases": [
+      "Nishio Nishiki",
+      "Nishiki",
+      "Nishio"
+    ]
+  },
+  "kimi-nishino": {
+    "name": "Kimi Nishino",
+    "aliases": [
+      "Nishino Kimi",
+      "Kimi",
+      "Nishino"
+    ]
+  }
+}

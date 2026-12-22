@@ -1,0 +1,74 @@
+{
+  "tohru-honda": {
+    "name": "Tohru Honda",
+    "aliases": [
+      "Honda Tohru",
+      "Tohru",
+      "Honda"
+    ]
+  },
+  "kyo-sohma": {
+    "name": "Kyo Sohma",
+    "aliases": [
+      "Sohma Kyo",
+      "Kyo"
+    ]
+  },
+  "yuki-sohma": {
+    "name": "Yuki Sohma",
+    "aliases": [
+      "Sohma Yuki",
+      "Yuki"
+    ]
+  },
+  "shigure-sohma": {
+    "name": "Shigure Sohma",
+    "aliases": [
+      "Sohma Shigure",
+      "Shigure"
+    ]
+  },
+  "akito-sohma": {
+    "name": "Akito Sohma",
+    "aliases": [
+      "Sohma Akito",
+      "Akito"
+    ]
+  },
+  "momiji-sohma": {
+    "name": "Momiji Sohma",
+    "aliases": [
+      "Sohma Momiji",
+      "Momiji"
+    ]
+  },
+  "hatsuharu-sohma": {
+    "name": "Hatsuharu Sohma",
+    "aliases": [
+      "Haru",
+      "Sohma Hatsuharu",
+      "Hatsuharu"
+    ]
+  },
+  "hatori-sohma": {
+    "name": "Hatori Sohma",
+    "aliases": [
+      "Sohma Hatori",
+      "Hatori"
+    ]
+  },
+  "kisa-sohma": {
+    "name": "Kisa Sohma",
+    "aliases": [
+      "Sohma Kisa",
+      "Kisa"
+    ]
+  },
+  "ritsu-sohma": {
+    "name": "Ritsu Sohma",
+    "aliases": [
+      "Sohma Ritsu",
+      "Ritsu"
+    ]
+  }
+}

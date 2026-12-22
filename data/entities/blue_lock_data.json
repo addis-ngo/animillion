@@ -1,0 +1,82 @@
+{
+  "yoichi-isagi": {
+    "name": "Yoichi Isagi",
+    "aliases": [
+      "Isagi Yoichi",
+      "Yoichi",
+      "Isagi"
+    ]
+  },
+  "meguru-bachira": {
+    "name": "Meguru Bachira",
+    "aliases": [
+      "Bachira Meguru",
+      "Meguru",
+      "Bachira"
+    ]
+  },
+  "seishiro-nagi": {
+    "name": "Seishiro Nagi",
+    "aliases": [
+      "Nagi Seishiro",
+      "Seishiro",
+      "Nagi"
+    ]
+  },
+  "rin-itoshi": {
+    "name": "Rin Itoshi",
+    "aliases": [
+      "Itoshi Rin",
+      "Rin",
+      "Itoshi"
+    ]
+  },
+  "hyoma-chigiri": {
+    "name": "Hyoma Chigiri",
+    "aliases": [
+      "Chigiri Hyoma",
+      "Hyoma",
+      "Chigiri"
+    ]
+  },
+  "reo-mikage": {
+    "name": "Reo Mikage",
+    "aliases": [
+      "Mikage Reo",
+      "Reo",
+      "Mikage"
+    ]
+  },
+  "gin-gagamaru": {
+    "name": "Gin Gagamaru",
+    "aliases": [
+      "Gagamaru Gin",
+      "Gin",
+      "Gagamaru"
+    ]
+  },
+  "ikki-niko": {
+    "name": "Ikki Niko",
+    "aliases": [
+      "Niko Ikki",
+      "Ikki",
+      "Niko"
+    ]
+  },
+  "jingo-raichi": {
+    "name": "Jingo Raichi",
+    "aliases": [
+      "Raichi Jingo",
+      "Jingo",
+      "Raichi"
+    ]
+  },
+  "yudai-imamura": {
+    "name": "Yudai Imamura",
+    "aliases": [
+      "Imamura Yudai",
+      "Yudai",
+      "Imamura"
+    ]
+  }
+}

@@ -631,10 +631,6 @@
     "name": "Jessie",
     "aliases": []
   },
-  "james": {
-    "name": "James",
-    "aliases": []
-  },
   "nurse-joy": {
     "name": "Nurse Joy",
     "aliases": []
@@ -829,6 +825,10 @@
   },
   "tracey-sketchit": {
     "name": "Tracey Sketchit",
+    "aliases": []
+  },
+  "pokemon-james": {
+    "name": "James",
     "aliases": []
   }
 }

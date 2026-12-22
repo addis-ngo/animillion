@@ -1,0 +1,50 @@
+{
+  "kirito": {
+    "name": "Kirito",
+    "aliases": [
+      "Kazuto Kirigaya"
+    ]
+  },
+  "asuna": {
+    "name": "Asuna",
+    "aliases": [
+      "Asuna Yuuki"
+    ]
+  },
+  "sinon": {
+    "name": "Sinon",
+    "aliases": [
+      "Shino Asada"
+    ]
+  },
+  "leafa": {
+    "name": "Leafa",
+    "aliases": [
+      "Suguha Kirigaya"
+    ]
+  },
+  "yui": {
+    "name": "Yui",
+    "aliases": []
+  },
+  "klein": {
+    "name": "Klein",
+    "aliases": []
+  },
+  "agil": {
+    "name": "Agil",
+    "aliases": []
+  },
+  "lisbeth": {
+    "name": "Lisbeth",
+    "aliases": []
+  },
+  "sakuya": {
+    "name": "Sakuya",
+    "aliases": []
+  },
+  "sachi": {
+    "name": "Sachi",
+    "aliases": []
+  }
+}

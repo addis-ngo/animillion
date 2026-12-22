@@ -1,0 +1,70 @@
+{
+  "asuka-langley-soryu": {
+    "name": "Asuka Langley Soryu",
+    "aliases": [
+      "Asuka"
+    ]
+  },
+  "rei-ayanami": {
+    "name": "Rei Ayanami",
+    "aliases": [
+      "Ayanami Rei",
+      "Rei",
+      "Ayanami"
+    ]
+  },
+  "misato-katsuragi": {
+    "name": "Misato Katsuragi",
+    "aliases": [
+      "Katsuragi Misato",
+      "Misato",
+      "Katsuragi"
+    ]
+  },
+  "kaworu-nagisa": {
+    "name": "Kaworu Nagisa",
+    "aliases": [
+      "Nagisa Kaworu",
+      "Kaworu",
+      "Nagisa"
+    ]
+  },
+  "gendo-ikari": {
+    "name": "Gendo Ikari",
+    "aliases": [
+      "Ikari Gendo",
+      "Gendo"
+    ]
+  },
+  "ritsuko-akagi": {
+    "name": "Ritsuko Akagi",
+    "aliases": [
+      "Akagi Ritsuko",
+      "Ritsuko",
+      "Akagi"
+    ]
+  },
+  "ryoji-kaji": {
+    "name": "Ryoji Kaji",
+    "aliases": [
+      "Kaji Ryoji",
+      "Ryoji",
+      "Kaji"
+    ]
+  },
+  "maya-ibuki": {
+    "name": "Maya Ibuki",
+    "aliases": [
+      "Ibuki Maya",
+      "Maya",
+      "Ibuki"
+    ]
+  },
+  "makoto-hyuga": {
+    "name": "Makoto Hyuga",
+    "aliases": [
+      "Hyuga Makoto",
+      "Makoto"
+    ]
+  }
+}

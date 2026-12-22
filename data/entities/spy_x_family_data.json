@@ -1,0 +1,81 @@
+{
+  "anya-forger": {
+    "name": "Anya Forger",
+    "aliases": [
+      "Forger Anya",
+      "Anya"
+    ]
+  },
+  "loid-forger": {
+    "name": "Loid Forger",
+    "aliases": [
+      "Twilight",
+      "Forger Loid",
+      "Loid"
+    ]
+  },
+  "yor-forger": {
+    "name": "Yor Forger",
+    "aliases": [
+      "Thorn Princess",
+      "Forger Yor",
+      "Yor"
+    ]
+  },
+  "bond-forger": {
+    "name": "Bond Forger",
+    "aliases": [
+      "Forger Bond",
+      "Bond"
+    ]
+  },
+  "damian-desmond": {
+    "name": "Damian Desmond",
+    "aliases": [
+      "Desmond Damian",
+      "Damian",
+      "Desmond"
+    ]
+  },
+  "becky-blackbell": {
+    "name": "Becky Blackbell",
+    "aliases": [
+      "Blackbell Becky",
+      "Becky",
+      "Blackbell"
+    ]
+  },
+  "franky-franklin": {
+    "name": "Franky Franklin",
+    "aliases": [
+      "Franklin Franky",
+      "Franky",
+      "Franklin"
+    ]
+  },
+  "fiona-frost": {
+    "name": "Fiona Frost",
+    "aliases": [
+      "Nightfall",
+      "Frost Fiona",
+      "Fiona",
+      "Frost"
+    ]
+  },
+  "henry-henderson": {
+    "name": "Henry Henderson",
+    "aliases": [
+      "Henderson Henry",
+      "Henry",
+      "Henderson"
+    ]
+  },
+  "sylvia-sherwood": {
+    "name": "Sylvia Sherwood",
+    "aliases": [
+      "Sherwood Sylvia",
+      "Sylvia",
+      "Sherwood"
+    ]
+  }
+}

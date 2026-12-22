@@ -1,0 +1,92 @@
+{
+  "light-yagami": {
+    "name": "Light Yagami",
+    "aliases": [
+      "Kira",
+      "Yagami Light",
+      "Light"
+    ]
+  },
+  "l": {
+    "name": "L",
+    "aliases": [
+      "L Lawliet",
+      "Ryuzaki"
+    ]
+  },
+  "ryuk": {
+    "name": "Ryuk",
+    "aliases": []
+  },
+  "misa-amane": {
+    "name": "Misa Amane",
+    "aliases": [
+      "Amane Misa",
+      "Misa",
+      "Amane"
+    ]
+  },
+  "near": {
+    "name": "Near",
+    "aliases": [
+      "Nate River"
+    ]
+  },
+  "mello": {
+    "name": "Mello",
+    "aliases": [
+      "Mihael Keehl"
+    ]
+  },
+  "touta-matsuda": {
+    "name": "Touta Matsuda",
+    "aliases": [
+      "Matsuda Touta",
+      "Touta",
+      "Matsuda"
+    ]
+  },
+  "teru-mikami": {
+    "name": "Teru Mikami",
+    "aliases": [
+      "Mikami Teru",
+      "Teru",
+      "Mikami"
+    ]
+  },
+  "shuichi-aizawa": {
+    "name": "Shuichi Aizawa",
+    "aliases": [
+      "Aizawa Shuichi",
+      "Shuichi",
+      "Aizawa"
+    ]
+  },
+  "kanzo-mogi": {
+    "name": "Kanzo Mogi",
+    "aliases": [
+      "Mogi Kanzo",
+      "Kanzo",
+      "Mogi"
+    ]
+  },
+  "rem-death-note": {
+    "name": "Rem",
+    "aliases": []
+  },
+  "soichiro-yagami": {
+    "name": "Soichiro Yagami",
+    "aliases": [
+      "Yagami Soichiro",
+      "Soichiro"
+    ]
+  },
+  "naomi-misora": {
+    "name": "Naomi Misora",
+    "aliases": [
+      "Misora Naomi",
+      "Naomi",
+      "Misora"
+    ]
+  }
+}

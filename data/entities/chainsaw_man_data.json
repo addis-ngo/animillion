@@ -1,0 +1,54 @@
+{
+  "denji": {
+    "name": "Denji",
+    "aliases": []
+  },
+  "power": {
+    "name": "Power",
+    "aliases": []
+  },
+  "makima": {
+    "name": "Makima",
+    "aliases": []
+  },
+  "aki-hayakawa": {
+    "name": "Aki Hayakawa",
+    "aliases": [
+      "Hayakawa Aki",
+      "Aki",
+      "Hayakawa"
+    ]
+  },
+  "pochita": {
+    "name": "Pochita",
+    "aliases": []
+  },
+  "himeno": {
+    "name": "Himeno",
+    "aliases": []
+  },
+  "kobeni-higashiyama": {
+    "name": "Kobeni Higashiyama",
+    "aliases": [
+      "Higashiyama Kobeni",
+      "Kobeni",
+      "Higashiyama"
+    ]
+  },
+  "kishibe": {
+    "name": "Kishibe",
+    "aliases": []
+  },
+  "hirokazu-arai": {
+    "name": "Hirokazu Arai",
+    "aliases": [
+      "Arai Hirokazu",
+      "Hirokazu",
+      "Arai"
+    ]
+  },
+  "madoka": {
+    "name": "Madoka",
+    "aliases": []
+  }
+}

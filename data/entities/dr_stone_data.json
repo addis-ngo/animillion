@@ -1,0 +1,58 @@
+{
+  "senku-ishigami": {
+    "name": "Senku Ishigami",
+    "aliases": [
+      "Ishigami Senku",
+      "Senku",
+      "Ishigami"
+    ]
+  },
+  "gen-asagiri": {
+    "name": "Gen Asagiri",
+    "aliases": [
+      "Asagiri Gen",
+      "Gen",
+      "Asagiri"
+    ]
+  },
+  "taiju-oki": {
+    "name": "Taiju Oki",
+    "aliases": [
+      "Oki Taiju",
+      "Taiju",
+      "Oki"
+    ]
+  },
+  "kohaku": {
+    "name": "Kohaku",
+    "aliases": []
+  },
+  "chrome": {
+    "name": "Chrome",
+    "aliases": []
+  },
+  "tsukasa-shishio": {
+    "name": "Tsukasa Shishio",
+    "aliases": [
+      "Shishio Tsukasa",
+      "Tsukasa",
+      "Shishio"
+    ]
+  },
+  "suika": {
+    "name": "Suika",
+    "aliases": []
+  },
+  "kaseki": {
+    "name": "Kaseki",
+    "aliases": []
+  },
+  "kinro": {
+    "name": "Kinro",
+    "aliases": []
+  },
+  "ginro": {
+    "name": "Ginro",
+    "aliases": []
+  }
+}

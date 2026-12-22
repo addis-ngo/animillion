@@ -1,0 +1,46 @@
+{
+  "inuyasha-character": {
+    "name": "Inuyasha",
+    "aliases": []
+  },
+  "kagome-higurashi": {
+    "name": "Kagome Higurashi",
+    "aliases": [
+      "Higurashi Kagome",
+      "Kagome",
+      "Higurashi"
+    ]
+  },
+  "sesshomaru": {
+    "name": "Sesshomaru",
+    "aliases": []
+  },
+  "kikyo": {
+    "name": "Kikyo",
+    "aliases": []
+  },
+  "sango": {
+    "name": "Sango",
+    "aliases": []
+  },
+  "miroku": {
+    "name": "Miroku",
+    "aliases": []
+  },
+  "shippo": {
+    "name": "Shippo",
+    "aliases": []
+  },
+  "naraku": {
+    "name": "Naraku",
+    "aliases": []
+  },
+  "jaken": {
+    "name": "Jaken",
+    "aliases": []
+  },
+  "myoga": {
+    "name": "Myoga",
+    "aliases": []
+  }
+}

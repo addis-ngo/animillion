@@ -1,0 +1,82 @@
+{
+  "shoyo-hinata": {
+    "name": "Shoyo Hinata",
+    "aliases": [
+      "Hinata Shoyo",
+      "Shoyo",
+      "Hinata"
+    ]
+  },
+  "tobio-kageyama": {
+    "name": "Tobio Kageyama",
+    "aliases": [
+      "Kageyama Tobio",
+      "Tobio",
+      "Kageyama"
+    ]
+  },
+  "toru-oikawa": {
+    "name": "Toru Oikawa",
+    "aliases": [
+      "Oikawa Toru",
+      "Toru",
+      "Oikawa"
+    ]
+  },
+  "kenma-kozume": {
+    "name": "Kenma Kozume",
+    "aliases": [
+      "Kozume Kenma",
+      "Kenma",
+      "Kozume"
+    ]
+  },
+  "yu-nishinoya": {
+    "name": "Yu Nishinoya",
+    "aliases": [
+      "Nishinoya Yu",
+      "Yu",
+      "Nishinoya"
+    ]
+  },
+  "kei-tsukishima": {
+    "name": "Kei Tsukishima",
+    "aliases": [
+      "Tsukishima Kei",
+      "Kei",
+      "Tsukishima"
+    ]
+  },
+  "tadashi-yamaguchi": {
+    "name": "Tadashi Yamaguchi",
+    "aliases": [
+      "Yamaguchi Tadashi",
+      "Tadashi",
+      "Yamaguchi"
+    ]
+  },
+  "asahi-azumane": {
+    "name": "Asahi Azumane",
+    "aliases": [
+      "Azumane Asahi",
+      "Asahi",
+      "Azumane"
+    ]
+  },
+  "hisashi-kinoshita": {
+    "name": "Hisashi Kinoshita",
+    "aliases": [
+      "Kinoshita Hisashi",
+      "Hisashi",
+      "Kinoshita"
+    ]
+  },
+  "kazuhito-narita": {
+    "name": "Kazuhito Narita",
+    "aliases": [
+      "Narita Kazuhito",
+      "Kazuhito",
+      "Narita"
+    ]
+  }
+}
