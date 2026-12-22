@@ -269,5 +269,87 @@
   "sir-nighteye": {
     "name": "Sir Nighteye",
     "aliases": []
+  },
+  "one-for-all": {
+    "name": "One For All",
+    "aliases": [
+      "OFA"
+    ]
+  },
+  "explosion": {
+    "name": "Explosion",
+    "aliases": []
+  },
+  "half-cold-half-hot": {
+    "name": "Half-Cold Half-Hot",
+    "aliases": []
+  },
+  "zero-gravity": {
+    "name": "Zero Gravity",
+    "aliases": []
+  },
+  "engine": {
+    "name": "Engine",
+    "aliases": []
+  },
+  "frog": {
+    "name": "Frog",
+    "aliases": []
+  },
+  "hardening": {
+    "name": "Hardening",
+    "aliases": []
+  },
+  "creation": {
+    "name": "Creation",
+    "aliases": []
+  },
+  "electrification": {
+    "name": "Electrification",
+    "aliases": []
+  },
+  "dark-shadow": {
+    "name": "Dark Shadow",
+    "aliases": []
+  },
+  "acid": {
+    "name": "Acid",
+    "aliases": []
+  },
+  "earphone-jack": {
+    "name": "Earphone Jack",
+    "aliases": []
+  },
+  "pop-off": {
+    "name": "Pop Off",
+    "aliases": []
+  },
+  "invisibility": {
+    "name": "Invisibility",
+    "aliases": []
+  },
+  "navel-laser": {
+    "name": "Navel Laser",
+    "aliases": []
+  },
+  "tape": {
+    "name": "Tape",
+    "aliases": []
+  },
+  "tail": {
+    "name": "Tail",
+    "aliases": []
+  },
+  "dupli-arms": {
+    "name": "Dupli-Arms",
+    "aliases": []
+  },
+  "anivoice": {
+    "name": "Anivoice",
+    "aliases": []
+  },
+  "sugar-rush": {
+    "name": "Sugar Rush",
+    "aliases": []
   }
 }

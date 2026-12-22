@@ -5,7 +5,7 @@ The editable source of truth for Anime Krillion questions and answers lives unde
 ## Structure
 
 - `data/meta.json` — Bank version and rarity basis metadata.
-- `data/entities/` — Shared answer catalog, split by series/type (`characters/`, `anime-titles.json`, `pokemon.json`, `world-and-abilities.json`). Each entity is defined **once** with a unique lowercase-hyphen ID, its canonical `name`, and its default `aliases`.
+- `data/entities/` — Shared answer catalog, organized with one generic `<anime>_data.json` file per series (such as `bleach_data.json`, `naruto_data.json`, `one_piece_data.json`, `my_hero_academia_data.json`, `demon_slayer_data.json`, `dragon_ball_data.json`, `jojo_data.json`, `hunter_x_hunter_data.json`, `fullmetal_alchemist_data.json`, and `pokemon_data.json`) plus `other_series_data.json` and `anime-titles.json`. Each series file can hold any answer type for that anime (characters, abilities, locations, items, theme songs, alternate identities, etc.). Each entity is defined **once** with a unique lowercase-hyphen ID, its canonical `name`, and its default `aliases`.
 - `data/questions/` — Questions grouped by category (`casts.json`, `letters.json`, `themes.json`, `specific.json`). Each question references entity IDs grouped by rarity (`common`, `uncommon`, `rare`, `mythic`, `legendary`).
 
 ## Add an entity and aliases

@@ -305,5 +305,63 @@
       "Yammy",
       "Llargo"
     ]
+  },
+  "zangetsu": {
+    "name": "Zangetsu",
+    "aliases": []
+  },
+  "senbonzakura": {
+    "name": "Senbonzakura",
+    "aliases": []
+  },
+  "kyoka-suigetsu": {
+    "name": "Kyoka Suigetsu",
+    "aliases": []
+  },
+  "hyorinmaru": {
+    "name": "Hyōrinmaru",
+    "aliases": [
+      "Hyourinmaru"
+    ]
+  },
+  "ryujin-jakka": {
+    "name": "Ryujin Jakka",
+    "aliases": []
+  },
+  "katen-kyokotsu": {
+    "name": "Katen Kyokotsu",
+    "aliases": []
+  },
+  "minazuki": {
+    "name": "Minazuki",
+    "aliases": []
+  },
+  "nozarashi": {
+    "name": "Nozarashi",
+    "aliases": []
+  },
+  "sode-no-shirayuki": {
+    "name": "Sode no Shirayuki",
+    "aliases": []
+  },
+  "zabimaru": {
+    "name": "Zabimaru",
+    "aliases": []
+  },
+  "benihime": {
+    "name": "Benihime",
+    "aliases": []
+  },
+  "shinso": {
+    "name": "Shinso",
+    "aliases": []
+  },
+  "wabisuke": {
+    "name": "Wabisuke",
+    "aliases": []
+  },
+  "tobiume": {
+    "name": "Tobiume",
+    "aliases": []
   }
 }

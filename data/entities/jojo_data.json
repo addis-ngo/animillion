@@ -1,0 +1,128 @@
+{
+  "jotaro-kujo": {
+    "name": "Jotaro Kujo",
+    "aliases": [
+      "Kujo Jotaro",
+      "Jotaro",
+      "Kujo"
+    ]
+  },
+  "dio-brando": {
+    "name": "Dio Brando",
+    "aliases": [
+      "Brando Dio",
+      "Dio",
+      "Brando"
+    ]
+  },
+  "joseph-joestar": {
+    "name": "Joseph Joestar",
+    "aliases": [
+      "Joestar Joseph",
+      "Joseph"
+    ]
+  },
+  "giorno-giovanna": {
+    "name": "Giorno Giovanna",
+    "aliases": [
+      "Giovanna Giorno",
+      "Giorno",
+      "Giovanna"
+    ]
+  },
+  "jonathan-joestar": {
+    "name": "Jonathan Joestar",
+    "aliases": [
+      "Joestar Jonathan",
+      "Jonathan"
+    ]
+  },
+  "josuke-higashikata": {
+    "name": "Josuke Higashikata",
+    "aliases": [
+      "Higashikata Josuke",
+      "Josuke",
+      "Higashikata"
+    ]
+  },
+  "jean-pierre-polnareff": {
+    "name": "Jean Pierre Polnareff",
+    "aliases": [
+      "Polnareff"
+    ]
+  },
+  "noriaki-kakyoin": {
+    "name": "Noriaki Kakyoin",
+    "aliases": [
+      "Kakyoin Noriaki",
+      "Noriaki",
+      "Kakyoin"
+    ]
+  },
+  "robert-e-o-speedwagon": {
+    "name": "Robert E. O. Speedwagon",
+    "aliases": [
+      "Speedwagon"
+    ]
+  },
+  "tonio-trussardi": {
+    "name": "Tonio Trussardi",
+    "aliases": [
+      "Trussardi Tonio",
+      "Tonio",
+      "Trussardi"
+    ]
+  },
+  "star-platinum": {
+    "name": "Star Platinum",
+    "aliases": []
+  },
+  "the-world": {
+    "name": "The World",
+    "aliases": [
+      "Za Warudo"
+    ]
+  },
+  "crazy-diamond": {
+    "name": "Crazy Diamond",
+    "aliases": [
+      "Shining Diamond"
+    ]
+  },
+  "gold-experience": {
+    "name": "Gold Experience",
+    "aliases": [
+      "Golden Wind"
+    ]
+  },
+  "killer-queen": {
+    "name": "Killer Queen",
+    "aliases": [
+      "Deadly Queen"
+    ]
+  },
+  "king-crimson": {
+    "name": "King Crimson",
+    "aliases": [
+      "Emperor Crimson"
+    ]
+  },
+  "silver-chariot": {
+    "name": "Silver Chariot",
+    "aliases": []
+  },
+  "hierophant-green": {
+    "name": "Hierophant Green",
+    "aliases": []
+  },
+  "moody-blues": {
+    "name": "Moody Blues",
+    "aliases": [
+      "Moody Jazz"
+    ]
+  },
+  "super-fly": {
+    "name": "Super Fly",
+    "aliases": []
+  }
+}

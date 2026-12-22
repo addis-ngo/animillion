@@ -1,0 +1,139 @@
+{
+  "goku": {
+    "name": "Goku",
+    "aliases": [
+      "Son Goku",
+      "Kakarot"
+    ]
+  },
+  "vegeta": {
+    "name": "Vegeta",
+    "aliases": []
+  },
+  "gohan": {
+    "name": "Gohan",
+    "aliases": [
+      "Son Gohan"
+    ]
+  },
+  "piccolo": {
+    "name": "Piccolo",
+    "aliases": []
+  },
+  "frieza": {
+    "name": "Frieza",
+    "aliases": [
+      "Freeza"
+    ]
+  },
+  "cell": {
+    "name": "Cell",
+    "aliases": []
+  },
+  "majin-buu": {
+    "name": "Majin Buu",
+    "aliases": [
+      "Buu Majin",
+      "Majin",
+      "Buu"
+    ]
+  },
+  "bulma": {
+    "name": "Bulma",
+    "aliases": []
+  },
+  "krillin": {
+    "name": "Krillin",
+    "aliases": [
+      "Kuririn"
+    ]
+  },
+  "trunks": {
+    "name": "Trunks",
+    "aliases": []
+  },
+  "yamcha": {
+    "name": "Yamcha",
+    "aliases": []
+  },
+  "tien-shinhan": {
+    "name": "Tien Shinhan",
+    "aliases": [
+      "Shinhan Tien",
+      "Tien",
+      "Shinhan"
+    ]
+  },
+  "master-roshi": {
+    "name": "Master Roshi",
+    "aliases": [
+      "Roshi"
+    ]
+  },
+  "dende": {
+    "name": "Dende",
+    "aliases": []
+  },
+  "videl": {
+    "name": "Videl",
+    "aliases": []
+  },
+  "pui-pui": {
+    "name": "Pui Pui",
+    "aliases": []
+  },
+  "yakon": {
+    "name": "Yakon",
+    "aliases": []
+  },
+  "kamehameha": {
+    "name": "Kamehameha",
+    "aliases": []
+  },
+  "spirit-bomb": {
+    "name": "Spirit Bomb",
+    "aliases": [
+      "Genki Dama"
+    ]
+  },
+  "final-flash": {
+    "name": "Final Flash",
+    "aliases": []
+  },
+  "galick-gun": {
+    "name": "Galick Gun",
+    "aliases": []
+  },
+  "special-beam-cannon": {
+    "name": "Special Beam Cannon",
+    "aliases": [
+      "Makankosappo"
+    ]
+  },
+  "destructo-disc": {
+    "name": "Destructo Disc",
+    "aliases": [
+      "Kienzan"
+    ]
+  },
+  "solar-flare": {
+    "name": "Solar Flare",
+    "aliases": [
+      "Taiyoken"
+    ]
+  },
+  "big-bang-attack": {
+    "name": "Big Bang Attack",
+    "aliases": []
+  },
+  "wolf-fang-fist": {
+    "name": "Wolf Fang Fist",
+    "aliases": []
+  },
+  "tri-beam": {
+    "name": "Tri-Beam",
+    "aliases": [
+      "Kikoho"
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "monkey-d-luffy": {
+    "name": "Monkey D. Luffy",
+    "aliases": [
+      "Luffy",
+      "Monkey Luffy"
+    ]
+  },
+  "roronoa-zoro": {
+    "name": "Roronoa Zoro",
+    "aliases": [
+      "Zoro Roronoa",
+      "Roronoa",
+      "Zoro"
+    ]
+  },
+  "nami": {
+    "name": "Nami",
+    "aliases": []
+  },
+  "sanji": {
+    "name": "Sanji",
+    "aliases": []
+  },
+  "trafalgar-law": {
+    "name": "Trafalgar Law",
+    "aliases": [
+      "Trafalgar D Water Law",
+      "Law"
+    ]
+  },
+  "boa-hancock": {
+    "name": "Boa Hancock",
+    "aliases": [
+      "Hancock Boa",
+      "Boa",
+      "Hancock"
+    ]
+  },
+  "koby": {
+    "name": "Koby",
+    "aliases": [
+      "Coby"
+    ]
+  },
+  "perona": {
+    "name": "Perona",
+    "aliases": []
+  },
+  "gaimon": {
+    "name": "Gaimon",
+    "aliases": []
+  },
+  "chouchou": {
+    "name": "Chouchou",
+    "aliases": [
+      "Shushu"
+    ]
+  },
+  "tony-tony-chopper": {
+    "name": "Tony Tony Chopper",
+    "aliases": []
+  },
+  "nico-robin": {
+    "name": "Nico Robin",
+    "aliases": [
+      "Robin Nico",
+      "Nico",
+      "Robin"
+    ]
+  },
+  "usopp": {
+    "name": "Usopp",
+    "aliases": []
+  },
+  "brook": {
+    "name": "Brook",
+    "aliases": []
+  },
+  "franky": {
+    "name": "Franky",
+    "aliases": []
+  },
+  "jinbe": {
+    "name": "Jinbe",
+    "aliases": []
+  },
+  "portgas-d-ace": {
+    "name": "Portgas D. Ace",
+    "aliases": [
+      "Ace"
+    ]
+  },
+  "shanks": {
+    "name": "Shanks",
+    "aliases": []
+  },
+  "whitebeard": {
+    "name": "Whitebeard",
+    "aliases": [
+      "Edward Newgate"
+    ]
+  },
+  "blackbeard": {
+    "name": "Blackbeard",
+    "aliases": [
+      "Marshall D Teach"
+    ]
+  },
+  "gol-d-roger": {
+    "name": "Gol D. Roger",
+    "aliases": [
+      "Roger"
+    ]
+  },
+  "gum-gum-fruit": {
+    "name": "Gum-Gum Fruit",
+    "aliases": [
+      "Gomu Gomu no Mi",
+      "Gum-Gum"
+    ]
+  },
+  "flame-flame-fruit": {
+    "name": "Flame-Flame Fruit",
+    "aliases": [
+      "Mera Mera no Mi",
+      "Flame-Flame"
+    ]
+  },
+  "op-op-fruit": {
+    "name": "Op-Op Fruit",
+    "aliases": [
+      "Ope Ope no Mi",
+      "Op-Op"
+    ]
+  },
+  "dark-dark-fruit": {
+    "name": "Dark-Dark Fruit",
+    "aliases": [
+      "Yami Yami no Mi",
+      "Dark-Dark"
+    ]
+  },
+  "tremor-tremor-fruit": {
+    "name": "Tremor-Tremor Fruit",
+    "aliases": [
+      "Gura Gura no Mi",
+      "Tremor-Tremor"
+    ]
+  },
+  "flower-flower-fruit": {
+    "name": "Flower-Flower Fruit",
+    "aliases": [
+      "Hana Hana no Mi",
+      "Flower-Flower"
+    ]
+  },
+  "sand-sand-fruit": {
+    "name": "Sand-Sand Fruit",
+    "aliases": [
+      "Suna Suna no Mi",
+      "Sand-Sand"
+    ]
+  },
+  "ice-ice-fruit": {
+    "name": "Ice-Ice Fruit",
+    "aliases": [
+      "Hie Hie no Mi",
+      "Ice-Ice"
+    ]
+  },
+  "soap-soap-fruit": {
+    "name": "Soap-Soap Fruit",
+    "aliases": [
+      "Awa Awa no Mi",
+      "Soap-Soap"
+    ]
+  },
+  "door-door-fruit": {
+    "name": "Door-Door Fruit",
+    "aliases": [
+      "Doa Doa no Mi",
+      "Door-Door"
+    ]
+  },
+  "wano": {
+    "name": "Wano",
+    "aliases": [
+      "Wano Country"
+    ]
+  },
+  "dressrosa": {
+    "name": "Dressrosa",
+    "aliases": []
+  },
+  "whole-cake-island": {
+    "name": "Whole Cake Island",
+    "aliases": []
+  },
+  "skypiea": {
+    "name": "Skypiea",
+    "aliases": []
+  },
+  "alabasta": {
+    "name": "Alabasta",
+    "aliases": [
+      "Arabasta"
+    ]
+  },
+  "fish-man-island": {
+    "name": "Fish-Man Island",
+    "aliases": []
+  },
+  "thriller-bark": {
+    "name": "Thriller Bark",
+    "aliases": []
+  },
+  "enies-lobby": {
+    "name": "Enies Lobby",
+    "aliases": []
+  },
+  "water-7": {
+    "name": "Water 7",
+    "aliases": [
+      "Water Seven"
+    ]
+  },
+  "drum-island": {
+    "name": "Drum Island",
+    "aliases": []
+  },
+  "zou": {
+    "name": "Zou",
+    "aliases": []
+  },
+  "egghead": {
+    "name": "Egghead",
+    "aliases": []
+  },
+  "arlong-park": {
+    "name": "Arlong Park",
+    "aliases": []
+  },
+  "loguetown": {
+    "name": "Loguetown",
+    "aliases": []
+  },
+  "sabaody-archipelago": {
+    "name": "Sabaody Archipelago",
+    "aliases": []
+  },
+  "little-garden": {
+    "name": "Little Garden",
+    "aliases": []
+  },
+  "long-ring-long-land": {
+    "name": "Long Ring Long Land",
+    "aliases": []
+  },
+  "jaya": {
+    "name": "Jaya",
+    "aliases": []
+  }
+}

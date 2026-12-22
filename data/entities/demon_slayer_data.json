@@ -180,5 +180,103 @@
       "Rengoku Shinjuro",
       "Shinjuro"
     ]
+  },
+  "water-breathing": {
+    "name": "Water",
+    "aliases": [
+      "Water Breathing",
+      "Breath of Water"
+    ]
+  },
+  "sun-breathing": {
+    "name": "Sun",
+    "aliases": [
+      "Sun Breathing",
+      "Breath of Sun"
+    ]
+  },
+  "thunder-breathing": {
+    "name": "Thunder",
+    "aliases": [
+      "Thunder Breathing",
+      "Breath of Thunder"
+    ]
+  },
+  "flame-breathing": {
+    "name": "Flame",
+    "aliases": [
+      "Flame Breathing",
+      "Breath of Flame"
+    ]
+  },
+  "beast-breathing": {
+    "name": "Beast",
+    "aliases": [
+      "Beast Breathing",
+      "Breath of Beast"
+    ]
+  },
+  "mist-breathing": {
+    "name": "Mist",
+    "aliases": [
+      "Mist Breathing",
+      "Breath of Mist"
+    ]
+  },
+  "love-breathing": {
+    "name": "Love",
+    "aliases": [
+      "Love Breathing",
+      "Breath of Love"
+    ]
+  },
+  "sound-breathing": {
+    "name": "Sound",
+    "aliases": [
+      "Sound Breathing",
+      "Breath of Sound"
+    ]
+  },
+  "serpent-breathing": {
+    "name": "Serpent",
+    "aliases": [
+      "Serpent Breathing",
+      "Breath of Serpent"
+    ]
+  },
+  "stone-breathing": {
+    "name": "Stone",
+    "aliases": [
+      "Stone Breathing",
+      "Breath of Stone"
+    ]
+  },
+  "wind-breathing": {
+    "name": "Wind",
+    "aliases": [
+      "Wind Breathing",
+      "Breath of Wind"
+    ]
+  },
+  "flower-breathing": {
+    "name": "Flower",
+    "aliases": [
+      "Flower Breathing",
+      "Breath of Flower"
+    ]
+  },
+  "insect-breathing": {
+    "name": "Insect",
+    "aliases": [
+      "Insect Breathing",
+      "Breath of Insect"
+    ]
+  },
+  "moon-breathing": {
+    "name": "Moon",
+    "aliases": [
+      "Moon Breathing",
+      "Breath of Moon"
+    ]
   }
 }

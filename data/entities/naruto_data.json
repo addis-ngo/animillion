@@ -200,5 +200,169 @@
       "Choji",
       "Akimichi"
     ]
+  },
+  "rasengan": {
+    "name": "Rasengan",
+    "aliases": []
+  },
+  "shadow-clone-jutsu": {
+    "name": "Shadow Clone Jutsu",
+    "aliases": [
+      "Kage Bunshin no Jutsu"
+    ]
+  },
+  "chidori": {
+    "name": "Chidori",
+    "aliases": []
+  },
+  "amaterasu": {
+    "name": "Amaterasu",
+    "aliases": []
+  },
+  "rasenshuriken": {
+    "name": "Rasenshuriken",
+    "aliases": []
+  },
+  "tsukuyomi": {
+    "name": "Tsukuyomi",
+    "aliases": []
+  },
+  "susanoo": {
+    "name": "Susanoo",
+    "aliases": []
+  },
+  "kamui": {
+    "name": "Kamui",
+    "aliases": []
+  },
+  "lightning-blade": {
+    "name": "Lightning Blade",
+    "aliases": [
+      "Raikiri"
+    ]
+  },
+  "summoning-jutsu": {
+    "name": "Summoning Jutsu",
+    "aliases": [
+      "Kuchiyose no Jutsu"
+    ]
+  },
+  "transformation-jutsu": {
+    "name": "Transformation Jutsu",
+    "aliases": []
+  },
+  "sexy-jutsu": {
+    "name": "Sexy Jutsu",
+    "aliases": []
+  },
+  "reanimation-jutsu": {
+    "name": "Reanimation Jutsu",
+    "aliases": [
+      "Edo Tensei"
+    ]
+  },
+  "great-fireball-technique": {
+    "name": "Great Fireball Technique",
+    "aliases": [
+      "Fireball Jutsu"
+    ]
+  },
+  "hidden-mist-jutsu": {
+    "name": "Hidden Mist Jutsu",
+    "aliases": []
+  },
+  "water-prison-jutsu": {
+    "name": "Water Prison Jutsu",
+    "aliases": []
+  },
+  "konohagakure": {
+    "name": "Konohagakure",
+    "aliases": [
+      "Hidden Leaf",
+      "Leaf",
+      "Konoha",
+      "Hidden Leaf Village"
+    ]
+  },
+  "sunagakure": {
+    "name": "Sunagakure",
+    "aliases": [
+      "Hidden Sand",
+      "Sand",
+      "Suna",
+      "Hidden Sand Village"
+    ]
+  },
+  "kirigakure": {
+    "name": "Kirigakure",
+    "aliases": [
+      "Hidden Mist",
+      "Mist",
+      "Kiri",
+      "Hidden Mist Village"
+    ]
+  },
+  "kumogakure": {
+    "name": "Kumogakure",
+    "aliases": [
+      "Hidden Cloud",
+      "Cloud",
+      "Kumo",
+      "Hidden Cloud Village"
+    ]
+  },
+  "iwagakure": {
+    "name": "Iwagakure",
+    "aliases": [
+      "Hidden Stone",
+      "Stone",
+      "Iwa",
+      "Hidden Stone Village"
+    ]
+  },
+  "amegakure": {
+    "name": "Amegakure",
+    "aliases": [
+      "Hidden Rain",
+      "Rain",
+      "Ame",
+      "Hidden Rain Village"
+    ]
+  },
+  "otogakure": {
+    "name": "Otogakure",
+    "aliases": [
+      "Hidden Sound",
+      "Sound",
+      "Oto",
+      "Hidden Sound Village"
+    ]
+  },
+  "takigakure": {
+    "name": "Takigakure",
+    "aliases": [
+      "Hidden Waterfall",
+      "Waterfall",
+      "Taki",
+      "Hidden Waterfall Village"
+    ]
+  },
+  "kusagakure": {
+    "name": "Kusagakure",
+    "aliases": [
+      "Hidden Grass",
+      "Grass",
+      "Kusa",
+      "Hidden Grass Village"
+    ]
+  },
+  "yugakure": {
+    "name": "Yugakure",
+    "aliases": [
+      "Hidden Hot Water",
+      "Hidden Hot Springs",
+      "Hidden Hot Water Village",
+      "Hidden Hot Springs Village"
+    ]
   }
 }
