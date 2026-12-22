@@ -70,5 +70,57 @@
   "angel-beats-chaa": {
     "name": "Chaa",
     "aliases": []
+  },
+  "angel-beats-masami-iwasawa": {
+    "name": "Masami Iwasawa",
+    "aliases": []
+  },
+  "angel-beats-ayato-naoi": {
+    "name": "Ayato Naoi",
+    "aliases": []
+  },
+  "angel-beats-danshi-a": {
+    "name": "Danshi A",
+    "aliases": []
+  },
+  "angel-beats-godan-matsushita": {
+    "name": "Godan Matsushita",
+    "aliases": []
+  },
+  "angel-beats-hatsune-otonashi": {
+    "name": "Hatsune Otonashi",
+    "aliases": []
+  },
+  "angel-beats-hitomi": {
+    "name": "Hitomi",
+    "aliases": []
+  },
+  "angel-beats-igarashi": {
+    "name": "Igarashi",
+    "aliases": []
+  },
+  "angel-beats-miyuki-irie": {
+    "name": "Miyuki Irie",
+    "aliases": []
+  },
+  "angel-beats-saitou": {
+    "name": "Saitou",
+    "aliases": []
+  },
+  "angel-beats-shiori-sekine": {
+    "name": "Shiori Sekine",
+    "aliases": []
+  },
+  "angel-beats-takeyama": {
+    "name": "Takeyama",
+    "aliases": []
+  },
+  "angel-beats-vice-principal": {
+    "name": "Vice Principal",
+    "aliases": []
+  },
+  "angel-beats-yusa": {
+    "name": "Yusa",
+    "aliases": []
   }
 }

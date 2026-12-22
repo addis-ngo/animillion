@@ -70,5 +70,29 @@
   "darling-in-the-franxx-9-delta": {
     "name": "9 Delta",
     "aliases": []
+  },
+  "darling-in-the-franxx-gorou": {
+    "name": "Gorou",
+    "aliases": []
+  },
+  "darling-in-the-franxx-fukushuseki": {
+    "name": "Fukushuseki",
+    "aliases": []
+  },
+  "darling-in-the-franxx-karina-milsa": {
+    "name": "Karina Milsa",
+    "aliases": []
+  },
+  "darling-in-the-franxx-keibihei": {
+    "name": "Keibihei",
+    "aliases": []
+  },
+  "darling-in-the-franxx-kyouryuu-no-hime": {
+    "name": "Kyouryuu no Hime",
+    "aliases": []
+  },
+  "darling-in-the-franxx-shuseki": {
+    "name": "Shuseki",
+    "aliases": []
   }
 }

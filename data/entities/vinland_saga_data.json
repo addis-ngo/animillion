@@ -42,5 +42,209 @@
   "snake": {
     "name": "Snake",
     "aliases": []
+  },
+  "vinland-saga-emma": {
+    "name": "Emma",
+    "aliases": []
+  },
+  "vinland-saga-ake": {
+    "name": "Ake",
+    "aliases": []
+  },
+  "vinland-saga-anne": {
+    "name": "Anne",
+    "aliases": []
+  },
+  "vinland-saga-ari": {
+    "name": "Ari",
+    "aliases": []
+  },
+  "vinland-saga-asgeir": {
+    "name": "Asgeir",
+    "aliases": []
+  },
+  "vinland-saga-asser": {
+    "name": "Asser",
+    "aliases": []
+  },
+  "vinland-saga-atli": {
+    "name": "Atli",
+    "aliases": []
+  },
+  "vinland-saga-badger": {
+    "name": "Badger",
+    "aliases": []
+  },
+  "vinland-saga-bj-rn": {
+    "name": "Björn",
+    "aliases": []
+  },
+  "vinland-saga-brodd": {
+    "name": "Brodd",
+    "aliases": []
+  },
+  "vinland-saga-bug-eyes": {
+    "name": "Bug-Eyes",
+    "aliases": []
+  },
+  "vinland-saga-drott": {
+    "name": "Drott",
+    "aliases": []
+  },
+  "vinland-saga-ear": {
+    "name": "Ear",
+    "aliases": []
+  },
+  "vinland-saga-estrid": {
+    "name": "Estrid",
+    "aliases": []
+  },
+  "vinland-saga-faxi": {
+    "name": "Faxi",
+    "aliases": []
+  },
+  "vinland-saga-floki": {
+    "name": "Floki",
+    "aliases": []
+  },
+  "vinland-saga-fox": {
+    "name": "Fox",
+    "aliases": []
+  },
+  "vinland-saga-gardar": {
+    "name": "Gardar",
+    "aliases": []
+  },
+  "vinland-saga-gorm": {
+    "name": "Gorm",
+    "aliases": []
+  },
+  "vinland-saga-gratianus": {
+    "name": "Gratianus",
+    "aliases": []
+  },
+  "vinland-saga-grimm": {
+    "name": "Grimm",
+    "aliases": []
+  },
+  "vinland-saga-gunnar": {
+    "name": "Gunnar",
+    "aliases": []
+  },
+  "vinland-saga-halfdan": {
+    "name": "Halfdan",
+    "aliases": []
+  },
+  "vinland-saga-harald": {
+    "name": "Harald",
+    "aliases": []
+  },
+  "vinland-saga-helga": {
+    "name": "Helga",
+    "aliases": []
+  },
+  "vinland-saga-hordaland": {
+    "name": "Hordaland",
+    "aliases": []
+  },
+  "vinland-saga-jabbathe": {
+    "name": "Jabbathe",
+    "aliases": []
+  },
+  "vinland-saga-ketil": {
+    "name": "Ketil",
+    "aliases": []
+  },
+  "vinland-saga-kjallakr": {
+    "name": "Kjallakr",
+    "aliases": []
+  },
+  "vinland-saga-lizard": {
+    "name": "Lizard",
+    "aliases": []
+  },
+  "vinland-saga-lydia": {
+    "name": "Lydia",
+    "aliases": []
+  },
+  "vinland-saga-magni": {
+    "name": "Magni",
+    "aliases": []
+  },
+  "vinland-saga-mols": {
+    "name": "Mols",
+    "aliases": []
+  },
+  "vinland-saga-oddny": {
+    "name": "Oddny",
+    "aliases": []
+  },
+  "vinland-saga-olaf": {
+    "name": "Olaf",
+    "aliases": []
+  },
+  "vinland-saga-olmar": {
+    "name": "Olmar",
+    "aliases": []
+  },
+  "vinland-saga-pater": {
+    "name": "Pater",
+    "aliases": []
+  },
+  "vinland-saga-ragnar": {
+    "name": "Ragnar",
+    "aliases": []
+  },
+  "vinland-saga-rota": {
+    "name": "Rota",
+    "aliases": []
+  },
+  "vinland-saga-runaway-slave": {
+    "name": "Runaway Slave",
+    "aliases": []
+  },
+  "vinland-saga-spider": {
+    "name": "Spider",
+    "aliases": []
+  },
+  "vinland-saga-sture": {
+    "name": "Sture",
+    "aliases": []
+  },
+  "vinland-saga-sverkel": {
+    "name": "Sverkel",
+    "aliases": []
+  },
+  "vinland-saga-sweyn-forkbeard": {
+    "name": "Sweyn Forkbeard",
+    "aliases": []
+  },
+  "vinland-saga-thora": {
+    "name": "Thora",
+    "aliases": []
+  },
+  "vinland-saga-thorgil": {
+    "name": "Thorgil",
+    "aliases": []
+  },
+  "vinland-saga-tore": {
+    "name": "Tore",
+    "aliases": []
+  },
+  "vinland-saga-torgrim": {
+    "name": "Torgrim",
+    "aliases": []
+  },
+  "vinland-saga-willibald": {
+    "name": "Willibald",
+    "aliases": []
+  },
+  "vinland-saga-wulf": {
+    "name": "Wulf",
+    "aliases": []
+  },
+  "vinland-saga-ylva": {
+    "name": "Ylva",
+    "aliases": []
   }
 }

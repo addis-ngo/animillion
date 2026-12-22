@@ -120,5 +120,325 @@
       "Shou",
       "Tucker"
     ]
+  },
+  "fullmetal-alchemist-dante": {
+    "name": "Dante",
+    "aliases": []
+  },
+  "fullmetal-alchemist-olivier-mira-armstrong": {
+    "name": "Olivier Mira Armstrong",
+    "aliases": []
+  },
+  "fullmetal-alchemist-van-hohenheim": {
+    "name": "Van Hohenheim",
+    "aliases": []
+  },
+  "fullmetal-alchemist-king-bradley": {
+    "name": "King Bradley",
+    "aliases": []
+  },
+  "fullmetal-alchemist-izumi-curtis": {
+    "name": "Izumi Curtis",
+    "aliases": []
+  },
+  "fullmetal-alchemist-narrator": {
+    "name": "Narrator",
+    "aliases": []
+  },
+  "fullmetal-alchemist-adolf-hitler": {
+    "name": "Adolf Hitler",
+    "aliases": []
+  },
+  "fullmetal-alchemist-lan-fan": {
+    "name": "Lan Fan",
+    "aliases": []
+  },
+  "fullmetal-alchemist-selim-bradley": {
+    "name": "Selim Bradley",
+    "aliases": []
+  },
+  "fullmetal-alchemist-truth": {
+    "name": "Truth",
+    "aliases": []
+  },
+  "fullmetal-alchemist-mei-chang": {
+    "name": "Mei Chang",
+    "aliases": []
+  },
+  "fullmetal-alchemist-jean-havoc": {
+    "name": "Jean Havoc",
+    "aliases": []
+  },
+  "fullmetal-alchemist-leo": {
+    "name": "Leo",
+    "aliases": []
+  },
+  "fullmetal-alchemist-barry-the-chopper": {
+    "name": "Barry the Chopper",
+    "aliases": []
+  },
+  "fullmetal-alchemist-pinako-rockbell": {
+    "name": "Pinako Rockbell",
+    "aliases": []
+  },
+  "fullmetal-alchemist-alan": {
+    "name": "Alan",
+    "aliases": []
+  },
+  "fullmetal-alchemist-alfons-heiderich": {
+    "name": "Alfons Heiderich",
+    "aliases": []
+  },
+  "fullmetal-alchemist-bard": {
+    "name": "Bard",
+    "aliases": []
+  },
+  "fullmetal-alchemist-basque-grand": {
+    "name": "Basque Grand",
+    "aliases": []
+  },
+  "fullmetal-alchemist-belsio": {
+    "name": "Belsio",
+    "aliases": []
+  },
+  "fullmetal-alchemist-berthold-hawkeye": {
+    "name": "Berthold Hawkeye",
+    "aliases": []
+  },
+  "fullmetal-alchemist-bido": {
+    "name": "Bido",
+    "aliases": []
+  },
+  "fullmetal-alchemist-black-hayate": {
+    "name": "Black Hayate",
+    "aliases": []
+  },
+  "fullmetal-alchemist-bobby": {
+    "name": "Bobby",
+    "aliases": []
+  },
+  "fullmetal-alchemist-buccaneer": {
+    "name": "Buccaneer",
+    "aliases": []
+  },
+  "fullmetal-alchemist-charlie": {
+    "name": "Charlie",
+    "aliases": []
+  },
+  "fullmetal-alchemist-clause": {
+    "name": "Clause",
+    "aliases": []
+  },
+  "fullmetal-alchemist-clemin": {
+    "name": "Clemin",
+    "aliases": []
+  },
+  "fullmetal-alchemist-cornello": {
+    "name": "Cornello",
+    "aliases": []
+  },
+  "fullmetal-alchemist-cray": {
+    "name": "Cray",
+    "aliases": []
+  },
+  "fullmetal-alchemist-damiano": {
+    "name": "Damiano",
+    "aliases": []
+  },
+  "fullmetal-alchemist-darius": {
+    "name": "Darius",
+    "aliases": []
+  },
+  "fullmetal-alchemist-den-rockbell": {
+    "name": "Den Rockbell",
+    "aliases": []
+  },
+  "fullmetal-alchemist-denny-brosh": {
+    "name": "Denny Brosh",
+    "aliases": []
+  },
+  "fullmetal-alchemist-dietlinde-eckart": {
+    "name": "Dietlinde Eckart",
+    "aliases": []
+  },
+  "fullmetal-alchemist-dolcetto": {
+    "name": "Dolcetto",
+    "aliases": []
+  },
+  "fullmetal-alchemist-dominic-lecoulte": {
+    "name": "Dominic LeCoulte",
+    "aliases": []
+  },
+  "fullmetal-alchemist-dr-knox": {
+    "name": "Dr. Knox",
+    "aliases": []
+  },
+  "fullmetal-alchemist-edison": {
+    "name": "Edison",
+    "aliases": []
+  },
+  "fullmetal-alchemist-elicia-hughes": {
+    "name": "Elicia Hughes",
+    "aliases": []
+  },
+  "fullmetal-alchemist-elisa": {
+    "name": "Elisa",
+    "aliases": []
+  },
+  "fullmetal-alchemist-fessler": {
+    "name": "Fessler",
+    "aliases": []
+  },
+  "fullmetal-alchemist-fletcher-tringham": {
+    "name": "Fletcher Tringham",
+    "aliases": []
+  },
+  "fullmetal-alchemist-fokker": {
+    "name": "Fokker",
+    "aliases": []
+  },
+  "fullmetal-alchemist-fox": {
+    "name": "Fox",
+    "aliases": []
+  },
+  "fullmetal-alchemist-frank-archer": {
+    "name": "Frank Archer",
+    "aliases": []
+  },
+  "fullmetal-alchemist-fritz-lang": {
+    "name": "Fritz Lang",
+    "aliases": []
+  },
+  "fullmetal-alchemist-gamelan": {
+    "name": "Gamelan",
+    "aliases": []
+  },
+  "fullmetal-alchemist-gardner": {
+    "name": "Gardner",
+    "aliases": []
+  },
+  "fullmetal-alchemist-garfiel": {
+    "name": "Garfiel",
+    "aliases": []
+  },
+  "fullmetal-alchemist-giolio-comanche": {
+    "name": "Giolio Comanche",
+    "aliases": []
+  },
+  "fullmetal-alchemist-gonzales": {
+    "name": "Gonzales",
+    "aliases": []
+  },
+  "fullmetal-alchemist-gracia-hughes": {
+    "name": "Gracia Hughes",
+    "aliases": []
+  },
+  "fullmetal-alchemist-grumman": {
+    "name": "Grumman",
+    "aliases": []
+  },
+  "fullmetal-alchemist-g-rtner": {
+    "name": "Gärtner",
+    "aliases": []
+  },
+  "fullmetal-alchemist-hakuro": {
+    "name": "Hakuro",
+    "aliases": []
+  },
+  "fullmetal-alchemist-harris": {
+    "name": "Harris",
+    "aliases": []
+  },
+  "fullmetal-alchemist-heathcliffe-erbe": {
+    "name": "Heathcliffe Erbe",
+    "aliases": []
+  },
+  "fullmetal-alchemist-heinkel": {
+    "name": "Heinkel",
+    "aliases": []
+  },
+  "fullmetal-alchemist-henry-douglas": {
+    "name": "Henry Douglas",
+    "aliases": []
+  },
+  "fullmetal-alchemist-henschel": {
+    "name": "Henschel",
+    "aliases": []
+  },
+  "fullmetal-alchemist-herschel": {
+    "name": "Herschel",
+    "aliases": []
+  },
+  "fullmetal-alchemist-hohenheim-s-master": {
+    "name": "Hohenheim's Master",
+    "aliases": []
+  },
+  "fullmetal-alchemist-homunculus": {
+    "name": "Homunculus",
+    "aliases": []
+  },
+  "fullmetal-alchemist-inspector": {
+    "name": "Inspector",
+    "aliases": []
+  },
+  "fullmetal-alchemist-isaac-mcdougal": {
+    "name": "Isaac McDougal",
+    "aliases": []
+  },
+  "fullmetal-alchemist-jerso": {
+    "name": "Jerso",
+    "aliases": []
+  },
+  "fullmetal-alchemist-jude": {
+    "name": "Jude",
+    "aliases": []
+  },
+  "fullmetal-alchemist-julia-crichton": {
+    "name": "Julia Crichton",
+    "aliases": []
+  },
+  "fullmetal-alchemist-kain-fuery": {
+    "name": "Kain Fuery",
+    "aliases": []
+  },
+  "fullmetal-alchemist-karin": {
+    "name": "Karin",
+    "aliases": []
+  },
+  "fullmetal-alchemist-karl-haushofer": {
+    "name": "Karl Haushofer",
+    "aliases": []
+  },
+  "fullmetal-alchemist-karley": {
+    "name": "Karley",
+    "aliases": []
+  },
+  "fullmetal-alchemist-kathleen-elle-armstrong": {
+    "name": "Kathleen Elle Armstrong",
+    "aliases": []
+  },
+  "fullmetal-alchemist-king-of-xerxes": {
+    "name": "King of Xerxes",
+    "aliases": []
+  },
+  "fullmetal-alchemist-knox-s-son": {
+    "name": "Knox's Son",
+    "aliases": []
+  },
+  "fullmetal-alchemist-kyle-halling": {
+    "name": "Kyle Halling",
+    "aliases": []
+  },
+  "fullmetal-alchemist-liam-roach": {
+    "name": "Liam Roach",
+    "aliases": []
+  },
+  "fullmetal-alchemist-lujon": {
+    "name": "Lujon",
+    "aliases": []
+  },
+  "fullmetal-alchemist-lydia": {
+    "name": "Lydia",
+    "aliases": []
   }
 }

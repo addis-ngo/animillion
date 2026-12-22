@@ -82,5 +82,181 @@
   "akame-ga-kill-ieyasu": {
     "name": "Ieyasu",
     "aliases": []
+  },
+  "akame-ga-kill-gin": {
+    "name": "Gin",
+    "aliases": []
+  },
+  "akame-ga-kill-hana": {
+    "name": "Hana",
+    "aliases": []
+  },
+  "akame-ga-kill-luna": {
+    "name": "Luna",
+    "aliases": []
+  },
+  "akame-ga-kill-seryuu-ubiquitous": {
+    "name": "Seryuu Ubiquitous",
+    "aliases": []
+  },
+  "akame-ga-kill-air": {
+    "name": "Air",
+    "aliases": []
+  },
+  "akame-ga-kill-aria": {
+    "name": "Aria",
+    "aliases": []
+  },
+  "akame-ga-kill-bolic": {
+    "name": "Bolic",
+    "aliases": []
+  },
+  "akame-ga-kill-budou": {
+    "name": "Budou",
+    "aliases": []
+  },
+  "akame-ga-kill-chouri": {
+    "name": "Chouri",
+    "aliases": []
+  },
+  "akame-ga-kill-daidara": {
+    "name": "Daidara",
+    "aliases": []
+  },
+  "akame-ga-kill-dooya": {
+    "name": "Dooya",
+    "aliases": []
+  },
+  "akame-ga-kill-fal": {
+    "name": "Fal",
+    "aliases": []
+  },
+  "akame-ga-kill-gamal": {
+    "name": "Gamal",
+    "aliases": []
+  },
+  "akame-ga-kill-gauri": {
+    "name": "Gauri",
+    "aliases": []
+  },
+  "akame-ga-kill-gebaze": {
+    "name": "Gebaze",
+    "aliases": []
+  },
+  "akame-ga-kill-gozuki": {
+    "name": "Gozuki",
+    "aliases": []
+  },
+  "akame-ga-kill-horimaka": {
+    "name": "Horimaka",
+    "aliases": []
+  },
+  "akame-ga-kill-ibara": {
+    "name": "Ibara",
+    "aliases": []
+  },
+  "akame-ga-kill-iokal": {
+    "name": "Iokal",
+    "aliases": []
+  },
+  "akame-ga-kill-kaku": {
+    "name": "Kaku",
+    "aliases": []
+  },
+  "akame-ga-kill-kalbi": {
+    "name": "Kalbi",
+    "aliases": []
+  },
+  "akame-ga-kill-koutei": {
+    "name": "Koutei",
+    "aliases": []
+  },
+  "akame-ga-kill-liver": {
+    "name": "Liver",
+    "aliases": []
+  },
+  "akame-ga-kill-logue": {
+    "name": "Logue",
+    "aliases": []
+  },
+  "akame-ga-kill-mez": {
+    "name": "Mez",
+    "aliases": []
+  },
+  "akame-ga-kill-mimi": {
+    "name": "Mimi",
+    "aliases": []
+  },
+  "akame-ga-kill-natala": {
+    "name": "Natala",
+    "aliases": []
+  },
+  "akame-ga-kill-numa-seika": {
+    "name": "Numa Seika",
+    "aliases": []
+  },
+  "akame-ga-kill-nyau": {
+    "name": "Nyau",
+    "aliases": []
+  },
+  "akame-ga-kill-ogre": {
+    "name": "Ogre",
+    "aliases": []
+  },
+  "akame-ga-kill-palace-maid": {
+    "name": "Palace Maid",
+    "aliases": []
+  },
+  "akame-ga-kill-prostitute": {
+    "name": "Prostitute",
+    "aliases": []
+  },
+  "akame-ga-kill-rokugou": {
+    "name": "Rokugou",
+    "aliases": []
+  },
+  "akame-ga-kill-sayo": {
+    "name": "Sayo",
+    "aliases": []
+  },
+  "akame-ga-kill-shihandai": {
+    "name": "Shihandai",
+    "aliases": []
+  },
+  "akame-ga-kill-shikoutei": {
+    "name": "Shikoutei",
+    "aliases": []
+  },
+  "akame-ga-kill-shoui": {
+    "name": "Shoui",
+    "aliases": []
+  },
+  "akame-ga-kill-shura": {
+    "name": "Shura",
+    "aliases": []
+  },
+  "akame-ga-kill-spear": {
+    "name": "Spear",
+    "aliases": []
+  },
+  "akame-ga-kill-sten": {
+    "name": "Sten",
+    "aliases": []
+  },
+  "akame-ga-kill-suzuka": {
+    "name": "Suzuka",
+    "aliases": []
+  },
+  "akame-ga-kill-toby": {
+    "name": "Toby",
+    "aliases": []
+  },
+  "akame-ga-kill-trooma": {
+    "name": "Trooma",
+    "aliases": []
+  },
+  "akame-ga-kill-zank": {
+    "name": "Zank",
+    "aliases": []
   }
 }

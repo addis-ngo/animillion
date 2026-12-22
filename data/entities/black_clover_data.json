@@ -70,5 +70,365 @@
       "Magna",
       "Swing"
     ]
+  },
+  "black-clover-holo": {
+    "name": "Holo",
+    "aliases": []
+  },
+  "black-clover-mereoleona-vermillion": {
+    "name": "Mereoleona Vermillion",
+    "aliases": []
+  },
+  "black-clover-luck-voltia": {
+    "name": "Luck Voltia",
+    "aliases": []
+  },
+  "black-clover-nero": {
+    "name": "Nero",
+    "aliases": []
+  },
+  "black-clover-charmy-pappitson": {
+    "name": "Charmy Pappitson",
+    "aliases": []
+  },
+  "black-clover-zora-ideale": {
+    "name": "Zora Ideale",
+    "aliases": []
+  },
+  "black-clover-jack-the-ripper": {
+    "name": "Jack the Ripper",
+    "aliases": []
+  },
+  "black-clover-nacht-faust": {
+    "name": "Nacht Faust",
+    "aliases": []
+  },
+  "black-clover-marco": {
+    "name": "Marco",
+    "aliases": []
+  },
+  "black-clover-liebe": {
+    "name": "Liebe",
+    "aliases": []
+  },
+  "black-clover-vanessa-enoteca": {
+    "name": "Vanessa Enoteca",
+    "aliases": []
+  },
+  "black-clover-sally": {
+    "name": "Sally",
+    "aliases": []
+  },
+  "black-clover-fuegoleon-vermillion": {
+    "name": "Fuegoleon Vermillion",
+    "aliases": []
+  },
+  "black-clover-abari": {
+    "name": "Abari",
+    "aliases": []
+  },
+  "black-clover-acier-silva": {
+    "name": "Acier Silva",
+    "aliases": []
+  },
+  "black-clover-alecdora-sandler": {
+    "name": "Alecdora Sandler",
+    "aliases": []
+  },
+  "black-clover-aruru": {
+    "name": "Aruru",
+    "aliases": []
+  },
+  "black-clover-augustus-kira-clover-xiii": {
+    "name": "Augustus Kira Clover XIII",
+    "aliases": []
+  },
+  "black-clover-baro": {
+    "name": "Baro",
+    "aliases": []
+  },
+  "black-clover-ben-benfunk": {
+    "name": "Ben Benfunk",
+    "aliases": []
+  },
+  "black-clover-bow-nocde": {
+    "name": "Bow Nocde",
+    "aliases": []
+  },
+  "black-clover-broccos": {
+    "name": "Broccos",
+    "aliases": []
+  },
+  "black-clover-catherine": {
+    "name": "Catherine",
+    "aliases": []
+  },
+  "black-clover-charla": {
+    "name": "Charla",
+    "aliases": []
+  },
+  "black-clover-charlotte-roselei": {
+    "name": "Charlotte Roselei",
+    "aliases": []
+  },
+  "black-clover-cob-portaport": {
+    "name": "Cob Portaport",
+    "aliases": []
+  },
+  "black-clover-conrad-leto": {
+    "name": "Conrad Leto",
+    "aliases": []
+  },
+  "black-clover-curtis-warren": {
+    "name": "Curtis Warren",
+    "aliases": []
+  },
+  "black-clover-damnatio-kira": {
+    "name": "Damnatio Kira",
+    "aliases": []
+  },
+  "black-clover-dante-zogratis": {
+    "name": "Dante Zogratis",
+    "aliases": []
+  },
+  "black-clover-david-swallow": {
+    "name": "David Swallow",
+    "aliases": []
+  },
+  "black-clover-daz-tayak": {
+    "name": "Daz Tayak",
+    "aliases": []
+  },
+  "black-clover-digito-talis": {
+    "name": "Digito Talis",
+    "aliases": []
+  },
+  "black-clover-dmitri-brint": {
+    "name": "Dmitri Brint",
+    "aliases": []
+  },
+  "black-clover-dominante-code": {
+    "name": "Dominante Code",
+    "aliases": []
+  },
+  "black-clover-dorothy-unsworth": {
+    "name": "Dorothy Unsworth",
+    "aliases": []
+  },
+  "black-clover-drowa": {
+    "name": "Drowa",
+    "aliases": []
+  },
+  "black-clover-eclat": {
+    "name": "Eclat",
+    "aliases": []
+  },
+  "black-clover-edward-aberache": {
+    "name": "Edward Aberache",
+    "aliases": []
+  },
+  "black-clover-elf-fana": {
+    "name": "Elf Fana",
+    "aliases": []
+  },
+  "black-clover-elvira-aguirre": {
+    "name": "Elvira Aguirre",
+    "aliases": []
+  },
+  "black-clover-en-ringard": {
+    "name": "En Ringard",
+    "aliases": []
+  },
+  "black-clover-erika-sitate": {
+    "name": "Erika Sitate",
+    "aliases": []
+  },
+  "black-clover-fana": {
+    "name": "Fana",
+    "aliases": []
+  },
+  "black-clover-fanzell-kruger": {
+    "name": "Fanzell Kruger",
+    "aliases": []
+  },
+  "black-clover-finesse-calmreich": {
+    "name": "Finesse Calmreich",
+    "aliases": []
+  },
+  "black-clover-floga": {
+    "name": "Floga",
+    "aliases": []
+  },
+  "black-clover-forte-gris": {
+    "name": "Forte Gris",
+    "aliases": []
+  },
+  "black-clover-foyal-migusteau": {
+    "name": "Foyal Migusteau",
+    "aliases": []
+  },
+  "black-clover-fragil-tormenta": {
+    "name": "Fragil Tormenta",
+    "aliases": []
+  },
+  "black-clover-gaderois-godroc": {
+    "name": "Gaderois Godroc",
+    "aliases": []
+  },
+  "black-clover-gaja": {
+    "name": "Gaja",
+    "aliases": []
+  },
+  "black-clover-gauche-adlai": {
+    "name": "Gauche Adlai",
+    "aliases": []
+  },
+  "black-clover-georg": {
+    "name": "Georg",
+    "aliases": []
+  },
+  "black-clover-gifso": {
+    "name": "Gifso",
+    "aliases": []
+  },
+  "black-clover-gimodelo": {
+    "name": "Gimodelo",
+    "aliases": []
+  },
+  "black-clover-gio": {
+    "name": "Gio",
+    "aliases": []
+  },
+  "black-clover-goht": {
+    "name": "Goht",
+    "aliases": []
+  },
+  "black-clover-grey": {
+    "name": "Grey",
+    "aliases": []
+  },
+  "black-clover-gueldre-poizot": {
+    "name": "Gueldre Poizot",
+    "aliases": []
+  },
+  "black-clover-halbet-chevour": {
+    "name": "Halbet Chevour",
+    "aliases": []
+  },
+  "black-clover-hamon-caseus": {
+    "name": "Hamon Caseus",
+    "aliases": []
+  },
+  "black-clover-heath-grice": {
+    "name": "Heath Grice",
+    "aliases": []
+  },
+  "black-clover-helene-barbary": {
+    "name": "Helene Barbary",
+    "aliases": []
+  },
+  "black-clover-henry-legolant": {
+    "name": "Henry Legolant",
+    "aliases": []
+  },
+  "black-clover-jamo": {
+    "name": "Jamo",
+    "aliases": []
+  },
+  "black-clover-jester-galandros": {
+    "name": "Jester Galandros",
+    "aliases": []
+  },
+  "black-clover-jonna-agrippa": {
+    "name": "Jonna Agrippa",
+    "aliases": []
+  },
+  "black-clover-kabwe-carillon": {
+    "name": "Kabwe Carillon",
+    "aliases": []
+  },
+  "black-clover-kahono": {
+    "name": "Kahono",
+    "aliases": []
+  },
+  "black-clover-kaiser-granvorka": {
+    "name": "Kaiser Granvorka",
+    "aliases": []
+  },
+  "black-clover-kiato": {
+    "name": "Kiato",
+    "aliases": []
+  },
+  "black-clover-kirsch-vermillion": {
+    "name": "Kirsch Vermillion",
+    "aliases": []
+  },
+  "black-clover-klaus-lunettes": {
+    "name": "Klaus Lunettes",
+    "aliases": []
+  },
+  "black-clover-ladros": {
+    "name": "Ladros",
+    "aliases": []
+  },
+  "black-clover-lagus": {
+    "name": "Lagus",
+    "aliases": []
+  },
+  "black-clover-langris-vaude": {
+    "name": "Langris Vaude",
+    "aliases": []
+  },
+  "black-clover-latry": {
+    "name": "Latry",
+    "aliases": []
+  },
+  "black-clover-lemiel-silvamillion-clover": {
+    "name": "Lemiel Silvamillion Clover",
+    "aliases": []
+  },
+  "black-clover-leopold-vermillion": {
+    "name": "Leopold Vermillion",
+    "aliases": []
+  },
+  "black-clover-letoile-becquerel": {
+    "name": "Letoile Becquerel",
+    "aliases": []
+  },
+  "black-clover-licht": {
+    "name": "Licht",
+    "aliases": []
+  },
+  "black-clover-licita": {
+    "name": "Licita",
+    "aliases": []
+  },
+  "black-clover-lily-aquaria": {
+    "name": "Lily Aquaria",
+    "aliases": []
+  },
+  "black-clover-lira": {
+    "name": "Lira",
+    "aliases": []
+  },
+  "black-clover-loropechika": {
+    "name": "Loropechika",
+    "aliases": []
+  },
+  "black-clover-lotus-whomalt": {
+    "name": "Lotus Whomalt",
+    "aliases": []
+  },
+  "black-clover-lucifero": {
+    "name": "Lucifero",
+    "aliases": []
+  },
+  "black-clover-makusa-north": {
+    "name": "Makusa North",
+    "aliases": []
+  },
+  "black-clover-marie-adlai": {
+    "name": "Marie Adlai",
+    "aliases": []
   }
 }

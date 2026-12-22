@@ -46,5 +46,37 @@
   "a-silent-voice-keisuke-hirose": {
     "name": "Keisuke Hirose",
     "aliases": []
+  },
+  "a-silent-voice-shouko-nishimiya": {
+    "name": "Shouko Nishimiya",
+    "aliases": []
+  },
+  "a-silent-voice-shouya-ishida": {
+    "name": "Shouya Ishida",
+    "aliases": []
+  },
+  "a-silent-voice-maria-ishida": {
+    "name": "Maria Ishida",
+    "aliases": []
+  },
+  "a-silent-voice-headteacher": {
+    "name": "Headteacher",
+    "aliases": []
+  },
+  "a-silent-voice-miyako-ishida": {
+    "name": "Miyako Ishida",
+    "aliases": []
+  },
+  "a-silent-voice-pedro": {
+    "name": "Pedro",
+    "aliases": []
+  },
+  "a-silent-voice-sister-ishida": {
+    "name": "Sister Ishida",
+    "aliases": []
+  },
+  "a-silent-voice-takeuchi": {
+    "name": "Takeuchi",
+    "aliases": []
   }
 }

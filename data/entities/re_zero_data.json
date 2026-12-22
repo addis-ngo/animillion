@@ -83,5 +83,349 @@
       "Rintaro",
       "Okabe"
     ]
+  },
+  "re-zero-petelgeuse-roman-e-conti": {
+    "name": "Petelgeuse Romanée-Conti",
+    "aliases": []
+  },
+  "re-zero-pack": {
+    "name": "Pack",
+    "aliases": []
+  },
+  "re-zero-crusch-karsten": {
+    "name": "Crusch Karsten",
+    "aliases": []
+  },
+  "re-zero-wilhelm-van-astrea": {
+    "name": "Wilhelm van Astrea",
+    "aliases": []
+  },
+  "re-zero-lucas": {
+    "name": "Lucas",
+    "aliases": []
+  },
+  "re-zero-satella": {
+    "name": "Satella",
+    "aliases": []
+  },
+  "re-zero-regulus-corneas": {
+    "name": "Regulus Corneas",
+    "aliases": []
+  },
+  "re-zero-garfiel-tinsel": {
+    "name": "Garfiel Tinsel",
+    "aliases": []
+  },
+  "re-zero-elsa-granhiert": {
+    "name": "Elsa Granhiert",
+    "aliases": []
+  },
+  "re-zero-priscilla-barielle": {
+    "name": "Priscilla Barielle",
+    "aliases": []
+  },
+  "re-zero-aldebaran": {
+    "name": "Aldebaran",
+    "aliases": []
+  },
+  "re-zero-anastasia-hoshin": {
+    "name": "Anastasia Hoshin",
+    "aliases": []
+  },
+  "re-zero-annerose-miload": {
+    "name": "Annerose Miload",
+    "aliases": []
+  },
+  "re-zero-archi-elior": {
+    "name": "Archi Elior",
+    "aliases": []
+  },
+  "re-zero-beastfolk": {
+    "name": "Beastfolk",
+    "aliases": []
+  },
+  "re-zero-bordeaux-zellgef": {
+    "name": "Bordeaux Zellgef",
+    "aliases": []
+  },
+  "re-zero-cain": {
+    "name": "Cain",
+    "aliases": []
+  },
+  "re-zero-capella-emerada-lugunica": {
+    "name": "Capella Emerada Lugunica",
+    "aliases": []
+  },
+  "re-zero-carlan-astrea": {
+    "name": "Carlan Astrea",
+    "aliases": []
+  },
+  "re-zero-carmilla": {
+    "name": "Carmilla",
+    "aliases": []
+  },
+  "re-zero-casilles-astrea": {
+    "name": "Casilles Astrea",
+    "aliases": []
+  },
+  "re-zero-chamov": {
+    "name": "Chamov",
+    "aliases": []
+  },
+  "re-zero-chap": {
+    "name": "Chap",
+    "aliases": []
+  },
+  "re-zero-clind": {
+    "name": "Clind",
+    "aliases": []
+  },
+  "re-zero-convenience-store-clerk": {
+    "name": "Convenience Store Clerk",
+    "aliases": []
+  },
+  "re-zero-conwood-melahau": {
+    "name": "Conwood Melahau",
+    "aliases": []
+  },
+  "re-zero-dain": {
+    "name": "Dain",
+    "aliases": []
+  },
+  "re-zero-daphne": {
+    "name": "Daphne",
+    "aliases": []
+  },
+  "re-zero-diadora-regundra": {
+    "name": "Diadora Regundra",
+    "aliases": []
+  },
+  "re-zero-dias-fatsbalm": {
+    "name": "Dias Fatsbalm",
+    "aliases": []
+  },
+  "re-zero-dynas-trussardi": {
+    "name": "Dynas Trussardi",
+    "aliases": []
+  },
+  "re-zero-felt": {
+    "name": "Felt",
+    "aliases": []
+  },
+  "re-zero-flam-remendis": {
+    "name": "Flam Remendis",
+    "aliases": []
+  },
+  "re-zero-fortuna": {
+    "name": "Fortuna",
+    "aliases": []
+  },
+  "re-zero-framir-suwen": {
+    "name": "Framir Suwen",
+    "aliases": []
+  },
+  "re-zero-fred-thompson": {
+    "name": "Fred Thompson",
+    "aliases": []
+  },
+  "re-zero-frederica-baumann": {
+    "name": "Frederica Baumann",
+    "aliases": []
+  },
+  "re-zero-fribal-van-astrea": {
+    "name": "Fribal van Astrea",
+    "aliases": []
+  },
+  "re-zero-garek-thompson": {
+    "name": "Garek Thompson",
+    "aliases": []
+  },
+  "re-zero-gaston": {
+    "name": "Gaston",
+    "aliases": []
+  },
+  "re-zero-grassis-remendis": {
+    "name": "Grassis Remendis",
+    "aliases": []
+  },
+  "re-zero-hector": {
+    "name": "Hector",
+    "aliases": []
+  },
+  "re-zero-heinkel-astrea": {
+    "name": "Heinkel Astrea",
+    "aliases": []
+  },
+  "re-zero-hetaro-pearlbaton": {
+    "name": "Hetaro Pearlbaton",
+    "aliases": []
+  },
+  "re-zero-innkeeper": {
+    "name": "Innkeeper",
+    "aliases": []
+  },
+  "re-zero-joshua-euclius": {
+    "name": "Joshua Euclius",
+    "aliases": []
+  },
+  "re-zero-julius-euclius": {
+    "name": "Julius Euclius",
+    "aliases": []
+  },
+  "re-zero-kadomon-risch": {
+    "name": "Kadomon Risch",
+    "aliases": []
+  },
+  "re-zero-kanbarry": {
+    "name": "Kanbarry",
+    "aliases": []
+  },
+  "re-zero-kenichi-natsuki": {
+    "name": "Kenichi Natsuki",
+    "aliases": []
+  },
+  "re-zero-ketty-muttat": {
+    "name": "Ketty Muttat",
+    "aliases": []
+  },
+  "re-zero-kiritaka-muse": {
+    "name": "Kiritaka Muse",
+    "aliases": []
+  },
+  "re-zero-kurgan": {
+    "name": "Kurgan",
+    "aliases": []
+  },
+  "re-zero-liliana-masquerade": {
+    "name": "Liliana Masquerade",
+    "aliases": []
+  },
+  "re-zero-lusbel-kallard": {
+    "name": "Lusbel Kallard",
+    "aliases": []
+  },
+  "re-zero-lye-batenkaitos": {
+    "name": "Lye Batenkaitos",
+    "aliases": []
+  },
+  "re-zero-maicrotof-mcmahon": {
+    "name": "Maicrotof McMahon",
+    "aliases": []
+  },
+  "re-zero-marcos-gildark": {
+    "name": "Marcos Gildark",
+    "aliases": []
+  },
+  "re-zero-mazeran-suwen": {
+    "name": "Mazeran Suwen",
+    "aliases": []
+  },
+  "re-zero-meili-portroute": {
+    "name": "Meili Portroute",
+    "aliases": []
+  },
+  "re-zero-meina": {
+    "name": "Meina",
+    "aliases": []
+  },
+  "re-zero-melakura": {
+    "name": "Melakura",
+    "aliases": []
+  },
+  "re-zero-mild": {
+    "name": "Mild",
+    "aliases": []
+  },
+  "re-zero-milde-irlam": {
+    "name": "Milde Irlam",
+    "aliases": []
+  },
+  "re-zero-mimi-pearlbaton": {
+    "name": "Mimi Pearlbaton",
+    "aliases": []
+  },
+  "re-zero-minerva": {
+    "name": "Minerva",
+    "aliases": []
+  },
+  "re-zero-muraosa": {
+    "name": "Muraosa",
+    "aliases": []
+  },
+  "re-zero-naoko-natsuki": {
+    "name": "Naoko Natsuki",
+    "aliases": []
+  },
+  "re-zero-oslo-suwen": {
+    "name": "Oslo Suwen",
+    "aliases": []
+  },
+  "re-zero-pandora": {
+    "name": "Pandora",
+    "aliases": []
+  },
+  "re-zero-plum-risch": {
+    "name": "Plum Risch",
+    "aliases": []
+  },
+  "re-zero-quark": {
+    "name": "Quark",
+    "aliases": []
+  },
+  "re-zero-rachins-hoffman": {
+    "name": "Rachins Hoffman",
+    "aliases": []
+  },
+  "re-zero-rafiel-thompson": {
+    "name": "Rafiel Thompson",
+    "aliases": []
+  },
+  "re-zero-raksha-risch": {
+    "name": "Raksha Risch",
+    "aliases": []
+  },
+  "re-zero-reala-thompson": {
+    "name": "Reala Thompson",
+    "aliases": []
+  },
+  "re-zero-ricardo-welkin": {
+    "name": "Ricardo Welkin",
+    "aliases": []
+  },
+  "re-zero-rickert-hoffman": {
+    "name": "Rickert Hoffman",
+    "aliases": []
+  },
+  "re-zero-rom": {
+    "name": "Rom",
+    "aliases": []
+  },
+  "re-zero-roy-alphard": {
+    "name": "Roy Alphard",
+    "aliases": []
+  },
+  "re-zero-rui-arneb": {
+    "name": "Rui Arneb",
+    "aliases": []
+  },
+  "re-zero-rusell-fellow": {
+    "name": "Rusell Fellow",
+    "aliases": []
+  },
+  "re-zero-ryuuzu-meyer": {
+    "name": "Ryuuzu Meyer",
+    "aliases": []
+  },
+  "re-zero-ryuzu-shima": {
+    "name": "Ryuzu Shima",
+    "aliases": []
+  },
+  "re-zero-schult": {
+    "name": "Schult",
+    "aliases": []
+  },
+  "re-zero-sekhmet": {
+    "name": "Sekhmet",
+    "aliases": []
   }
 }

@@ -58,5 +58,145 @@
   "parasyte-jaw": {
     "name": "Jaw",
     "aliases": []
+  },
+  "parasyte-yui": {
+    "name": "Yui",
+    "aliases": []
+  },
+  "parasyte-joe": {
+    "name": "Joe",
+    "aliases": []
+  },
+  "parasyte-ryouko-tamiya": {
+    "name": "Ryouko Tamiya",
+    "aliases": []
+  },
+  "parasyte-yano": {
+    "name": "Yano",
+    "aliases": []
+  },
+  "parasyte-miki": {
+    "name": "Miki",
+    "aliases": []
+  },
+  "parasyte-akiho-suzuki": {
+    "name": "Akiho Suzuki",
+    "aliases": []
+  },
+  "parasyte-fukami": {
+    "name": "Fukami",
+    "aliases": []
+  },
+  "parasyte-haruki-tachikawa": {
+    "name": "Haruki Tachikawa",
+    "aliases": []
+  },
+  "parasyte-hikawa": {
+    "name": "Hikawa",
+    "aliases": []
+  },
+  "parasyte-hirama": {
+    "name": "Hirama",
+    "aliases": []
+  },
+  "parasyte-itou": {
+    "name": "Itou",
+    "aliases": []
+  },
+  "parasyte-kamijou": {
+    "name": "Kamijou",
+    "aliases": []
+  },
+  "parasyte-katou": {
+    "name": "Katou",
+    "aliases": []
+  },
+  "parasyte-katsumata": {
+    "name": "Katsumata",
+    "aliases": []
+  },
+  "parasyte-kawada": {
+    "name": "Kawada",
+    "aliases": []
+  },
+  "parasyte-kazuki-nagai": {
+    "name": "Kazuki Nagai",
+    "aliases": []
+  },
+  "parasyte-kusano": {
+    "name": "Kusano",
+    "aliases": []
+  },
+  "parasyte-maesawa": {
+    "name": "Maesawa",
+    "aliases": []
+  },
+  "parasyte-makiko-hayase": {
+    "name": "Makiko Hayase",
+    "aliases": []
+  },
+  "parasyte-mita": {
+    "name": "Mita",
+    "aliases": []
+  },
+  "parasyte-mitsuo": {
+    "name": "Mitsuo",
+    "aliases": []
+  },
+  "parasyte-mitsuyo": {
+    "name": "Mitsuyo",
+    "aliases": []
+  },
+  "parasyte-miyake": {
+    "name": "Miyake",
+    "aliases": []
+  },
+  "parasyte-morota": {
+    "name": "Morota",
+    "aliases": []
+  },
+  "parasyte-naitou": {
+    "name": "Naitou",
+    "aliases": []
+  },
+  "parasyte-nakano": {
+    "name": "Nakano",
+    "aliases": []
+  },
+  "parasyte-sasaki": {
+    "name": "Sasaki",
+    "aliases": []
+  },
+  "parasyte-takizawa": {
+    "name": "Takizawa",
+    "aliases": []
+  },
+  "parasyte-taku-furudani": {
+    "name": "Taku Furudani",
+    "aliases": []
+  },
+  "parasyte-taoka": {
+    "name": "Taoka",
+    "aliases": []
+  },
+  "parasyte-tarou": {
+    "name": "Tarou",
+    "aliases": []
+  },
+  "parasyte-uragami": {
+    "name": "Uragami",
+    "aliases": []
+  },
+  "parasyte-yamagishi": {
+    "name": "Yamagishi",
+    "aliases": []
+  },
+  "parasyte-youko-kuramori": {
+    "name": "Youko Kuramori",
+    "aliases": []
+  },
+  "parasyte-yuuko-tachikawa": {
+    "name": "Yuuko Tachikawa",
+    "aliases": []
   }
 }

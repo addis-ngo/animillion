@@ -67,5 +67,365 @@
       "Milly",
       "Ashford"
     ]
+  },
+  "code-geass-lloyd-asplund": {
+    "name": "Lloyd Asplund",
+    "aliases": []
+  },
+  "code-geass-mao": {
+    "name": "Mao",
+    "aliases": []
+  },
+  "code-geass-rolo-lamperouge": {
+    "name": "Rolo Lamperouge",
+    "aliases": []
+  },
+  "code-geass-sister": {
+    "name": "Sister",
+    "aliases": []
+  },
+  "code-geass-schneizel-el-britannia": {
+    "name": "Schneizel el Britannia",
+    "aliases": []
+  },
+  "code-geass-anya-alstreim": {
+    "name": "Anya Alstreim",
+    "aliases": []
+  },
+  "code-geass-akito-hyuuga": {
+    "name": "Akito Hyuuga",
+    "aliases": []
+  },
+  "code-geass-alan-necker": {
+    "name": "Alan Necker",
+    "aliases": []
+  },
+  "code-geass-alfred-g-darlton": {
+    "name": "Alfred G. Darlton",
+    "aliases": []
+  },
+  "code-geass-alice-shaing": {
+    "name": "Alice Shaing",
+    "aliases": []
+  },
+  "code-geass-alicia-lohmeyer": {
+    "name": "Alicia Lohmeyer",
+    "aliases": []
+  },
+  "code-geass-andrea-farnese": {
+    "name": "Andrea Farnese",
+    "aliases": []
+  },
+  "code-geass-andreas-darlton": {
+    "name": "Andreas Darlton",
+    "aliases": []
+  },
+  "code-geass-anna-cl-ment": {
+    "name": "Anna Clément",
+    "aliases": []
+  },
+  "code-geass-arthur": {
+    "name": "Arthur",
+    "aliases": []
+  },
+  "code-geass-ashley-ashra": {
+    "name": "Ashley Ashra",
+    "aliases": []
+  },
+  "code-geass-atsushi-sawazaki": {
+    "name": "Atsushi Sawazaki",
+    "aliases": []
+  },
+  "code-geass-augusta-henry-highland": {
+    "name": "Augusta Henry Highland",
+    "aliases": []
+  },
+  "code-geass-ayame-futaba": {
+    "name": "Ayame Futaba",
+    "aliases": []
+  },
+  "code-geass-ayano-kosaka": {
+    "name": "Ayano Kosaka",
+    "aliases": []
+  },
+  "code-geass-bart-l-darlton": {
+    "name": "Bart L. Darlton",
+    "aliases": []
+  },
+  "code-geass-bartley-asprius": {
+    "name": "Bartley Asprius",
+    "aliases": []
+  },
+  "code-geass-belq-batoum-bitool": {
+    "name": "Belq Batoum Bitool",
+    "aliases": []
+  },
+  "code-geass-bismarck-waldstein": {
+    "name": "Bismarck Waldstein",
+    "aliases": []
+  },
+  "code-geass-bolvona-forgnar": {
+    "name": "Bolvona Forgnar",
+    "aliases": []
+  },
+  "code-geass-bradow-von-breisgau": {
+    "name": "Bradow von Breisgau",
+    "aliases": []
+  },
+  "code-geass-carales": {
+    "name": "Carales",
+    "aliases": []
+  },
+  "code-geass-carine-ne-britannia": {
+    "name": "Carine ne Britannia",
+    "aliases": []
+  },
+  "code-geass-casino-manager": {
+    "name": "Casino Manager",
+    "aliases": []
+  },
+  "code-geass-charles-zi-britannia": {
+    "name": "Charles zi Britannia",
+    "aliases": []
+  },
+  "code-geass-chloe-winkel": {
+    "name": "Chloe Winkel",
+    "aliases": []
+  },
+  "code-geass-claudia-breisgau": {
+    "name": "Claudia Breisgau",
+    "aliases": []
+  },
+  "code-geass-claudio-s-darlton": {
+    "name": "Claudio S. Darlton",
+    "aliases": []
+  },
+  "code-geass-claus-warrick": {
+    "name": "Claus Warrick",
+    "aliases": []
+  },
+  "code-geass-clovis-la-britannia": {
+    "name": "Clovis la Britannia",
+    "aliases": []
+  },
+  "code-geass-c-cile-croomy": {
+    "name": "Cécile Croomy",
+    "aliases": []
+  },
+  "code-geass-daniel-malcal": {
+    "name": "Daniel Malcal",
+    "aliases": []
+  },
+  "code-geass-david": {
+    "name": "David",
+    "aliases": []
+  },
+  "code-geass-david-t-darlton": {
+    "name": "David T. Darlton",
+    "aliases": []
+  },
+  "code-geass-diethard-ried": {
+    "name": "Diethard Ried",
+    "aliases": []
+  },
+  "code-geass-dorothea-ernst": {
+    "name": "Dorothea Ernst",
+    "aliases": []
+  },
+  "code-geass-edgar-n-darlton": {
+    "name": "Edgar N. Darlton",
+    "aliases": []
+  },
+  "code-geass-ferilli-baltrow": {
+    "name": "Ferilli Baltrow",
+    "aliases": []
+  },
+  "code-geass-franz-vallo": {
+    "name": "Franz Vallo",
+    "aliases": []
+  },
+  "code-geass-gaudefroy-du-villon": {
+    "name": "Gaudefroy du Villon",
+    "aliases": []
+  },
+  "code-geass-genbu-kururugi": {
+    "name": "Genbu Kururugi",
+    "aliases": []
+  },
+  "code-geass-gene-smilas": {
+    "name": "Gene Smilas",
+    "aliases": []
+  },
+  "code-geass-gilbert-g-p-guilford": {
+    "name": "Gilbert G.P Guilford",
+    "aliases": []
+  },
+  "code-geass-gino-weinberg": {
+    "name": "Gino Weinberg",
+    "aliases": []
+  },
+  "code-geass-guinevere-de-britannia": {
+    "name": "Guinevere de Britannia",
+    "aliases": []
+  },
+  "code-geass-hai-gao": {
+    "name": "Hai Gao",
+    "aliases": []
+  },
+  "code-geass-hilda-fagan": {
+    "name": "Hilda Fagan",
+    "aliases": []
+  },
+  "code-geass-hong-gu": {
+    "name": "Hong Gu",
+    "aliases": []
+  },
+  "code-geass-ichijiku-hinata": {
+    "name": "Ichijiku Hinata",
+    "aliases": []
+  },
+  "code-geass-ioan-malcal": {
+    "name": "Ioan Malcal",
+    "aliases": []
+  },
+  "code-geass-jan-manes": {
+    "name": "Jan Manes",
+    "aliases": []
+  },
+  "code-geass-jean-rowe": {
+    "name": "Jean Rowe",
+    "aliases": []
+  },
+  "code-geass-joe-wise": {
+    "name": "Joe Wise",
+    "aliases": []
+  },
+  "code-geass-johanne-fabius": {
+    "name": "Johanne Fabius",
+    "aliases": []
+  },
+  "code-geass-joseph-fenette": {
+    "name": "Joseph Fenette",
+    "aliases": []
+  },
+  "code-geass-julius-kingsley": {
+    "name": "Julius Kingsley",
+    "aliases": []
+  },
+  "code-geass-kaguya-sumeragi": {
+    "name": "Kaguya Sumeragi",
+    "aliases": []
+  },
+  "code-geass-kallen-s-stepmother": {
+    "name": "Kallen's Stepmother",
+    "aliases": []
+  },
+  "code-geass-kaname-ougi": {
+    "name": "Kaname Ougi",
+    "aliases": []
+  },
+  "code-geass-kanon-maldini": {
+    "name": "Kanon Maldini",
+    "aliases": []
+  },
+  "code-geass-kate-novak": {
+    "name": "Kate Novak",
+    "aliases": []
+  },
+  "code-geass-kento-sugiyama": {
+    "name": "Kento Sugiyama",
+    "aliases": []
+  },
+  "code-geass-kewell-soresi": {
+    "name": "Kewell Soresi",
+    "aliases": []
+  },
+  "code-geass-kinoshita": {
+    "name": "Kinoshita",
+    "aliases": []
+  },
+  "code-geass-kousetsu-urabe": {
+    "name": "Kousetsu Urabe",
+    "aliases": []
+  },
+  "code-geass-kusakabe": {
+    "name": "Kusakabe",
+    "aliases": []
+  },
+  "code-geass-kuzan-montoban": {
+    "name": "Kuzan Montoban",
+    "aliases": []
+  },
+  "code-geass-kyoushirou-toudou": {
+    "name": "Kyoushirou Toudou",
+    "aliases": []
+  },
+  "code-geass-leila-malcal": {
+    "name": "Leila Malcal",
+    "aliases": []
+  },
+  "code-geass-lihua-jiang": {
+    "name": "Lihua Jiang",
+    "aliases": []
+  },
+  "code-geass-liliana-vergamon": {
+    "name": "Liliana Vergamon",
+    "aliases": []
+  },
+  "code-geass-luciano-bradley": {
+    "name": "Luciano Bradley",
+    "aliases": []
+  },
+  "code-geass-maria-shaing": {
+    "name": "Maria Shaing",
+    "aliases": []
+  },
+  "code-geass-marianne-vi-britannia": {
+    "name": "Marianne vi Britannia",
+    "aliases": []
+  },
+  "code-geass-marika-soresi": {
+    "name": "Marika Soresi",
+    "aliases": []
+  },
+  "code-geass-michael-augustus": {
+    "name": "Michael Augustus",
+    "aliases": []
+  },
+  "code-geass-michele-manfredi": {
+    "name": "Michele Manfredi",
+    "aliases": []
+  },
+  "code-geass-miya-i-hillmick": {
+    "name": "Miya I. Hillmick",
+    "aliases": []
+  },
+  "code-geass-monica-krushevsky": {
+    "name": "Monica Krushevsky",
+    "aliases": []
+  },
+  "code-geass-mutsuki-minase": {
+    "name": "Mutsuki Minase",
+    "aliases": []
+  },
+  "code-geass-nagata": {
+    "name": "Nagata",
+    "aliases": []
+  },
+  "code-geass-nagisa-chiba": {
+    "name": "Nagisa Chiba",
+    "aliases": []
+  },
+  "code-geass-naomi-inoue": {
+    "name": "Naomi Inoue",
+    "aliases": []
+  },
+  "code-geass-naoto-kouzuki": {
+    "name": "Naoto Kouzuki",
+    "aliases": []
+  },
+  "code-geass-nina-einstein": {
+    "name": "Nina Einstein",
+    "aliases": []
   }
 }

@@ -50,5 +50,181 @@
   "flamme": {
     "name": "Flamme",
     "aliases": []
+  },
+  "frieren-bel": {
+    "name": "Übel",
+    "aliases": []
+  },
+  "frieren-aura": {
+    "name": "Aura",
+    "aliases": []
+  },
+  "frieren-bartender": {
+    "name": "Bartender",
+    "aliases": []
+  },
+  "frieren-blei": {
+    "name": "Blei",
+    "aliases": []
+  },
+  "frieren-burg": {
+    "name": "Burg",
+    "aliases": []
+  },
+  "frieren-castellan": {
+    "name": "Castellan",
+    "aliases": []
+  },
+  "frieren-chief-of-the-village-of-the-sword": {
+    "name": "Chief of the Village of the Sword",
+    "aliases": []
+  },
+  "frieren-demon-child": {
+    "name": "Demon Child",
+    "aliases": []
+  },
+  "frieren-draht": {
+    "name": "Draht",
+    "aliases": []
+  },
+  "frieren-d-nste": {
+    "name": "Dünste",
+    "aliases": []
+  },
+  "frieren-edel": {
+    "name": "Edel",
+    "aliases": []
+  },
+  "frieren-ehre": {
+    "name": "Ehre",
+    "aliases": []
+  },
+  "frieren-elder": {
+    "name": "Elder",
+    "aliases": []
+  },
+  "frieren-exam-staff": {
+    "name": "Exam Staff",
+    "aliases": []
+  },
+  "frieren-falsch": {
+    "name": "Falsch",
+    "aliases": []
+  },
+  "frieren-gabel": {
+    "name": "Gabel",
+    "aliases": []
+  },
+  "frieren-genau": {
+    "name": "Genau",
+    "aliases": []
+  },
+  "frieren-granat": {
+    "name": "Granat",
+    "aliases": []
+  },
+  "frieren-granny": {
+    "name": "Granny",
+    "aliases": []
+  },
+  "frieren-herbalist": {
+    "name": "Herbalist",
+    "aliases": []
+  },
+  "frieren-kraft": {
+    "name": "Kraft",
+    "aliases": []
+  },
+  "frieren-land": {
+    "name": "Land",
+    "aliases": []
+  },
+  "frieren-laufen": {
+    "name": "Laufen",
+    "aliases": []
+  },
+  "frieren-lawine": {
+    "name": "Lawine",
+    "aliases": []
+  },
+  "frieren-lecker": {
+    "name": "Lecker",
+    "aliases": []
+  },
+  "frieren-lernen": {
+    "name": "Lernen",
+    "aliases": []
+  },
+  "frieren-linie": {
+    "name": "Linie",
+    "aliases": []
+  },
+  "frieren-l-nge": {
+    "name": "Länge",
+    "aliases": []
+  },
+  "frieren-l-gner": {
+    "name": "Lügner",
+    "aliases": []
+  },
+  "frieren-merchant": {
+    "name": "Merchant",
+    "aliases": []
+  },
+  "frieren-methode": {
+    "name": "Methode",
+    "aliases": []
+  },
+  "frieren-mut": {
+    "name": "Mut",
+    "aliases": []
+  },
+  "frieren-orden": {
+    "name": "Orden",
+    "aliases": []
+  },
+  "frieren-qual": {
+    "name": "Qual",
+    "aliases": []
+  },
+  "frieren-scharf": {
+    "name": "Scharf",
+    "aliases": []
+  },
+  "frieren-sein-s-older-brother": {
+    "name": "Sein's Older Brother",
+    "aliases": []
+  },
+  "frieren-sense": {
+    "name": "Sense",
+    "aliases": []
+  },
+  "frieren-stoltz": {
+    "name": "Stoltz",
+    "aliases": []
+  },
+  "frieren-the-king": {
+    "name": "The King",
+    "aliases": []
+  },
+  "frieren-ton": {
+    "name": "Ton",
+    "aliases": []
+  },
+  "frieren-voll": {
+    "name": "Voll",
+    "aliases": []
+  },
+  "frieren-warrior-gorilla": {
+    "name": "Warrior Gorilla",
+    "aliases": []
+  },
+  "frieren-wirbel": {
+    "name": "Wirbel",
+    "aliases": []
+  },
+  "frieren-wirt": {
+    "name": "Wirt",
+    "aliases": []
   }
 }

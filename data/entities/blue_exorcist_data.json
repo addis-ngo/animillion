@@ -70,5 +70,333 @@
   "blue-exorcist-kuro": {
     "name": "Kuro",
     "aliases": []
+  },
+  "blue-exorcist-shirou-fujimoto": {
+    "name": "Shirou Fujimoto",
+    "aliases": []
+  },
+  "blue-exorcist-renzou-shima": {
+    "name": "Renzou Shima",
+    "aliases": []
+  },
+  "blue-exorcist-azazel": {
+    "name": "Azazel",
+    "aliases": []
+  },
+  "blue-exorcist-lucifer": {
+    "name": "Lucifer",
+    "aliases": []
+  },
+  "blue-exorcist-karura": {
+    "name": "Karura",
+    "aliases": []
+  },
+  "blue-exorcist-abel-franken": {
+    "name": "Abel Franken",
+    "aliases": []
+  },
+  "blue-exorcist-ao-houjou": {
+    "name": "Ao Houjou",
+    "aliases": []
+  },
+  "blue-exorcist-arthur-auguste-angel": {
+    "name": "Arthur Auguste Angel",
+    "aliases": []
+  },
+  "blue-exorcist-astaroth": {
+    "name": "Astaroth",
+    "aliases": []
+  },
+  "blue-exorcist-belilal": {
+    "name": "Belilal",
+    "aliases": []
+  },
+  "blue-exorcist-bourguignon": {
+    "name": "Bourguignon",
+    "aliases": []
+  },
+  "blue-exorcist-cheng-long-liu": {
+    "name": "Cheng-Long Liu",
+    "aliases": []
+  },
+  "blue-exorcist-chika-minami": {
+    "name": "Chika Minami",
+    "aliases": []
+  },
+  "blue-exorcist-drac-dragulesc": {
+    "name": "Drac Dragulesc",
+    "aliases": []
+  },
+  "blue-exorcist-ernst-frederick-egin": {
+    "name": "Ernst Frederick Egin",
+    "aliases": []
+  },
+  "blue-exorcist-fujimoto": {
+    "name": "Fujimoto",
+    "aliases": []
+  },
+  "blue-exorcist-ghost": {
+    "name": "Ghost",
+    "aliases": []
+  },
+  "blue-exorcist-gouzou-shima": {
+    "name": "Gouzou Shima",
+    "aliases": []
+  },
+  "blue-exorcist-gunnan-lundstr-m": {
+    "name": "Gunnan Lundström",
+    "aliases": []
+  },
+  "blue-exorcist-gunnar-lundstr-m": {
+    "name": "Gunnar Lundström",
+    "aliases": []
+  },
+  "blue-exorcist-hachiroutarou-oomikami": {
+    "name": "Hachiroutarou Oomikami",
+    "aliases": []
+  },
+  "blue-exorcist-hajime-matodo": {
+    "name": "Hajime Matodo",
+    "aliases": []
+  },
+  "blue-exorcist-hajime-narumi": {
+    "name": "Hajime Narumi",
+    "aliases": []
+  },
+  "blue-exorcist-haruta-shishamo": {
+    "name": "Haruta Shishamo",
+    "aliases": []
+  },
+  "blue-exorcist-hilkiah-uzai": {
+    "name": "Hilkiah Uzai",
+    "aliases": []
+  },
+  "blue-exorcist-homare-toudou": {
+    "name": "Homare Toudou",
+    "aliases": []
+  },
+  "blue-exorcist-iblis": {
+    "name": "Iblis",
+    "aliases": []
+  },
+  "blue-exorcist-igor-neuhaus": {
+    "name": "Igor Neuhaus",
+    "aliases": []
+  },
+  "blue-exorcist-izumi": {
+    "name": "Izumi",
+    "aliases": []
+  },
+  "blue-exorcist-jenny-kal": {
+    "name": "Jenny Kal",
+    "aliases": []
+  },
+  "blue-exorcist-jeremiah-uzai": {
+    "name": "Jeremiah Uzai",
+    "aliases": []
+  },
+  "blue-exorcist-juuzou-shima": {
+    "name": "Juuzou Shima",
+    "aliases": []
+  },
+  "blue-exorcist-kaoru-tsubaki": {
+    "name": "Kaoru Tsubaki",
+    "aliases": []
+  },
+  "blue-exorcist-kashino": {
+    "name": "Kashino",
+    "aliases": []
+  },
+  "blue-exorcist-kinoshita": {
+    "name": "Kinoshita",
+    "aliases": []
+  },
+  "blue-exorcist-kinzou-shima": {
+    "name": "Kinzou Shima",
+    "aliases": []
+  },
+  "blue-exorcist-lena": {
+    "name": "Lena",
+    "aliases": []
+  },
+  "blue-exorcist-lucy-yang": {
+    "name": "Lucy Yang",
+    "aliases": []
+  },
+  "blue-exorcist-mamushi-houjou": {
+    "name": "Mamushi Houjou",
+    "aliases": []
+  },
+  "blue-exorcist-maria-yoshida": {
+    "name": "Maria Yoshida",
+    "aliases": []
+  },
+  "blue-exorcist-maruta": {
+    "name": "Maruta",
+    "aliases": []
+  },
+  "blue-exorcist-masato-chigusa": {
+    "name": "Masato Chigusa",
+    "aliases": []
+  },
+  "blue-exorcist-melchior": {
+    "name": "Melchior",
+    "aliases": []
+  },
+  "blue-exorcist-michael-gedouin": {
+    "name": "Michael Gedouin",
+    "aliases": []
+  },
+  "blue-exorcist-michelle-neuhaus": {
+    "name": "Michelle Neuhaus",
+    "aliases": []
+  },
+  "blue-exorcist-miketsu": {
+    "name": "Miketsu",
+    "aliases": []
+  },
+  "blue-exorcist-ms-momoi": {
+    "name": "Ms. Momoi",
+    "aliases": []
+  },
+  "blue-exorcist-naoya-kyodo": {
+    "name": "Naoya Kyodo",
+    "aliases": []
+  },
+  "blue-exorcist-nekosuke-miwa": {
+    "name": "Nekosuke Miwa",
+    "aliases": []
+  },
+  "blue-exorcist-nemu-takara": {
+    "name": "Nemu Takara",
+    "aliases": []
+  },
+  "blue-exorcist-nii-chan": {
+    "name": "Nii-chan",
+    "aliases": []
+  },
+  "blue-exorcist-niko": {
+    "name": "Niko",
+    "aliases": []
+  },
+  "blue-exorcist-nishiki-houjou": {
+    "name": "Nishiki Houjou",
+    "aliases": []
+  },
+  "blue-exorcist-nishiwaki": {
+    "name": "Nishiwaki",
+    "aliases": []
+  },
+  "blue-exorcist-noriko-paku": {
+    "name": "Noriko Paku",
+    "aliases": []
+  },
+  "blue-exorcist-obaba": {
+    "name": "Obaba",
+    "aliases": []
+  },
+  "blue-exorcist-okumura": {
+    "name": "Okumura",
+    "aliases": []
+  },
+  "blue-exorcist-omoto": {
+    "name": "Omoto",
+    "aliases": []
+  },
+  "blue-exorcist-osceola-redarm": {
+    "name": "Osceola Redarm",
+    "aliases": []
+  },
+  "blue-exorcist-oshou": {
+    "name": "Oshou",
+    "aliases": []
+  },
+  "blue-exorcist-reiji-shiratori": {
+    "name": "Reiji Shiratori",
+    "aliases": []
+  },
+  "blue-exorcist-richard-lincoln": {
+    "name": "Richard Lincoln",
+    "aliases": []
+  },
+  "blue-exorcist-rinka": {
+    "name": "Rinka",
+    "aliases": []
+  },
+  "blue-exorcist-saburouta-toudou": {
+    "name": "Saburouta Toudou",
+    "aliases": []
+  },
+  "blue-exorcist-satoru": {
+    "name": "Satoru",
+    "aliases": []
+  },
+  "blue-exorcist-sei-godaiin": {
+    "name": "Sei Godaiin",
+    "aliases": []
+  },
+  "blue-exorcist-seishiro-nagatomo": {
+    "name": "Seishiro Nagatomo",
+    "aliases": []
+  },
+  "blue-exorcist-shemihaza": {
+    "name": "Shemihaza",
+    "aliases": []
+  },
+  "blue-exorcist-shie-moriyama": {
+    "name": "Shie Moriyama",
+    "aliases": []
+  },
+  "blue-exorcist-shiemi-s-companion": {
+    "name": "Shiemi's Companion",
+    "aliases": []
+  },
+  "blue-exorcist-shigemichi-kumagai": {
+    "name": "Shigemichi Kumagai",
+    "aliases": []
+  },
+  "blue-exorcist-shinichi-satou": {
+    "name": "Shinichi Satou",
+    "aliases": []
+  },
+  "blue-exorcist-shiyumi-moriyama": {
+    "name": "Shiyumi Moriyama",
+    "aliases": []
+  },
+  "blue-exorcist-soji-inami": {
+    "name": "Soji Inami",
+    "aliases": []
+  },
+  "blue-exorcist-susumu-yunokawa": {
+    "name": "Susumu Yunokawa",
+    "aliases": []
+  },
+  "blue-exorcist-tadashi-misumi": {
+    "name": "Tadashi Misumi",
+    "aliases": []
+  },
+  "blue-exorcist-tamamo-kamiki": {
+    "name": "Tamamo Kamiki",
+    "aliases": []
+  },
+  "blue-exorcist-tatsuko-kirigakure": {
+    "name": "Tatsuko Kirigakure",
+    "aliases": []
+  },
+  "blue-exorcist-tatsuma-suguro": {
+    "name": "Tatsuma Suguro",
+    "aliases": []
+  },
+  "blue-exorcist-terufusa-adachi": {
+    "name": "Terufusa Adachi",
+    "aliases": []
+  },
+  "blue-exorcist-timothee-timowan": {
+    "name": "Timothee Timowan",
+    "aliases": []
+  },
+  "blue-exorcist-torako-suguro": {
+    "name": "Torako Suguro",
+    "aliases": []
   }
 }

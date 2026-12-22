@@ -77,5 +77,365 @@
       "Umino",
       "Gurio"
     ]
+  },
+  "sailor-moon-kobayashi": {
+    "name": "Kobayashi",
+    "aliases": []
+  },
+  "sailor-moon-yui": {
+    "name": "Yui",
+    "aliases": []
+  },
+  "sailor-moon-scar": {
+    "name": "Scar",
+    "aliases": []
+  },
+  "sailor-moon-hotaru-tomoe": {
+    "name": "Hotaru Tomoe",
+    "aliases": []
+  },
+  "sailor-moon-haruka-tenou": {
+    "name": "Haruka Tenou",
+    "aliases": []
+  },
+  "sailor-moon-michiru-kaiou": {
+    "name": "Michiru Kaiou",
+    "aliases": []
+  },
+  "sailor-moon-chibiusa": {
+    "name": "Chibiusa",
+    "aliases": []
+  },
+  "sailor-moon-setsuna-meiou": {
+    "name": "Setsuna Meiou",
+    "aliases": []
+  },
+  "sailor-moon-kou-seiya": {
+    "name": "Kou Seiya",
+    "aliases": []
+  },
+  "sailor-moon-sister": {
+    "name": "Sister",
+    "aliases": []
+  },
+  "sailor-moon-misha": {
+    "name": "Misha",
+    "aliases": []
+  },
+  "sailor-moon-aki": {
+    "name": "Aki",
+    "aliases": []
+  },
+  "sailor-moon-ail": {
+    "name": "Ail",
+    "aliases": []
+  },
+  "sailor-moon-akane-gushiken": {
+    "name": "Akane Gushiken",
+    "aliases": []
+  },
+  "sailor-moon-akiko-yanagi": {
+    "name": "Akiko Yanagi",
+    "aliases": []
+  },
+  "sailor-moon-akumuda": {
+    "name": "Akumuda",
+    "aliases": []
+  },
+  "sailor-moon-alan": {
+    "name": "Alan",
+    "aliases": []
+  },
+  "sailor-moon-alice-itsuki": {
+    "name": "Alice Itsuki",
+    "aliases": []
+  },
+  "sailor-moon-amaderasu": {
+    "name": "Amaderasu",
+    "aliases": []
+  },
+  "sailor-moon-amanju": {
+    "name": "Amanju",
+    "aliases": []
+  },
+  "sailor-moon-an-ohara": {
+    "name": "An Ohara",
+    "aliases": []
+  },
+  "sailor-moon-ann": {
+    "name": "Ann",
+    "aliases": []
+  },
+  "sailor-moon-atsugessho": {
+    "name": "Atsugessho",
+    "aliases": []
+  },
+  "sailor-moon-autobiko": {
+    "name": "Autobiko",
+    "aliases": []
+  },
+  "sailor-moon-avogadora": {
+    "name": "Avogadora",
+    "aliases": []
+  },
+  "sailor-moon-aya": {
+    "name": "Aya",
+    "aliases": []
+  },
+  "sailor-moon-ayatoriko": {
+    "name": "Ayatoriko",
+    "aliases": []
+  },
+  "sailor-moon-balm": {
+    "name": "Balm",
+    "aliases": []
+  },
+  "sailor-moon-banane": {
+    "name": "Banane",
+    "aliases": []
+  },
+  "sailor-moon-battanko": {
+    "name": "Battanko",
+    "aliases": []
+  },
+  "sailor-moon-berthier": {
+    "name": "Berthier",
+    "aliases": []
+  },
+  "sailor-moon-bipierrot": {
+    "name": "Bipierrot",
+    "aliases": []
+  },
+  "sailor-moon-biribiri-yarou": {
+    "name": "BiriBiri Yarou",
+    "aliases": []
+  },
+  "sailor-moon-black-lady": {
+    "name": "Black Lady",
+    "aliases": []
+  },
+  "sailor-moon-bonbon-babies": {
+    "name": "Bonbon Babies",
+    "aliases": []
+  },
+  "sailor-moon-bonnon": {
+    "name": "Bonnon",
+    "aliases": []
+  },
+  "sailor-moon-boule-brothers": {
+    "name": "Boule Brothers",
+    "aliases": []
+  },
+  "sailor-moon-bride": {
+    "name": "Bride",
+    "aliases": []
+  },
+  "sailor-moon-buranko": {
+    "name": "Buranko",
+    "aliases": []
+  },
+  "sailor-moon-cactus": {
+    "name": "Cactus",
+    "aliases": []
+  },
+  "sailor-moon-calaveras": {
+    "name": "Calaveras",
+    "aliases": []
+  },
+  "sailor-moon-cameran": {
+    "name": "Cameran",
+    "aliases": []
+  },
+  "sailor-moon-campanula": {
+    "name": "Campanula",
+    "aliases": []
+  },
+  "sailor-moon-castor": {
+    "name": "Castor",
+    "aliases": []
+  },
+  "sailor-moon-cenicienta": {
+    "name": "Cenicienta",
+    "aliases": []
+  },
+  "sailor-moon-cerecere": {
+    "name": "CereCere",
+    "aliases": []
+  },
+  "sailor-moon-chagama": {
+    "name": "Chagama",
+    "aliases": []
+  },
+  "sailor-moon-chaos": {
+    "name": "Chaos",
+    "aliases": []
+  },
+  "sailor-moon-chibi-chibi": {
+    "name": "Chibi Chibi",
+    "aliases": []
+  },
+  "sailor-moon-chikuon": {
+    "name": "Chikuon",
+    "aliases": []
+  },
+  "sailor-moon-chokokkar": {
+    "name": "Chokokkar",
+    "aliases": []
+  },
+  "sailor-moon-cooan": {
+    "name": "Cooan",
+    "aliases": []
+  },
+  "sailor-moon-countess-rose": {
+    "name": "Countess Rose",
+    "aliases": []
+  },
+  "sailor-moon-crane-game-joe": {
+    "name": "Crane Game Joe",
+    "aliases": []
+  },
+  "sailor-moon-crimson-rubeus": {
+    "name": "Crimson Rubeus",
+    "aliases": []
+  },
+  "sailor-moon-cyprine": {
+    "name": "Cyprine",
+    "aliases": []
+  },
+  "sailor-moon-dai-heart": {
+    "name": "Dai Heart",
+    "aliases": []
+  },
+  "sailor-moon-daruma": {
+    "name": "Daruma",
+    "aliases": []
+  },
+  "sailor-moon-dd-girls": {
+    "name": "DD Girls",
+    "aliases": []
+  },
+  "sailor-moon-deimos": {
+    "name": "Deimos",
+    "aliases": []
+  },
+  "sailor-moon-derella": {
+    "name": "Derella",
+    "aliases": []
+  },
+  "sailor-moon-diana": {
+    "name": "Diana",
+    "aliases": []
+  },
+  "sailor-moon-dj-jack": {
+    "name": "DJ Jack",
+    "aliases": []
+  },
+  "sailor-moon-do-kanko": {
+    "name": "Do Kanko",
+    "aliases": []
+  },
+  "sailor-moon-dogba": {
+    "name": "Dogba",
+    "aliases": []
+  },
+  "sailor-moon-doorknobder": {
+    "name": "Doorknobder",
+    "aliases": []
+  },
+  "sailor-moon-dovlin": {
+    "name": "Dovlin",
+    "aliases": []
+  },
+  "sailor-moon-dumble": {
+    "name": "Dumble",
+    "aliases": []
+  },
+  "sailor-moon-dummy": {
+    "name": "Dummy",
+    "aliases": []
+  },
+  "sailor-moon-edwards": {
+    "name": "Edwards",
+    "aliases": []
+  },
+  "sailor-moon-elephanko": {
+    "name": "Elephanko",
+    "aliases": []
+  },
+  "sailor-moon-elsa-grayy": {
+    "name": "Elsa Grayy",
+    "aliases": []
+  },
+  "sailor-moon-endou": {
+    "name": "Endou",
+    "aliases": []
+  },
+  "sailor-moon-eudial": {
+    "name": "Eudial",
+    "aliases": []
+  },
+  "sailor-moon-falion": {
+    "name": "Falion",
+    "aliases": []
+  },
+  "sailor-moon-female-lecturer": {
+    "name": "Female Lecturer",
+    "aliases": []
+  },
+  "sailor-moon-fiore": {
+    "name": "Fiore",
+    "aliases": []
+  },
+  "sailor-moon-fish-eye": {
+    "name": "Fish Eye",
+    "aliases": []
+  },
+  "sailor-moon-flau": {
+    "name": "Flau",
+    "aliases": []
+  },
+  "sailor-moon-furaiki": {
+    "name": "Furaiki",
+    "aliases": []
+  },
+  "sailor-moon-fuyumi-akiyama": {
+    "name": "Fuyumi Akiyama",
+    "aliases": []
+  },
+  "sailor-moon-garagara-musume": {
+    "name": "GaraGara Musume",
+    "aliases": []
+  },
+  "sailor-moon-garajan": {
+    "name": "Garajan",
+    "aliases": []
+  },
+  "sailor-moon-garigari": {
+    "name": "GariGari",
+    "aliases": []
+  },
+  "sailor-moon-garoben": {
+    "name": "Garoben",
+    "aliases": []
+  },
+  "sailor-moon-georges": {
+    "name": "Georges",
+    "aliases": []
+  },
+  "sailor-moon-gigaros": {
+    "name": "Gigaros",
+    "aliases": []
+  },
+  "sailor-moon-gittanko": {
+    "name": "Gittanko",
+    "aliases": []
+  },
+  "sailor-moon-giwaku": {
+    "name": "Giwaku",
+    "aliases": []
+  },
+  "sailor-moon-glycina": {
+    "name": "Glycina",
+    "aliases": []
   }
 }

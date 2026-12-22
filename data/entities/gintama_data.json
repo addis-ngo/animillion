@@ -178,5 +178,225 @@
   "gintama-otae": {
     "name": "Otae",
     "aliases": []
+  },
+  "gintama-kobayashi": {
+    "name": "Kobayashi",
+    "aliases": []
+  },
+  "gintama-hana": {
+    "name": "Hana",
+    "aliases": []
+  },
+  "gintama-nobunaga-oda": {
+    "name": "Nobunaga Oda",
+    "aliases": []
+  },
+  "gintama-lucifer": {
+    "name": "Lucifer",
+    "aliases": []
+  },
+  "gintama-rei": {
+    "name": "Rei",
+    "aliases": []
+  },
+  "gintama-kirara": {
+    "name": "Kirara",
+    "aliases": []
+  },
+  "gintama-akage": {
+    "name": "Akage",
+    "aliases": []
+  },
+  "gintama-amachi": {
+    "name": "Amachi",
+    "aliases": []
+  },
+  "gintama-ane": {
+    "name": "Ane",
+    "aliases": []
+  },
+  "gintama-atsumasuke-watanabe": {
+    "name": "Atsumasuke Watanabe",
+    "aliases": []
+  },
+  "gintama-ben": {
+    "name": "Ben",
+    "aliases": []
+  },
+  "gintama-breeza": {
+    "name": "Breeza",
+    "aliases": []
+  },
+  "gintama-captain-turtle": {
+    "name": "Captain Turtle",
+    "aliases": []
+  },
+  "gintama-cello": {
+    "name": "Cello",
+    "aliases": []
+  },
+  "gintama-colonel-cherry": {
+    "name": "Colonel Cherry",
+    "aliases": []
+  },
+  "gintama-daisaku-amarao": {
+    "name": "Daisaku Amarao",
+    "aliases": []
+  },
+  "gintama-danzou-tobita": {
+    "name": "Danzou Tobita",
+    "aliases": []
+  },
+  "gintama-daraku": {
+    "name": "Daraku",
+    "aliases": []
+  },
+  "gintama-debugon": {
+    "name": "Debugon",
+    "aliases": []
+  },
+  "gintama-delde": {
+    "name": "Delde",
+    "aliases": []
+  },
+  "gintama-doman-shirino": {
+    "name": "Doman Shirino",
+    "aliases": []
+  },
+  "gintama-doushin": {
+    "name": "Doushin",
+    "aliases": []
+  },
+  "gintama-dragon-taichou": {
+    "name": "Dragon Taichou",
+    "aliases": []
+  },
+  "gintama-ebina": {
+    "name": "Ebina",
+    "aliases": []
+  },
+  "gintama-enmi": {
+    "name": "Enmi",
+    "aliases": []
+  },
+  "gintama-eromes": {
+    "name": "Eromes",
+    "aliases": []
+  },
+  "gintama-fusa": {
+    "name": "Fusa",
+    "aliases": []
+  },
+  "gintama-fuyou-hayashi": {
+    "name": "Fuyou Hayashi",
+    "aliases": []
+  },
+  "gintama-gindou-shoji": {
+    "name": "Gindou Shoji",
+    "aliases": []
+  },
+  "gintama-goemon": {
+    "name": "Goemon",
+    "aliases": []
+  },
+  "gintama-gou": {
+    "name": "Gou",
+    "aliases": []
+  },
+  "gintama-grandpa": {
+    "name": "Grandpa",
+    "aliases": []
+  },
+  "gintama-hanako": {
+    "name": "Hanako",
+    "aliases": []
+  },
+  "gintama-heidi": {
+    "name": "Heidi",
+    "aliases": []
+  },
+  "gintama-hideyoshi-toyotomi": {
+    "name": "Hideyoshi Toyotomi",
+    "aliases": []
+  },
+  "gintama-hisashi-hongou": {
+    "name": "Hisashi Hongou",
+    "aliases": []
+  },
+  "gintama-houichi": {
+    "name": "Houichi",
+    "aliases": []
+  },
+  "gintama-ichi-terakado": {
+    "name": "Ichi Terakado",
+    "aliases": []
+  },
+  "gintama-ieyasu-tokugawa": {
+    "name": "Ieyasu Tokugawa",
+    "aliases": []
+  },
+  "gintama-ikezawa": {
+    "name": "Ikezawa",
+    "aliases": []
+  },
+  "gintama-ikumatsu-nishiki": {
+    "name": "Ikumatsu Nishiki",
+    "aliases": []
+  },
+  "gintama-ikumatsu-s-brother-in-law": {
+    "name": "Ikumatsu's Brother-in-Law",
+    "aliases": []
+  },
+  "gintama-inoue": {
+    "name": "Inoue",
+    "aliases": []
+  },
+  "gintama-ishida-genpachi-zaemon": {
+    "name": "Ishida Genpachi Zaemon",
+    "aliases": []
+  },
+  "gintama-itsuki-kitaooji": {
+    "name": "Itsuki Kitaooji",
+    "aliases": []
+  },
+  "gintama-ivanov": {
+    "name": "Ivanov",
+    "aliases": []
+  },
+  "gintama-iwa-ogami": {
+    "name": "Iwa Ogami",
+    "aliases": []
+  },
+  "gintama-jii": {
+    "name": "Jii",
+    "aliases": []
+  },
+  "gintama-juurouta": {
+    "name": "Juurouta",
+    "aliases": []
+  },
+  "gintama-kaguzo-mashiroi": {
+    "name": "Kaguzo Mashiroi",
+    "aliases": []
+  },
+  "gintama-kahei-hashida": {
+    "name": "Kahei Hashida",
+    "aliases": []
+  },
+  "gintama-kahei-tanaka": {
+    "name": "Kahei Tanaka",
+    "aliases": []
+  },
+  "gintama-kai": {
+    "name": "Kai",
+    "aliases": []
+  },
+  "gintama-kaikei": {
+    "name": "Kaikei",
+    "aliases": []
+  },
+  "gintama-kamemiya": {
+    "name": "Kamemiya",
+    "aliases": []
   }
 }

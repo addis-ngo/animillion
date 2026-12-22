@@ -54,5 +54,321 @@
   "ginro": {
     "name": "Ginro",
     "aliases": []
+  },
+  "dr-stone-senkuu-ishigami": {
+    "name": "Senkuu Ishigami",
+    "aliases": []
+  },
+  "dr-stone-akashi": {
+    "name": "Akashi",
+    "aliases": []
+  },
+  "dr-stone-sango": {
+    "name": "Sango",
+    "aliases": []
+  },
+  "dr-stone-ryuusui-nanami": {
+    "name": "Ryuusui Nanami",
+    "aliases": []
+  },
+  "dr-stone-tsukasa-shishiou": {
+    "name": "Tsukasa Shishiou",
+    "aliases": []
+  },
+  "dr-stone-ukyou-saionji": {
+    "name": "Ukyou Saionji",
+    "aliases": []
+  },
+  "dr-stone-taiju-ooki": {
+    "name": "Taiju Ooki",
+    "aliases": []
+  },
+  "dr-stone-ren": {
+    "name": "Ren",
+    "aliases": []
+  },
+  "dr-stone-yuki": {
+    "name": "Yuki",
+    "aliases": []
+  },
+  "dr-stone-ruby": {
+    "name": "Ruby",
+    "aliases": []
+  },
+  "dr-stone-alabaster": {
+    "name": "Alabaster",
+    "aliases": []
+  },
+  "dr-stone-amaryllis": {
+    "name": "Amaryllis",
+    "aliases": []
+  },
+  "dr-stone-argo": {
+    "name": "Argo",
+    "aliases": []
+  },
+  "dr-stone-arumi": {
+    "name": "Arumi",
+    "aliases": []
+  },
+  "dr-stone-azura": {
+    "name": "Azura",
+    "aliases": []
+  },
+  "dr-stone-beam-kun": {
+    "name": "Beam-kun",
+    "aliases": []
+  },
+  "dr-stone-beryl": {
+    "name": "Beryl",
+    "aliases": []
+  },
+  "dr-stone-big-boss": {
+    "name": "Big Boss",
+    "aliases": []
+  },
+  "dr-stone-brody": {
+    "name": "Brody",
+    "aliases": []
+  },
+  "dr-stone-byakuya-ishigami": {
+    "name": "Byakuya Ishigami",
+    "aliases": []
+  },
+  "dr-stone-carbo": {
+    "name": "Carbo",
+    "aliases": []
+  },
+  "dr-stone-carlos-barrios": {
+    "name": "Carlos Barrios",
+    "aliases": []
+  },
+  "dr-stone-charlotte-bony": {
+    "name": "Charlotte Bony",
+    "aliases": []
+  },
+  "dr-stone-chitan": {
+    "name": "Chitan",
+    "aliases": []
+  },
+  "dr-stone-connie-lee": {
+    "name": "Connie Lee",
+    "aliases": []
+  },
+  "dr-stone-darya-nikitina": {
+    "name": "Darya Nikitina",
+    "aliases": []
+  },
+  "dr-stone-dia": {
+    "name": "Dia",
+    "aliases": []
+  },
+  "dr-stone-dr-xeno": {
+    "name": "Dr. Xeno",
+    "aliases": []
+  },
+  "dr-stone-francois": {
+    "name": "Francois",
+    "aliases": []
+  },
+  "dr-stone-ganen": {
+    "name": "Ganen",
+    "aliases": []
+  },
+  "dr-stone-garnet": {
+    "name": "Garnet",
+    "aliases": []
+  },
+  "dr-stone-genbu": {
+    "name": "Genbu",
+    "aliases": []
+  },
+  "dr-stone-ginrou": {
+    "name": "Ginrou",
+    "aliases": []
+  },
+  "dr-stone-gozan": {
+    "name": "Gozan",
+    "aliases": []
+  },
+  "dr-stone-hagane": {
+    "name": "Hagane",
+    "aliases": []
+  },
+  "dr-stone-homura-momiji": {
+    "name": "Homura Momiji",
+    "aliases": []
+  },
+  "dr-stone-hyouga": {
+    "name": "Hyouga",
+    "aliases": []
+  },
+  "dr-stone-ibara": {
+    "name": "Ibara",
+    "aliases": []
+  },
+  "dr-stone-jasper": {
+    "name": "Jasper",
+    "aliases": []
+  },
+  "dr-stone-kinrou": {
+    "name": "Kinrou",
+    "aliases": []
+  },
+  "dr-stone-kirisame": {
+    "name": "Kirisame",
+    "aliases": []
+  },
+  "dr-stone-kokuyou": {
+    "name": "Kokuyou",
+    "aliases": []
+  },
+  "dr-stone-kujaku": {
+    "name": "Kujaku",
+    "aliases": []
+  },
+  "dr-stone-kyoichiro": {
+    "name": "Kyoichiro",
+    "aliases": []
+  },
+  "dr-stone-lillian-weinberg": {
+    "name": "Lillian Weinberg",
+    "aliases": []
+  },
+  "dr-stone-luna-wright": {
+    "name": "Luna Wright",
+    "aliases": []
+  },
+  "dr-stone-magma": {
+    "name": "Magma",
+    "aliases": []
+  },
+  "dr-stone-mantle": {
+    "name": "Mantle",
+    "aliases": []
+  },
+  "dr-stone-matsukaze": {
+    "name": "Matsukaze",
+    "aliases": []
+  },
+  "dr-stone-max-adams": {
+    "name": "Max Adams",
+    "aliases": []
+  },
+  "dr-stone-maya-biggs": {
+    "name": "Maya Biggs",
+    "aliases": []
+  },
+  "dr-stone-minami-hokutozai": {
+    "name": "Minami Hokutozai",
+    "aliases": []
+  },
+  "dr-stone-mirai-shishiou": {
+    "name": "Mirai Shishiou",
+    "aliases": []
+  },
+  "dr-stone-morito": {
+    "name": "Morito",
+    "aliases": []
+  },
+  "dr-stone-mozu": {
+    "name": "Mozu",
+    "aliases": []
+  },
+  "dr-stone-namari": {
+    "name": "Namari",
+    "aliases": []
+  },
+  "dr-stone-natri": {
+    "name": "Natri",
+    "aliases": []
+  },
+  "dr-stone-niki-hanada": {
+    "name": "Niki Hanada",
+    "aliases": []
+  },
+  "dr-stone-ooarashi": {
+    "name": "Ooarashi",
+    "aliases": []
+  },
+  "dr-stone-ruri": {
+    "name": "Ruri",
+    "aliases": []
+  },
+  "dr-stone-ryuusui-s-uncle": {
+    "name": "Ryuusui's Uncle",
+    "aliases": []
+  },
+  "dr-stone-sagan": {
+    "name": "Sagan",
+    "aliases": []
+  },
+  "dr-stone-sapphire": {
+    "name": "Sapphire",
+    "aliases": []
+  },
+  "dr-stone-shamil-volkov": {
+    "name": "Shamil Volkov",
+    "aliases": []
+  },
+  "dr-stone-shirogane": {
+    "name": "Shirogane",
+    "aliases": []
+  },
+  "dr-stone-shou": {
+    "name": "Shou",
+    "aliases": []
+  },
+  "dr-stone-shovel": {
+    "name": "Shovel",
+    "aliases": []
+  },
+  "dr-stone-soyuz": {
+    "name": "Soyuz",
+    "aliases": []
+  },
+  "dr-stone-stanley-snyder": {
+    "name": "Stanley Snyder",
+    "aliases": []
+  },
+  "dr-stone-sulfurina-ryuu-san": {
+    "name": "Sulfurina Ryuu-san",
+    "aliases": []
+  },
+  "dr-stone-suzu": {
+    "name": "Suzu",
+    "aliases": []
+  },
+  "dr-stone-tetsuken": {
+    "name": "Tetsuken",
+    "aliases": []
+  },
+  "dr-stone-tetsuya-kinomoto": {
+    "name": "Tetsuya Kinomoto",
+    "aliases": []
+  },
+  "dr-stone-turquoise": {
+    "name": "Turquoise",
+    "aliases": []
+  },
+  "dr-stone-unmo": {
+    "name": "Unmo",
+    "aliases": []
+  },
+  "dr-stone-whyman": {
+    "name": "Whyman",
+    "aliases": []
+  },
+  "dr-stone-yakov-nikitin": {
+    "name": "Yakov Nikitin",
+    "aliases": []
+  },
+  "dr-stone-you-uei": {
+    "name": "You Uei",
+    "aliases": []
+  },
+  "dr-stone-yuzuriha-ogawa": {
+    "name": "Yuzuriha Ogawa",
+    "aliases": []
   }
 }

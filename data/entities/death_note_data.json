@@ -88,5 +88,273 @@
       "Naomi",
       "Misora"
     ]
+  },
+  "death-note-l-lawliet": {
+    "name": "L Lawliet",
+    "aliases": []
+  },
+  "death-note-nate-river": {
+    "name": "Nate River",
+    "aliases": []
+  },
+  "death-note-mihael-keehl": {
+    "name": "Mihael Keehl",
+    "aliases": []
+  },
+  "death-note-mail-jeevas": {
+    "name": "Mail Jeevas",
+    "aliases": []
+  },
+  "death-note-yoshi": {
+    "name": "Yoshi",
+    "aliases": []
+  },
+  "death-note-anthony-carter": {
+    "name": "Anthony Carter",
+    "aliases": []
+  },
+  "death-note-arayoshi-hatori": {
+    "name": "Arayoshi Hatori",
+    "aliases": []
+  },
+  "death-note-armonia-justin-beyondormason": {
+    "name": "Armonia Justin Beyondormason",
+    "aliases": []
+  },
+  "death-note-carl-darlingbin": {
+    "name": "Carl Darlingbin",
+    "aliases": []
+  },
+  "death-note-daril-ghiroza": {
+    "name": "Daril Ghiroza",
+    "aliases": []
+  },
+  "death-note-dwhite-gordon": {
+    "name": "Dwhite Gordon",
+    "aliases": []
+  },
+  "death-note-eiichi-takahashi": {
+    "name": "Eiichi Takahashi",
+    "aliases": []
+  },
+  "death-note-ellickson-gardner": {
+    "name": "Ellickson Gardner",
+    "aliases": []
+  },
+  "death-note-eriko-aizawa": {
+    "name": "Eriko Aizawa",
+    "aliases": []
+  },
+  "death-note-george-sairas": {
+    "name": "George Sairas",
+    "aliases": []
+  },
+  "death-note-ginzou-kaneboshi": {
+    "name": "Ginzou Kaneboshi",
+    "aliases": []
+  },
+  "death-note-gook": {
+    "name": "Gook",
+    "aliases": []
+  },
+  "death-note-halle-bullook": {
+    "name": "Halle Bullook",
+    "aliases": []
+  },
+  "death-note-hideki-ide": {
+    "name": "Hideki Ide",
+    "aliases": []
+  },
+  "death-note-hideki-ryuuga": {
+    "name": "Hideki Ryuuga",
+    "aliases": []
+  },
+  "death-note-hirokazu-ukita": {
+    "name": "Hirokazu Ukita",
+    "aliases": []
+  },
+  "death-note-hitoshi-demegawa": {
+    "name": "Hitoshi Demegawa",
+    "aliases": []
+  },
+  "death-note-itou-shiroba": {
+    "name": "Itou Shiroba",
+    "aliases": []
+  },
+  "death-note-jealous": {
+    "name": "Jealous",
+    "aliases": []
+  },
+  "death-note-jose": {
+    "name": "Jose",
+    "aliases": []
+  },
+  "death-note-kal-snyder": {
+    "name": "Kal Snyder",
+    "aliases": []
+  },
+  "death-note-kanichi-takimura": {
+    "name": "Kanichi Takimura",
+    "aliases": []
+  },
+  "death-note-kanzou-mogi": {
+    "name": "Kanzou Mogi",
+    "aliases": []
+  },
+  "death-note-kiichiro-osoreda": {
+    "name": "Kiichiro Osoreda",
+    "aliases": []
+  },
+  "death-note-kiyomi-takada": {
+    "name": "Kiyomi Takada",
+    "aliases": []
+  },
+  "death-note-koreyoshi-kitamura": {
+    "name": "Koreyoshi Kitamura",
+    "aliases": []
+  },
+  "death-note-kurou-otoharada": {
+    "name": "Kurou Otoharada",
+    "aliases": []
+  },
+  "death-note-kyle-block": {
+    "name": "Kyle Block",
+    "aliases": []
+  },
+  "death-note-kyoko": {
+    "name": "Kyoko",
+    "aliases": []
+  },
+  "death-note-kyousuke-higuchi": {
+    "name": "Kyousuke Higuchi",
+    "aliases": []
+  },
+  "death-note-larry-conners": {
+    "name": "Larry Conners",
+    "aliases": []
+  },
+  "death-note-lind-l-tailor": {
+    "name": "Lind L. Tailor",
+    "aliases": []
+  },
+  "death-note-mary-kenwood": {
+    "name": "Mary Kenwood",
+    "aliases": []
+  },
+  "death-note-masahiko-kida": {
+    "name": "Masahiko Kida",
+    "aliases": []
+  },
+  "death-note-miller": {
+    "name": "Miller",
+    "aliases": []
+  },
+  "death-note-noriko": {
+    "name": "Noriko",
+    "aliases": []
+  },
+  "death-note-pedro-kollet": {
+    "name": "Pedro Kollet",
+    "aliases": []
+  },
+  "death-note-quillsh-wammy": {
+    "name": "Quillsh Wammy",
+    "aliases": []
+  },
+  "death-note-raye-penber": {
+    "name": "Raye Penber",
+    "aliases": []
+  },
+  "death-note-reiji-namikawa": {
+    "name": "Reiji Namikawa",
+    "aliases": []
+  },
+  "death-note-roger-ruvie": {
+    "name": "Roger Ruvie",
+    "aliases": []
+  },
+  "death-note-sachiko-yagami": {
+    "name": "Sachiko Yagami",
+    "aliases": []
+  },
+  "death-note-sasaki": {
+    "name": "Sasaki",
+    "aliases": []
+  },
+  "death-note-sayu-yagami": {
+    "name": "Sayu Yagami",
+    "aliases": []
+  },
+  "death-note-shidoh": {
+    "name": "Shidoh",
+    "aliases": []
+  },
+  "death-note-shingo-midou": {
+    "name": "Shingo Midou",
+    "aliases": []
+  },
+  "death-note-shuuichi-aizawa": {
+    "name": "Shuuichi Aizawa",
+    "aliases": []
+  },
+  "death-note-souichirou-yagami": {
+    "name": "Souichirou Yagami",
+    "aliases": []
+  },
+  "death-note-stephen-loud": {
+    "name": "Stephen Loud",
+    "aliases": []
+  },
+  "death-note-steve-mason": {
+    "name": "Steve Mason",
+    "aliases": []
+  },
+  "death-note-sudou": {
+    "name": "Sudou",
+    "aliases": []
+  },
+  "death-note-suguru-shimura": {
+    "name": "Suguru Shimura",
+    "aliases": []
+  },
+  "death-note-takeshi-ooi": {
+    "name": "Takeshi Ooi",
+    "aliases": []
+  },
+  "death-note-takuo-shibuimaru": {
+    "name": "Takuo Shibuimaru",
+    "aliases": []
+  },
+  "death-note-tierry-morello": {
+    "name": "Tierry Morello",
+    "aliases": []
+  },
+  "death-note-unnamed-shinigami": {
+    "name": "Unnamed Shinigami",
+    "aliases": []
+  },
+  "death-note-yasunaga": {
+    "name": "Yasunaga",
+    "aliases": []
+  },
+  "death-note-yonegoro-nusumi": {
+    "name": "Yonegoro Nusumi",
+    "aliases": []
+  },
+  "death-note-yumi-aizawa": {
+    "name": "Yumi Aizawa",
+    "aliases": []
+  },
+  "death-note-yuri": {
+    "name": "Yuri",
+    "aliases": []
+  },
+  "death-note-zakk-irius": {
+    "name": "Zakk Irius",
+    "aliases": []
+  },
+  "death-note-zerhogie": {
+    "name": "Zerhogie",
+    "aliases": []
   }
 }

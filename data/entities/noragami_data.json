@@ -70,5 +70,193 @@
   "noragami-nana": {
     "name": "Nana",
     "aliases": []
+  },
+  "noragami-tatsumi": {
+    "name": "Tatsumi",
+    "aliases": []
+  },
+  "noragami-touma": {
+    "name": "Touma",
+    "aliases": []
+  },
+  "noragami-abe": {
+    "name": "Abe",
+    "aliases": []
+  },
+  "noragami-akiha": {
+    "name": "Akiha",
+    "aliases": []
+  },
+  "noragami-akira-yamashita": {
+    "name": "Akira Yamashita",
+    "aliases": []
+  },
+  "noragami-ami-tabata": {
+    "name": "Ami Tabata",
+    "aliases": []
+  },
+  "noragami-ayu": {
+    "name": "Ayu",
+    "aliases": []
+  },
+  "noragami-benzaiten": {
+    "name": "Benzaiten",
+    "aliases": []
+  },
+  "noragami-fukurokuju": {
+    "name": "Fukurokuju",
+    "aliases": []
+  },
+  "noragami-fumiha": {
+    "name": "Fumiha",
+    "aliases": []
+  },
+  "noragami-hashimoto": {
+    "name": "Hashimoto",
+    "aliases": []
+  },
+  "noragami-hinaha": {
+    "name": "Hinaha",
+    "aliases": []
+  },
+  "noragami-hotei": {
+    "name": "Hotei",
+    "aliases": []
+  },
+  "noragami-iwami": {
+    "name": "Iwami",
+    "aliases": []
+  },
+  "noragami-izanami": {
+    "name": "Izanami",
+    "aliases": []
+  },
+  "noragami-jurojin": {
+    "name": "Jurojin",
+    "aliases": []
+  },
+  "noragami-karuha": {
+    "name": "Karuha",
+    "aliases": []
+  },
+  "noragami-kazuha": {
+    "name": "Kazuha",
+    "aliases": []
+  },
+  "noragami-keiichi-ono": {
+    "name": "Keiichi Ono",
+    "aliases": []
+  },
+  "noragami-kinuha": {
+    "name": "Kinuha",
+    "aliases": []
+  },
+  "noragami-kouto-fujisaki": {
+    "name": "Kouto Fujisaki",
+    "aliases": []
+  },
+  "noragami-kugaha": {
+    "name": "Kugaha",
+    "aliases": []
+  },
+  "noragami-kunimi": {
+    "name": "Kunimi",
+    "aliases": []
+  },
+  "noragami-manabu-ogiwara": {
+    "name": "Manabu Ogiwara",
+    "aliases": []
+  },
+  "noragami-michitsukasa": {
+    "name": "Michitsukasa",
+    "aliases": []
+  },
+  "noragami-mineha": {
+    "name": "Mineha",
+    "aliases": []
+  },
+  "noragami-miyu": {
+    "name": "Miyu",
+    "aliases": []
+  },
+  "noragami-moyu": {
+    "name": "Moyu",
+    "aliases": []
+  },
+  "noragami-mutsumi": {
+    "name": "Mutsumi",
+    "aliases": []
+  },
+  "noragami-nayu": {
+    "name": "Nayu",
+    "aliases": []
+  },
+  "noragami-ookuninushi": {
+    "name": "Ookuninushi",
+    "aliases": []
+  },
+  "noragami-oushi": {
+    "name": "Oushi",
+    "aliases": []
+  },
+  "noragami-rabou": {
+    "name": "Rabou",
+    "aliases": []
+  },
+  "noragami-ryuuha": {
+    "name": "Ryuuha",
+    "aliases": []
+  },
+  "noragami-sasaki": {
+    "name": "Sasaki",
+    "aliases": []
+  },
+  "noragami-sayuri-iki": {
+    "name": "Sayuri Iki",
+    "aliases": []
+  },
+  "noragami-seki": {
+    "name": "Seki",
+    "aliases": []
+  },
+  "noragami-suzuha": {
+    "name": "Suzuha",
+    "aliases": []
+  },
+  "noragami-takamasa-iki": {
+    "name": "Takamasa Iki",
+    "aliases": []
+  },
+  "noragami-tomoko": {
+    "name": "Tomoko",
+    "aliases": []
+  },
+  "noragami-tomone": {
+    "name": "Tomone",
+    "aliases": []
+  },
+  "noragami-touno": {
+    "name": "Touno",
+    "aliases": []
+  },
+  "noragami-tsuguha": {
+    "name": "Tsuguha",
+    "aliases": []
+  },
+  "noragami-tsuyu": {
+    "name": "Tsuyu",
+    "aliases": []
+  },
+  "noragami-utami": {
+    "name": "Utami",
+    "aliases": []
+  },
+  "noragami-yugiha": {
+    "name": "Yugiha",
+    "aliases": []
+  },
+  "noragami-yuusuke-urasawa": {
+    "name": "Yuusuke Urasawa",
+    "aliases": []
   }
 }

@@ -53,5 +53,365 @@
   "lin": {
     "name": "Lin",
     "aliases": []
+  },
+  "cowboy-bebop-edward-wong-hau-pepelu-tivrusky-iv": {
+    "name": "Edward Wong Hau Pepelu Tivrusky IV",
+    "aliases": []
+  },
+  "cowboy-bebop-shin": {
+    "name": "Shin",
+    "aliases": []
+  },
+  "cowboy-bebop-nero": {
+    "name": "Nero",
+    "aliases": []
+  },
+  "cowboy-bebop-ruth": {
+    "name": "Ruth",
+    "aliases": []
+  },
+  "cowboy-bebop-abdul-hakim": {
+    "name": "Abdul Hakim",
+    "aliases": []
+  },
+  "cowboy-bebop-actress": {
+    "name": "Actress",
+    "aliases": []
+  },
+  "cowboy-bebop-afedersiniz-hesap-l-tfen": {
+    "name": "Afedersiniz Hesap Lütfen",
+    "aliases": []
+  },
+  "cowboy-bebop-alba-city-mayor": {
+    "name": "Alba City Mayor",
+    "aliases": []
+  },
+  "cowboy-bebop-alisa": {
+    "name": "Alisa",
+    "aliases": []
+  },
+  "cowboy-bebop-amjad": {
+    "name": "Amjad",
+    "aliases": []
+  },
+  "cowboy-bebop-analyzer-a": {
+    "name": "Analyzer A",
+    "aliases": []
+  },
+  "cowboy-bebop-analyzer-b": {
+    "name": "Analyzer B",
+    "aliases": []
+  },
+  "cowboy-bebop-andy-von-de-oniyate": {
+    "name": "Andy Von de Oniyate",
+    "aliases": []
+  },
+  "cowboy-bebop-angel": {
+    "name": "Angel",
+    "aliases": []
+  },
+  "cowboy-bebop-antique-dealer": {
+    "name": "Antique Dealer",
+    "aliases": []
+  },
+  "cowboy-bebop-antonio": {
+    "name": "Antonio",
+    "aliases": []
+  },
+  "cowboy-bebop-asimov-solensan": {
+    "name": "Asimov Solensan",
+    "aliases": []
+  },
+  "cowboy-bebop-baker-panchorero": {
+    "name": "Baker Panchorero",
+    "aliases": []
+  },
+  "cowboy-bebop-bartender-a": {
+    "name": "Bartender A",
+    "aliases": []
+  },
+  "cowboy-bebop-bartender-b": {
+    "name": "Bartender B",
+    "aliases": []
+  },
+  "cowboy-bebop-bartender-c": {
+    "name": "Bartender C",
+    "aliases": []
+  },
+  "cowboy-bebop-bob": {
+    "name": "Bob",
+    "aliases": []
+  },
+  "cowboy-bebop-bum": {
+    "name": "Bum",
+    "aliases": []
+  },
+  "cowboy-bebop-captain": {
+    "name": "Captain",
+    "aliases": []
+  },
+  "cowboy-bebop-carlos": {
+    "name": "Carlos",
+    "aliases": []
+  },
+  "cowboy-bebop-carpi-paolo": {
+    "name": "Carpi Paolo",
+    "aliases": []
+  },
+  "cowboy-bebop-cashier": {
+    "name": "Cashier",
+    "aliases": []
+  },
+  "cowboy-bebop-chessmaster-hex": {
+    "name": "Chessmaster Hex",
+    "aliases": []
+  },
+  "cowboy-bebop-chief-minister": {
+    "name": "Chief Minister",
+    "aliases": []
+  },
+  "cowboy-bebop-chris-riley": {
+    "name": "Chris Riley",
+    "aliases": []
+  },
+  "cowboy-bebop-coffee": {
+    "name": "Coffee",
+    "aliases": []
+  },
+  "cowboy-bebop-colonel": {
+    "name": "Colonel",
+    "aliases": []
+  },
+  "cowboy-bebop-david-blakely": {
+    "name": "David Blakely",
+    "aliases": []
+  },
+  "cowboy-bebop-david-levinsonn": {
+    "name": "David Levinsonn",
+    "aliases": []
+  },
+  "cowboy-bebop-decker": {
+    "name": "Decker",
+    "aliases": []
+  },
+  "cowboy-bebop-dewey": {
+    "name": "Dewey",
+    "aliases": []
+  },
+  "cowboy-bebop-dig": {
+    "name": "Dig",
+    "aliases": []
+  },
+  "cowboy-bebop-domino-walker": {
+    "name": "Domino Walker",
+    "aliases": []
+  },
+  "cowboy-bebop-donnelly": {
+    "name": "Donnelly",
+    "aliases": []
+  },
+  "cowboy-bebop-doohan": {
+    "name": "Doohan",
+    "aliases": []
+  },
+  "cowboy-bebop-dr-londes": {
+    "name": "Dr. Londes",
+    "aliases": []
+  },
+  "cowboy-bebop-electra-ovilo": {
+    "name": "Electra Ovilo",
+    "aliases": []
+  },
+  "cowboy-bebop-elroy": {
+    "name": "Elroy",
+    "aliases": []
+  },
+  "cowboy-bebop-fad": {
+    "name": "Fad",
+    "aliases": []
+  },
+  "cowboy-bebop-fatty-river": {
+    "name": "Fatty River",
+    "aliases": []
+  },
+  "cowboy-bebop-gang-boss": {
+    "name": "Gang Boss",
+    "aliases": []
+  },
+  "cowboy-bebop-gate-chairman": {
+    "name": "Gate Chairman",
+    "aliases": []
+  },
+  "cowboy-bebop-george": {
+    "name": "George",
+    "aliases": []
+  },
+  "cowboy-bebop-giraffe": {
+    "name": "Giraffe",
+    "aliases": []
+  },
+  "cowboy-bebop-gordon": {
+    "name": "Gordon",
+    "aliases": []
+  },
+  "cowboy-bebop-harman": {
+    "name": "Harman",
+    "aliases": []
+  },
+  "cowboy-bebop-harris": {
+    "name": "Harris",
+    "aliases": []
+  },
+  "cowboy-bebop-harrison": {
+    "name": "Harrison",
+    "aliases": []
+  },
+  "cowboy-bebop-hippie": {
+    "name": "Hippie",
+    "aliases": []
+  },
+  "cowboy-bebop-hoffman": {
+    "name": "Hoffman",
+    "aliases": []
+  },
+  "cowboy-bebop-huey": {
+    "name": "Huey",
+    "aliases": []
+  },
+  "cowboy-bebop-indian-child": {
+    "name": "Indian Child",
+    "aliases": []
+  },
+  "cowboy-bebop-jeffly-frank": {
+    "name": "Jeffly Frank",
+    "aliases": []
+  },
+  "cowboy-bebop-jobim": {
+    "name": "Jobim",
+    "aliases": []
+  },
+  "cowboy-bebop-jonathan": {
+    "name": "Jonathan",
+    "aliases": []
+  },
+  "cowboy-bebop-judy": {
+    "name": "Judy",
+    "aliases": []
+  },
+  "cowboy-bebop-julius": {
+    "name": "Julius",
+    "aliases": []
+  },
+  "cowboy-bebop-katerina-solensan": {
+    "name": "Katerina Solensan",
+    "aliases": []
+  },
+  "cowboy-bebop-laughing-bull": {
+    "name": "Laughing Bull",
+    "aliases": []
+  },
+  "cowboy-bebop-lee-samson": {
+    "name": "Lee Samson",
+    "aliases": []
+  },
+  "cowboy-bebop-louie": {
+    "name": "Louie",
+    "aliases": []
+  },
+  "cowboy-bebop-love-machine": {
+    "name": "Love Machine",
+    "aliases": []
+  },
+  "cowboy-bebop-mac": {
+    "name": "Mac",
+    "aliases": []
+  },
+  "cowboy-bebop-macho": {
+    "name": "Macho",
+    "aliases": []
+  },
+  "cowboy-bebop-macintire": {
+    "name": "MacIntire",
+    "aliases": []
+  },
+  "cowboy-bebop-mad-pierrot": {
+    "name": "Mad Pierrot",
+    "aliases": []
+  },
+  "cowboy-bebop-mao-yenrai": {
+    "name": "Mao Yenrai",
+    "aliases": []
+  },
+  "cowboy-bebop-maria-murdock": {
+    "name": "Maria Murdock",
+    "aliases": []
+  },
+  "cowboy-bebop-mark-rather": {
+    "name": "Mark Rather",
+    "aliases": []
+  },
+  "cowboy-bebop-meifa-puzi": {
+    "name": "Meifa Puzi",
+    "aliases": []
+  },
+  "cowboy-bebop-miles": {
+    "name": "Miles",
+    "aliases": []
+  },
+  "cowboy-bebop-miss-manley": {
+    "name": "Miss Manley",
+    "aliases": []
+  },
+  "cowboy-bebop-morgan": {
+    "name": "Morgan",
+    "aliases": []
+  },
+  "cowboy-bebop-mpu": {
+    "name": "MPU",
+    "aliases": []
+  },
+  "cowboy-bebop-murata": {
+    "name": "Murata",
+    "aliases": []
+  },
+  "cowboy-bebop-muriel": {
+    "name": "Muriel",
+    "aliases": []
+  },
+  "cowboy-bebop-otto": {
+    "name": "Otto",
+    "aliases": []
+  },
+  "cowboy-bebop-pao-puzi": {
+    "name": "Pao Puzi",
+    "aliases": []
+  },
+  "cowboy-bebop-piccaro-calvino": {
+    "name": "Piccaro Calvino",
+    "aliases": []
+  },
+  "cowboy-bebop-pilot": {
+    "name": "Pilot",
+    "aliases": []
+  },
+  "cowboy-bebop-ping-long": {
+    "name": "Ping Long",
+    "aliases": []
+  },
+  "cowboy-bebop-piyoko-seller": {
+    "name": "Piyoko Seller",
+    "aliases": []
+  },
+  "cowboy-bebop-punch": {
+    "name": "Punch",
+    "aliases": []
+  },
+  "cowboy-bebop-rasheed": {
+    "name": "Rasheed",
+    "aliases": []
+  },
+  "cowboy-bebop-reggie": {
+    "name": "Reggie",
+    "aliases": []
   }
 }

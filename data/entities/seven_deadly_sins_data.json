@@ -106,5 +106,297 @@
   "seven-deadly-sins-grayroad": {
     "name": "Grayroad",
     "aliases": []
+  },
+  "seven-deadly-sins-simon": {
+    "name": "Simon",
+    "aliases": []
+  },
+  "seven-deadly-sins-nanashi": {
+    "name": "Nanashi",
+    "aliases": []
+  },
+  "seven-deadly-sins-alioni": {
+    "name": "Alioni",
+    "aliases": []
+  },
+  "seven-deadly-sins-anne": {
+    "name": "Anne",
+    "aliases": []
+  },
+  "seven-deadly-sins-arbus": {
+    "name": "Arbus",
+    "aliases": []
+  },
+  "seven-deadly-sins-ardbeg": {
+    "name": "Ardbeg",
+    "aliases": []
+  },
+  "seven-deadly-sins-arden": {
+    "name": "Arden",
+    "aliases": []
+  },
+  "seven-deadly-sins-aterra": {
+    "name": "Aterra",
+    "aliases": []
+  },
+  "seven-deadly-sins-bandit": {
+    "name": "Bandit",
+    "aliases": []
+  },
+  "seven-deadly-sins-banes": {
+    "name": "Banes",
+    "aliases": []
+  },
+  "seven-deadly-sins-bartra-liones": {
+    "name": "Bartra Liones",
+    "aliases": []
+  },
+  "seven-deadly-sins-bellion": {
+    "name": "Bellion",
+    "aliases": []
+  },
+  "seven-deadly-sins-berlion": {
+    "name": "Berlion",
+    "aliases": []
+  },
+  "seven-deadly-sins-bob": {
+    "name": "Bob",
+    "aliases": []
+  },
+  "seven-deadly-sins-brackla": {
+    "name": "Brackla",
+    "aliases": []
+  },
+  "seven-deadly-sins-burgie": {
+    "name": "Burgie",
+    "aliases": []
+  },
+  "seven-deadly-sins-cain-barzad": {
+    "name": "Cain Barzad",
+    "aliases": []
+  },
+  "seven-deadly-sins-calden": {
+    "name": "Calden",
+    "aliases": []
+  },
+  "seven-deadly-sins-cath": {
+    "name": "Cath",
+    "aliases": []
+  },
+  "seven-deadly-sins-chion": {
+    "name": "Chion",
+    "aliases": []
+  },
+  "seven-deadly-sins-dabuzu": {
+    "name": "Dabuzu",
+    "aliases": []
+  },
+  "seven-deadly-sins-dahaka": {
+    "name": "Dahaka",
+    "aliases": []
+  },
+  "seven-deadly-sins-dahlia": {
+    "name": "Dahlia",
+    "aliases": []
+  },
+  "seven-deadly-sins-dale": {
+    "name": "Dale",
+    "aliases": []
+  },
+  "seven-deadly-sins-dana": {
+    "name": "Dana",
+    "aliases": []
+  },
+  "seven-deadly-sins-darak": {
+    "name": "Darak",
+    "aliases": []
+  },
+  "seven-deadly-sins-daymond": {
+    "name": "Daymond",
+    "aliases": []
+  },
+  "seven-deadly-sins-deathpierce": {
+    "name": "Deathpierce",
+    "aliases": []
+  },
+  "seven-deadly-sins-deldry": {
+    "name": "Deldry",
+    "aliases": []
+  },
+  "seven-deadly-sins-demon": {
+    "name": "Demon",
+    "aliases": []
+  },
+  "seven-deadly-sins-demon-king": {
+    "name": "Demon King",
+    "aliases": []
+  },
+  "seven-deadly-sins-denzel-liones": {
+    "name": "Denzel Liones",
+    "aliases": []
+  },
+  "seven-deadly-sins-derocchio": {
+    "name": "Derocchio",
+    "aliases": []
+  },
+  "seven-deadly-sins-diodra": {
+    "name": "Diodra",
+    "aliases": []
+  },
+  "seven-deadly-sins-dogedo": {
+    "name": "Dogedo",
+    "aliases": []
+  },
+  "seven-deadly-sins-dolores": {
+    "name": "Dolores",
+    "aliases": []
+  },
+  "seven-deadly-sins-donny": {
+    "name": "Donny",
+    "aliases": []
+  },
+  "seven-deadly-sins-doronach": {
+    "name": "Doronach",
+    "aliases": []
+  },
+  "seven-deadly-sins-dumbelbas": {
+    "name": "Dumbelbas",
+    "aliases": []
+  },
+  "seven-deadly-sins-edlin": {
+    "name": "Edlin",
+    "aliases": []
+  },
+  "seven-deadly-sins-elder-gowther": {
+    "name": "Elder Gowther",
+    "aliases": []
+  },
+  "seven-deadly-sins-elgin": {
+    "name": "Elgin",
+    "aliases": []
+  },
+  "seven-deadly-sins-ellatte": {
+    "name": "Ellatte",
+    "aliases": []
+  },
+  "seven-deadly-sins-ellen": {
+    "name": "Ellen",
+    "aliases": []
+  },
+  "seven-deadly-sins-elva": {
+    "name": "Elva",
+    "aliases": []
+  },
+  "seven-deadly-sins-ende": {
+    "name": "Ende",
+    "aliases": []
+  },
+  "seven-deadly-sins-estaro": {
+    "name": "Estaro",
+    "aliases": []
+  },
+  "seven-deadly-sins-fiddich": {
+    "name": "Fiddich",
+    "aliases": []
+  },
+  "seven-deadly-sins-friesia": {
+    "name": "Friesia",
+    "aliases": []
+  },
+  "seven-deadly-sins-gala": {
+    "name": "Gala",
+    "aliases": []
+  },
+  "seven-deadly-sins-galand": {
+    "name": "Galand",
+    "aliases": []
+  },
+  "seven-deadly-sins-ganon": {
+    "name": "Ganon",
+    "aliases": []
+  },
+  "seven-deadly-sins-gawain": {
+    "name": "Gawain",
+    "aliases": []
+  },
+  "seven-deadly-sins-gelda": {
+    "name": "Gelda",
+    "aliases": []
+  },
+  "seven-deadly-sins-gerheade": {
+    "name": "Gerheade",
+    "aliases": []
+  },
+  "seven-deadly-sins-gilfrost": {
+    "name": "Gilfrost",
+    "aliases": []
+  },
+  "seven-deadly-sins-glenesk": {
+    "name": "Glenesk",
+    "aliases": []
+  },
+  "seven-deadly-sins-goddess-clan-member": {
+    "name": "Goddess Clan Member",
+    "aliases": []
+  },
+  "seven-deadly-sins-golgius": {
+    "name": "Golgius",
+    "aliases": []
+  },
+  "seven-deadly-sins-griamore": {
+    "name": "Griamore",
+    "aliases": []
+  },
+  "seven-deadly-sins-guinevere": {
+    "name": "Guinevere",
+    "aliases": []
+  },
+  "seven-deadly-sins-gustaf": {
+    "name": "Gustaf",
+    "aliases": []
+  },
+  "seven-deadly-sins-hawk-mama": {
+    "name": "Hawk Mama",
+    "aliases": []
+  },
+  "seven-deadly-sins-helbram": {
+    "name": "Helbram",
+    "aliases": []
+  },
+  "seven-deadly-sins-hugo": {
+    "name": "Hugo",
+    "aliases": []
+  },
+  "seven-deadly-sins-invisible": {
+    "name": "Invisible",
+    "aliases": []
+  },
+  "seven-deadly-sins-ioladio-wellweger": {
+    "name": "Ioladio Wellweger",
+    "aliases": []
+  },
+  "seven-deadly-sins-ironside": {
+    "name": "Ironside",
+    "aliases": []
+  },
+  "seven-deadly-sins-isolde": {
+    "name": "Isolde",
+    "aliases": []
+  },
+  "seven-deadly-sins-jade": {
+    "name": "Jade",
+    "aliases": []
+  },
+  "seven-deadly-sins-jenna": {
+    "name": "Jenna",
+    "aliases": []
+  },
+  "seven-deadly-sins-jigumo": {
+    "name": "Jigumo",
+    "aliases": []
+  },
+  "seven-deadly-sins-jillian": {
+    "name": "Jillian",
+    "aliases": []
   }
 }

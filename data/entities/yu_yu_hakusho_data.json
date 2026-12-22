@@ -46,5 +46,365 @@
   "chu": {
     "name": "Chu",
     "aliases": []
+  },
+  "yu-yu-hakusho-yuusuke-urameshi": {
+    "name": "Yuusuke Urameshi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sakamoto": {
+    "name": "Sakamoto",
+    "aliases": []
+  },
+  "yu-yu-hakusho-akashi": {
+    "name": "Akashi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-hina": {
+    "name": "Hina",
+    "aliases": []
+  },
+  "yu-yu-hakusho-younger-toguro": {
+    "name": "Younger Toguro",
+    "aliases": []
+  },
+  "yu-yu-hakusho-koto": {
+    "name": "Koto",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shinobu-sensui": {
+    "name": "Shinobu Sensui",
+    "aliases": []
+  },
+  "yu-yu-hakusho-musashi": {
+    "name": "Musashi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-rui": {
+    "name": "Rui",
+    "aliases": []
+  },
+  "yu-yu-hakusho-natsume": {
+    "name": "Natsume",
+    "aliases": []
+  },
+  "yu-yu-hakusho-akarenja": {
+    "name": "Akarenja",
+    "aliases": []
+  },
+  "yu-yu-hakusho-aorenja": {
+    "name": "Aorenja",
+    "aliases": []
+  },
+  "yu-yu-hakusho-asato-kido": {
+    "name": "Asato Kido",
+    "aliases": []
+  },
+  "yu-yu-hakusho-atsuko-urameshi": {
+    "name": "Atsuko Urameshi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-ayame": {
+    "name": "Ayame",
+    "aliases": []
+  },
+  "yu-yu-hakusho-bakken": {
+    "name": "Bakken",
+    "aliases": []
+  },
+  "yu-yu-hakusho-baldok": {
+    "name": "Baldok",
+    "aliases": []
+  },
+  "yu-yu-hakusho-bui": {
+    "name": "Bui",
+    "aliases": []
+  },
+  "yu-yu-hakusho-butajiri": {
+    "name": "Butajiri",
+    "aliases": []
+  },
+  "yu-yu-hakusho-byakko": {
+    "name": "Byakko",
+    "aliases": []
+  },
+  "yu-yu-hakusho-captain": {
+    "name": "Captain",
+    "aliases": []
+  },
+  "yu-yu-hakusho-chuu": {
+    "name": "Chuu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-dr-ichigaki": {
+    "name": "Dr. Ichigaki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-elder-toguro": {
+    "name": "Elder Toguro",
+    "aliases": []
+  },
+  "yu-yu-hakusho-enki": {
+    "name": "Enki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-enma": {
+    "name": "Enma",
+    "aliases": []
+  },
+  "yu-yu-hakusho-fubuki-satou": {
+    "name": "Fubuki Satou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-gama": {
+    "name": "Gama",
+    "aliases": []
+  },
+  "yu-yu-hakusho-genbu": {
+    "name": "Genbu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-gokumonki": {
+    "name": "Gokumonki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-gonzou-tarukane": {
+    "name": "Gonzou Tarukane",
+    "aliases": []
+  },
+  "yu-yu-hakusho-gouki": {
+    "name": "Gouki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-hinageshi": {
+    "name": "Hinageshi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-hokushin": {
+    "name": "Hokushin",
+    "aliases": []
+  },
+  "yu-yu-hakusho-ice-maiden-elder": {
+    "name": "Ice Maiden Elder",
+    "aliases": []
+  },
+  "yu-yu-hakusho-inmaki": {
+    "name": "Inmaki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-itsuki": {
+    "name": "Itsuki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-iwamoto": {
+    "name": "Iwamoto",
+    "aliases": []
+  },
+  "yu-yu-hakusho-jorge-saotome": {
+    "name": "Jorge Saotome",
+    "aliases": []
+  },
+  "yu-yu-hakusho-juri": {
+    "name": "Juri",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kaisei-satou": {
+    "name": "Kaisei Satou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kaname-hagiri": {
+    "name": "Kaname Hagiri",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kara": {
+    "name": "Kara",
+    "aliases": []
+  },
+  "yu-yu-hakusho-karasu": {
+    "name": "Karasu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kazemaru": {
+    "name": "Kazemaru",
+    "aliases": []
+  },
+  "yu-yu-hakusho-keiko-yukimura": {
+    "name": "Keiko Yukimura",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kibano": {
+    "name": "Kibano",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kirenja": {
+    "name": "Kirenja",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kirin": {
+    "name": "Kirin",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kirishima": {
+    "name": "Kirishima",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kiyoshi-mitarai": {
+    "name": "Kiyoshi Mitarai",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kokou": {
+    "name": "Kokou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kujou": {
+    "name": "Kujou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kuroda": {
+    "name": "Kuroda",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kuroko-satou": {
+    "name": "Kuroko Satou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kuromomotarou": {
+    "name": "Kuromomotarou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-kuronue": {
+    "name": "Kuronue",
+    "aliases": []
+  },
+  "yu-yu-hakusho-majari": {
+    "name": "Majari",
+    "aliases": []
+  },
+  "yu-yu-hakusho-makintarou": {
+    "name": "Makintarou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-midorenja": {
+    "name": "Midorenja",
+    "aliases": []
+  },
+  "yu-yu-hakusho-minoru-kamiya": {
+    "name": "Minoru Kamiya",
+    "aliases": []
+  },
+  "yu-yu-hakusho-mitamura": {
+    "name": "Mitamura",
+    "aliases": []
+  },
+  "yu-yu-hakusho-mitsunari-yanagisawa": {
+    "name": "Mitsunari Yanagisawa",
+    "aliases": []
+  },
+  "yu-yu-hakusho-miyuki": {
+    "name": "Miyuki",
+    "aliases": []
+  },
+  "yu-yu-hakusho-momorenja": {
+    "name": "Momorenja",
+    "aliases": []
+  },
+  "yu-yu-hakusho-mukuro": {
+    "name": "Mukuro",
+    "aliases": []
+  },
+  "yu-yu-hakusho-murugu": {
+    "name": "Murugu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-nankai": {
+    "name": "Nankai",
+    "aliases": []
+  },
+  "yu-yu-hakusho-okubo": {
+    "name": "Okubo",
+    "aliases": []
+  },
+  "yu-yu-hakusho-puu": {
+    "name": "Puu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-raigo": {
+    "name": "Raigo",
+    "aliases": []
+  },
+  "yu-yu-hakusho-raizen": {
+    "name": "Raizen",
+    "aliases": []
+  },
+  "yu-yu-hakusho-rando": {
+    "name": "Rando",
+    "aliases": []
+  },
+  "yu-yu-hakusho-rinku": {
+    "name": "Rinku",
+    "aliases": []
+  },
+  "yu-yu-hakusho-risho": {
+    "name": "Risho",
+    "aliases": []
+  },
+  "yu-yu-hakusho-roto": {
+    "name": "Roto",
+    "aliases": []
+  },
+  "yu-yu-hakusho-ruka": {
+    "name": "Ruka",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sadao-makihara": {
+    "name": "Sadao Makihara",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sakashita": {
+    "name": "Sakashita",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sakyou": {
+    "name": "Sakyou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sasuga": {
+    "name": "Sasuga",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sawamura": {
+    "name": "Sawamura",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sayaka": {
+    "name": "Sayaka",
+    "aliases": []
+  },
+  "yu-yu-hakusho-seiryuu": {
+    "name": "Seiryuu",
+    "aliases": []
+  },
+  "yu-yu-hakusho-seitei": {
+    "name": "Seitei",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shachi": {
+    "name": "Shachi",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shigeru-murota": {
+    "name": "Shigeru Murota",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shigure": {
+    "name": "Shigure",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shiori-minamino": {
+    "name": "Shiori Minamino",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shishiwakamaru": {
+    "name": "Shishiwakamaru",
+    "aliases": []
   }
 }

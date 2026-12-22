@@ -278,5 +278,245 @@
       "Moon Breathing",
       "Breath of Moon"
     ]
+  },
+  "demon-slayer-tanjirou-kamado": {
+    "name": "Tanjirou Kamado",
+    "aliases": []
+  },
+  "demon-slayer-kyoujurou-rengoku": {
+    "name": "Kyoujurou Rengoku",
+    "aliases": []
+  },
+  "demon-slayer-shinobu-kochou": {
+    "name": "Shinobu Kochou",
+    "aliases": []
+  },
+  "demon-slayer-giyuu-tomioka": {
+    "name": "Giyuu Tomioka",
+    "aliases": []
+  },
+  "demon-slayer-muichirou-tokitou": {
+    "name": "Muichirou Tokitou",
+    "aliases": []
+  },
+  "demon-slayer-tatsu": {
+    "name": "Tatsu",
+    "aliases": []
+  },
+  "demon-slayer-yoriichi-tsugikuni": {
+    "name": "Yoriichi Tsugikuni",
+    "aliases": []
+  },
+  "demon-slayer-douma": {
+    "name": "Douma",
+    "aliases": []
+  },
+  "demon-slayer-kokushibou": {
+    "name": "Kokushibou",
+    "aliases": []
+  },
+  "demon-slayer-sabito": {
+    "name": "Sabito",
+    "aliases": []
+  },
+  "demon-slayer-gyoumei-himejima": {
+    "name": "Gyoumei Himejima",
+    "aliases": []
+  },
+  "demon-slayer-gyuutarou": {
+    "name": "Gyuutarou",
+    "aliases": []
+  },
+  "demon-slayer-enmu": {
+    "name": "Enmu",
+    "aliases": []
+  },
+  "demon-slayer-aizetsu": {
+    "name": "Aizetsu",
+    "aliases": []
+  },
+  "demon-slayer-alerting-swordsmith": {
+    "name": "Alerting Swordsmith",
+    "aliases": []
+  },
+  "demon-slayer-amane-ubuyashiki": {
+    "name": "Amane Ubuyashiki",
+    "aliases": []
+  },
+  "demon-slayer-angry-magistrate": {
+    "name": "Angry Magistrate",
+    "aliases": []
+  },
+  "demon-slayer-aoi-kanzaki": {
+    "name": "Aoi Kanzaki",
+    "aliases": []
+  },
+  "demon-slayer-averse-fiance": {
+    "name": "Averse Fiance",
+    "aliases": []
+  },
+  "demon-slayer-blind-retainer": {
+    "name": "Blind Retainer",
+    "aliases": []
+  },
+  "demon-slayer-blue-haired-demon": {
+    "name": "Blue-Haired Demon",
+    "aliases": []
+  },
+  "demon-slayer-blue-robed-courtesan": {
+    "name": "Blue-Robed Courtesan",
+    "aliases": []
+  },
+  "demon-slayer-brown-haired-demon": {
+    "name": "Brown-Haired Demon",
+    "aliases": []
+  },
+  "demon-slayer-chief-engineer": {
+    "name": "Chief Engineer",
+    "aliases": []
+  },
+  "demon-slayer-cocky-demon-slayer": {
+    "name": "Cocky Demon Slayer",
+    "aliases": []
+  },
+  "demon-slayer-confronting-courtesan": {
+    "name": "Confronting Courtesan",
+    "aliases": []
+  },
+  "demon-slayer-confused-conductor": {
+    "name": "Confused Conductor",
+    "aliases": []
+  },
+  "demon-slayer-douma-s-retainer": {
+    "name": "Douma's Retainer",
+    "aliases": []
+  },
+  "demon-slayer-eldest-sister-spider-demon": {
+    "name": "Eldest Sister Spider Demon",
+    "aliases": []
+  },
+  "demon-slayer-female-kakushi": {
+    "name": "Female Kakushi",
+    "aliases": []
+  },
+  "demon-slayer-female-neighbor": {
+    "name": "Female Neighbor",
+    "aliases": []
+  },
+  "demon-slayer-feudal-lord": {
+    "name": "Feudal Lord",
+    "aliases": []
+  },
+  "demon-slayer-fuku": {
+    "name": "Fuku",
+    "aliases": []
+  },
+  "demon-slayer-gotou": {
+    "name": "Gotou",
+    "aliases": []
+  },
+  "demon-slayer-gyokko": {
+    "name": "Gyokko",
+    "aliases": []
+  },
+  "demon-slayer-hanako-kamado": {
+    "name": "Hanako Kamado",
+    "aliases": []
+  },
+  "demon-slayer-hand-demon": {
+    "name": "Hand Demon",
+    "aliases": []
+  },
+  "demon-slayer-hand-demon-s-brother": {
+    "name": "Hand Demon's Brother",
+    "aliases": []
+  },
+  "demon-slayer-hantengu": {
+    "name": "Hantengu",
+    "aliases": []
+  },
+  "demon-slayer-hinaki-ubuyashiki": {
+    "name": "Hinaki Ubuyashiki",
+    "aliases": []
+  },
+  "demon-slayer-hinatsuru": {
+    "name": "Hinatsuru",
+    "aliases": []
+  },
+  "demon-slayer-hiro-s-lover": {
+    "name": "Hiro's Lover",
+    "aliases": []
+  },
+  "demon-slayer-hiroshi-shinazugawa": {
+    "name": "Hiroshi Shinazugawa",
+    "aliases": []
+  },
+  "demon-slayer-hisa": {
+    "name": "Hisa",
+    "aliases": []
+  },
+  "demon-slayer-horned-demon": {
+    "name": "Horned Demon",
+    "aliases": []
+  },
+  "demon-slayer-jigorou-kuwajima": {
+    "name": "Jigorou Kuwajima",
+    "aliases": []
+  },
+  "demon-slayer-kagaya-ubuyashiki": {
+    "name": "Kagaya Ubuyashiki",
+    "aliases": []
+  },
+  "demon-slayer-kaigaku": {
+    "name": "Kaigaku",
+    "aliases": []
+  },
+  "demon-slayer-kamanue": {
+    "name": "Kamanue",
+    "aliases": []
+  },
+  "demon-slayer-kanae-kochou": {
+    "name": "Kanae Kochou",
+    "aliases": []
+  },
+  "demon-slayer-kaname": {
+    "name": "Kaname",
+    "aliases": []
+  },
+  "demon-slayer-kanata-ubuyashiki": {
+    "name": "Kanata Ubuyashiki",
+    "aliases": []
+  },
+  "demon-slayer-karaku": {
+    "name": "Karaku",
+    "aliases": []
+  },
+  "demon-slayer-kazumi": {
+    "name": "Kazumi",
+    "aliases": []
+  },
+  "demon-slayer-kibutsuji-s-daughter": {
+    "name": "Kibutsuji's Daughter",
+    "aliases": []
+  },
+  "demon-slayer-kie-kamado": {
+    "name": "Kie Kamado",
+    "aliases": []
+  },
+  "demon-slayer-kiriya-ubuyashiki": {
+    "name": "Kiriya Ubuyashiki",
+    "aliases": []
+  },
+  "demon-slayer-kiyo-terauchi": {
+    "name": "Kiyo Terauchi",
+    "aliases": []
+  },
+  "demon-slayer-kiyoshi": {
+    "name": "Kiyoshi",
+    "aliases": []
+  },
+  "demon-slayer-koinatsu": {
+    "name": "Koinatsu",
+    "aliases": []
   }
 }

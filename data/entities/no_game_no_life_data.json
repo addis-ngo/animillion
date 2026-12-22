@@ -46,5 +46,89 @@
   "no-game-no-life-azril": {
     "name": "Azril",
     "aliases": []
+  },
+  "no-game-no-life-schwi-dola": {
+    "name": "Schwi Dola",
+    "aliases": []
+  },
+  "no-game-no-life-riku-dola": {
+    "name": "Riku Dola",
+    "aliases": []
+  },
+  "no-game-no-life-aley": {
+    "name": "Aley",
+    "aliases": []
+  },
+  "no-game-no-life-artosh": {
+    "name": "Artosh",
+    "aliases": []
+  },
+  "no-game-no-life-azriel": {
+    "name": "Azriel",
+    "aliases": []
+  },
+  "no-game-no-life-couronne-dola": {
+    "name": "Couronne Dola",
+    "aliases": []
+  },
+  "no-game-no-life-einzig": {
+    "name": "Einzig",
+    "aliases": []
+  },
+  "no-game-no-life-former-king": {
+    "name": "Former King",
+    "aliases": []
+  },
+  "no-game-no-life-high-official": {
+    "name": "High Official",
+    "aliases": []
+  },
+  "no-game-no-life-ivan-zell": {
+    "name": "Ivan Zell",
+    "aliases": []
+  },
+  "no-game-no-life-lily": {
+    "name": "Lily",
+    "aliases": []
+  },
+  "no-game-no-life-miko": {
+    "name": "Miko",
+    "aliases": []
+  },
+  "no-game-no-life-minister-of-agriculture": {
+    "name": "Minister of Agriculture",
+    "aliases": []
+  },
+  "no-game-no-life-minster-of-economy": {
+    "name": "Minster of Economy",
+    "aliases": []
+  },
+  "no-game-no-life-nonna-zell": {
+    "name": "Nonna Zell",
+    "aliases": []
+  },
+  "no-game-no-life-queen": {
+    "name": "Queen",
+    "aliases": []
+  },
+  "no-game-no-life-rafil": {
+    "name": "Rafil",
+    "aliases": []
+  },
+  "no-game-no-life-robber": {
+    "name": "Robber",
+    "aliases": []
+  },
+  "no-game-no-life-sakaba-no-onna": {
+    "name": "Sakaba no Onna",
+    "aliases": []
+  },
+  "no-game-no-life-think-nirvalen": {
+    "name": "Think Nirvalen",
+    "aliases": []
+  },
+  "no-game-no-life-warrior": {
+    "name": "Warrior",
+    "aliases": []
   }
 }

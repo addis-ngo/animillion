@@ -77,5 +77,365 @@
       "Sylvia",
       "Sherwood"
     ]
+  },
+  "spy-x-family-yuri-briar": {
+    "name": "Yuri Briar",
+    "aliases": []
+  },
+  "spy-x-family-agent-m": {
+    "name": "Agent M",
+    "aliases": []
+  },
+  "spy-x-family-anakin-heywood": {
+    "name": "Anakin Heywood",
+    "aliases": []
+  },
+  "spy-x-family-anan-bolic": {
+    "name": "Anan Bolic",
+    "aliases": []
+  },
+  "spy-x-family-andr": {
+    "name": "André",
+    "aliases": []
+  },
+  "spy-x-family-aquarist": {
+    "name": "Aquarist",
+    "aliases": []
+  },
+  "spy-x-family-assassin-leader": {
+    "name": "Assassin Leader",
+    "aliases": []
+  },
+  "spy-x-family-barnes": {
+    "name": "Barnes",
+    "aliases": []
+  },
+  "spy-x-family-benedict-ivan-goodfellow": {
+    "name": "Benedict Ivan Goodfellow",
+    "aliases": []
+  },
+  "spy-x-family-bill-watkins": {
+    "name": "Bill Watkins",
+    "aliases": []
+  },
+  "spy-x-family-bobble": {
+    "name": "Bobble",
+    "aliases": []
+  },
+  "spy-x-family-bondman": {
+    "name": "Bondman",
+    "aliases": []
+  },
+  "spy-x-family-bondman-s-boss": {
+    "name": "Bondman's Boss",
+    "aliases": []
+  },
+  "spy-x-family-brennan": {
+    "name": "Brennan",
+    "aliases": []
+  },
+  "spy-x-family-camilla": {
+    "name": "Camilla",
+    "aliases": []
+  },
+  "spy-x-family-carol-campbell": {
+    "name": "Carol Campbell",
+    "aliases": []
+  },
+  "spy-x-family-catan-bolic": {
+    "name": "Catan Bolic",
+    "aliases": []
+  },
+  "spy-x-family-cavi-campbell": {
+    "name": "Cavi Campbell",
+    "aliases": []
+  },
+  "spy-x-family-chef": {
+    "name": "Chef",
+    "aliases": []
+  },
+  "spy-x-family-chief-aquarist": {
+    "name": "Chief Aquarist",
+    "aliases": []
+  },
+  "spy-x-family-chief-kasado": {
+    "name": "Chief Kasado",
+    "aliases": []
+  },
+  "spy-x-family-conrad": {
+    "name": "Conrad",
+    "aliases": []
+  },
+  "spy-x-family-daybreak": {
+    "name": "Daybreak",
+    "aliases": []
+  },
+  "spy-x-family-demetrius-desmond": {
+    "name": "Demetrius Desmond",
+    "aliases": []
+  },
+  "spy-x-family-dmitri": {
+    "name": "Dmitri",
+    "aliases": []
+  },
+  "spy-x-family-dominic": {
+    "name": "Dominic",
+    "aliases": []
+  },
+  "spy-x-family-donovan-desmond": {
+    "name": "Donovan Desmond",
+    "aliases": []
+  },
+  "spy-x-family-driver": {
+    "name": "Driver",
+    "aliases": []
+  },
+  "spy-x-family-eden-academy-announcer": {
+    "name": "Eden Academy Announcer",
+    "aliases": []
+  },
+  "spy-x-family-edgar": {
+    "name": "Edgar",
+    "aliases": []
+  },
+  "spy-x-family-edgar-s-subordinate": {
+    "name": "Edgar's Subordinate",
+    "aliases": []
+  },
+  "spy-x-family-emile-elman": {
+    "name": "Emile Elman",
+    "aliases": []
+  },
+  "spy-x-family-erik-zacharis": {
+    "name": "Erik Zacharis",
+    "aliases": []
+  },
+  "spy-x-family-evil-lady": {
+    "name": "Evil Lady",
+    "aliases": []
+  },
+  "spy-x-family-ewen-egeburg": {
+    "name": "Ewen Egeburg",
+    "aliases": []
+  },
+  "spy-x-family-franklin-perkin": {
+    "name": "Franklin Perkin",
+    "aliases": []
+  },
+  "spy-x-family-george-glooman": {
+    "name": "George Glooman",
+    "aliases": []
+  },
+  "spy-x-family-gina": {
+    "name": "Gina",
+    "aliases": []
+  },
+  "spy-x-family-gram-gretcher": {
+    "name": "Gram Gretcher",
+    "aliases": []
+  },
+  "spy-x-family-green": {
+    "name": "Green",
+    "aliases": []
+  },
+  "spy-x-family-harry-tuyler": {
+    "name": "Harry Tuyler",
+    "aliases": []
+  },
+  "spy-x-family-heymann": {
+    "name": "Heymann",
+    "aliases": []
+  },
+  "spy-x-family-investigator": {
+    "name": "Investigator",
+    "aliases": []
+  },
+  "spy-x-family-jack-glooman": {
+    "name": "Jack Glooman",
+    "aliases": []
+  },
+  "spy-x-family-jim-hayward": {
+    "name": "Jim Hayward",
+    "aliases": []
+  },
+  "spy-x-family-kacey": {
+    "name": "Kacey",
+    "aliases": []
+  },
+  "spy-x-family-karen": {
+    "name": "Karen",
+    "aliases": []
+  },
+  "spy-x-family-keith-kepler": {
+    "name": "Keith Kepler",
+    "aliases": []
+  },
+  "spy-x-family-ken": {
+    "name": "Ken",
+    "aliases": []
+  },
+  "spy-x-family-kim-campbell": {
+    "name": "Kim Campbell",
+    "aliases": []
+  },
+  "spy-x-family-kris": {
+    "name": "Kris",
+    "aliases": []
+  },
+  "spy-x-family-kurt": {
+    "name": "Kurt",
+    "aliases": []
+  },
+  "spy-x-family-luka": {
+    "name": "Luka",
+    "aliases": []
+  },
+  "spy-x-family-mailman": {
+    "name": "Mailman",
+    "aliases": []
+  },
+  "spy-x-family-martha-marriott": {
+    "name": "Martha Marriott",
+    "aliases": []
+  },
+  "spy-x-family-matthew-mcmahon": {
+    "name": "Matthew McMahon",
+    "aliases": []
+  },
+  "spy-x-family-millie": {
+    "name": "Millie",
+    "aliases": []
+  },
+  "spy-x-family-minister-brantz": {
+    "name": "Minister Brantz",
+    "aliases": []
+  },
+  "spy-x-family-minister-of-finance": {
+    "name": "Minister of Finance",
+    "aliases": []
+  },
+  "spy-x-family-monica-mcbride": {
+    "name": "Monica McBride",
+    "aliases": []
+  },
+  "spy-x-family-mrs-bernard": {
+    "name": "Mrs. Bernard",
+    "aliases": []
+  },
+  "spy-x-family-murdoch-swan": {
+    "name": "Murdoch Swan",
+    "aliases": []
+  },
+  "spy-x-family-nguyen": {
+    "name": "Nguyen",
+    "aliases": []
+  },
+  "spy-x-family-olka-gretcher": {
+    "name": "Olka Gretcher",
+    "aliases": []
+  },
+  "spy-x-family-pointed-teeth-assassin": {
+    "name": "Pointed Teeth Assassin",
+    "aliases": []
+  },
+  "spy-x-family-politician": {
+    "name": "Politician",
+    "aliases": []
+  },
+  "spy-x-family-princess-honey": {
+    "name": "Princess Honey",
+    "aliases": []
+  },
+  "spy-x-family-purse-snatcher": {
+    "name": "Purse Snatcher",
+    "aliases": []
+  },
+  "spy-x-family-real-estate-agent": {
+    "name": "Real Estate Agent",
+    "aliases": []
+  },
+  "spy-x-family-rehab-patient-a": {
+    "name": "Rehab Patient A",
+    "aliases": []
+  },
+  "spy-x-family-scientist-a": {
+    "name": "Scientist A",
+    "aliases": []
+  },
+  "spy-x-family-scientist-b": {
+    "name": "Scientist B",
+    "aliases": []
+  },
+  "spy-x-family-sharon": {
+    "name": "Sharon",
+    "aliases": []
+  },
+  "spy-x-family-shopkeeper": {
+    "name": "Shopkeeper",
+    "aliases": []
+  },
+  "spy-x-family-sickle-and-chain-barnaby": {
+    "name": "Sickle-and-Chain Barnaby",
+    "aliases": []
+  },
+  "spy-x-family-sniper": {
+    "name": "Sniper",
+    "aliases": []
+  },
+  "spy-x-family-snoops": {
+    "name": "Snoops",
+    "aliases": []
+  },
+  "spy-x-family-snyder": {
+    "name": "Snyder",
+    "aliases": []
+  },
+  "spy-x-family-sss-boss": {
+    "name": "SSS Boss",
+    "aliases": []
+  },
+  "spy-x-family-sss-lieutenant": {
+    "name": "SSS Lieutenant",
+    "aliases": []
+  },
+  "spy-x-family-sss-member": {
+    "name": "SSS Member",
+    "aliases": []
+  },
+  "spy-x-family-sss-secretary": {
+    "name": "SSS Secretary",
+    "aliases": []
+  },
+  "spy-x-family-swordman": {
+    "name": "Swordman",
+    "aliases": []
+  },
+  "spy-x-family-tailor-shop-clerk": {
+    "name": "Tailor Shop Clerk",
+    "aliases": []
+  },
+  "spy-x-family-tennis-commentator": {
+    "name": "Tennis Commentator",
+    "aliases": []
+  },
+  "spy-x-family-thug-a": {
+    "name": "Thug A",
+    "aliases": []
+  },
+  "spy-x-family-thug-b": {
+    "name": "Thug B",
+    "aliases": []
+  },
+  "spy-x-family-thug-c": {
+    "name": "Thug C",
+    "aliases": []
+  },
+  "spy-x-family-type-f": {
+    "name": "Type F",
+    "aliases": []
+  },
+  "spy-x-family-vides": {
+    "name": "Vides",
+    "aliases": []
   }
 }

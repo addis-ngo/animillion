@@ -76,5 +76,365 @@
       "Tenga",
       "Onigawara"
     ]
+  },
+  "mob-psycho-100-ekubo": {
+    "name": "Ekubo",
+    "aliases": []
+  },
+  "mob-psycho-100-musashi-gouda": {
+    "name": "Musashi Gouda",
+    "aliases": []
+  },
+  "mob-psycho-100-miki": {
+    "name": "Miki",
+    "aliases": []
+  },
+  "mob-psycho-100-akagi": {
+    "name": "Akagi",
+    "aliases": []
+  },
+  "mob-psycho-100-bandai": {
+    "name": "Bandai",
+    "aliases": []
+  },
+  "mob-psycho-100-banshoumaru-shinra": {
+    "name": "Banshoumaru Shinra",
+    "aliases": []
+  },
+  "mob-psycho-100-beautiful-female-client": {
+    "name": "Beautiful Female Client",
+    "aliases": []
+  },
+  "mob-psycho-100-ceiling-crasher": {
+    "name": "Ceiling Crasher",
+    "aliases": []
+  },
+  "mob-psycho-100-chihiro": {
+    "name": "Chihiro",
+    "aliases": []
+  },
+  "mob-psycho-100-client": {
+    "name": "Client",
+    "aliases": []
+  },
+  "mob-psycho-100-daichi-shiratori": {
+    "name": "Daichi Shiratori",
+    "aliases": []
+  },
+  "mob-psycho-100-dash-granny": {
+    "name": "Dash Granny",
+    "aliases": []
+  },
+  "mob-psycho-100-emi": {
+    "name": "Emi",
+    "aliases": []
+  },
+  "mob-psycho-100-female-client": {
+    "name": "Female Client",
+    "aliases": []
+  },
+  "mob-psycho-100-female-con-artist": {
+    "name": "Female con-artist",
+    "aliases": []
+  },
+  "mob-psycho-100-fuji": {
+    "name": "Fuji",
+    "aliases": []
+  },
+  "mob-psycho-100-fukuda": {
+    "name": "Fukuda",
+    "aliases": []
+  },
+  "mob-psycho-100-gen": {
+    "name": "Gen",
+    "aliases": []
+  },
+  "mob-psycho-100-gou-asahi": {
+    "name": "Gou Asahi",
+    "aliases": []
+  },
+  "mob-psycho-100-gozu": {
+    "name": "Gozu",
+    "aliases": []
+  },
+  "mob-psycho-100-hanako": {
+    "name": "Hanako",
+    "aliases": []
+  },
+  "mob-psycho-100-haruaki-amakusa": {
+    "name": "Haruaki Amakusa",
+    "aliases": []
+  },
+  "mob-psycho-100-haruto-kijibayashi": {
+    "name": "Haruto Kijibayashi",
+    "aliases": []
+  },
+  "mob-psycho-100-hideki-yamamura": {
+    "name": "Hideki Yamamura",
+    "aliases": []
+  },
+  "mob-psycho-100-higashio": {
+    "name": "Higashio",
+    "aliases": []
+  },
+  "mob-psycho-100-hikaru-tokugawa": {
+    "name": "Hikaru Tokugawa",
+    "aliases": []
+  },
+  "mob-psycho-100-hiroshi-kumagawa": {
+    "name": "Hiroshi Kumagawa",
+    "aliases": []
+  },
+  "mob-psycho-100-hiroshi-shibata": {
+    "name": "Hiroshi Shibata",
+    "aliases": []
+  },
+  "mob-psycho-100-hiroshi-yabe": {
+    "name": "Hiroshi Yabe",
+    "aliases": []
+  },
+  "mob-psycho-100-hitoshi": {
+    "name": "Hitoshi",
+    "aliases": []
+  },
+  "mob-psycho-100-hosokawa": {
+    "name": "Hosokawa",
+    "aliases": []
+  },
+  "mob-psycho-100-ishiguro": {
+    "name": "Ishiguro",
+    "aliases": []
+  },
+  "mob-psycho-100-ishihara": {
+    "name": "Ishihara",
+    "aliases": []
+  },
+  "mob-psycho-100-joseph": {
+    "name": "Joseph",
+    "aliases": []
+  },
+  "mob-psycho-100-jun-sagawa": {
+    "name": "Jun Sagawa",
+    "aliases": []
+  },
+  "mob-psycho-100-kaito-shiratori": {
+    "name": "Kaito Shiratori",
+    "aliases": []
+  },
+  "mob-psycho-100-keiji-mogami": {
+    "name": "Keiji Mogami",
+    "aliases": []
+  },
+  "mob-psycho-100-kenji-mitsuura": {
+    "name": "Kenji Mitsuura",
+    "aliases": []
+  },
+  "mob-psycho-100-kirin-joudou": {
+    "name": "Kirin Joudou",
+    "aliases": []
+  },
+  "mob-psycho-100-koga": {
+    "name": "Koga",
+    "aliases": []
+  },
+  "mob-psycho-100-kyaku": {
+    "name": "Kyaku",
+    "aliases": []
+  },
+  "mob-psycho-100-long-haired-esper": {
+    "name": "Long-Haired ESPer",
+    "aliases": []
+  },
+  "mob-psycho-100-male-con-artist": {
+    "name": "Male con-artist",
+    "aliases": []
+  },
+  "mob-psycho-100-mameta-inukawa": {
+    "name": "Mameta Inukawa",
+    "aliases": []
+  },
+  "mob-psycho-100-mamoru-yoshioka": {
+    "name": "Mamoru Yoshioka",
+    "aliases": []
+  },
+  "mob-psycho-100-mari": {
+    "name": "Mari",
+    "aliases": []
+  },
+  "mob-psycho-100-mariko": {
+    "name": "Mariko",
+    "aliases": []
+  },
+  "mob-psycho-100-masashi-asagiri": {
+    "name": "Masashi Asagiri",
+    "aliases": []
+  },
+  "mob-psycho-100-matsuo": {
+    "name": "Matsuo",
+    "aliases": []
+  },
+  "mob-psycho-100-megumu-koyama": {
+    "name": "Megumu Koyama",
+    "aliases": []
+  },
+  "mob-psycho-100-miguel": {
+    "name": "Miguel",
+    "aliases": []
+  },
+  "mob-psycho-100-minori-asagiri": {
+    "name": "Minori Asagiri",
+    "aliases": []
+  },
+  "mob-psycho-100-miyagawa": {
+    "name": "Miyagawa",
+    "aliases": []
+  },
+  "mob-psycho-100-momozou-takenaka": {
+    "name": "Momozou Takenaka",
+    "aliases": []
+  },
+  "mob-psycho-100-morizo-ebihara": {
+    "name": "Morizo Ebihara",
+    "aliases": []
+  },
+  "mob-psycho-100-mukai": {
+    "name": "Mukai",
+    "aliases": []
+  },
+  "mob-psycho-100-muraki": {
+    "name": "Muraki",
+    "aliases": []
+  },
+  "mob-psycho-100-mutou": {
+    "name": "Mutou",
+    "aliases": []
+  },
+  "mob-psycho-100-neighbour": {
+    "name": "Neighbour",
+    "aliases": []
+  },
+  "mob-psycho-100-niido": {
+    "name": "Niido",
+    "aliases": []
+  },
+  "mob-psycho-100-nozomu-hatori": {
+    "name": "Nozomu Hatori",
+    "aliases": []
+  },
+  "mob-psycho-100-otsuki": {
+    "name": "Otsuki",
+    "aliases": []
+  },
+  "mob-psycho-100-red-raincoat": {
+    "name": "Red Raincoat",
+    "aliases": []
+  },
+  "mob-psycho-100-rei-kurosaki": {
+    "name": "Rei Kurosaki",
+    "aliases": []
+  },
+  "mob-psycho-100-ryou-shimazaki": {
+    "name": "Ryou Shimazaki",
+    "aliases": []
+  },
+  "mob-psycho-100-ryouhei-shimura": {
+    "name": "Ryouhei Shimura",
+    "aliases": []
+  },
+  "mob-psycho-100-sakure": {
+    "name": "Sakure",
+    "aliases": []
+  },
+  "mob-psycho-100-satake": {
+    "name": "Satake",
+    "aliases": []
+  },
+  "mob-psycho-100-scent-ghoul": {
+    "name": "Scent-Ghoul",
+    "aliases": []
+  },
+  "mob-psycho-100-shinji-kamuro": {
+    "name": "Shinji Kamuro",
+    "aliases": []
+  },
+  "mob-psycho-100-shirihiko-saruta": {
+    "name": "Shirihiko Saruta",
+    "aliases": []
+  },
+  "mob-psycho-100-shou-suzuki": {
+    "name": "Shou Suzuki",
+    "aliases": []
+  },
+  "mob-psycho-100-son-spirit": {
+    "name": "Son Spirit",
+    "aliases": []
+  },
+  "mob-psycho-100-souchou": {
+    "name": "Souchou",
+    "aliases": []
+  },
+  "mob-psycho-100-sugimoto": {
+    "name": "Sugimoto",
+    "aliases": []
+  },
+  "mob-psycho-100-suzuki-s-wife": {
+    "name": "Suzuki's Wife",
+    "aliases": []
+  },
+  "mob-psycho-100-suzuo-fukuda": {
+    "name": "Suzuo Fukuda",
+    "aliases": []
+  },
+  "mob-psycho-100-takeshi-hoshino": {
+    "name": "Takeshi Hoshino",
+    "aliases": []
+  },
+  "mob-psycho-100-takeuchi": {
+    "name": "Takeuchi",
+    "aliases": []
+  },
+  "mob-psycho-100-takuya-kamuro": {
+    "name": "Takuya Kamuro",
+    "aliases": []
+  },
+  "mob-psycho-100-tamaki": {
+    "name": "Tamaki",
+    "aliases": []
+  },
+  "mob-psycho-100-tarou": {
+    "name": "Tarou",
+    "aliases": []
+  },
+  "mob-psycho-100-tatsuya-mogi": {
+    "name": "Tatsuya Mogi",
+    "aliases": []
+  },
+  "mob-psycho-100-terada": {
+    "name": "Terada",
+    "aliases": []
+  },
+  "mob-psycho-100-the-dragger": {
+    "name": "The Dragger",
+    "aliases": []
+  },
+  "mob-psycho-100-toshiki-minegishi": {
+    "name": "Toshiki Minegishi",
+    "aliases": []
+  },
+  "mob-psycho-100-touichirou-suzuki": {
+    "name": "Touichirou Suzuki",
+    "aliases": []
+  },
+  "mob-psycho-100-tsubomi-takane": {
+    "name": "Tsubomi Takane",
+    "aliases": []
+  },
+  "mob-psycho-100-tsuchiya": {
+    "name": "Tsuchiya",
+    "aliases": []
+  },
+  "mob-psycho-100-tsuyoshi-edano": {
+    "name": "Tsuyoshi Edano",
+    "aliases": []
   }
 }

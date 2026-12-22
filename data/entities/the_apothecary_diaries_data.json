@@ -38,5 +38,205 @@
   "yinghua": {
     "name": "Yinghua",
     "aliases": []
+  },
+  "the-apothecary-diaries-jin": {
+    "name": "Jin",
+    "aliases": []
+  },
+  "the-apothecary-diaries-shin": {
+    "name": "Shin",
+    "aliases": []
+  },
+  "the-apothecary-diaries-ukyou": {
+    "name": "Ukyou",
+    "aliases": []
+  },
+  "the-apothecary-diaries-loulan": {
+    "name": "Loulan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-meimei": {
+    "name": "Meimei",
+    "aliases": []
+  },
+  "the-apothecary-diaries-shisui": {
+    "name": "Shisui",
+    "aliases": []
+  },
+  "the-apothecary-diaries-koku-u": {
+    "name": "Koku-u",
+    "aliases": []
+  },
+  "the-apothecary-diaries-ailan": {
+    "name": "Ailan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-anshi": {
+    "name": "Anshi",
+    "aliases": []
+  },
+  "the-apothecary-diaries-anshi-s-lady-in-waiting": {
+    "name": "Anshi's Lady-in-waiting",
+    "aliases": []
+  },
+  "the-apothecary-diaries-archivist": {
+    "name": "Archivist",
+    "aliases": []
+  },
+  "the-apothecary-diaries-ayla": {
+    "name": "Ayla",
+    "aliases": []
+  },
+  "the-apothecary-diaries-aylin": {
+    "name": "Aylin",
+    "aliases": []
+  },
+  "the-apothecary-diaries-basen": {
+    "name": "Basen",
+    "aliases": []
+  },
+  "the-apothecary-diaries-chang": {
+    "name": "Chang",
+    "aliases": []
+  },
+  "the-apothecary-diaries-emperor": {
+    "name": "Emperor",
+    "aliases": []
+  },
+  "the-apothecary-diaries-fengming": {
+    "name": "Fengming",
+    "aliases": []
+  },
+  "the-apothecary-diaries-fengxian": {
+    "name": "Fengxian",
+    "aliases": []
+  },
+  "the-apothecary-diaries-fuyou": {
+    "name": "Fuyou",
+    "aliases": []
+  },
+  "the-apothecary-diaries-guen": {
+    "name": "Guen",
+    "aliases": []
+  },
+  "the-apothecary-diaries-guiyuan": {
+    "name": "Guiyuan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-haku-u": {
+    "name": "Haku-u",
+    "aliases": []
+  },
+  "the-apothecary-diaries-hongniang": {
+    "name": "Hongniang",
+    "aliases": []
+  },
+  "the-apothecary-diaries-joka": {
+    "name": "Joka",
+    "aliases": []
+  },
+  "the-apothecary-diaries-kanan": {
+    "name": "Kanan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-kounen": {
+    "name": "Kounen",
+    "aliases": []
+  },
+  "the-apothecary-diaries-kyou-u": {
+    "name": "Kyou-u",
+    "aliases": []
+  },
+  "the-apothecary-diaries-lahan-kan": {
+    "name": "Lahan Kan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-lakan-kan": {
+    "name": "Lakan Kan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-lihaku": {
+    "name": "Lihaku",
+    "aliases": []
+  },
+  "the-apothecary-diaries-lingli": {
+    "name": "Lingli",
+    "aliases": []
+  },
+  "the-apothecary-diaries-lishu": {
+    "name": "Lishu",
+    "aliases": []
+  },
+  "the-apothecary-diaries-loen": {
+    "name": "Loen",
+    "aliases": []
+  },
+  "the-apothecary-diaries-madam": {
+    "name": "Madam",
+    "aliases": []
+  },
+  "the-apothecary-diaries-old-eunuch": {
+    "name": "Old Eunuch",
+    "aliases": []
+  },
+  "the-apothecary-diaries-onsou": {
+    "name": "Onsou",
+    "aliases": []
+  },
+  "the-apothecary-diaries-pairin": {
+    "name": "Pairin",
+    "aliases": []
+  },
+  "the-apothecary-diaries-renpu": {
+    "name": "Renpu",
+    "aliases": []
+  },
+  "the-apothecary-diaries-rikuson": {
+    "name": "Rikuson",
+    "aliases": []
+  },
+  "the-apothecary-diaries-seki-u": {
+    "name": "Seki-u",
+    "aliases": []
+  },
+  "the-apothecary-diaries-shenl": {
+    "name": "Shenlü",
+    "aliases": []
+  },
+  "the-apothecary-diaries-shenmei": {
+    "name": "Shenmei",
+    "aliases": []
+  },
+  "the-apothecary-diaries-shishou": {
+    "name": "Shishou",
+    "aliases": []
+  },
+  "the-apothecary-diaries-son": {
+    "name": "Son",
+    "aliases": []
+  },
+  "the-apothecary-diaries-sourin": {
+    "name": "Sourin",
+    "aliases": []
+  },
+  "the-apothecary-diaries-suirei": {
+    "name": "Suirei",
+    "aliases": []
+  },
+  "the-apothecary-diaries-suiren": {
+    "name": "Suiren",
+    "aliases": []
+  },
+  "the-apothecary-diaries-suusuu": {
+    "name": "Suusuu",
+    "aliases": []
+  },
+  "the-apothecary-diaries-tzu": {
+    "name": "Tzu",
+    "aliases": []
+  },
+  "the-apothecary-diaries-you": {
+    "name": "You",
+    "aliases": []
   }
 }

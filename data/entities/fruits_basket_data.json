@@ -70,5 +70,289 @@
       "Sohma Ritsu",
       "Ritsu"
     ]
+  },
+  "fruits-basket-kyou-souma": {
+    "name": "Kyou Souma",
+    "aliases": []
+  },
+  "fruits-basket-tooru-honda": {
+    "name": "Tooru Honda",
+    "aliases": []
+  },
+  "fruits-basket-yuki-souma": {
+    "name": "Yuki Souma",
+    "aliases": []
+  },
+  "fruits-basket-hatsuharu-souma": {
+    "name": "Hatsuharu Souma",
+    "aliases": []
+  },
+  "fruits-basket-momiji-souma": {
+    "name": "Momiji Souma",
+    "aliases": []
+  },
+  "fruits-basket-shigure-souma": {
+    "name": "Shigure Souma",
+    "aliases": []
+  },
+  "fruits-basket-ayame-souma": {
+    "name": "Ayame Souma",
+    "aliases": []
+  },
+  "fruits-basket-hatori-souma": {
+    "name": "Hatori Souma",
+    "aliases": []
+  },
+  "fruits-basket-saki-hanajima": {
+    "name": "Saki Hanajima",
+    "aliases": []
+  },
+  "fruits-basket-isuzu-souma": {
+    "name": "Isuzu Souma",
+    "aliases": []
+  },
+  "fruits-basket-god": {
+    "name": "God",
+    "aliases": []
+  },
+  "fruits-basket-akito-souma": {
+    "name": "Akito Souma",
+    "aliases": []
+  },
+  "fruits-basket-kisa-souma": {
+    "name": "Kisa Souma",
+    "aliases": []
+  },
+  "fruits-basket-kyouko-honda": {
+    "name": "Kyouko Honda",
+    "aliases": []
+  },
+  "fruits-basket-arisa-uotani": {
+    "name": "Arisa Uotani",
+    "aliases": []
+  },
+  "fruits-basket-machi-kuragi": {
+    "name": "Machi Kuragi",
+    "aliases": []
+  },
+  "fruits-basket-mitsuru": {
+    "name": "Mitsuru",
+    "aliases": []
+  },
+  "fruits-basket-akimoto": {
+    "name": "Akimoto",
+    "aliases": []
+  },
+  "fruits-basket-akira-souma": {
+    "name": "Akira Souma",
+    "aliases": []
+  },
+  "fruits-basket-aritamis-donpanina-taios": {
+    "name": "Aritamis Donpanina Taios",
+    "aliases": []
+  },
+  "fruits-basket-chie": {
+    "name": "Chie",
+    "aliases": []
+  },
+  "fruits-basket-class-representative": {
+    "name": "Class Representative",
+    "aliases": []
+  },
+  "fruits-basket-demon-king": {
+    "name": "Demon King",
+    "aliases": []
+  },
+  "fruits-basket-hiro-souma": {
+    "name": "Hiro Souma",
+    "aliases": []
+  },
+  "fruits-basket-hiroshi": {
+    "name": "Hiroshi",
+    "aliases": []
+  },
+  "fruits-basket-ishihara": {
+    "name": "Ishihara",
+    "aliases": []
+  },
+  "fruits-basket-ito": {
+    "name": "Ito",
+    "aliases": []
+  },
+  "fruits-basket-kagura-souma": {
+    "name": "Kagura Souma",
+    "aliases": []
+  },
+  "fruits-basket-kakeru-manabe": {
+    "name": "Kakeru Manabe",
+    "aliases": []
+  },
+  "fruits-basket-kana-souma": {
+    "name": "Kana Souma",
+    "aliases": []
+  },
+  "fruits-basket-kana-s-friend": {
+    "name": "Kana's Friend",
+    "aliases": []
+  },
+  "fruits-basket-katsuya-honda": {
+    "name": "Katsuya Honda",
+    "aliases": []
+  },
+  "fruits-basket-kazuma-souma": {
+    "name": "Kazuma Souma",
+    "aliases": []
+  },
+  "fruits-basket-kazuma-s-grandfather": {
+    "name": "Kazuma's Grandfather",
+    "aliases": []
+  },
+  "fruits-basket-kazuma-s-grandmother": {
+    "name": "Kazuma's Grandmother",
+    "aliases": []
+  },
+  "fruits-basket-kimi-toudou": {
+    "name": "Kimi Toudou",
+    "aliases": []
+  },
+  "fruits-basket-kunimitsu-tomoda": {
+    "name": "Kunimitsu Tomoda",
+    "aliases": []
+  },
+  "fruits-basket-kureno-souma": {
+    "name": "Kureno Souma",
+    "aliases": []
+  },
+  "fruits-basket-librarian": {
+    "name": "Librarian",
+    "aliases": []
+  },
+  "fruits-basket-mai-gotou": {
+    "name": "Mai Gotou",
+    "aliases": []
+  },
+  "fruits-basket-mai-iwata": {
+    "name": "Mai Iwata",
+    "aliases": []
+  },
+  "fruits-basket-maid": {
+    "name": "Maid",
+    "aliases": []
+  },
+  "fruits-basket-makoto-takei": {
+    "name": "Makoto Takei",
+    "aliases": []
+  },
+  "fruits-basket-mayuko-shiraki": {
+    "name": "Mayuko Shiraki",
+    "aliases": []
+  },
+  "fruits-basket-megumi-hanajima": {
+    "name": "Megumi Hanajima",
+    "aliases": []
+  },
+  "fruits-basket-meshyou-s-cousin": {
+    "name": "Meshyou's Cousin",
+    "aliases": []
+  },
+  "fruits-basket-minami-kinoshita": {
+    "name": "Minami Kinoshita",
+    "aliases": []
+  },
+  "fruits-basket-mine-kuramae": {
+    "name": "Mine Kuramae",
+    "aliases": []
+  },
+  "fruits-basket-mio-yamagishi": {
+    "name": "Mio Yamagishi",
+    "aliases": []
+  },
+  "fruits-basket-mogeta": {
+    "name": "Mogeta",
+    "aliases": []
+  },
+  "fruits-basket-momo-souma": {
+    "name": "Momo Souma",
+    "aliases": []
+  },
+  "fruits-basket-motoko-minagawa": {
+    "name": "Motoko Minagawa",
+    "aliases": []
+  },
+  "fruits-basket-naohito-sakuragi": {
+    "name": "Naohito Sakuragi",
+    "aliases": []
+  },
+  "fruits-basket-ookami-souma": {
+    "name": "Ookami Souma",
+    "aliases": []
+  },
+  "fruits-basket-ren-souma": {
+    "name": "Ren Souma",
+    "aliases": []
+  },
+  "fruits-basket-ren-s-maid": {
+    "name": "Ren's Maid",
+    "aliases": []
+  },
+  "fruits-basket-rika-aida": {
+    "name": "Rika Aida",
+    "aliases": []
+  },
+  "fruits-basket-rina-sonomiya": {
+    "name": "Rina Sonomiya",
+    "aliases": []
+  },
+  "fruits-basket-ritsu-souma": {
+    "name": "Ritsu Souma",
+    "aliases": []
+  },
+  "fruits-basket-saki-s-grandmother": {
+    "name": "Saki's Grandmother",
+    "aliases": []
+  },
+  "fruits-basket-satomi-arimori": {
+    "name": "Satomi Arimori",
+    "aliases": []
+  },
+  "fruits-basket-satsuki-souma": {
+    "name": "Satsuki Souma",
+    "aliases": []
+  },
+  "fruits-basket-soba-clerk": {
+    "name": "Soba Clerk",
+    "aliases": []
+  },
+  "fruits-basket-souma-family-s-head-maid": {
+    "name": "Souma Family's Head Maid",
+    "aliases": []
+  },
+  "fruits-basket-supermarket-clerk": {
+    "name": "Supermarket Clerk",
+    "aliases": []
+  },
+  "fruits-basket-takemura": {
+    "name": "Takemura",
+    "aliases": []
+  },
+  "fruits-basket-tooru-s-aunt": {
+    "name": "Tooru's Aunt",
+    "aliases": []
+  },
+  "fruits-basket-tooru-s-female-cousin": {
+    "name": "Tooru's Female Cousin",
+    "aliases": []
+  },
+  "fruits-basket-tooru-s-grandfather": {
+    "name": "Tooru's Grandfather",
+    "aliases": []
+  },
+  "fruits-basket-tooru-s-male-cousin": {
+    "name": "Tooru's Male Cousin",
+    "aliases": []
+  },
+  "fruits-basket-yuusuke": {
+    "name": "Yuusuke",
+    "aliases": []
   }
 }

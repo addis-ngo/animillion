@@ -78,5 +78,141 @@
   "shield-hero-ethnobalt": {
     "name": "Ethnobalt",
     "aliases": []
+  },
+  "shield-hero-mirelia-q-melromarc": {
+    "name": "Mirelia Q Melromarc",
+    "aliases": []
+  },
+  "shield-hero-elhart": {
+    "name": "Elhart",
+    "aliases": []
+  },
+  "shield-hero-ake": {
+    "name": "Ake",
+    "aliases": []
+  },
+  "shield-hero-apothecary-shopkeeper": {
+    "name": "Apothecary Shopkeeper",
+    "aliases": []
+  },
+  "shield-hero-atla": {
+    "name": "Atla",
+    "aliases": []
+  },
+  "shield-hero-auction-host": {
+    "name": "Auction Host",
+    "aliases": []
+  },
+  "shield-hero-aultcray-melromarc-xxxii": {
+    "name": "Aultcray Melromarc XXXII",
+    "aliases": []
+  },
+  "shield-hero-beloukas": {
+    "name": "Beloukas",
+    "aliases": []
+  },
+  "shield-hero-biscas-t-balmus": {
+    "name": "Biscas T. Balmus",
+    "aliases": []
+  },
+  "shield-hero-earl-of-habenburg": {
+    "name": "Earl of Habenburg",
+    "aliases": []
+  },
+  "shield-hero-elena-haven": {
+    "name": "Elena Haven",
+    "aliases": []
+  },
+  "shield-hero-elrasla-grilaroc": {
+    "name": "Elrasla Grilaroc",
+    "aliases": []
+  },
+  "shield-hero-fitoria": {
+    "name": "Fitoria",
+    "aliases": []
+  },
+  "shield-hero-fohl": {
+    "name": "Fohl",
+    "aliases": []
+  },
+  "shield-hero-gaelion": {
+    "name": "Gaelion",
+    "aliases": []
+  },
+  "shield-hero-head-of-the-village": {
+    "name": "Head of the Village",
+    "aliases": []
+  },
+  "shield-hero-hickwaal": {
+    "name": "Hickwaal",
+    "aliases": []
+  },
+  "shield-hero-idol-radier": {
+    "name": "Idol Radier",
+    "aliases": []
+  },
+  "shield-hero-imiya-leuthurn-reethela-teleti-kuwariz": {
+    "name": "Imiya Leuthurn Reethela Teleti Kuwariz",
+    "aliases": []
+  },
+  "shield-hero-keel": {
+    "name": "Keel",
+    "aliases": []
+  },
+  "shield-hero-lesty": {
+    "name": "Lesty",
+    "aliases": []
+  },
+  "shield-hero-maid": {
+    "name": "Maid",
+    "aliases": []
+  },
+  "shield-hero-mald": {
+    "name": "Mald",
+    "aliases": []
+  },
+  "shield-hero-milkie": {
+    "name": "Milkie",
+    "aliases": []
+  },
+  "shield-hero-previous-shield-hero": {
+    "name": "Previous Shield Hero",
+    "aliases": []
+  },
+  "shield-hero-raph-chan": {
+    "name": "Raph-chan",
+    "aliases": []
+  },
+  "shield-hero-ratotil-anthreya": {
+    "name": "Ratotil Anthreya",
+    "aliases": []
+  },
+  "shield-hero-rifana": {
+    "name": "Rifana",
+    "aliases": []
+  },
+  "shield-hero-s-yne-lokk": {
+    "name": "S'yne Lokk",
+    "aliases": []
+  },
+  "shield-hero-tollynemiya-leuthurn-reethela-teleti-kuwariz": {
+    "name": "Tollynemiya Leuthurn Reethela Teleti Kuwariz",
+    "aliases": []
+  },
+  "shield-hero-van-reichnott": {
+    "name": "Van Reichnott",
+    "aliases": []
+  },
+  "shield-hero-village-chief": {
+    "name": "Village Chief",
+    "aliases": []
+  },
+  "shield-hero-wyndia": {
+    "name": "Wyndia",
+    "aliases": []
+  },
+  "shield-hero-yuji": {
+    "name": "Yuji",
+    "aliases": []
   }
 }

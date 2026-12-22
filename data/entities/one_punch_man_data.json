@@ -56,5 +56,365 @@
       "Lightning",
       "Max"
     ]
+  },
+  "one-punch-man-metal-bat": {
+    "name": "Metal Bat",
+    "aliases": []
+  },
+  "one-punch-man-puri-puri-prisoner": {
+    "name": "Puri-Puri Prisoner",
+    "aliases": []
+  },
+  "one-punch-man-bang": {
+    "name": "Bang",
+    "aliases": []
+  },
+  "one-punch-man-zombieman": {
+    "name": "Zombieman",
+    "aliases": []
+  },
+  "one-punch-man-boros": {
+    "name": "Boros",
+    "aliases": []
+  },
+  "one-punch-man-amahare": {
+    "name": "Amahare",
+    "aliases": []
+  },
+  "one-punch-man-armored-chief-clerk": {
+    "name": "Armored Chief Clerk",
+    "aliases": []
+  },
+  "one-punch-man-armored-gorilla": {
+    "name": "Armored Gorilla",
+    "aliases": []
+  },
+  "one-punch-man-atomic-samurai": {
+    "name": "Atomic Samurai",
+    "aliases": []
+  },
+  "one-punch-man-awakened-cockroach": {
+    "name": "Awakened Cockroach",
+    "aliases": []
+  },
+  "one-punch-man-bakuzan": {
+    "name": "Bakuzan",
+    "aliases": []
+  },
+  "one-punch-man-bearded-worker": {
+    "name": "Bearded Worker",
+    "aliases": []
+  },
+  "one-punch-man-beast-king": {
+    "name": "Beast King",
+    "aliases": []
+  },
+  "one-punch-man-benpatsu": {
+    "name": "Benpatsu",
+    "aliases": []
+  },
+  "one-punch-man-bespectacled-worker": {
+    "name": "Bespectacled Worker",
+    "aliases": []
+  },
+  "one-punch-man-blue-fire": {
+    "name": "Blue Fire",
+    "aliases": []
+  },
+  "one-punch-man-bofoy": {
+    "name": "Bofoy",
+    "aliases": []
+  },
+  "one-punch-man-bomb": {
+    "name": "Bomb",
+    "aliases": []
+  },
+  "one-punch-man-butterfly-dx": {
+    "name": "Butterfly DX",
+    "aliases": []
+  },
+  "one-punch-man-carnage-kabuto": {
+    "name": "Carnage Kabuto",
+    "aliases": []
+  },
+  "one-punch-man-chain-n-toad": {
+    "name": "Chain'n'toad",
+    "aliases": []
+  },
+  "one-punch-man-charanko": {
+    "name": "Charanko",
+    "aliases": []
+  },
+  "one-punch-man-child-emperor": {
+    "name": "Child Emperor",
+    "aliases": []
+  },
+  "one-punch-man-choze": {
+    "name": "Choze",
+    "aliases": []
+  },
+  "one-punch-man-crabrante": {
+    "name": "Crabrante",
+    "aliases": []
+  },
+  "one-punch-man-darkness-blade": {
+    "name": "Darkness Blade",
+    "aliases": []
+  },
+  "one-punch-man-death-gatling": {
+    "name": "Death Gatling",
+    "aliases": []
+  },
+  "one-punch-man-deep-sea-king": {
+    "name": "Deep Sea King",
+    "aliases": []
+  },
+  "one-punch-man-deliquent-a": {
+    "name": "Deliquent A",
+    "aliases": []
+  },
+  "one-punch-man-deliquent-b": {
+    "name": "Deliquent B",
+    "aliases": []
+  },
+  "one-punch-man-drive-knight": {
+    "name": "Drive Knight",
+    "aliases": []
+  },
+  "one-punch-man-elder-centipede": {
+    "name": "Elder Centipede",
+    "aliases": []
+  },
+  "one-punch-man-exma": {
+    "name": "Exma",
+    "aliases": []
+  },
+  "one-punch-man-eyelashes": {
+    "name": "Eyelashes",
+    "aliases": []
+  },
+  "one-punch-man-eyesight": {
+    "name": "Eyesight",
+    "aliases": []
+  },
+  "one-punch-man-face-ripper": {
+    "name": "Face Ripper",
+    "aliases": []
+  },
+  "one-punch-man-flashy-flash": {
+    "name": "Flashy Flash",
+    "aliases": []
+  },
+  "one-punch-man-frank": {
+    "name": "Frank",
+    "aliases": []
+  },
+  "one-punch-man-gale-wind": {
+    "name": "Gale Wind",
+    "aliases": []
+  },
+  "one-punch-man-gatlin": {
+    "name": "Gatlin",
+    "aliases": []
+  },
+  "one-punch-man-geryuganshoop": {
+    "name": "Geryuganshoop",
+    "aliases": []
+  },
+  "one-punch-man-glasses": {
+    "name": "Glasses",
+    "aliases": []
+  },
+  "one-punch-man-gofukuya": {
+    "name": "Gofukuya",
+    "aliases": []
+  },
+  "one-punch-man-golden-ball": {
+    "name": "Golden Ball",
+    "aliases": []
+  },
+  "one-punch-man-gouketsu": {
+    "name": "Gouketsu",
+    "aliases": []
+  },
+  "one-punch-man-groribas": {
+    "name": "Groribas",
+    "aliases": []
+  },
+  "one-punch-man-ground-dragon": {
+    "name": "Ground Dragon",
+    "aliases": []
+  },
+  "one-punch-man-gun-gun": {
+    "name": "Gun Gun",
+    "aliases": []
+  },
+  "one-punch-man-gyoffrey": {
+    "name": "Gyoffrey",
+    "aliases": []
+  },
+  "one-punch-man-gyoro-gyoro": {
+    "name": "Gyoro Gyoro",
+    "aliases": []
+  },
+  "one-punch-man-hammerhead": {
+    "name": "Hammerhead",
+    "aliases": []
+  },
+  "one-punch-man-hamukichi": {
+    "name": "Hamukichi",
+    "aliases": []
+  },
+  "one-punch-man-haragiri": {
+    "name": "Haragiri",
+    "aliases": []
+  },
+  "one-punch-man-heavy-tank-loincloth": {
+    "name": "Heavy Tank Loincloth",
+    "aliases": []
+  },
+  "one-punch-man-hellfire-flame": {
+    "name": "Hellfire Flame",
+    "aliases": []
+  },
+  "one-punch-man-hukegao": {
+    "name": "Hukegao",
+    "aliases": []
+  },
+  "one-punch-man-iaian": {
+    "name": "Iaian",
+    "aliases": []
+  },
+  "one-punch-man-jakumen": {
+    "name": "Jakumen",
+    "aliases": []
+  },
+  "one-punch-man-jet-nice-guy": {
+    "name": "Jet Nice Guy",
+    "aliases": []
+  },
+  "one-punch-man-junior-centipede": {
+    "name": "Junior Centipede",
+    "aliases": []
+  },
+  "one-punch-man-kamakyuri": {
+    "name": "Kamakyuri",
+    "aliases": []
+  },
+  "one-punch-man-kombu-infinity": {
+    "name": "Kombu Infinity",
+    "aliases": []
+  },
+  "one-punch-man-kuroi-seishi": {
+    "name": "Kuroi Seishi",
+    "aliases": []
+  },
+  "one-punch-man-landlady": {
+    "name": "Landlady",
+    "aliases": []
+  },
+  "one-punch-man-lightning-genji": {
+    "name": "Lightning Genji",
+    "aliases": []
+  },
+  "one-punch-man-lily": {
+    "name": "Lily",
+    "aliases": []
+  },
+  "one-punch-man-lin-lin": {
+    "name": "Lin Lin",
+    "aliases": []
+  },
+  "one-punch-man-maiko-plasma": {
+    "name": "Maiko Plasma",
+    "aliases": []
+  },
+  "one-punch-man-marshall-gorilla": {
+    "name": "Marshall Gorilla",
+    "aliases": []
+  },
+  "one-punch-man-marugori": {
+    "name": "Marugori",
+    "aliases": []
+  },
+  "one-punch-man-melzalgald": {
+    "name": "Melzalgald",
+    "aliases": []
+  },
+  "one-punch-man-mentai": {
+    "name": "Mentai",
+    "aliases": []
+  },
+  "one-punch-man-mohican": {
+    "name": "Mohican",
+    "aliases": []
+  },
+  "one-punch-man-monster-princess-super-s": {
+    "name": "Monster Princess Super S",
+    "aliases": []
+  },
+  "one-punch-man-mountain-ape": {
+    "name": "Mountain Ape",
+    "aliases": []
+  },
+  "one-punch-man-narinki": {
+    "name": "Narinki",
+    "aliases": []
+  },
+  "one-punch-man-nichirin": {
+    "name": "Nichirin",
+    "aliases": []
+  },
+  "one-punch-man-nyan": {
+    "name": "Nyan",
+    "aliases": []
+  },
+  "one-punch-man-orochi": {
+    "name": "Orochi",
+    "aliases": []
+  },
+  "one-punch-man-pig-god": {
+    "name": "Pig God",
+    "aliases": []
+  },
+  "one-punch-man-pineapple": {
+    "name": "Pineapple",
+    "aliases": []
+  },
+  "one-punch-man-rhino-wrestler": {
+    "name": "Rhino Wrestler",
+    "aliases": []
+  },
+  "one-punch-man-rosie": {
+    "name": "Rosie",
+    "aliases": []
+  },
+  "one-punch-man-sekingar": {
+    "name": "Sekingar",
+    "aliases": []
+  },
+  "one-punch-man-senior-centipede": {
+    "name": "Senior Centipede",
+    "aliases": []
+  },
+  "one-punch-man-shady-goldfish": {
+    "name": "Shady Goldfish",
+    "aliases": []
+  },
+  "one-punch-man-shibabawa": {
+    "name": "Shibabawa",
+    "aliases": []
+  },
+  "one-punch-man-shoulderpads": {
+    "name": "Shoulderpads",
+    "aliases": []
+  },
+  "one-punch-man-sitch": {
+    "name": "Sitch",
+    "aliases": []
+  },
+  "one-punch-man-sludge-jellyfish": {
+    "name": "Sludge Jellyfish",
+    "aliases": []
   }
 }

@@ -80,5 +80,117 @@
       "Ikari Shinji",
       "Shinji"
     ]
+  },
+  "steins-gate-rintarou-okabe": {
+    "name": "Rintarou Okabe",
+    "aliases": []
+  },
+  "steins-gate-ruka-urushibara": {
+    "name": "Ruka Urushibara",
+    "aliases": []
+  },
+  "steins-gate-maho-hiyajou": {
+    "name": "Maho Hiyajou",
+    "aliases": []
+  },
+  "steins-gate-rumiho-akiha": {
+    "name": "Rumiho Akiha",
+    "aliases": []
+  },
+  "steins-gate-moeka-kiryuu": {
+    "name": "Moeka Kiryuu",
+    "aliases": []
+  },
+  "steins-gate-alexis-leskinen": {
+    "name": "Alexis Leskinen",
+    "aliases": []
+  },
+  "steins-gate-announcer": {
+    "name": "Announcer",
+    "aliases": []
+  },
+  "steins-gate-attendant": {
+    "name": "Attendant",
+    "aliases": []
+  },
+  "steins-gate-eisuke-urushibara": {
+    "name": "Eisuke Urushibara",
+    "aliases": []
+  },
+  "steins-gate-immigration-official": {
+    "name": "Immigration Official",
+    "aliases": []
+  },
+  "steins-gate-john-titor": {
+    "name": "John Titor",
+    "aliases": []
+  },
+  "steins-gate-judy-reyes": {
+    "name": "Judy Reyes",
+    "aliases": []
+  },
+  "steins-gate-kaede-kurushima": {
+    "name": "Kaede Kurushima",
+    "aliases": []
+  },
+  "steins-gate-kagari-shiina": {
+    "name": "Kagari Shiina",
+    "aliases": []
+  },
+  "steins-gate-katsumi-nakase": {
+    "name": "Katsumi Nakase",
+    "aliases": []
+  },
+  "steins-gate-kuroki": {
+    "name": "Kuroki",
+    "aliases": []
+  },
+  "steins-gate-maid-a": {
+    "name": "Maid A",
+    "aliases": []
+  },
+  "steins-gate-maid-b": {
+    "name": "Maid B",
+    "aliases": []
+  },
+  "steins-gate-nakabachi": {
+    "name": "Nakabachi",
+    "aliases": []
+  },
+  "steins-gate-oopa-cognitive-computing-system": {
+    "name": "Oopa Cognitive computing system",
+    "aliases": []
+  },
+  "steins-gate-ramen-shop-worker": {
+    "name": "Ramen Shop Worker",
+    "aliases": []
+  },
+  "steins-gate-reporter": {
+    "name": "Reporter",
+    "aliases": []
+  },
+  "steins-gate-viral-attacker-a": {
+    "name": "Viral Attacker A",
+    "aliases": []
+  },
+  "steins-gate-viral-attacker-b": {
+    "name": "Viral Attacker B",
+    "aliases": []
+  },
+  "steins-gate-viral-attacker-c": {
+    "name": "Viral Attacker C",
+    "aliases": []
+  },
+  "steins-gate-yuki-amane": {
+    "name": "Yuki Amane",
+    "aliases": []
+  },
+  "steins-gate-yukitaka-akiha": {
+    "name": "Yukitaka Akiha",
+    "aliases": []
+  },
+  "steins-gate-yuugo-tennouji": {
+    "name": "Yuugo Tennouji",
+    "aliases": []
   }
 }

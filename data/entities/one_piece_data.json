@@ -260,5 +260,209 @@
   "jaya": {
     "name": "Jaya",
     "aliases": []
+  },
+  "one-piece-saber": {
+    "name": "Saber",
+    "aliases": []
+  },
+  "one-piece-ginko": {
+    "name": "Ginko",
+    "aliases": []
+  },
+  "one-piece-momonga": {
+    "name": "Momonga",
+    "aliases": []
+  },
+  "one-piece-rebecca": {
+    "name": "Rebecca",
+    "aliases": []
+  },
+  "one-piece-nezumi": {
+    "name": "Nezumi",
+    "aliases": []
+  },
+  "one-piece-uta": {
+    "name": "Uta",
+    "aliases": []
+  },
+  "one-piece-gin": {
+    "name": "Gin",
+    "aliases": []
+  },
+  "one-piece-alice": {
+    "name": "Alice",
+    "aliases": []
+  },
+  "one-piece-aladdin": {
+    "name": "Aladdin",
+    "aliases": []
+  },
+  "one-piece-bishamon": {
+    "name": "Bishamon",
+    "aliases": []
+  },
+  "one-piece-gally": {
+    "name": "Gally",
+    "aliases": []
+  },
+  "one-piece-king": {
+    "name": "King",
+    "aliases": []
+  },
+  "one-piece-yamato": {
+    "name": "Yamato",
+    "aliases": []
+  },
+  "one-piece-nero": {
+    "name": "Nero",
+    "aliases": []
+  },
+  "one-piece-bentham": {
+    "name": "Bentham",
+    "aliases": []
+  },
+  "one-piece-sabo": {
+    "name": "Sabo",
+    "aliases": []
+  },
+  "one-piece-neptune": {
+    "name": "Neptune",
+    "aliases": []
+  },
+  "one-piece-carrot": {
+    "name": "Carrot",
+    "aliases": []
+  },
+  "one-piece-buggy": {
+    "name": "Buggy",
+    "aliases": []
+  },
+  "one-piece-miyagi": {
+    "name": "Miyagi",
+    "aliases": []
+  },
+  "one-piece-crocodile": {
+    "name": "Crocodile",
+    "aliases": []
+  },
+  "one-piece-kuro": {
+    "name": "Kuro",
+    "aliases": []
+  },
+  "one-piece-kiba": {
+    "name": "Kiba",
+    "aliases": []
+  },
+  "one-piece-kikyou": {
+    "name": "Kikyou",
+    "aliases": []
+  },
+  "one-piece-sebastian": {
+    "name": "Sebastian",
+    "aliases": []
+  },
+  "one-piece-sai": {
+    "name": "Sai",
+    "aliases": []
+  },
+  "one-piece-merry": {
+    "name": "Merry",
+    "aliases": []
+  },
+  "one-piece-marco": {
+    "name": "Marco",
+    "aliases": []
+  },
+  "one-piece-suu": {
+    "name": "Suu",
+    "aliases": []
+  },
+  "one-piece-kuzan": {
+    "name": "Kuzan",
+    "aliases": []
+  },
+  "one-piece-bartolomeo": {
+    "name": "Bartolomeo",
+    "aliases": []
+  },
+  "one-piece-borsalino": {
+    "name": "Borsalino",
+    "aliases": []
+  },
+  "one-piece-hina": {
+    "name": "Hina",
+    "aliases": []
+  },
+  "one-piece-mao": {
+    "name": "Mao",
+    "aliases": []
+  },
+  "one-piece-smoker": {
+    "name": "Smoker",
+    "aliases": []
+  },
+  "one-piece-loki": {
+    "name": "Loki",
+    "aliases": []
+  },
+  "one-piece-kokoro": {
+    "name": "Kokoro",
+    "aliases": []
+  },
+  "one-piece-enel": {
+    "name": "Enel",
+    "aliases": []
+  },
+  "one-piece-gorou": {
+    "name": "Gorou",
+    "aliases": []
+  },
+  "one-piece-ross": {
+    "name": "Ross",
+    "aliases": []
+  },
+  "one-piece-a-o": {
+    "name": "A.O",
+    "aliases": []
+  },
+  "one-piece-chocolat": {
+    "name": "Chocolat",
+    "aliases": []
+  },
+  "one-piece-shiki": {
+    "name": "Shiki",
+    "aliases": []
+  },
+  "one-piece-jack": {
+    "name": "Jack",
+    "aliases": []
+  },
+  "one-piece-chiya": {
+    "name": "Chiya",
+    "aliases": []
+  },
+  "one-piece-isshou": {
+    "name": "Isshou",
+    "aliases": []
+  },
+  "one-piece-touma": {
+    "name": "Touma",
+    "aliases": []
+  },
+  "one-piece-sakazuki": {
+    "name": "Sakazuki",
+    "aliases": []
+  },
+  "one-piece-maha": {
+    "name": "Maha",
+    "aliases": []
+  },
+  "one-piece-kaidou": {
+    "name": "Kaidou",
+    "aliases": []
+  },
+  "one-piece-kodama": {
+    "name": "Kodama",
+    "aliases": []
   }
 }

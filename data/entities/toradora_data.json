@@ -50,5 +50,69 @@
   "toradora-inko": {
     "name": "Inko",
     "aliases": []
+  },
+  "toradora-ryuuji-takasu": {
+    "name": "Ryuuji Takasu",
+    "aliases": []
+  },
+  "toradora-yuusaku-kitamura": {
+    "name": "Yuusaku Kitamura",
+    "aliases": []
+  },
+  "toradora-inage": {
+    "name": "Inage",
+    "aliases": []
+  },
+  "toradora-kouji-haruta": {
+    "name": "Kouji Haruta",
+    "aliases": []
+  },
+  "toradora-kouta-tomiie": {
+    "name": "Kouta Tomiie",
+    "aliases": []
+  },
+  "toradora-kuroma": {
+    "name": "Kuroma",
+    "aliases": []
+  },
+  "toradora-murase": {
+    "name": "Murase",
+    "aliases": []
+  },
+  "toradora-rikurou-aisaka": {
+    "name": "Rikurou Aisaka",
+    "aliases": []
+  },
+  "toradora-sakura-kanou": {
+    "name": "Sakura Kanou",
+    "aliases": []
+  },
+  "toradora-seiji-takasu": {
+    "name": "Seiji Takasu",
+    "aliases": []
+  },
+  "toradora-sena-hamada": {
+    "name": "Sena Hamada",
+    "aliases": []
+  },
+  "toradora-sonoko-takasu": {
+    "name": "Sonoko Takasu",
+    "aliases": []
+  },
+  "toradora-sumire-kanou": {
+    "name": "Sumire Kanou",
+    "aliases": []
+  },
+  "toradora-yuri-koigakubo": {
+    "name": "Yuri Koigakubo",
+    "aliases": []
+  },
+  "toradora-yuriko-mitsui": {
+    "name": "Yuriko Mitsui",
+    "aliases": []
+  },
+  "toradora-yuu-aisaka": {
+    "name": "Yuu Aisaka",
+    "aliases": []
   }
 }

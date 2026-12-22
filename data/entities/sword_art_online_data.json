@@ -46,5 +46,365 @@
   "sachi": {
     "name": "Sachi",
     "aliases": []
+  },
+  "sword-art-online-kazuto-kirigaya": {
+    "name": "Kazuto Kirigaya",
+    "aliases": []
+  },
+  "sword-art-online-asuna-yuuki": {
+    "name": "Asuna Yuuki",
+    "aliases": []
+  },
+  "sword-art-online-shino-asada": {
+    "name": "Shino Asada",
+    "aliases": []
+  },
+  "sword-art-online-alice-zuberg": {
+    "name": "Alice Zuberg",
+    "aliases": []
+  },
+  "sword-art-online-eugeo": {
+    "name": "Eugeo",
+    "aliases": []
+  },
+  "sword-art-online-yuuki-konno": {
+    "name": "Yuuki Konno",
+    "aliases": []
+  },
+  "sword-art-online-suguha-kirigaya": {
+    "name": "Suguha Kirigaya",
+    "aliases": []
+  },
+  "sword-art-online-yuna": {
+    "name": "Yuna",
+    "aliases": []
+  },
+  "sword-art-online-ryoutarou-tsuboi": {
+    "name": "Ryoutarou Tsuboi",
+    "aliases": []
+  },
+  "sword-art-online-karen-kohiruimaki": {
+    "name": "Karen Kohiruimaki",
+    "aliases": []
+  },
+  "sword-art-online-keiko-ayano": {
+    "name": "Keiko Ayano",
+    "aliases": []
+  },
+  "sword-art-online-rika-shinozaki": {
+    "name": "Rika Shinozaki",
+    "aliases": []
+  },
+  "sword-art-online-akihiko-kayaba": {
+    "name": "Akihiko Kayaba",
+    "aliases": []
+  },
+  "sword-art-online-charlotte": {
+    "name": "Charlotte",
+    "aliases": []
+  },
+  "sword-art-online-andrew-gilbert-mills": {
+    "name": "Andrew Gilbert Mills",
+    "aliases": []
+  },
+  "sword-art-online-quinella": {
+    "name": "Quinella",
+    "aliases": []
+  },
+  "sword-art-online-pina": {
+    "name": "Pina",
+    "aliases": []
+  },
+  "sword-art-online-bercouli-synthesis-one": {
+    "name": "Bercouli Synthesis One",
+    "aliases": []
+  },
+  "sword-art-online-kain": {
+    "name": "Kain",
+    "aliases": []
+  },
+  "sword-art-online-akiyo-sada": {
+    "name": "Akiyo Sada",
+    "aliases": []
+  },
+  "sword-art-online-alicia-klingerman": {
+    "name": "Alicia Klingerman",
+    "aliases": []
+  },
+  "sword-art-online-alicia-rue": {
+    "name": "Alicia Rue",
+    "aliases": []
+  },
+  "sword-art-online-announcer": {
+    "name": "Announcer",
+    "aliases": []
+  },
+  "sword-art-online-argo": {
+    "name": "Argo",
+    "aliases": []
+  },
+  "sword-art-online-atsushi-kanamoto": {
+    "name": "Atsushi Kanamoto",
+    "aliases": []
+  },
+  "sword-art-online-azurika": {
+    "name": "Azurika",
+    "aliases": []
+  },
+  "sword-art-online-behemoth": {
+    "name": "Behemoth",
+    "aliases": []
+  },
+  "sword-art-online-bold": {
+    "name": "Bold",
+    "aliases": []
+  },
+  "sword-art-online-brigg": {
+    "name": "Brigg",
+    "aliases": []
+  },
+  "sword-art-online-cardinal": {
+    "name": "Cardinal",
+    "aliases": []
+  },
+  "sword-art-online-caynz": {
+    "name": "Caynz",
+    "aliases": []
+  },
+  "sword-art-online-chudelkin": {
+    "name": "Chudelkin",
+    "aliases": []
+  },
+  "sword-art-online-clarence": {
+    "name": "Clarence",
+    "aliases": []
+  },
+  "sword-art-online-cole": {
+    "name": "Cole",
+    "aliases": []
+  },
+  "sword-art-online-critter": {
+    "name": "Critter",
+    "aliases": []
+  },
+  "sword-art-online-dakira-synthesis-twenty-two": {
+    "name": "Dakira Synthesis Twenty-Two",
+    "aliases": []
+  },
+  "sword-art-online-dampa": {
+    "name": "Dampa",
+    "aliases": []
+  },
+  "sword-art-online-david": {
+    "name": "David",
+    "aliases": []
+  },
+  "sword-art-online-dee-eye-ell": {
+    "name": "Dee Eye Ell",
+    "aliases": []
+  },
+  "sword-art-online-deusolbert-synthesis-seven": {
+    "name": "Deusolbert Synthesis Seven",
+    "aliases": []
+  },
+  "sword-art-online-diabel": {
+    "name": "Diabel",
+    "aliases": []
+  },
+  "sword-art-online-doc": {
+    "name": "Doc",
+    "aliases": []
+  },
+  "sword-art-online-ducker": {
+    "name": "Ducker",
+    "aliases": []
+  },
+  "sword-art-online-dyne": {
+    "name": "Dyne",
+    "aliases": []
+  },
+  "sword-art-online-eiji-nochizawa": {
+    "name": "Eiji Nochizawa",
+    "aliases": []
+  },
+  "sword-art-online-eldrie-woolsburg": {
+    "name": "Eldrie Woolsburg",
+    "aliases": []
+  },
+  "sword-art-online-elvin": {
+    "name": "Elvin",
+    "aliases": []
+  },
+  "sword-art-online-eugene": {
+    "name": "Eugene",
+    "aliases": []
+  },
+  "sword-art-online-fanatio-synthesis-two": {
+    "name": "Fanatio Synthesis Two",
+    "aliases": []
+  },
+  "sword-art-online-ferius-zargatis": {
+    "name": "Ferius Zargatis",
+    "aliases": []
+  },
+  "sword-art-online-fizel-synthesis-twenty-nine": {
+    "name": "Fizel Synthesis Twenty-Nine",
+    "aliases": []
+  },
+  "sword-art-online-frenica-szeski": {
+    "name": "Frenica Szeski",
+    "aliases": []
+  },
+  "sword-art-online-furgr": {
+    "name": "Furgr",
+    "aliases": []
+  },
+  "sword-art-online-gabriel-miller": {
+    "name": "Gabriel Miller",
+    "aliases": []
+  },
+  "sword-art-online-garitta": {
+    "name": "Garitta",
+    "aliases": []
+  },
+  "sword-art-online-gasupht-zuberg": {
+    "name": "Gasupht Zuberg",
+    "aliases": []
+  },
+  "sword-art-online-ginn": {
+    "name": "Ginn",
+    "aliases": []
+  },
+  "sword-art-online-godfrey": {
+    "name": "Godfrey",
+    "aliases": []
+  },
+  "sword-art-online-golgorosso-balto": {
+    "name": "Golgorosso Balto",
+    "aliases": []
+  },
+  "sword-art-online-goushi-asougi": {
+    "name": "Goushi Asougi",
+    "aliases": []
+  },
+  "sword-art-online-grimlock": {
+    "name": "Grimlock",
+    "aliases": []
+  },
+  "sword-art-online-hagashi": {
+    "name": "Hagashi",
+    "aliases": []
+  },
+  "sword-art-online-hans": {
+    "name": "Hans",
+    "aliases": []
+  },
+  "sword-art-online-heathcliff": {
+    "name": "Heathcliff",
+    "aliases": []
+  },
+  "sword-art-online-hiraki": {
+    "name": "Hiraki",
+    "aliases": []
+  },
+  "sword-art-online-huey": {
+    "name": "Huey",
+    "aliases": []
+  },
+  "sword-art-online-humbert-zizek": {
+    "name": "Humbert Zizek",
+    "aliases": []
+  },
+  "sword-art-online-iskhan": {
+    "name": "Iskhan",
+    "aliases": []
+  },
+  "sword-art-online-jacob": {
+    "name": "Jacob",
+    "aliases": []
+  },
+  "sword-art-online-jake": {
+    "name": "Jake",
+    "aliases": []
+  },
+  "sword-art-online-jink": {
+    "name": "Jink",
+    "aliases": []
+  },
+  "sword-art-online-jitax": {
+    "name": "Jitax",
+    "aliases": []
+  },
+  "sword-art-online-jun": {
+    "name": "Jun",
+    "aliases": []
+  },
+  "sword-art-online-kagemune": {
+    "name": "Kagemune",
+    "aliases": []
+  },
+  "sword-art-online-kana-fujisawa": {
+    "name": "Kana Fujisawa",
+    "aliases": []
+  },
+  "sword-art-online-keita": {
+    "name": "Keita",
+    "aliases": []
+  },
+  "sword-art-online-kenta": {
+    "name": "Kenta",
+    "aliases": []
+  },
+  "sword-art-online-kibaou": {
+    "name": "Kibaou",
+    "aliases": []
+  },
+  "sword-art-online-kosogi": {
+    "name": "Kosogi",
+    "aliases": []
+  },
+  "sword-art-online-kouichirou-yuuki": {
+    "name": "Kouichirou Yuuki",
+    "aliases": []
+  },
+  "sword-art-online-kovats": {
+    "name": "Kovats",
+    "aliases": []
+  },
+  "sword-art-online-kubiri": {
+    "name": "Kubiri",
+    "aliases": []
+  },
+  "sword-art-online-kuradeel": {
+    "name": "Kuradeel",
+    "aliases": []
+  },
+  "sword-art-online-kurahashi": {
+    "name": "Kurahashi",
+    "aliases": []
+  },
+  "sword-art-online-kyoukan": {
+    "name": "Kyoukan",
+    "aliases": []
+  },
+  "sword-art-online-kyouko-yuuki": {
+    "name": "Kyouko Yuuki",
+    "aliases": []
+  },
+  "sword-art-online-lax": {
+    "name": "Lax",
+    "aliases": []
+  },
+  "sword-art-online-lenju": {
+    "name": "Lenju",
+    "aliases": []
+  },
+  "sword-art-online-lilpilin": {
+    "name": "Lilpilin",
+    "aliases": []
+  },
+  "sword-art-online-lind": {
+    "name": "Lind",
+    "aliases": []
   }
 }

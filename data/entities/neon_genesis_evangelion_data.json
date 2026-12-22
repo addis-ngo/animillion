@@ -66,5 +66,41 @@
       "Hyuga Makoto",
       "Makoto"
     ]
+  },
+  "neon-genesis-evangelion-keel-lorentz": {
+    "name": "Keel Lorentz",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-kyouko-zeppelin-souryuu": {
+    "name": "Kyouko Zeppelin Souryuu",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-naoko-akagi": {
+    "name": "Naoko Akagi",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-shiro-tokita": {
+    "name": "Shiro Tokita",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-asuka-langley-souryuu": {
+    "name": "Asuka Langley Souryuu",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-shinji-ikari": {
+    "name": "Shinji Ikari",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-pen-pen": {
+    "name": "Pen Pen",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-gendou-ikari": {
+    "name": "Gendou Ikari",
+    "aliases": []
+  },
+  "neon-genesis-evangelion-ryouji-kaji": {
+    "name": "Ryouji Kaji",
+    "aliases": []
   }
 }

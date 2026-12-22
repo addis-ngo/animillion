@@ -78,5 +78,365 @@
       "Kazuhito",
       "Narita"
     ]
+  },
+  "haikyu-shouyou-hinata": {
+    "name": "Shouyou Hinata",
+    "aliases": []
+  },
+  "haikyu-tooru-oikawa": {
+    "name": "Tooru Oikawa",
+    "aliases": []
+  },
+  "haikyu-yuu-nishinoya": {
+    "name": "Yuu Nishinoya",
+    "aliases": []
+  },
+  "haikyu-koutarou-bokuto": {
+    "name": "Koutarou Bokuto",
+    "aliases": []
+  },
+  "haikyu-tetsurou-kuroo": {
+    "name": "Tetsurou Kuroo",
+    "aliases": []
+  },
+  "haikyu-koushi-sugawara": {
+    "name": "Koushi Sugawara",
+    "aliases": []
+  },
+  "haikyu-keiji-akaashi": {
+    "name": "Keiji Akaashi",
+    "aliases": []
+  },
+  "haikyu-ryuunosuke-tanaka": {
+    "name": "Ryuunosuke Tanaka",
+    "aliases": []
+  },
+  "haikyu-satori-tendou": {
+    "name": "Satori Tendou",
+    "aliases": []
+  },
+  "haikyu-atsumu-miya": {
+    "name": "Atsumu Miya",
+    "aliases": []
+  },
+  "haikyu-daichi-sawamura": {
+    "name": "Daichi Sawamura",
+    "aliases": []
+  },
+  "haikyu-wakatoshi-ushijima": {
+    "name": "Wakatoshi Ushijima",
+    "aliases": []
+  },
+  "haikyu-hajime-iwaizumi": {
+    "name": "Hajime Iwaizumi",
+    "aliases": []
+  },
+  "haikyu-shinsuke-kita": {
+    "name": "Shinsuke Kita",
+    "aliases": []
+  },
+  "haikyu-kourai-hoshiumi": {
+    "name": "Kourai Hoshiumi",
+    "aliases": []
+  },
+  "haikyu-rintarou-suna": {
+    "name": "Rintarou Suna",
+    "aliases": []
+  },
+  "haikyu-kiyoomi-sakusa": {
+    "name": "Kiyoomi Sakusa",
+    "aliases": []
+  },
+  "haikyu-kiyoko-shimizu": {
+    "name": "Kiyoko Shimizu",
+    "aliases": []
+  },
+  "haikyu-hitoka-yachi": {
+    "name": "Hitoka Yachi",
+    "aliases": []
+  },
+  "haikyu-osamu-miya": {
+    "name": "Osamu Miya",
+    "aliases": []
+  },
+  "haikyu-keishin-ukai": {
+    "name": "Keishin Ukai",
+    "aliases": []
+  },
+  "haikyu-lev-haiba": {
+    "name": "Lev Haiba",
+    "aliases": []
+  },
+  "haikyu-ai-nakashima": {
+    "name": "Ai Nakashima",
+    "aliases": []
+  },
+  "haikyu-akane": {
+    "name": "Akane",
+    "aliases": []
+  },
+  "haikyu-akane-yamamoto": {
+    "name": "Akane Yamamoto",
+    "aliases": []
+  },
+  "haikyu-akifumi-kaikake": {
+    "name": "Akifumi Kaikake",
+    "aliases": []
+  },
+  "haikyu-akihiko-seguro": {
+    "name": "Akihiko Seguro",
+    "aliases": []
+  },
+  "haikyu-akinori-konoha": {
+    "name": "Akinori Konoha",
+    "aliases": []
+  },
+  "haikyu-akira-kunimi": {
+    "name": "Akira Kunimi",
+    "aliases": []
+  },
+  "haikyu-akira-saitou": {
+    "name": "Akira Saitou",
+    "aliases": []
+  },
+  "haikyu-akiteru-tsukishima": {
+    "name": "Akiteru Tsukishima",
+    "aliases": []
+  },
+  "haikyu-alisa-haiba": {
+    "name": "Alisa Haiba",
+    "aliases": []
+  },
+  "haikyu-aoi-himekawa": {
+    "name": "Aoi Himekawa",
+    "aliases": []
+  },
+  "haikyu-aran-ojiro": {
+    "name": "Aran Ojiro",
+    "aliases": []
+  },
+  "haikyu-arata-tsuchiyu": {
+    "name": "Arata Tsuchiyu",
+    "aliases": []
+  },
+  "haikyu-aritaka-shishio": {
+    "name": "Aritaka Shishio",
+    "aliases": []
+  },
+  "haikyu-asuka-hirama": {
+    "name": "Asuka Hirama",
+    "aliases": []
+  },
+  "haikyu-ayumu-moritake": {
+    "name": "Ayumu Moritake",
+    "aliases": []
+  },
+  "haikyu-chiharu-tsukioka": {
+    "name": "Chiharu Tsukioka",
+    "aliases": []
+  },
+  "haikyu-chikara-ennoshita": {
+    "name": "Chikara Ennoshita",
+    "aliases": []
+  },
+  "haikyu-chizuru-sasaki": {
+    "name": "Chizuru Sasaki",
+    "aliases": []
+  },
+  "haikyu-concierge": {
+    "name": "Concierge",
+    "aliases": []
+  },
+  "haikyu-dai-mikawa": {
+    "name": "Dai Mikawa",
+    "aliases": []
+  },
+  "haikyu-daiki-ogano": {
+    "name": "Daiki Ogano",
+    "aliases": []
+  },
+  "haikyu-daiki-ogasawara": {
+    "name": "Daiki Ogasawara",
+    "aliases": []
+  },
+  "haikyu-eiji-makado": {
+    "name": "Eiji Makado",
+    "aliases": []
+  },
+  "haikyu-eikichi-chigaya": {
+    "name": "Eikichi Chigaya",
+    "aliases": []
+  },
+  "haikyu-eita-semi": {
+    "name": "Eita Semi",
+    "aliases": []
+  },
+  "haikyu-eri-miyanoshita": {
+    "name": "Eri Miyanoshita",
+    "aliases": []
+  },
+  "haikyu-fuki-hibarida": {
+    "name": "Fuki Hibarida",
+    "aliases": []
+  },
+  "haikyu-gengorou-takahashi": {
+    "name": "Gengorou Takahashi",
+    "aliases": []
+  },
+  "haikyu-gou-akaisawa": {
+    "name": "Gou Akaisawa",
+    "aliases": []
+  },
+  "haikyu-hana-misaki": {
+    "name": "Hana Misaki",
+    "aliases": []
+  },
+  "haikyu-haruki-komi": {
+    "name": "Haruki Komi",
+    "aliases": []
+  },
+  "haikyu-hayato-ikejiri": {
+    "name": "Hayato Ikejiri",
+    "aliases": []
+  },
+  "haikyu-hayato-yamagata": {
+    "name": "Hayato Yamagata",
+    "aliases": []
+  },
+  "haikyu-heisuke-riseki": {
+    "name": "Heisuke Riseki",
+    "aliases": []
+  },
+  "haikyu-hidemi-tashiro": {
+    "name": "Hidemi Tashiro",
+    "aliases": []
+  },
+  "haikyu-hidenori-uchizawa": {
+    "name": "Hidenori Uchizawa",
+    "aliases": []
+  },
+  "haikyu-hikaru-komaki": {
+    "name": "Hikaru Komaki",
+    "aliases": []
+  },
+  "haikyu-hiroki-kurokawa": {
+    "name": "Hiroki Kurokawa",
+    "aliases": []
+  },
+  "haikyu-hisahiko-wakura": {
+    "name": "Hisahiko Wakura",
+    "aliases": []
+  },
+  "haikyu-hitoshi-ginjima": {
+    "name": "Hitoshi Ginjima",
+    "aliases": []
+  },
+  "haikyu-ibuki-natsuse": {
+    "name": "Ibuki Natsuse",
+    "aliases": []
+  },
+  "haikyu-ikkei-ukai": {
+    "name": "Ikkei Ukai",
+    "aliases": []
+  },
+  "haikyu-iori-kanazawa": {
+    "name": "Iori Kanazawa",
+    "aliases": []
+  },
+  "haikyu-isamu-nakashima": {
+    "name": "Isamu Nakashima",
+    "aliases": []
+  },
+  "haikyu-isao-inagaki": {
+    "name": "Isao Inagaki",
+    "aliases": []
+  },
+  "haikyu-issei-matsukawa": {
+    "name": "Issei Matsukawa",
+    "aliases": []
+  },
+  "haikyu-isumi-sakishima": {
+    "name": "Isumi Sakishima",
+    "aliases": []
+  },
+  "haikyu-itaru-shiramine": {
+    "name": "Itaru Shiramine",
+    "aliases": []
+  },
+  "haikyu-ittetsu-takeda": {
+    "name": "Ittetsu Takeda",
+    "aliases": []
+  },
+  "haikyu-jin-soekawa": {
+    "name": "Jin Soekawa",
+    "aliases": []
+  },
+  "haikyu-jingo-fukiage": {
+    "name": "Jingo Fukiage",
+    "aliases": []
+  },
+  "haikyu-junji-kuroishi": {
+    "name": "Junji Kuroishi",
+    "aliases": []
+  },
+  "haikyu-kai-akakura": {
+    "name": "Kai Akakura",
+    "aliases": []
+  },
+  "haikyu-kaito-asamushi": {
+    "name": "Kaito Asamushi",
+    "aliases": []
+  },
+  "haikyu-kaname-moniwa": {
+    "name": "Kaname Moniwa",
+    "aliases": []
+  },
+  "haikyu-kanji-koganegawa": {
+    "name": "Kanji Koganegawa",
+    "aliases": []
+  },
+  "haikyu-kanoka-amanai": {
+    "name": "Kanoka Amanai",
+    "aliases": []
+  },
+  "haikyu-kaori-suzumeda": {
+    "name": "Kaori Suzumeda",
+    "aliases": []
+  },
+  "haikyu-katsumichi-higashiyama": {
+    "name": "Katsumichi Higashiyama",
+    "aliases": []
+  },
+  "haikyu-kazuki-maruyama": {
+    "name": "Kazuki Maruyama",
+    "aliases": []
+  },
+  "haikyu-kazuma-bobata": {
+    "name": "Kazuma Bobata",
+    "aliases": []
+  },
+  "haikyu-kazuma-chaya": {
+    "name": "Kazuma Chaya",
+    "aliases": []
+  },
+  "haikyu-kazuma-numai": {
+    "name": "Kazuma Numai",
+    "aliases": []
+  },
+  "haikyu-kazumasa-hanayama": {
+    "name": "Kazumasa Hanayama",
+    "aliases": []
+  },
+  "haikyu-kazutaka-yoshikawa": {
+    "name": "Kazutaka Yoshikawa",
+    "aliases": []
+  },
+  "haikyu-kazuteru-akiu": {
+    "name": "Kazuteru Akiu",
+    "aliases": []
+  },
+  "haikyu-kengo-nanasawa": {
+    "name": "Kengo Nanasawa",
+    "aliases": []
   }
 }

@@ -42,5 +42,365 @@
   "myoga": {
     "name": "Myoga",
     "aliases": []
+  },
+  "inuyasha-kagura": {
+    "name": "Kagura",
+    "aliases": []
+  },
+  "inuyasha-sesshoumaru": {
+    "name": "Sesshoumaru",
+    "aliases": []
+  },
+  "inuyasha-shion": {
+    "name": "Shion",
+    "aliases": []
+  },
+  "inuyasha-mizuki": {
+    "name": "Mizuki",
+    "aliases": []
+  },
+  "inuyasha-hana": {
+    "name": "Hana",
+    "aliases": []
+  },
+  "inuyasha-kikyou": {
+    "name": "Kikyou",
+    "aliases": []
+  },
+  "inuyasha-kohaku": {
+    "name": "Kohaku",
+    "aliases": []
+  },
+  "inuyasha-botan": {
+    "name": "Botan",
+    "aliases": []
+  },
+  "inuyasha-rin": {
+    "name": "Rin",
+    "aliases": []
+  },
+  "inuyasha-saya": {
+    "name": "Saya",
+    "aliases": []
+  },
+  "inuyasha-chiyo": {
+    "name": "Chiyo",
+    "aliases": []
+  },
+  "inuyasha-eri": {
+    "name": "Eri",
+    "aliases": []
+  },
+  "inuyasha-kouga": {
+    "name": "Kouga",
+    "aliases": []
+  },
+  "inuyasha-shippou": {
+    "name": "Shippou",
+    "aliases": []
+  },
+  "inuyasha-kirara": {
+    "name": "Kirara",
+    "aliases": []
+  },
+  "inuyasha-yuki": {
+    "name": "Yuki",
+    "aliases": []
+  },
+  "inuyasha-kanade": {
+    "name": "Kanade",
+    "aliases": []
+  },
+  "inuyasha-abi": {
+    "name": "Abi",
+    "aliases": []
+  },
+  "inuyasha-akitoki-houjou": {
+    "name": "Akitoki Houjou",
+    "aliases": []
+  },
+  "inuyasha-asagi": {
+    "name": "Asagi",
+    "aliases": []
+  },
+  "inuyasha-asuka": {
+    "name": "Asuka",
+    "aliases": []
+  },
+  "inuyasha-ayame": {
+    "name": "Ayame",
+    "aliases": []
+  },
+  "inuyasha-ayumi": {
+    "name": "Ayumi",
+    "aliases": []
+  },
+  "inuyasha-bankotsu": {
+    "name": "Bankotsu",
+    "aliases": []
+  },
+  "inuyasha-bokusen-oh": {
+    "name": "Bokusen-Oh",
+    "aliases": []
+  },
+  "inuyasha-bone-demon": {
+    "name": "Bone Demon",
+    "aliases": []
+  },
+  "inuyasha-buddhist-priest-mushin": {
+    "name": "Buddhist Priest Mushin",
+    "aliases": []
+  },
+  "inuyasha-bun": {
+    "name": "Bun",
+    "aliases": []
+  },
+  "inuyasha-bunza": {
+    "name": "Bunza",
+    "aliases": []
+  },
+  "inuyasha-buyo": {
+    "name": "Buyo",
+    "aliases": []
+  },
+  "inuyasha-byakko": {
+    "name": "Byakko",
+    "aliases": []
+  },
+  "inuyasha-byakuya": {
+    "name": "Byakuya",
+    "aliases": []
+  },
+  "inuyasha-chief-of-hajiri-village": {
+    "name": "Chief of Hajiri Village",
+    "aliases": []
+  },
+  "inuyasha-chokyukai": {
+    "name": "Chokyukai",
+    "aliases": []
+  },
+  "inuyasha-dai": {
+    "name": "Dai",
+    "aliases": []
+  },
+  "inuyasha-daija": {
+    "name": "Daija",
+    "aliases": []
+  },
+  "inuyasha-enju": {
+    "name": "Enju",
+    "aliases": []
+  },
+  "inuyasha-entei": {
+    "name": "Entei",
+    "aliases": []
+  },
+  "inuyasha-gakusanjin": {
+    "name": "Gakusanjin",
+    "aliases": []
+  },
+  "inuyasha-gamajirou-tsukumo": {
+    "name": "Gamajirou Tsukumo",
+    "aliases": []
+  },
+  "inuyasha-garamaru": {
+    "name": "Garamaru",
+    "aliases": []
+  },
+  "inuyasha-gatenmaru": {
+    "name": "Gatenmaru",
+    "aliases": []
+  },
+  "inuyasha-genbu": {
+    "name": "Genbu",
+    "aliases": []
+  },
+  "inuyasha-gennosuke": {
+    "name": "Gennosuke",
+    "aliases": []
+  },
+  "inuyasha-getsu": {
+    "name": "Getsu",
+    "aliases": []
+  },
+  "inuyasha-ginka": {
+    "name": "Ginka",
+    "aliases": []
+  },
+  "inuyasha-ginkotsu": {
+    "name": "Ginkotsu",
+    "aliases": []
+  },
+  "inuyasha-ginta": {
+    "name": "Ginta",
+    "aliases": []
+  },
+  "inuyasha-gohou": {
+    "name": "Gohou",
+    "aliases": []
+  },
+  "inuyasha-gon": {
+    "name": "Gon",
+    "aliases": []
+  },
+  "inuyasha-goryomaru": {
+    "name": "Goryomaru",
+    "aliases": []
+  },
+  "inuyasha-goshinki": {
+    "name": "Goshinki",
+    "aliases": []
+  },
+  "inuyasha-goura": {
+    "name": "Goura",
+    "aliases": []
+  },
+  "inuyasha-gozu": {
+    "name": "Gozu",
+    "aliases": []
+  },
+  "inuyasha-grandpa-higurashi": {
+    "name": "Grandpa Higurashi",
+    "aliases": []
+  },
+  "inuyasha-graveyard-protector": {
+    "name": "Graveyard Protector",
+    "aliases": []
+  },
+  "inuyasha-hachiemon": {
+    "name": "Hachiemon",
+    "aliases": []
+  },
+  "inuyasha-hair-monster": {
+    "name": "Hair Monster",
+    "aliases": []
+  },
+  "inuyasha-hakkaku": {
+    "name": "Hakkaku",
+    "aliases": []
+  },
+  "inuyasha-hakudoushi": {
+    "name": "Hakudoushi",
+    "aliases": []
+  },
+  "inuyasha-hakushin": {
+    "name": "Hakushin",
+    "aliases": []
+  },
+  "inuyasha-hari": {
+    "name": "Hari",
+    "aliases": []
+  },
+  "inuyasha-hebionna": {
+    "name": "Hebionna",
+    "aliases": []
+  },
+  "inuyasha-hide": {
+    "name": "Hide",
+    "aliases": []
+  },
+  "inuyasha-hirakimichi": {
+    "name": "Hirakimichi",
+    "aliases": []
+  },
+  "inuyasha-hiten-raijou": {
+    "name": "Hiten Raijou",
+    "aliases": []
+  },
+  "inuyasha-hitomi": {
+    "name": "Hitomi",
+    "aliases": []
+  },
+  "inuyasha-hitomiko": {
+    "name": "Hitomiko",
+    "aliases": []
+  },
+  "inuyasha-hitomiko-s-master": {
+    "name": "Hitomiko's Master",
+    "aliases": []
+  },
+  "inuyasha-hiyoshimaru": {
+    "name": "Hiyoshimaru",
+    "aliases": []
+  },
+  "inuyasha-hosenki-i": {
+    "name": "Hosenki I",
+    "aliases": []
+  },
+  "inuyasha-hosenki-ii": {
+    "name": "Hosenki II",
+    "aliases": []
+  },
+  "inuyasha-hoshiyomi": {
+    "name": "Hoshiyomi",
+    "aliases": []
+  },
+  "inuyasha-houjou": {
+    "name": "Houjou",
+    "aliases": []
+  },
+  "inuyasha-inu-no-taishou": {
+    "name": "Inu no Taishou",
+    "aliases": []
+  },
+  "inuyasha-ipoh": {
+    "name": "Ipoh",
+    "aliases": []
+  },
+  "inuyasha-izayoi": {
+    "name": "Izayoi",
+    "aliases": []
+  },
+  "inuyasha-izumo": {
+    "name": "Izumo",
+    "aliases": []
+  },
+  "inuyasha-jakotsu": {
+    "name": "Jakotsu",
+    "aliases": []
+  },
+  "inuyasha-jinenji": {
+    "name": "Jinenji",
+    "aliases": []
+  },
+  "inuyasha-jippou": {
+    "name": "Jippou",
+    "aliases": []
+  },
+  "inuyasha-juura": {
+    "name": "Juura",
+    "aliases": []
+  },
+  "inuyasha-juuroumaru": {
+    "name": "Juuroumaru",
+    "aliases": []
+  },
+  "inuyasha-kaede": {
+    "name": "Kaede",
+    "aliases": []
+  },
+  "inuyasha-kageroumaru": {
+    "name": "Kageroumaru",
+    "aliases": []
+  },
+  "inuyasha-kagewaki-hitomi": {
+    "name": "Kagewaki Hitomi",
+    "aliases": []
+  },
+  "inuyasha-kaguya": {
+    "name": "Kaguya",
+    "aliases": []
+  },
+  "inuyasha-kai": {
+    "name": "Kai",
+    "aliases": []
+  },
+  "inuyasha-kaijinbo": {
+    "name": "Kaijinbo",
+    "aliases": []
+  },
+  "inuyasha-kanna": {
+    "name": "Kanna",
+    "aliases": []
   }
 }

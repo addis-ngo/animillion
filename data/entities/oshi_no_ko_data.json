@@ -144,5 +144,169 @@
       "Minami",
       "Kotobuki"
     ]
+  },
+  "oshi-no-ko-miyako-saitou": {
+    "name": "Miyako Saitou",
+    "aliases": []
+  },
+  "oshi-no-ko-agency-president": {
+    "name": "Agency President",
+    "aliases": []
+  },
+  "oshi-no-ko-airi-himekawa": {
+    "name": "Airi Himekawa",
+    "aliases": []
+  },
+  "oshi-no-ko-akane-s-manager": {
+    "name": "Akane's Manager",
+    "aliases": []
+  },
+  "oshi-no-ko-bartender": {
+    "name": "Bartender",
+    "aliases": []
+  },
+  "oshi-no-ko-director": {
+    "name": "Director",
+    "aliases": []
+  },
+  "oshi-no-ko-drama-director": {
+    "name": "Drama Director",
+    "aliases": []
+  },
+  "oshi-no-ko-editor": {
+    "name": "Editor",
+    "aliases": []
+  },
+  "oshi-no-ko-goa": {
+    "name": "GOA",
+    "aliases": []
+  },
+  "oshi-no-ko-gorou-amamiya": {
+    "name": "Gorou Amamiya",
+    "aliases": []
+  },
+  "oshi-no-ko-hikaru-kanzaki": {
+    "name": "Hikaru Kanzaki",
+    "aliases": []
+  },
+  "oshi-no-ko-himekawa-s-manager": {
+    "name": "Himekawa’s Manager",
+    "aliases": []
+  },
+  "oshi-no-ko-himura": {
+    "name": "Himura",
+    "aliases": []
+  },
+  "oshi-no-ko-hostess": {
+    "name": "Hostess",
+    "aliases": []
+  },
+  "oshi-no-ko-ichigo-saitou": {
+    "name": "Ichigo Saitou",
+    "aliases": []
+  },
+  "oshi-no-ko-kana-s-child-actor-agency-manager": {
+    "name": "Kana's Child Actor Agency Manager",
+    "aliases": []
+  },
+  "oshi-no-ko-kana-s-music-producer": {
+    "name": "Kana's Music Producer",
+    "aliases": []
+  },
+  "oshi-no-ko-kiiro-hayashibara": {
+    "name": "Kiiro Hayashibara",
+    "aliases": []
+  },
+  "oshi-no-ko-koyuki-yoshidomi": {
+    "name": "Koyuki Yoshidomi",
+    "aliases": []
+  },
+  "oshi-no-ko-kyun": {
+    "name": "Kyun",
+    "aliases": []
+  },
+  "oshi-no-ko-lala": {
+    "name": "Lala",
+    "aliases": []
+  },
+  "oshi-no-ko-make-up-artist": {
+    "name": "Make-Up Artist",
+    "aliases": []
+  },
+  "oshi-no-ko-mana-suzushiro": {
+    "name": "Mana Suzushiro",
+    "aliases": []
+  },
+  "oshi-no-ko-masaya-kaburagi": {
+    "name": "Masaya Kaburagi",
+    "aliases": []
+  },
+  "oshi-no-ko-mei-adashino": {
+    "name": "Mei Adashino",
+    "aliases": []
+  },
+  "oshi-no-ko-monemone-anemone": {
+    "name": "Monemone Anemone",
+    "aliases": []
+  },
+  "oshi-no-ko-nobuyuki-kumano": {
+    "name": "Nobuyuki Kumano",
+    "aliases": []
+  },
+  "oshi-no-ko-norio-mita": {
+    "name": "Norio Mita",
+    "aliases": []
+  },
+  "oshi-no-ko-otaku-fan": {
+    "name": "Otaku Fan",
+    "aliases": []
+  },
+  "oshi-no-ko-rights-manager": {
+    "name": "Rights Manager",
+    "aliases": []
+  },
+  "oshi-no-ko-runa": {
+    "name": "Runa",
+    "aliases": []
+  },
+  "oshi-no-ko-ryouma-funato": {
+    "name": "Ryouma Funato",
+    "aliases": []
+  },
+  "oshi-no-ko-ryousuke-sugano": {
+    "name": "Ryousuke Sugano",
+    "aliases": []
+  },
+  "oshi-no-ko-sarina-tendouji": {
+    "name": "Sarina Tendouji",
+    "aliases": []
+  },
+  "oshi-no-ko-sumiaki-raida": {
+    "name": "Sumiaki Raida",
+    "aliases": []
+  },
+  "oshi-no-ko-toshirou-kindaichi": {
+    "name": "Toshirou Kindaichi",
+    "aliases": []
+  },
+  "oshi-no-ko-tsukuyomi": {
+    "name": "Tsukuyomi",
+    "aliases": []
+  },
+  "oshi-no-ko-yamanaka": {
+    "name": "Yamanaka",
+    "aliases": []
+  },
+  "oshi-no-ko-yoriko-kichijouji": {
+    "name": "Yoriko Kichijouji",
+    "aliases": []
+  },
+  "oshi-no-ko-yura-katayose": {
+    "name": "Yura Katayose",
+    "aliases": []
+  },
+  "oshi-no-ko-aquamarine-hoshino": {
+    "name": "Aquamarine Hoshino",
+    "aliases": []
   }
 }

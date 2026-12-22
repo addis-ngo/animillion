@@ -78,5 +78,325 @@
   "food-wars-etsuya-eizan": {
     "name": "Etsuya Eizan",
     "aliases": []
+  },
+  "food-wars-souma-yukihira": {
+    "name": "Souma Yukihira",
+    "aliases": []
+  },
+  "food-wars-rindou-kobayashi": {
+    "name": "Rindou Kobayashi",
+    "aliases": []
+  },
+  "food-wars-ryou-kurokiba": {
+    "name": "Ryou Kurokiba",
+    "aliases": []
+  },
+  "food-wars-jouichirou-yukihira": {
+    "name": "Jouichirou Yukihira",
+    "aliases": []
+  },
+  "food-wars-kojirou-shinomiya": {
+    "name": "Kojirou Shinomiya",
+    "aliases": []
+  },
+  "food-wars-abel-blondin": {
+    "name": "Abel Blondin",
+    "aliases": []
+  },
+  "food-wars-aki-koganei": {
+    "name": "Aki Koganei",
+    "aliases": []
+  },
+  "food-wars-anne": {
+    "name": "Anne",
+    "aliases": []
+  },
+  "food-wars-asahi-saiba": {
+    "name": "Asahi Saiba",
+    "aliases": []
+  },
+  "food-wars-bald-judge": {
+    "name": "Bald Judge",
+    "aliases": []
+  },
+  "food-wars-bertha": {
+    "name": "Bertha",
+    "aliases": []
+  },
+  "food-wars-bunnyhair": {
+    "name": "Bunnyhair",
+    "aliases": []
+  },
+  "food-wars-charme": {
+    "name": "Charme",
+    "aliases": []
+  },
+  "food-wars-cilla": {
+    "name": "Cilla",
+    "aliases": []
+  },
+  "food-wars-courage": {
+    "name": "Courage",
+    "aliases": []
+  },
+  "food-wars-culinary-researcher": {
+    "name": "Culinary Researcher",
+    "aliases": []
+  },
+  "food-wars-daigo-aoki": {
+    "name": "Daigo Aoki",
+    "aliases": []
+  },
+  "food-wars-decora": {
+    "name": "Decora",
+    "aliases": []
+  },
+  "food-wars-don-calma": {
+    "name": "Don Calma",
+    "aliases": []
+  },
+  "food-wars-donato-gotouda": {
+    "name": "Donato Gotouda",
+    "aliases": []
+  },
+  "food-wars-endou": {
+    "name": "Endou",
+    "aliases": []
+  },
+  "food-wars-essor": {
+    "name": "Essor",
+    "aliases": []
+  },
+  "food-wars-fisherman": {
+    "name": "Fisherman",
+    "aliases": []
+  },
+  "food-wars-fumio-daimidou": {
+    "name": "Fumio Daimidou",
+    "aliases": []
+  },
+  "food-wars-fuyumi-mizuhara": {
+    "name": "Fuyumi Mizuhara",
+    "aliases": []
+  },
+  "food-wars-gin-doujima": {
+    "name": "Gin Doujima",
+    "aliases": []
+  },
+  "food-wars-grandfather-tadokoro": {
+    "name": "Grandfather Tadokoro",
+    "aliases": []
+  },
+  "food-wars-grandmother-tadokoro": {
+    "name": "Grandmother Tadokoro",
+    "aliases": []
+  },
+  "food-wars-heigoro-tokiyama": {
+    "name": "Heigoro Tokiyama",
+    "aliases": []
+  },
+  "food-wars-high-priest": {
+    "name": "High Priest",
+    "aliases": []
+  },
+  "food-wars-hinako-inui": {
+    "name": "Hinako Inui",
+    "aliases": []
+  },
+  "food-wars-hiro-kurase": {
+    "name": "Hiro Kurase",
+    "aliases": []
+  },
+  "food-wars-hiroi": {
+    "name": "Hiroi",
+    "aliases": []
+  },
+  "food-wars-hiromi-sena": {
+    "name": "Hiromi Sena",
+    "aliases": []
+  },
+  "food-wars-hisanao-kageura": {
+    "name": "Hisanao Kageura",
+    "aliases": []
+  },
+  "food-wars-histoire": {
+    "name": "Histoire",
+    "aliases": []
+  },
+  "food-wars-hitoshi-sekimori": {
+    "name": "Hitoshi Sekimori",
+    "aliases": []
+  },
+  "food-wars-itamae": {
+    "name": "Itamae",
+    "aliases": []
+  },
+  "food-wars-judge-with-glasses": {
+    "name": "Judge with Glasses",
+    "aliases": []
+  },
+  "food-wars-julio-shiratsu": {
+    "name": "Julio Shiratsu",
+    "aliases": []
+  },
+  "food-wars-jun-shiomi": {
+    "name": "Jun Shiomi",
+    "aliases": []
+  },
+  "food-wars-kakinoshin-ooizumi": {
+    "name": "Kakinoshin Ooizumi",
+    "aliases": []
+  },
+  "food-wars-kanichi-konishi": {
+    "name": "Kanichi Konishi",
+    "aliases": []
+  },
+  "food-wars-kasayama": {
+    "name": "Kasayama",
+    "aliases": []
+  },
+  "food-wars-katsunori-okamoto": {
+    "name": "Katsunori Okamoto",
+    "aliases": []
+  },
+  "food-wars-kazuna-nishizono": {
+    "name": "Kazuna Nishizono",
+    "aliases": []
+  },
+  "food-wars-ken-dakekanba": {
+    "name": "Ken Dakekanba",
+    "aliases": []
+  },
+  "food-wars-kinu-nakamozu": {
+    "name": "Kinu Nakamozu",
+    "aliases": []
+  },
+  "food-wars-kiyo": {
+    "name": "Kiyo",
+    "aliases": []
+  },
+  "food-wars-kiyoshi-goudabayashi": {
+    "name": "Kiyoshi Goudabayashi",
+    "aliases": []
+  },
+  "food-wars-kou": {
+    "name": "Kou",
+    "aliases": []
+  },
+  "food-wars-kousuke": {
+    "name": "Kousuke",
+    "aliases": []
+  },
+  "food-wars-kyuusaku": {
+    "name": "Kyuusaku",
+    "aliases": []
+  },
+  "food-wars-lanterby": {
+    "name": "Lanterby",
+    "aliases": []
+  },
+  "food-wars-leonora-nakiri": {
+    "name": "Leonora Nakiri",
+    "aliases": []
+  },
+  "food-wars-lucie-hugo": {
+    "name": "Lucie Hugo",
+    "aliases": []
+  },
+  "food-wars-madoka-enomoto": {
+    "name": "Madoka Enomoto",
+    "aliases": []
+  },
+  "food-wars-makito-minatozaka": {
+    "name": "Makito Minatozaka",
+    "aliases": []
+  },
+  "food-wars-malcanta": {
+    "name": "Malcanta",
+    "aliases": []
+  },
+  "food-wars-male-clerk": {
+    "name": "Male Clerk",
+    "aliases": []
+  },
+  "food-wars-mamoru-mitamura": {
+    "name": "Mamoru Mitamura",
+    "aliases": []
+  },
+  "food-wars-mana-nakiri": {
+    "name": "Mana Nakiri",
+    "aliases": []
+  },
+  "food-wars-maturite": {
+    "name": "Maturite",
+    "aliases": []
+  },
+  "food-wars-mayumi-kurase": {
+    "name": "Mayumi Kurase",
+    "aliases": []
+  },
+  "food-wars-mcfly": {
+    "name": "McFly",
+    "aliases": []
+  },
+  "food-wars-mea-yanai": {
+    "name": "Mea Yanai",
+    "aliases": []
+  },
+  "food-wars-mitsuru-soutsuda": {
+    "name": "Mitsuru Soutsuda",
+    "aliases": []
+  },
+  "food-wars-miyoko-houjou": {
+    "name": "Miyoko Houjou",
+    "aliases": []
+  },
+  "food-wars-momo-akanegakubo": {
+    "name": "Momo Akanegakubo",
+    "aliases": []
+  },
+  "food-wars-nadir-dogubayaz-t": {
+    "name": "Nadir Dogubayazıt",
+    "aliases": []
+  },
+  "food-wars-nao-sadatsuka": {
+    "name": "Nao Sadatsuka",
+    "aliases": []
+  },
+  "food-wars-natsume-sendawara": {
+    "name": "Natsume Sendawara",
+    "aliases": []
+  },
+  "food-wars-orie-sendawara": {
+    "name": "Orie Sendawara",
+    "aliases": []
+  },
+  "food-wars-osaji-kita": {
+    "name": "Osaji Kita",
+    "aliases": []
+  },
+  "food-wars-rentarou-kusunoki": {
+    "name": "Rentarou Kusunoki",
+    "aliases": []
+  },
+  "food-wars-reyansh-kumar": {
+    "name": "Reyansh Kumar",
+    "aliases": []
+  },
+  "food-wars-roland-chapelle": {
+    "name": "Roland Chapelle",
+    "aliases": []
+  },
+  "food-wars-rui-kofuru": {
+    "name": "Rui Kofuru",
+    "aliases": []
+  },
+  "food-wars-ryouko-sakaki": {
+    "name": "Ryouko Sakaki",
+    "aliases": []
+  },
+  "food-wars-sage-shahi": {
+    "name": "Sage Shahi",
+    "aliases": []
   }
 }

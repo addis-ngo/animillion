@@ -135,5 +135,321 @@
   "choso": {
     "name": "Choso",
     "aliases": []
+  },
+  "jujutsu-kaisen-satoru-gojou": {
+    "name": "Satoru Gojou",
+    "aliases": []
+  },
+  "jujutsu-kaisen-yuuji-itadori": {
+    "name": "Yuuji Itadori",
+    "aliases": []
+  },
+  "jujutsu-kaisen-sukuna-ryoumen": {
+    "name": "Sukuna Ryoumen",
+    "aliases": []
+  },
+  "jujutsu-kaisen-touji-fushiguro": {
+    "name": "Touji Fushiguro",
+    "aliases": []
+  },
+  "jujutsu-kaisen-yuuta-okkotsu": {
+    "name": "Yuuta Okkotsu",
+    "aliases": []
+  },
+  "jujutsu-kaisen-takagi": {
+    "name": "Takagi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-suguru-getou": {
+    "name": "Suguru Getou",
+    "aliases": []
+  },
+  "jujutsu-kaisen-aoi-toudou": {
+    "name": "Aoi Toudou",
+    "aliases": []
+  },
+  "jujutsu-kaisen-chousou": {
+    "name": "Chousou",
+    "aliases": []
+  },
+  "jujutsu-kaisen-kinji-hakari": {
+    "name": "Kinji Hakari",
+    "aliases": []
+  },
+  "jujutsu-kaisen-mei-mei": {
+    "name": "Mei Mei",
+    "aliases": []
+  },
+  "jujutsu-kaisen-shouko-ieiri": {
+    "name": "Shouko Ieiri",
+    "aliases": []
+  },
+  "jujutsu-kaisen-junpei-yoshino": {
+    "name": "Junpei Yoshino",
+    "aliases": []
+  },
+  "jujutsu-kaisen-aida": {
+    "name": "Aida",
+    "aliases": []
+  },
+  "jujutsu-kaisen-arata-nitta": {
+    "name": "Arata Nitta",
+    "aliases": []
+  },
+  "jujutsu-kaisen-atsuya-kusakabe": {
+    "name": "Atsuya Kusakabe",
+    "aliases": []
+  },
+  "jujutsu-kaisen-bayer": {
+    "name": "Bayer",
+    "aliases": []
+  },
+  "jujutsu-kaisen-chisaki-okazaki": {
+    "name": "Chisaki Okazaki",
+    "aliases": []
+  },
+  "jujutsu-kaisen-dagon": {
+    "name": "Dagon",
+    "aliases": []
+  },
+  "jujutsu-kaisen-elderly-curse-user": {
+    "name": "Elderly Curse User",
+    "aliases": []
+  },
+  "jujutsu-kaisen-esou": {
+    "name": "Esou",
+    "aliases": []
+  },
+  "jujutsu-kaisen-finger-bearer": {
+    "name": "Finger Bearer",
+    "aliases": []
+  },
+  "jujutsu-kaisen-fujinuma": {
+    "name": "Fujinuma",
+    "aliases": []
+  },
+  "jujutsu-kaisen-fujinuma-s-brother": {
+    "name": "Fujinuma's Brother",
+    "aliases": []
+  },
+  "jujutsu-kaisen-fumi": {
+    "name": "Fumi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-hanami": {
+    "name": "Hanami",
+    "aliases": []
+  },
+  "jujutsu-kaisen-haruta-shigemo": {
+    "name": "Haruta Shigemo",
+    "aliases": []
+  },
+  "jujutsu-kaisen-housoba": {
+    "name": "Housoba",
+    "aliases": []
+  },
+  "jujutsu-kaisen-jiro-awasaka": {
+    "name": "Jiro Awasaka",
+    "aliases": []
+  },
+  "jujutsu-kaisen-jougo": {
+    "name": "Jougo",
+    "aliases": []
+  },
+  "jujutsu-kaisen-juuzou-kumiya": {
+    "name": "Juuzou Kumiya",
+    "aliases": []
+  },
+  "jujutsu-kaisen-kaichou-seito": {
+    "name": "Kaichou Seito",
+    "aliases": []
+  },
+  "jujutsu-kaisen-kechizu": {
+    "name": "Kechizu",
+    "aliases": []
+  },
+  "jujutsu-kaisen-kenjaku": {
+    "name": "Kenjaku",
+    "aliases": []
+  },
+  "jujutsu-kaisen-kiyotaka-ijichi": {
+    "name": "Kiyotaka Ijichi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-kou-guy": {
+    "name": "Kou-Guy",
+    "aliases": []
+  },
+  "jujutsu-kaisen-koukichi-muta": {
+    "name": "Koukichi Muta",
+    "aliases": []
+  },
+  "jujutsu-kaisen-koukun": {
+    "name": "Koukun",
+    "aliases": []
+  },
+  "jujutsu-kaisen-larue": {
+    "name": "Larue",
+    "aliases": []
+  },
+  "jujutsu-kaisen-mahoraga": {
+    "name": "Mahoraga",
+    "aliases": []
+  },
+  "jujutsu-kaisen-mai-zenin": {
+    "name": "Mai Zenin",
+    "aliases": []
+  },
+  "jujutsu-kaisen-manami-suda": {
+    "name": "Manami Suda",
+    "aliases": []
+  },
+  "jujutsu-kaisen-masamichi-yaga": {
+    "name": "Masamichi Yaga",
+    "aliases": []
+  },
+  "jujutsu-kaisen-miguel-oduol": {
+    "name": "Miguel Oduol",
+    "aliases": []
+  },
+  "jujutsu-kaisen-mimiko-hasaba": {
+    "name": "Mimiko Hasaba",
+    "aliases": []
+  },
+  "jujutsu-kaisen-misato-kuroi": {
+    "name": "Misato Kuroi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-momo-nishimiya": {
+    "name": "Momo Nishimiya",
+    "aliases": []
+  },
+  "jujutsu-kaisen-nagi-yoshino": {
+    "name": "Nagi Yoshino",
+    "aliases": []
+  },
+  "jujutsu-kaisen-nanako-hasaba": {
+    "name": "Nanako Hasaba",
+    "aliases": []
+  },
+  "jujutsu-kaisen-naobito-zenin": {
+    "name": "Naobito Zenin",
+    "aliases": []
+  },
+  "jujutsu-kaisen-niji-ebina": {
+    "name": "Niji Ebina",
+    "aliases": []
+  },
+  "jujutsu-kaisen-nobuko-takada": {
+    "name": "Nobuko Takada",
+    "aliases": []
+  },
+  "jujutsu-kaisen-noritoshi-kamo": {
+    "name": "Noritoshi Kamo",
+    "aliases": []
+  },
+  "jujutsu-kaisen-ogami-baba": {
+    "name": "Ogami Baba",
+    "aliases": []
+  },
+  "jujutsu-kaisen-ogami-s-grandson": {
+    "name": "Ogami's Grandson",
+    "aliases": []
+  },
+  "jujutsu-kaisen-rika-orimoto": {
+    "name": "Rika Orimoto",
+    "aliases": []
+  },
+  "jujutsu-kaisen-riko-amanai": {
+    "name": "Riko Amanai",
+    "aliases": []
+  },
+  "jujutsu-kaisen-saitama-school-delinquent": {
+    "name": "Saitama School Delinquent",
+    "aliases": []
+  },
+  "jujutsu-kaisen-saito": {
+    "name": "Saito",
+    "aliases": []
+  },
+  "jujutsu-kaisen-saori": {
+    "name": "Saori",
+    "aliases": []
+  },
+  "jujutsu-kaisen-setsuko-sasaki": {
+    "name": "Setsuko Sasaki",
+    "aliases": []
+  },
+  "jujutsu-kaisen-shigeru-sonoda": {
+    "name": "Shigeru Sonoda",
+    "aliases": []
+  },
+  "jujutsu-kaisen-shiu-kong": {
+    "name": "Shiu Kong",
+    "aliases": []
+  },
+  "jujutsu-kaisen-shouta-itou": {
+    "name": "Shouta Itou",
+    "aliases": []
+  },
+  "jujutsu-kaisen-sotomura": {
+    "name": "Sotomura",
+    "aliases": []
+  },
+  "jujutsu-kaisen-tadashi-okazaki": {
+    "name": "Tadashi Okazaki",
+    "aliases": []
+  },
+  "jujutsu-kaisen-takashi": {
+    "name": "Takashi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-takeda": {
+    "name": "Takeda",
+    "aliases": []
+  },
+  "jujutsu-kaisen-takeshi-iguchi": {
+    "name": "Takeshi Iguchi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-toshihisa-negi": {
+    "name": "Toshihisa Negi",
+    "aliases": []
+  },
+  "jujutsu-kaisen-tsubasa": {
+    "name": "Tsubasa",
+    "aliases": []
+  },
+  "jujutsu-kaisen-tsumiki-fushiguro": {
+    "name": "Tsumiki Fushiguro",
+    "aliases": []
+  },
+  "jujutsu-kaisen-ui-ui": {
+    "name": "Ui Ui",
+    "aliases": []
+  },
+  "jujutsu-kaisen-uraume": {
+    "name": "Uraume",
+    "aliases": []
+  },
+  "jujutsu-kaisen-wasuke-itadori": {
+    "name": "Wasuke Itadori",
+    "aliases": []
+  },
+  "jujutsu-kaisen-yoshinobu-gakuganji": {
+    "name": "Yoshinobu Gakuganji",
+    "aliases": []
+  },
+  "jujutsu-kaisen-yuki-tsukumo": {
+    "name": "Yuki Tsukumo",
+    "aliases": []
+  },
+  "jujutsu-kaisen-yuu-haibara": {
+    "name": "Yuu Haibara",
+    "aliases": []
+  },
+  "jujutsu-kaisen-yuuko-ozawa": {
+    "name": "Yuuko Ozawa",
+    "aliases": []
   }
 }

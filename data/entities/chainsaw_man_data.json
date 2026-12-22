@@ -50,5 +50,149 @@
   "madoka": {
     "name": "Madoka",
     "aliases": []
+  },
+  "chainsaw-man-reze": {
+    "name": "Reze",
+    "aliases": []
+  },
+  "chainsaw-man-fushi": {
+    "name": "Fushi",
+    "aliases": []
+  },
+  "chainsaw-man-angel-devil": {
+    "name": "Angel Devil",
+    "aliases": []
+  },
+  "chainsaw-man-beam": {
+    "name": "Beam",
+    "aliases": []
+  },
+  "chainsaw-man-shiina": {
+    "name": "Shiina",
+    "aliases": []
+  },
+  "chainsaw-man-akane-sawatari": {
+    "name": "Akane Sawatari",
+    "aliases": []
+  },
+  "chainsaw-man-bat-devil": {
+    "name": "Bat Devil",
+    "aliases": []
+  },
+  "chainsaw-man-black-haired-division-member": {
+    "name": "Black-Haired Division Member",
+    "aliases": []
+  },
+  "chainsaw-man-brown-haired-division-member": {
+    "name": "Brown-Haired Division Member",
+    "aliases": []
+  },
+  "chainsaw-man-curse-devil": {
+    "name": "Curse Devil",
+    "aliases": []
+  },
+  "chainsaw-man-eternity-devil": {
+    "name": "Eternity Devil",
+    "aliases": []
+  },
+  "chainsaw-man-fox-devil": {
+    "name": "Fox Devil",
+    "aliases": []
+  },
+  "chainsaw-man-furuno": {
+    "name": "Furuno",
+    "aliases": []
+  },
+  "chainsaw-man-future-devil": {
+    "name": "Future Devil",
+    "aliases": []
+  },
+  "chainsaw-man-galgali": {
+    "name": "Galgali",
+    "aliases": []
+  },
+  "chainsaw-man-ghost-devil": {
+    "name": "Ghost Devil",
+    "aliases": []
+  },
+  "chainsaw-man-henchman": {
+    "name": "Henchman",
+    "aliases": []
+  },
+  "chainsaw-man-himeno-s-younger-sister": {
+    "name": "Himeno's Younger Sister",
+    "aliases": []
+  },
+  "chainsaw-man-kenzou": {
+    "name": "Kenzou",
+    "aliases": []
+  },
+  "chainsaw-man-leech-devil": {
+    "name": "Leech Devil",
+    "aliases": []
+  },
+  "chainsaw-man-michiko-tendou": {
+    "name": "Michiko Tendou",
+    "aliases": []
+  },
+  "chainsaw-man-nyako": {
+    "name": "Nyako",
+    "aliases": []
+  },
+  "chainsaw-man-prinz": {
+    "name": "Prinz",
+    "aliases": []
+  },
+  "chainsaw-man-samurai-sword": {
+    "name": "Samurai Sword",
+    "aliases": []
+  },
+  "chainsaw-man-shuzou-mishima": {
+    "name": "Shuzou Mishima",
+    "aliases": []
+  },
+  "chainsaw-man-snake-devil": {
+    "name": "Snake Devil",
+    "aliases": []
+  },
+  "chainsaw-man-subordinate-a": {
+    "name": "Subordinate A",
+    "aliases": []
+  },
+  "chainsaw-man-subordinate-b": {
+    "name": "Subordinate B",
+    "aliases": []
+  },
+  "chainsaw-man-taiyou-hayakawa": {
+    "name": "Taiyou Hayakawa",
+    "aliases": []
+  },
+  "chainsaw-man-takashi-inoue": {
+    "name": "Takashi Inoue",
+    "aliases": []
+  },
+  "chainsaw-man-tomato-devil": {
+    "name": "Tomato Devil",
+    "aliases": []
+  },
+  "chainsaw-man-unnamed-fiend": {
+    "name": "Unnamed Fiend",
+    "aliases": []
+  },
+  "chainsaw-man-yakuza": {
+    "name": "Yakuza",
+    "aliases": []
+  },
+  "chainsaw-man-yakuza-member": {
+    "name": "Yakuza Member",
+    "aliases": []
+  },
+  "chainsaw-man-yuutarou-kurose": {
+    "name": "Yuutarou Kurose",
+    "aliases": []
+  },
+  "chainsaw-man-zombie-devil": {
+    "name": "Zombie Devil",
+    "aliases": []
   }
 }

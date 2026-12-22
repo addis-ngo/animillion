@@ -124,5 +124,325 @@
   "super-fly": {
     "name": "Super Fly",
     "aliases": []
+  },
+  "jojo-joutarou-kuujou": {
+    "name": "Joutarou Kuujou",
+    "aliases": []
+  },
+  "jojo-yoshikage-kira": {
+    "name": "Yoshikage Kira",
+    "aliases": []
+  },
+  "jojo-jousuke-higashikata": {
+    "name": "Jousuke Higashikata",
+    "aliases": []
+  },
+  "jojo-jolyne-kuujou": {
+    "name": "Jolyne Kuujou",
+    "aliases": []
+  },
+  "jojo-rohan-kishibe": {
+    "name": "Rohan Kishibe",
+    "aliases": []
+  },
+  "jojo-bruno-bucciarati": {
+    "name": "Bruno Bucciarati",
+    "aliases": []
+  },
+  "jojo-noriaki-kakyouin": {
+    "name": "Noriaki Kakyouin",
+    "aliases": []
+  },
+  "jojo-guido-mista": {
+    "name": "Guido Mista",
+    "aliases": []
+  },
+  "jojo-okuyasu-nijimura": {
+    "name": "Okuyasu Nijimura",
+    "aliases": []
+  },
+  "jojo-narancia-ghirga": {
+    "name": "Narancia Ghirga",
+    "aliases": []
+  },
+  "jojo-enrico-pucci": {
+    "name": "Enrico Pucci",
+    "aliases": []
+  },
+  "jojo-caesar-anthonio-zeppeli": {
+    "name": "Caesar Anthonio Zeppeli",
+    "aliases": []
+  },
+  "jojo-kouichi-hirose": {
+    "name": "Kouichi Hirose",
+    "aliases": []
+  },
+  "jojo-diavolo": {
+    "name": "Diavolo",
+    "aliases": []
+  },
+  "jojo-weather-report": {
+    "name": "Weather Report",
+    "aliases": []
+  },
+  "jojo-foo-fighters": {
+    "name": "Foo Fighters",
+    "aliases": []
+  },
+  "jojo-leone-abbacchio": {
+    "name": "Leone Abbacchio",
+    "aliases": []
+  },
+  "jojo-rudol-von-stroheim": {
+    "name": "Rudol von Stroheim",
+    "aliases": []
+  },
+  "jojo-iggy": {
+    "name": "Iggy",
+    "aliases": []
+  },
+  "jojo-narciso-anasui": {
+    "name": "Narciso Anasui",
+    "aliases": []
+  },
+  "jojo-muhammad-avdol": {
+    "name": "Muhammad Avdol",
+    "aliases": []
+  },
+  "jojo-pannacotta-fugo": {
+    "name": "Pannacotta Fugo",
+    "aliases": []
+  },
+  "jojo-risotto-nero": {
+    "name": "Risotto Nero",
+    "aliases": []
+  },
+  "jojo-kars": {
+    "name": "Kars",
+    "aliases": []
+  },
+  "jojo-lisa-lisa": {
+    "name": "Lisa Lisa",
+    "aliases": []
+  },
+  "jojo-wamuu": {
+    "name": "Wamuu",
+    "aliases": []
+  },
+  "jojo-ermes-costello": {
+    "name": "Ermes Costello",
+    "aliases": []
+  },
+  "jojo-jack": {
+    "name": "Jack",
+    "aliases": []
+  },
+  "jojo-reimi-sugimoto": {
+    "name": "Reimi Sugimoto",
+    "aliases": []
+  },
+  "jojo-hol-horse": {
+    "name": "Hol Horse",
+    "aliases": []
+  },
+  "jojo-will-a-zeppeli": {
+    "name": "Will A. Zeppeli",
+    "aliases": []
+  },
+  "jojo-yukako-yamagishi": {
+    "name": "Yukako Yamagishi",
+    "aliases": []
+  },
+  "jojo-tama": {
+    "name": "Tama",
+    "aliases": []
+  },
+  "jojo-donovan": {
+    "name": "Donovan",
+    "aliases": []
+  },
+  "jojo-trish-una": {
+    "name": "Trish Una",
+    "aliases": []
+  },
+  "jojo-emporio-alni-o": {
+    "name": "Emporio Alniño",
+    "aliases": []
+  },
+  "jojo-abbacchio-s-partner": {
+    "name": "Abbacchio's Partner",
+    "aliases": []
+  },
+  "jojo-adams": {
+    "name": "Adams",
+    "aliases": []
+  },
+  "jojo-akemi": {
+    "name": "Akemi",
+    "aliases": []
+  },
+  "jojo-akira-otoishi": {
+    "name": "Akira Otoishi",
+    "aliases": []
+  },
+  "jojo-alessi": {
+    "name": "Alessi",
+    "aliases": []
+  },
+  "jojo-anita": {
+    "name": "Anita",
+    "aliases": []
+  },
+  "jojo-anjuurou-katagiri": {
+    "name": "Anjuurou Katagiri",
+    "aliases": []
+  },
+  "jojo-anne-merlai": {
+    "name": "Anne Merlai",
+    "aliases": []
+  },
+  "jojo-anubis": {
+    "name": "Anubis",
+    "aliases": []
+  },
+  "jojo-arabia-fats": {
+    "name": "Arabia Fats",
+    "aliases": []
+  },
+  "jojo-aya-tsuji": {
+    "name": "Aya Tsuji",
+    "aliases": []
+  },
+  "jojo-banker": {
+    "name": "Banker",
+    "aliases": []
+  },
+  "jojo-blackmailing-criminal": {
+    "name": "Blackmailing Criminal",
+    "aliases": []
+  },
+  "jojo-boingo": {
+    "name": "Boingo",
+    "aliases": []
+  },
+  "jojo-bruford": {
+    "name": "Bruford",
+    "aliases": []
+  },
+  "jojo-bug-eaten": {
+    "name": "Bug-Eaten",
+    "aliases": []
+  },
+  "jojo-butler": {
+    "name": "Butler",
+    "aliases": []
+  },
+  "jojo-cameo": {
+    "name": "Cameo",
+    "aliases": []
+  },
+  "jojo-captain-tennille": {
+    "name": "Captain Tennille",
+    "aliases": []
+  },
+  "jojo-carne": {
+    "name": "Carne",
+    "aliases": []
+  },
+  "jojo-chaka": {
+    "name": "Chaka",
+    "aliases": []
+  },
+  "jojo-cioccolata": {
+    "name": "Cioccolata",
+    "aliases": []
+  },
+  "jojo-class-representative": {
+    "name": "Class Representative",
+    "aliases": []
+  },
+  "jojo-coco-jumbo": {
+    "name": "Coco Jumbo",
+    "aliases": []
+  },
+  "jojo-d-g": {
+    "name": "D&G",
+    "aliases": []
+  },
+  "jojo-daniel-d-arby": {
+    "name": "Daniel D'Arby",
+    "aliases": []
+  },
+  "jojo-dario-brando": {
+    "name": "Dario Brando",
+    "aliases": []
+  },
+  "jojo-devo-the-cursed": {
+    "name": "Devo the Cursed",
+    "aliases": []
+  },
+  "jojo-dire": {
+    "name": "Dire",
+    "aliases": []
+  },
+  "jojo-donatella-una": {
+    "name": "Donatella Una",
+    "aliases": []
+  },
+  "jojo-donatello-versace": {
+    "name": "Donatello Versace",
+    "aliases": []
+  },
+  "jojo-doobie": {
+    "name": "Doobie",
+    "aliases": []
+  },
+  "jojo-enya-geil": {
+    "name": "Enya Geil",
+    "aliases": []
+  },
+  "jojo-erina-pendleton": {
+    "name": "Erina Pendleton",
+    "aliases": []
+  },
+  "jojo-esidisi": {
+    "name": "Esidisi",
+    "aliases": []
+  },
+  "jojo-forever": {
+    "name": "Forever",
+    "aliases": []
+  },
+  "jojo-formaggio": {
+    "name": "Formaggio",
+    "aliases": []
+  },
+  "jojo-gelato": {
+    "name": "Gelato",
+    "aliases": []
+  },
+  "jojo-george-i-joestar": {
+    "name": "George I Joestar",
+    "aliases": []
+  },
+  "jojo-george-joestar-ii": {
+    "name": "George Joestar II",
+    "aliases": []
+  },
+  "jojo-ghiaccio": {
+    "name": "Ghiaccio",
+    "aliases": []
+  },
+  "jojo-giorno-s-hero": {
+    "name": "Giorno's Hero",
+    "aliases": []
+  },
+  "jojo-giorno-s-stepfather": {
+    "name": "Giorno's Stepfather",
+    "aliases": []
+  },
+  "jojo-gloria-costello": {
+    "name": "Gloria Costello",
+    "aliases": []
   }
 }

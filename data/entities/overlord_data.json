@@ -118,5 +118,285 @@
   "overlord-shizu-delta": {
     "name": "Shizu Delta",
     "aliases": []
+  },
+  "overlord-zero": {
+    "name": "Zero",
+    "aliases": []
+  },
+  "overlord-luci-fer": {
+    "name": "Luci★Fer",
+    "aliases": []
+  },
+  "overlord-neia-baraja": {
+    "name": "Neia Baraja",
+    "aliases": []
+  },
+  "overlord-uketsukejou": {
+    "name": "Uketsukejou",
+    "aliases": []
+  },
+  "overlord-clementine": {
+    "name": "Clementine",
+    "aliases": []
+  },
+  "overlord-agu": {
+    "name": "Agu",
+    "aliases": []
+  },
+  "overlord-antilene-heran-fouche": {
+    "name": "Antilene Heran Fouche",
+    "aliases": []
+  },
+  "overlord-arche-eeb-rile-furt": {
+    "name": "Arche Eeb Rile Furt",
+    "aliases": []
+  },
+  "overlord-azuth-aindra": {
+    "name": "Azuth Aindra",
+    "aliases": []
+  },
+  "overlord-barbro-andrean-ierudo-ryle-vaiself": {
+    "name": "Barbro Andrean Ierudo Ryle Vaiself",
+    "aliases": []
+  },
+  "overlord-baziwood-peshmel": {
+    "name": "Baziwood Peshmel",
+    "aliases": []
+  },
+  "overlord-beebeebee": {
+    "name": "Beebeebee",
+    "aliases": []
+  },
+  "overlord-beebeezee": {
+    "name": "Beebeezee",
+    "aliases": []
+  },
+  "overlord-belius": {
+    "name": "Belius",
+    "aliases": []
+  },
+  "overlord-bellote": {
+    "name": "Bellote",
+    "aliases": []
+  },
+  "overlord-berenice-nagua-santini": {
+    "name": "Berenice Nagua Santini",
+    "aliases": []
+  },
+  "overlord-bertrand-moro": {
+    "name": "Bertrand Moro",
+    "aliases": []
+  },
+  "overlord-boobeebee": {
+    "name": "Boobeebee",
+    "aliases": []
+  },
+  "overlord-boullope": {
+    "name": "Boullope",
+    "aliases": []
+  },
+  "overlord-brita": {
+    "name": "Brita",
+    "aliases": []
+  },
+  "overlord-bukubukuchagama": {
+    "name": "Bukubukuchagama",
+    "aliases": []
+  },
+  "overlord-buser": {
+    "name": "Buser",
+    "aliases": []
+  },
+  "overlord-calca-bessarez": {
+    "name": "Calca Bessarez",
+    "aliases": []
+  },
+  "overlord-captain-of-the-black-scripture": {
+    "name": "Captain of the Black Scripture",
+    "aliases": []
+  },
+  "overlord-caspond-bessarez": {
+    "name": "Caspond Bessarez",
+    "aliases": []
+  },
+  "overlord-cedran": {
+    "name": "Cedran",
+    "aliases": []
+  },
+  "overlord-circlet-demon": {
+    "name": "Circlet Demon",
+    "aliases": []
+  },
+  "overlord-cixous": {
+    "name": "Cixous",
+    "aliases": []
+  },
+  "overlord-cocco-doll": {
+    "name": "Cocco Doll",
+    "aliases": []
+  },
+  "overlord-cona": {
+    "name": "Cona",
+    "aliases": []
+  },
+  "overlord-count-naeura": {
+    "name": "Count Naeura",
+    "aliases": []
+  },
+  "overlord-davernoch": {
+    "name": "Davernoch",
+    "aliases": []
+  },
+  "overlord-dominic-ihre-partouche": {
+    "name": "Dominic Ihre Partouche",
+    "aliases": []
+  },
+  "overlord-dyel-gan-zu": {
+    "name": "Dyel Gan Zu",
+    "aliases": []
+  },
+  "overlord-dyne-woodwonder": {
+    "name": "Dyne Woodwonder",
+    "aliases": []
+  },
+  "overlord-dyno": {
+    "name": "Dyno",
+    "aliases": []
+  },
+  "overlord-eag-rokirulen": {
+    "name": "Eag Rokirulen",
+    "aliases": []
+  },
+  "overlord-eclair-acleir-aicler": {
+    "name": "Eclair Acleir Aicler",
+    "aliases": []
+  },
+  "overlord-edstr-m": {
+    "name": "Edström",
+    "aliases": []
+  },
+  "overlord-elias-brandt-dale-raeven": {
+    "name": "Elias Brandt Dale Raeven",
+    "aliases": []
+  },
+  "overlord-erya-uzruth": {
+    "name": "Erya Uzruth",
+    "aliases": []
+  },
+  "overlord-esteban": {
+    "name": "Esteban",
+    "aliases": []
+  },
+  "overlord-evil-lord-wrath": {
+    "name": "Evil Lord Wrath",
+    "aliases": []
+  },
+  "overlord-fith": {
+    "name": "Fith",
+    "aliases": []
+  },
+  "overlord-foire": {
+    "name": "Foire",
+    "aliases": []
+  },
+  "overlord-freivalds": {
+    "name": "Freivalds",
+    "aliases": []
+  },
+  "overlord-gagaran": {
+    "name": "Gagaran",
+    "aliases": []
+  },
+  "overlord-gin-go": {
+    "name": "Gin Go",
+    "aliases": []
+  },
+  "overlord-goblin-strategist": {
+    "name": "Goblin Strategist",
+    "aliases": []
+  },
+  "overlord-gokou": {
+    "name": "Gokou",
+    "aliases": []
+  },
+  "overlord-gondo-firebeard": {
+    "name": "Gondo Firebeard",
+    "aliases": []
+  },
+  "overlord-gringham": {
+    "name": "Gringham",
+    "aliases": []
+  },
+  "overlord-gustav-montagn-s": {
+    "name": "Gustav Montagnés",
+    "aliases": []
+  },
+  "overlord-halisha-ankara": {
+    "name": "Halisha Ankara",
+    "aliases": []
+  },
+  "overlord-hamusuke": {
+    "name": "Hamusuke",
+    "aliases": []
+  },
+  "overlord-headhunter-rabbit": {
+    "name": "Headhunter Rabbit",
+    "aliases": []
+  },
+  "overlord-hejinmal": {
+    "name": "Hejinmal",
+    "aliases": []
+  },
+  "overlord-hekkeran-termite": {
+    "name": "Hekkeran Termite",
+    "aliases": []
+  },
+  "overlord-herohero": {
+    "name": "Herohero",
+    "aliases": []
+  },
+  "overlord-hilma-cygnaeus": {
+    "name": "Hilma Cygnaeus",
+    "aliases": []
+  },
+  "overlord-iguvuarge": {
+    "name": "Iguvuarge",
+    "aliases": []
+  },
+  "overlord-ilian": {
+    "name": "Ilian",
+    "aliases": []
+  },
+  "overlord-imina": {
+    "name": "Imina",
+    "aliases": []
+  },
+  "overlord-isandro-sanchez": {
+    "name": "Isandro Sanchez",
+    "aliases": []
+  },
+  "overlord-jugem": {
+    "name": "Jugem",
+    "aliases": []
+  },
+  "overlord-kaijali": {
+    "name": "Kaijali",
+    "aliases": []
+  },
+  "overlord-kaire": {
+    "name": "Kaire",
+    "aliases": []
+  },
+  "overlord-keila-no-s-dersten": {
+    "name": "Keila no Södersten",
+    "aliases": []
+  },
+  "overlord-kelart-custodio": {
+    "name": "Kelart Custodio",
+    "aliases": []
+  },
+  "overlord-khajiit-dale-badantel": {
+    "name": "Khajiit Dale Badantel",
+    "aliases": []
   }
 }

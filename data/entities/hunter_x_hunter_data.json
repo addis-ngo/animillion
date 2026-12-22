@@ -161,5 +161,305 @@
     "aliases": [
       "Pitou"
     ]
+  },
+  "hunter-x-hunter-asta": {
+    "name": "Asta",
+    "aliases": []
+  },
+  "hunter-x-hunter-leorio-paladiknight": {
+    "name": "Leorio Paladiknight",
+    "aliases": []
+  },
+  "hunter-x-hunter-kite": {
+    "name": "Kite",
+    "aliases": []
+  },
+  "hunter-x-hunter-illumi-zoldyck": {
+    "name": "Illumi Zoldyck",
+    "aliases": []
+  },
+  "hunter-x-hunter-alluka-zoldyck": {
+    "name": "Alluka Zoldyck",
+    "aliases": []
+  },
+  "hunter-x-hunter-komugi": {
+    "name": "Komugi",
+    "aliases": []
+  },
+  "hunter-x-hunter-ging-freecss": {
+    "name": "Ging Freecss",
+    "aliases": []
+  },
+  "hunter-x-hunter-knuckle-bine": {
+    "name": "Knuckle Bine",
+    "aliases": []
+  },
+  "hunter-x-hunter-hina": {
+    "name": "Hina",
+    "aliases": []
+  },
+  "hunter-x-hunter-ikalgo": {
+    "name": "Ikalgo",
+    "aliases": []
+  },
+  "hunter-x-hunter-shaiapouf": {
+    "name": "Shaiapouf",
+    "aliases": []
+  },
+  "hunter-x-hunter-pariston-hill": {
+    "name": "Pariston Hill",
+    "aliases": []
+  },
+  "hunter-x-hunter-machi-komachine": {
+    "name": "Machi Komachine",
+    "aliases": []
+  },
+  "hunter-x-hunter-morel-mccarnathy": {
+    "name": "Morel McCarnathy",
+    "aliases": []
+  },
+  "hunter-x-hunter-baka-ki-el-dogra": {
+    "name": "Baka Ki El Dogra",
+    "aliases": []
+  },
+  "hunter-x-hunter-haruna": {
+    "name": "Haruna",
+    "aliases": []
+  },
+  "hunter-x-hunter-zeno-zoldyck": {
+    "name": "Zeno Zoldyck",
+    "aliases": []
+  },
+  "hunter-x-hunter-cherry": {
+    "name": "Cherry",
+    "aliases": []
+  },
+  "hunter-x-hunter-silva-zoldyck": {
+    "name": "Silva Zoldyck",
+    "aliases": []
+  },
+  "hunter-x-hunter-abe": {
+    "name": "Abe",
+    "aliases": []
+  },
+  "hunter-x-hunter-abengane": {
+    "name": "Abengane",
+    "aliases": []
+  },
+  "hunter-x-hunter-agon": {
+    "name": "Agon",
+    "aliases": []
+  },
+  "hunter-x-hunter-alligator": {
+    "name": "Alligator",
+    "aliases": []
+  },
+  "hunter-x-hunter-amana": {
+    "name": "Amana",
+    "aliases": []
+  },
+  "hunter-x-hunter-amane": {
+    "name": "Amane",
+    "aliases": []
+  },
+  "hunter-x-hunter-amori": {
+    "name": "Amori",
+    "aliases": []
+  },
+  "hunter-x-hunter-anita": {
+    "name": "Anita",
+    "aliases": []
+  },
+  "hunter-x-hunter-baise": {
+    "name": "Baise",
+    "aliases": []
+  },
+  "hunter-x-hunter-balda": {
+    "name": "Balda",
+    "aliases": []
+  },
+  "hunter-x-hunter-banana-kavaro": {
+    "name": "Banana Kavaro",
+    "aliases": []
+  },
+  "hunter-x-hunter-banner": {
+    "name": "Banner",
+    "aliases": []
+  },
+  "hunter-x-hunter-bara": {
+    "name": "Bara",
+    "aliases": []
+  },
+  "hunter-x-hunter-baro": {
+    "name": "Baro",
+    "aliases": []
+  },
+  "hunter-x-hunter-barry": {
+    "name": "Barry",
+    "aliases": []
+  },
+  "hunter-x-hunter-basho": {
+    "name": "Basho",
+    "aliases": []
+  },
+  "hunter-x-hunter-bat": {
+    "name": "Bat",
+    "aliases": []
+  },
+  "hunter-x-hunter-battera": {
+    "name": "Battera",
+    "aliases": []
+  },
+  "hunter-x-hunter-beans": {
+    "name": "Beans",
+    "aliases": []
+  },
+  "hunter-x-hunter-bendot": {
+    "name": "Bendot",
+    "aliases": []
+  },
+  "hunter-x-hunter-bihorn": {
+    "name": "Bihorn",
+    "aliases": []
+  },
+  "hunter-x-hunter-binolt": {
+    "name": "Binolt",
+    "aliases": []
+  },
+  "hunter-x-hunter-bizeff": {
+    "name": "Bizeff",
+    "aliases": []
+  },
+  "hunter-x-hunter-bodoro": {
+    "name": "Bodoro",
+    "aliases": []
+  },
+  "hunter-x-hunter-boki": {
+    "name": "Boki",
+    "aliases": []
+  },
+  "hunter-x-hunter-bopobo": {
+    "name": "Bopobo",
+    "aliases": []
+  },
+  "hunter-x-hunter-botobai-gigante": {
+    "name": "Botobai Gigante",
+    "aliases": []
+  },
+  "hunter-x-hunter-bourbon": {
+    "name": "Bourbon",
+    "aliases": []
+  },
+  "hunter-x-hunter-breath-of-archangel": {
+    "name": "Breath of Archangel",
+    "aliases": []
+  },
+  "hunter-x-hunter-brother-ortho": {
+    "name": "Brother Ortho",
+    "aliases": []
+  },
+  "hunter-x-hunter-brovuda": {
+    "name": "Brovuda",
+    "aliases": []
+  },
+  "hunter-x-hunter-buhara": {
+    "name": "Buhara",
+    "aliases": []
+  },
+  "hunter-x-hunter-bushidora-ambitious": {
+    "name": "Bushidora Ambitious",
+    "aliases": []
+  },
+  "hunter-x-hunter-canary": {
+    "name": "Canary",
+    "aliases": []
+  },
+  "hunter-x-hunter-captain": {
+    "name": "Captain",
+    "aliases": []
+  },
+  "hunter-x-hunter-centipede": {
+    "name": "Centipede",
+    "aliases": []
+  },
+  "hunter-x-hunter-cheadle-yorkshire": {
+    "name": "Cheadle Yorkshire",
+    "aliases": []
+  },
+  "hunter-x-hunter-cheetu": {
+    "name": "Cheetu",
+    "aliases": []
+  },
+  "hunter-x-hunter-chimera-ant-queen": {
+    "name": "Chimera Ant Queen",
+    "aliases": []
+  },
+  "hunter-x-hunter-cluck": {
+    "name": "Cluck",
+    "aliases": []
+  },
+  "hunter-x-hunter-cocco": {
+    "name": "Cocco",
+    "aliases": []
+  },
+  "hunter-x-hunter-coco-loo": {
+    "name": "Coco Loo",
+    "aliases": []
+  },
+  "hunter-x-hunter-colt": {
+    "name": "Colt",
+    "aliases": []
+  },
+  "hunter-x-hunter-cookie": {
+    "name": "Cookie",
+    "aliases": []
+  },
+  "hunter-x-hunter-dalzollene": {
+    "name": "Dalzollene",
+    "aliases": []
+  },
+  "hunter-x-hunter-eeta": {
+    "name": "Eeta",
+    "aliases": []
+  },
+  "hunter-x-hunter-elena": {
+    "name": "Elena",
+    "aliases": []
+  },
+  "hunter-x-hunter-eliza": {
+    "name": "Eliza",
+    "aliases": []
+  },
+  "hunter-x-hunter-flutter": {
+    "name": "Flutter",
+    "aliases": []
+  },
+  "hunter-x-hunter-franklin-bordeaux": {
+    "name": "Franklin Bordeaux",
+    "aliases": []
+  },
+  "hunter-x-hunter-frog": {
+    "name": "Frog",
+    "aliases": []
+  },
+  "hunter-x-hunter-fukurou": {
+    "name": "Fukurou",
+    "aliases": []
+  },
+  "hunter-x-hunter-gaki": {
+    "name": "Gaki",
+    "aliases": []
+  },
+  "hunter-x-hunter-gehl": {
+    "name": "Gehl",
+    "aliases": []
+  },
+  "hunter-x-hunter-genner": {
+    "name": "Genner",
+    "aliases": []
+  },
+  "hunter-x-hunter-genthru": {
+    "name": "Genthru",
+    "aliases": []
   }
 }

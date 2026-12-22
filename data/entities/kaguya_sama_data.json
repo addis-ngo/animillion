@@ -76,5 +76,177 @@
       "Kobachi",
       "Osaragi"
     ]
+  },
+  "kaguya-sama-yuu-ishigami": {
+    "name": "Yuu Ishigami",
+    "aliases": []
+  },
+  "kaguya-sama-maki-shijou": {
+    "name": "Maki Shijou",
+    "aliases": []
+  },
+  "kaguya-sama-adolphe-pescarolo": {
+    "name": "Adolphe Pescarolo",
+    "aliases": []
+  },
+  "kaguya-sama-betsy-beltoise": {
+    "name": "Betsy Beltoise",
+    "aliases": []
+  },
+  "kaguya-sama-chika-s-admirer": {
+    "name": "Chika's Admirer",
+    "aliases": []
+  },
+  "kaguya-sama-clerk": {
+    "name": "Clerk",
+    "aliases": []
+  },
+  "kaguya-sama-daichi-fujiwara": {
+    "name": "Daichi Fujiwara",
+    "aliases": []
+  },
+  "kaguya-sama-daiki-satou": {
+    "name": "Daiki Satou",
+    "aliases": []
+  },
+  "kaguya-sama-erika-kose": {
+    "name": "Erika Kose",
+    "aliases": []
+  },
+  "kaguya-sama-french-schoolboy": {
+    "name": "French Schoolboy",
+    "aliases": []
+  },
+  "kaguya-sama-french-schoolgirl": {
+    "name": "French Schoolgirl",
+    "aliases": []
+  },
+  "kaguya-sama-fujiwara-s-grandfather": {
+    "name": "Fujiwara's Grandfather",
+    "aliases": []
+  },
+  "kaguya-sama-ganan-shinomiya": {
+    "name": "Ganan Shinomiya",
+    "aliases": []
+  },
+  "kaguya-sama-gigako": {
+    "name": "Gigako",
+    "aliases": []
+  },
+  "kaguya-sama-gou-kazamatsuri": {
+    "name": "Gou Kazamatsuri",
+    "aliases": []
+  },
+  "kaguya-sama-hayato-hongou": {
+    "name": "Hayato Hongou",
+    "aliases": []
+  },
+  "kaguya-sama-j-suzuki": {
+    "name": "J. Suzuki",
+    "aliases": []
+  },
+  "kaguya-sama-kaguya-s-driver": {
+    "name": "Kaguya's Driver",
+    "aliases": []
+  },
+  "kaguya-sama-karen-kino": {
+    "name": "Karen Kino",
+    "aliases": []
+  },
+  "kaguya-sama-kazeno": {
+    "name": "Kazeno",
+    "aliases": []
+  },
+  "kaguya-sama-kou-ogino": {
+    "name": "Kou Ogino",
+    "aliases": []
+  },
+  "kaguya-sama-kozue-makihara": {
+    "name": "Kozue Makihara",
+    "aliases": []
+  },
+  "kaguya-sama-kyoko-ootomo": {
+    "name": "Kyoko Ootomo",
+    "aliases": []
+  },
+  "kaguya-sama-masaru-kobayashi": {
+    "name": "Masaru Kobayashi",
+    "aliases": []
+  },
+  "kaguya-sama-mikiti": {
+    "name": "Mikiti",
+    "aliases": []
+  },
+  "kaguya-sama-mirin-hinokuchi": {
+    "name": "Mirin Hinokuchi",
+    "aliases": []
+  },
+  "kaguya-sama-moeha-fujiwara": {
+    "name": "Moeha Fujiwara",
+    "aliases": []
+  },
+  "kaguya-sama-momo-ryuuju": {
+    "name": "Momo Ryuuju",
+    "aliases": []
+  },
+  "kaguya-sama-nao-hayasaka": {
+    "name": "Nao Hayasaka",
+    "aliases": []
+  },
+  "kaguya-sama-pretty-guy-a": {
+    "name": "Pretty Guy A",
+    "aliases": []
+  },
+  "kaguya-sama-pretty-guy-b": {
+    "name": "Pretty Guy B",
+    "aliases": []
+  },
+  "kaguya-sama-prince": {
+    "name": "Prince",
+    "aliases": []
+  },
+  "kaguya-sama-rei-onodera": {
+    "name": "Rei Onodera",
+    "aliases": []
+  },
+  "kaguya-sama-saburo-toyosaki": {
+    "name": "Saburo Toyosaki",
+    "aliases": []
+  },
+  "kaguya-sama-saburou-odajima": {
+    "name": "Saburou Odajima",
+    "aliases": []
+  },
+  "kaguya-sama-shizuku-asahi": {
+    "name": "Shizuku Asahi",
+    "aliases": []
+  },
+  "kaguya-sama-shouzou-tanuma": {
+    "name": "Shouzou Tanuma",
+    "aliases": []
+  },
+  "kaguya-sama-subaru-suruga": {
+    "name": "Subaru Suruga",
+    "aliases": []
+  },
+  "kaguya-sama-teppei-tanaka": {
+    "name": "Teppei Tanaka",
+    "aliases": []
+  },
+  "kaguya-sama-toyomi-fujiwara": {
+    "name": "Toyomi Fujiwara",
+    "aliases": []
+  },
+  "kaguya-sama-tsubasa-tanuma": {
+    "name": "Tsubasa Tanuma",
+    "aliases": []
+  },
+  "kaguya-sama-yume-atenbou": {
+    "name": "Yume Atenbou",
+    "aliases": []
+  },
+  "kaguya-sama-narrator": {
+    "name": "Narrator",
+    "aliases": []
   }
 }

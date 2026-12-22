@@ -124,5 +124,341 @@
       "Jean",
       "Kirstein"
     ]
+  },
+  "attack-on-titan-levi": {
+    "name": "Levi",
+    "aliases": []
+  },
+  "attack-on-titan-hange-zo": {
+    "name": "Hange Zoë",
+    "aliases": []
+  },
+  "attack-on-titan-zeke": {
+    "name": "Zeke",
+    "aliases": []
+  },
+  "attack-on-titan-krista-lenz": {
+    "name": "Krista Lenz",
+    "aliases": []
+  },
+  "attack-on-titan-ymir": {
+    "name": "Ymir",
+    "aliases": []
+  },
+  "attack-on-titan-pieck-finger": {
+    "name": "Pieck Finger",
+    "aliases": []
+  },
+  "attack-on-titan-gabi-braun": {
+    "name": "Gabi Braun",
+    "aliases": []
+  },
+  "attack-on-titan-phil": {
+    "name": "Phil",
+    "aliases": []
+  },
+  "attack-on-titan-floch-forster": {
+    "name": "Floch Forster",
+    "aliases": []
+  },
+  "attack-on-titan-bertolt-hoover": {
+    "name": "Bertolt Hoover",
+    "aliases": []
+  },
+  "attack-on-titan-connie-springer": {
+    "name": "Connie Springer",
+    "aliases": []
+  },
+  "attack-on-titan-kenny-ackerman": {
+    "name": "Kenny Ackerman",
+    "aliases": []
+  },
+  "attack-on-titan-falco-grice": {
+    "name": "Falco Grice",
+    "aliases": []
+  },
+  "attack-on-titan-petra-ral": {
+    "name": "Petra Ral",
+    "aliases": []
+  },
+  "attack-on-titan-yelena": {
+    "name": "Yelena",
+    "aliases": []
+  },
+  "attack-on-titan-dieter": {
+    "name": "Dieter",
+    "aliases": []
+  },
+  "attack-on-titan-grisha-yeager": {
+    "name": "Grisha Yeager",
+    "aliases": []
+  },
+  "attack-on-titan-alma": {
+    "name": "Alma",
+    "aliases": []
+  },
+  "attack-on-titan-eren-kruger": {
+    "name": "Eren Kruger",
+    "aliases": []
+  },
+  "attack-on-titan-abel": {
+    "name": "Abel",
+    "aliases": []
+  },
+  "attack-on-titan-abel-reiss": {
+    "name": "Abel Reiss",
+    "aliases": []
+  },
+  "attack-on-titan-anka-rheinberger": {
+    "name": "Anka Rheinberger",
+    "aliases": []
+  },
+  "attack-on-titan-armada-captain": {
+    "name": "Armada Captain",
+    "aliases": []
+  },
+  "attack-on-titan-arthur-blouse": {
+    "name": "Arthur Blouse",
+    "aliases": []
+  },
+  "attack-on-titan-aurille": {
+    "name": "Aurille",
+    "aliases": []
+  },
+  "attack-on-titan-balto": {
+    "name": "Balto",
+    "aliases": []
+  },
+  "attack-on-titan-bartender": {
+    "name": "Bartender",
+    "aliases": []
+  },
+  "attack-on-titan-beast-titan": {
+    "name": "Beast Titan",
+    "aliases": []
+  },
+  "attack-on-titan-boris-feulner": {
+    "name": "Boris Feulner",
+    "aliases": []
+  },
+  "attack-on-titan-calvi": {
+    "name": "Calvi",
+    "aliases": []
+  },
+  "attack-on-titan-carla-yeager": {
+    "name": "Carla Yeager",
+    "aliases": []
+  },
+  "attack-on-titan-carlo": {
+    "name": "Carlo",
+    "aliases": []
+  },
+  "attack-on-titan-carly-stratmann": {
+    "name": "Carly Stratmann",
+    "aliases": []
+  },
+  "attack-on-titan-carsten": {
+    "name": "Carsten",
+    "aliases": []
+  },
+  "attack-on-titan-cart-titan": {
+    "name": "Cart Titan",
+    "aliases": []
+  },
+  "attack-on-titan-clown": {
+    "name": "Clown",
+    "aliases": []
+  },
+  "attack-on-titan-colt-grice": {
+    "name": "Colt Grice",
+    "aliases": []
+  },
+  "attack-on-titan-darius-baer-varbrun": {
+    "name": "Darius Baer Varbrun",
+    "aliases": []
+  },
+  "attack-on-titan-darius-zackly": {
+    "name": "Darius Zackly",
+    "aliases": []
+  },
+  "attack-on-titan-dazz": {
+    "name": "Dazz",
+    "aliases": []
+  },
+  "attack-on-titan-deletov": {
+    "name": "Deletov",
+    "aliases": []
+  },
+  "attack-on-titan-dennis-eibringer": {
+    "name": "Dennis Eibringer",
+    "aliases": []
+  },
+  "attack-on-titan-dimo-reeves": {
+    "name": "Dimo Reeves",
+    "aliases": []
+  },
+  "attack-on-titan-dina-fritz": {
+    "name": "Dina Fritz",
+    "aliases": []
+  },
+  "attack-on-titan-dirk": {
+    "name": "Dirk",
+    "aliases": []
+  },
+  "attack-on-titan-dirk-reiss": {
+    "name": "Dirk Reiss",
+    "aliases": []
+  },
+  "attack-on-titan-dita-ness": {
+    "name": "Dita Ness",
+    "aliases": []
+  },
+  "attack-on-titan-djel-sannes": {
+    "name": "Djel Sannes",
+    "aliases": []
+  },
+  "attack-on-titan-dot-pixis": {
+    "name": "Dot Pixis",
+    "aliases": []
+  },
+  "attack-on-titan-eld-jinn": {
+    "name": "Eld Jinn",
+    "aliases": []
+  },
+  "attack-on-titan-eld-s-lover": {
+    "name": "Eld's lover",
+    "aliases": []
+  },
+  "attack-on-titan-elliot-gurnberg-stratmann": {
+    "name": "Elliot Gurnberg Stratmann",
+    "aliases": []
+  },
+  "attack-on-titan-farlan-church": {
+    "name": "Farlan Church",
+    "aliases": []
+  },
+  "attack-on-titan-fay-yeager": {
+    "name": "Fay Yeager",
+    "aliases": []
+  },
+  "attack-on-titan-fine-tybur": {
+    "name": "Fine Tybur",
+    "aliases": []
+  },
+  "attack-on-titan-flagon-darlett": {
+    "name": "Flagon Darlett",
+    "aliases": []
+  },
+  "attack-on-titan-flegel-reeves": {
+    "name": "Flegel Reeves",
+    "aliases": []
+  },
+  "attack-on-titan-florian-reiss": {
+    "name": "Florian Reiss",
+    "aliases": []
+  },
+  "attack-on-titan-franz-kefka": {
+    "name": "Franz Kefka",
+    "aliases": []
+  },
+  "attack-on-titan-frieda-reiss": {
+    "name": "Frieda Reiss",
+    "aliases": []
+  },
+  "attack-on-titan-gerald": {
+    "name": "Gerald",
+    "aliases": []
+  },
+  "attack-on-titan-gerger": {
+    "name": "Gerger",
+    "aliases": []
+  },
+  "attack-on-titan-grandfather-arlert": {
+    "name": "Grandfather Arlert",
+    "aliases": []
+  },
+  "attack-on-titan-grandfather-schultz": {
+    "name": "Grandfather Schultz",
+    "aliases": []
+  },
+  "attack-on-titan-greiz": {
+    "name": "Greiz",
+    "aliases": []
+  },
+  "attack-on-titan-grice": {
+    "name": "Grice",
+    "aliases": []
+  },
+  "attack-on-titan-gross": {
+    "name": "Gross",
+    "aliases": []
+  },
+  "attack-on-titan-gunther-schultz": {
+    "name": "Gunther Schultz",
+    "aliases": []
+  },
+  "attack-on-titan-gustav": {
+    "name": "Gustav",
+    "aliases": []
+  },
+  "attack-on-titan-halil": {
+    "name": "Halil",
+    "aliases": []
+  },
+  "attack-on-titan-hannah-diamant": {
+    "name": "Hannah Diamant",
+    "aliases": []
+  },
+  "attack-on-titan-hannes": {
+    "name": "Hannes",
+    "aliases": []
+  },
+  "attack-on-titan-harold": {
+    "name": "Harold",
+    "aliases": []
+  },
+  "attack-on-titan-henning": {
+    "name": "Henning",
+    "aliases": []
+  },
+  "attack-on-titan-hugo": {
+    "name": "Hugo",
+    "aliases": []
+  },
+  "attack-on-titan-ian-dietrich": {
+    "name": "Ian Dietrich",
+    "aliases": []
+  },
+  "attack-on-titan-ilse-langnar": {
+    "name": "Ilse Langnar",
+    "aliases": []
+  },
+  "attack-on-titan-isabel-magnolia": {
+    "name": "Isabel Magnolia",
+    "aliases": []
+  },
+  "attack-on-titan-jurgen": {
+    "name": "Jurgen",
+    "aliases": []
+  },
+  "attack-on-titan-karina-braun": {
+    "name": "Karina Braun",
+    "aliases": []
+  },
+  "attack-on-titan-karl-fritz": {
+    "name": "Karl Fritz",
+    "aliases": []
+  },
+  "attack-on-titan-kaya": {
+    "name": "Kaya",
+    "aliases": []
+  },
+  "attack-on-titan-keiji": {
+    "name": "Keiji",
+    "aliases": []
+  },
+  "attack-on-titan-keith-shadis": {
+    "name": "Keith Shadis",
+    "aliases": []
   }
 }
