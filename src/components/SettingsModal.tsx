@@ -13,7 +13,6 @@ interface SettingsModalProps {
   onChangeGameMode: (mode: 'daily' | 'unlimited') => void;
   runnerId: number;
   onSelectRunner: (runnerId: number) => void;
-  onOpenCharacters: () => void;
 }
 
 export function SettingsModal({
@@ -23,7 +22,6 @@ export function SettingsModal({
   onChangeGameMode,
   runnerId,
   onSelectRunner,
-  onOpenCharacters,
 }: SettingsModalProps) {
   const { ready, user, profile, entitlements, entitlementsReady, billingError, checkoutNotice, runs, busy, error, syncNote, signIn, signOut, refresh } =
     useAccount();
@@ -119,9 +117,6 @@ export function SettingsModal({
                 </button>
               );
             })}
-            <button type="button" className="plain stg-char-preview" onClick={onOpenCharacters}>
-              Landmarks →
-            </button>
           </div>
         </div>
       </section>
@@ -162,9 +157,6 @@ export function SettingsModal({
                   <strong>{Number(profile?.totalRuns || 0).toLocaleString('en-US')}</strong>
                 </div>
               </div>
-              {Number(profile?.bestStreak || 0) > 0 && (
-                <p className="stg-best-streak">Best daily streak: {Number(profile?.bestStreak || 0)} days</p>
-              )}
               <div className="stg-subhead">RECENT DAILY RUNS</div>
               {runs.length ? (
                 <div className="stg-runs">

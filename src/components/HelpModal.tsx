@@ -8,30 +8,36 @@ interface HelpModalProps {
 
 export function HelpModal({ tiers, meters }: HelpModalProps) {
   return (
-    <>
-      <p>
+    <div className="help-wrap">
+      <p className="help-text">
         Answer seven anime prompts. You get 25 seconds each. Try another answer as often as you like
-        until one is accepted or time runs out. Confirm suggested spellings before time expires.
+        until one is accepted or time runs out. Press Enter on a suggested spelling to fill it in,
+        then press Enter again to submit.
       </p>
-      {tiers.map((tier, i) => (
-        <div className="result" key={tier}>
-          <b className="tier-pts">+{meters[i]} m</b>
-          <span className="tier-key">
-            <i className="tier-dot" style={{ background: RARITY_PALETTE[i] }} />
-            {capLabel(tier)}
-          </span>
-        </div>
-      ))}
-      <p>
-        Rarity is hand-ranked. Each runner travels the same distance through a different story. Switch
-        between rounds. The daily run resets at midnight UTC.
+
+      <div className="help-tiers">
+        {tiers.map((tier, i) => {
+          const color = RARITY_PALETTE[i] || '#b9bacc';
+          return (
+            <div className="help-tier" key={tier}>
+              <span className="tier-key">
+                <i className="tier-dot" style={{ background: color }} />
+                <span className="help-tier-name" style={{ color }}>
+                  {capLabel(tier)}
+                </span>
+              </span>
+              <b className="help-tier-pts" style={{ color }}>
+                +{meters[i]} m
+              </b>
+            </div>
+          );
+        })}
+      </div>
+
+      <p className="help-text help-note">
+        Rarity is hand-ranked. Each runner travels the same distance through a different story. The
+        daily run resets at midnight UTC.
       </p>
-      <p>
-        <small>
-          Character art adapted from player-supplied references, including the My Hero Academia
-          Vigilantes Vol. 2 Villain Organization pixel-art sheet (DeviantArt, Plus Ultra).
-        </small>
-      </p>
-    </>
+    </div>
   );
 }

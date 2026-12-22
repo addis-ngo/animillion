@@ -14,7 +14,6 @@ import {
 import { WorldCanvas, type WorldCanvasHandle } from './components/WorldCanvas';
 import { HeaderHud } from './components/HeaderHud';
 import { SettingsModal } from './components/SettingsModal';
-import { ScenarioModal } from './components/ScenarioModal';
 import { HelpModal } from './components/HelpModal';
 import { AnswersModal } from './components/AnswersModal';
 import { ShareFallbackModal } from './components/ShareFallbackModal';
@@ -24,7 +23,6 @@ type ModalKind =
   | null
   | { type: 'settings' }
   | { type: 'help' }
-  | { type: 'scenario' }
   | { type: 'answers' }
   | { type: 'share'; text: string };
 
@@ -457,13 +455,11 @@ export function App() {
       ? 'Settings'
       : modal?.type === 'help'
         ? 'How to play'
-        : modal?.type === 'scenario'
-          ? 'Characters'
-          : modal?.type === 'answers'
-            ? 'Your answers'
-            : modal?.type === 'share'
-              ? 'Copy result'
-              : '';
+        : modal?.type === 'answers'
+          ? 'Answers'
+          : modal?.type === 'share'
+            ? 'Copy result'
+            : '';
 
   return (
     <>
@@ -660,9 +656,18 @@ export function App() {
       <dialog
         ref={dialogRef}
         id="pop"
+        className={modal?.type === 'answers' ? 'answers-pop' : undefined}
         onCancel={(e) => {
           e.preventDefault();
           closeModal();
+        }}
+        onClick={(e) => {
+          const dlg = dialogRef.current;
+          if (!dlg || e.target !== dlg) return;
+          const r = dlg.getBoundingClientRect();
+          if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) {
+            closeModal();
+          }
         }}
       >
         {modal && (
@@ -684,20 +689,9 @@ export function App() {
                 }}
                 runnerId={runnerId}
                 onSelectRunner={changeRunner}
-                onOpenCharacters={() => openModal({ type: 'scenario' })}
               />
             )}
             {modal.type === 'help' && <HelpModal tiers={g.tiers} meters={g.meters} />}
-            {modal.type === 'scenario' && (
-              <ScenarioModal
-                initialRunner={runnerId}
-                currentDistance={gameState?.total || 0}
-                onSelect={(next) => {
-                  changeRunner(next);
-                  closeModal();
-                }}
-              />
-            )}
             {modal.type === 'answers' && gameState && (
               <AnswersModal day={gameState.day} rows={gameState.rows} />
             )}
