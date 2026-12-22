@@ -14,6 +14,7 @@ import {
 } from 'firebase/firestore';
 import { db, handleFirestoreError, OperationType } from './firebase';
 import type { GameState } from './gameGlobals';
+import { billing, type EntitlementStatus } from './premium';
 
 export interface UserProfile {
   ownerId: string;
@@ -25,10 +26,7 @@ export interface UserProfile {
   totalRuns: number;
 }
 
-export interface EntitlementStatus {
-  tier: string;
-  features: string[];
-}
+export type { EntitlementStatus } from './premium';
 
 export interface RunRecord {
   id: string;
@@ -176,23 +174,10 @@ export async function ensureProfile(user: User): Promise<UserProfile> {
   return profilePromise;
 }
 
-export async function loadEntitlements(uid: string): Promise<EntitlementStatus> {
-  const path = `users/${uid}/entitlements/status`;
-  try {
-    const snap = await getDoc(doc(db, 'users', uid, 'entitlements', 'status'));
-    if (!snap.exists()) return { tier: 'free', features: [] };
-    const data = snap.data();
-    return {
-      tier: typeof data.tier === 'string' ? data.tier : 'free',
-      features: Array.isArray(data.features) ? data.features.slice(0, 20).map(String) : [],
-    };
-  } catch (error) {
-    const msg = error instanceof Error ? error.message : String(error);
-    if (!msg.includes('permission') && !msg.includes('PERMISSION_DENIED')) {
-      handleFirestoreError(error, OperationType.GET, path);
-    }
-    return { tier: 'free', features: [] };
-  }
+export async function loadEntitlements(user: User): Promise<EntitlementStatus> {
+  const status = await billing<EntitlementStatus>(user, 'status');
+  if (!Array.isArray(status.features)) throw new Error('The account service is unavailable. Please try again.');
+  return status;
 }
 
 export async function loadRecentRuns(uid: string): Promise<RunRecord[]> {
@@ -260,7 +245,9 @@ export async function saveCompletedRun(
     }
   }
 
-  const runSig = `${user.uid}:${dayKey}:${distance}:${counts.common}${counts.uncommon}${counts.rare}${counts.mythic}${counts.legendary}:${bestAnswer}`;
+    const runSig = runState.roundId
+      ? `${user.uid}:${runState.roundId}`
+      : `${user.uid}:${dayKey}:${distance}:${counts.common}${counts.uncommon}${counts.rare}${counts.mythic}${counts.legendary}:${bestAnswer}`;
   if (lastSyncedKey === runSig) return null;
 
   savingRun = true;

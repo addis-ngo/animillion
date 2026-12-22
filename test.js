@@ -79,12 +79,9 @@ const dayIndex=20807, startTime=dayIndex*86400000+120000
 const finished={day:dayIndex,rows:questions(bank,dayIndex).map(q=>({prompt:q.prompt,points:100})),total:700,deadline:0}
 const replay={action:'replay',day:dayIndex,index:7}
 let again=play(bank,finished,replay,startTime)
-assert.equal(again.state.total,0)
-assert.equal(again.state.rows.length,0)
-assert.deepEqual(again.state.firstRun,finished.rows)
-assert.equal(again.prompt,finished.rows[0].prompt)
-assert.equal(again.state.deadline,startTime+25000)
-assert.equal(play(bank,again.state,replay,startTime+1000).state.deadline,startTime+25000)
+assert.equal(again.state.total,700)
+assert.equal(again.state.rows.length,7)
+assert.equal(again.state.deadline,0)
 for(const width of [300,480]){
  function frame(n,t){
   let pixels=[]

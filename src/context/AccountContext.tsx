@@ -6,6 +6,7 @@ import {
   type User,
 } from 'firebase/auth';
 import { auth, googleProvider } from '../lib/firebase';
+import { billing, type EntitlementStatus as BillingStatus } from '../lib/premium';
 import {
   ensureProfile,
   friendlyAccountError,
@@ -32,6 +33,9 @@ interface AccountContextValue {
   user: AccountUserSummary | null;
   profile: UserProfile | null;
   entitlements: EntitlementStatus;
+  entitlementsReady: boolean;
+  billingError: string;
+  checkoutNotice: string;
   runs: RunRecord[];
   busy: boolean;
   error: string;
@@ -49,6 +53,10 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
   const [firebaseUser, setFirebaseUser] = useState<User | null>(null);
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [entitlements, setEntitlements] = useState<EntitlementStatus>({ tier: 'free', features: [] });
+  const [entitlementsReady, setEntitlementsReady] = useState(false);
+  const [billingError, setBillingError] = useState('');
+  const [checkoutNotice, setCheckoutNotice] = useState('');
+  const checkoutHandled = useRef('');
   const [runs, setRuns] = useState<RunRecord[]>([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -65,6 +73,8 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     if (!user) {
       setProfile(null);
       setEntitlements({ tier: 'free', features: [] });
+      setEntitlementsReady(true);
+      setBillingError('');
       setRuns([]);
       setSyncNote('');
       setBusy(false);
@@ -73,18 +83,27 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     setBusy(true);
     setError('');
     try {
+      const status = await loadEntitlements(user);
+      if (auth.currentUser?.uid !== user.uid) return;
+      setEntitlements(status);
+      setBillingError('');
+    } catch (err) {
+      if (auth.currentUser?.uid !== user.uid) return;
+      setEntitlements({ tier: 'free', features: [] });
+      setBillingError(err instanceof Error ? err.message : 'Upgrades are unavailable right now.');
+    } finally {
+      if (auth.currentUser?.uid === user.uid) setEntitlementsReady(true);
+    }
+    try {
       const p = await ensureProfile(user);
-      const [ent, recent] = await Promise.all([
-        loadEntitlements(user.uid),
-        loadRecentRuns(user.uid),
-      ]);
+      const recent = await loadRecentRuns(user.uid);
+      if (auth.currentUser?.uid !== user.uid) return;
       setProfile(p);
-      setEntitlements(ent);
       setRuns(recent);
     } catch (err) {
-      setError(friendlyAccountError(err, 'Could not load your account right now.'));
+      if (auth.currentUser?.uid === user.uid) setError(friendlyAccountError(err, 'Could not load your account right now.'));
     } finally {
-      setBusy(false);
+      if (auth.currentUser?.uid === user.uid) setBusy(false);
     }
   }, []);
 
@@ -92,10 +111,49 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     const unsub = onAuthStateChanged(auth, (user) => {
       setFirebaseUser(user);
       setReady(true);
+      setEntitlementsReady(false);
+      setEntitlements({ tier: 'free', features: [] });
+      setBillingError('');
       void hydrateUser(user);
     });
     return unsub;
   }, [hydrateUser]);
+
+  useEffect(() => {
+    if (!ready || !entitlementsReady) return;
+    const url = new URL(window.location.href);
+    const outcome = url.searchParams.get('upgrade');
+    if (!outcome) return;
+    const clear = () => {
+      url.searchParams.delete('upgrade');
+      url.searchParams.delete('session_id');
+      window.history.replaceState({}, '', url);
+    };
+    if (outcome === 'cancelled') {
+      setCheckoutNotice('Checkout cancelled. No purchase was made.');
+      clear();
+      return;
+    }
+    const sessionId = url.searchParams.get('session_id');
+    if (outcome !== 'success' || !sessionId) return;
+    if (!firebaseUser) {
+      setCheckoutNotice('Sign in to the account used at checkout to confirm your purchase.');
+      return;
+    }
+    const attempt = sessionId + ':' + firebaseUser.uid;
+    if (checkoutHandled.current === attempt) return;
+    checkoutHandled.current = attempt;
+    setCheckoutNotice('Confirming your purchase…');
+    void billing<BillingStatus>(firebaseUser, 'confirm', { sessionId }).then((status) => {
+      if (auth.currentUser?.uid !== firebaseUser.uid) return;
+      setEntitlements(status);
+      setBillingError('');
+      setCheckoutNotice('Anime Krillion Unlimited is active.');
+      clear();
+    }).catch((err: unknown) => {
+      setCheckoutNotice(err instanceof Error ? err.message : 'Could not confirm your purchase. Refresh to try again.');
+    });
+  }, [ready, entitlementsReady, firebaseUser]);
 
   const signIn = useCallback(async () => {
     setBusy(true);
@@ -170,6 +228,9 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
         user: userSummary,
         profile,
         entitlements,
+        entitlementsReady,
+        billingError,
+        checkoutNotice,
         runs,
         busy,
         error,
