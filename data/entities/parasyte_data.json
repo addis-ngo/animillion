@@ -131,10 +131,6 @@
     "name": "Ryoko Tamiya",
     "aliases": []
   },
-  "parasyte-ryouko-tamiya": {
-    "name": "Ryouko Tamiya",
-    "aliases": []
-  },
   "parasyte-sasaki": {
     "name": "Sasaki",
     "aliases": []
@@ -193,10 +189,6 @@
   },
   "parasyte-yuko-tachikawa": {
     "name": "Yuko Tachikawa",
-    "aliases": []
-  },
-  "parasyte-yuuko-tachikawa": {
-    "name": "Yuuko Tachikawa",
     "aliases": []
   }
 }

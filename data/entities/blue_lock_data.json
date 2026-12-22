@@ -119,10 +119,6 @@
       "Hyoma"
     ]
   },
-  "blue-lock-hyouma-chigiri": {
-    "name": "Hyouma Chigiri",
-    "aliases": []
-  },
   "blue-lock-hyuuga-koshiba": {
     "name": "Hyuuga Koshiba",
     "aliases": []
@@ -363,10 +359,6 @@
       "Seishiro"
     ]
   },
-  "blue-lock-seishirou-nagi": {
-    "name": "Seishirou Nagi",
-    "aliases": []
-  },
   "blue-lock-shingen-tanaka": {
     "name": "Shingen Tanaka",
     "aliases": []
@@ -477,10 +469,6 @@
   },
   "blue-lock-yukio-ishikari": {
     "name": "Yukio Ishikari",
-    "aliases": []
-  },
-  "blue-lock-yuudai-imamura": {
-    "name": "Yuudai Imamura",
     "aliases": []
   },
   "blue-lock-yuujin-koshinaka": {

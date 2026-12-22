@@ -229,10 +229,6 @@
       "Honsho Chizuru"
     ]
   },
-  "bleach-chizuru-honshou": {
-    "name": "Chizuru Honshou",
-    "aliases": []
-  },
   "choe-neng-poww": {
     "name": "Choe Neng Poww",
     "aliases": [
@@ -481,10 +477,6 @@
       "Okikiba Genshiro"
     ]
   },
-  "bleach-genshirou-okikiba": {
-    "name": "Genshirou Okikiba",
-    "aliases": []
-  },
   "gerard-valkyrie": {
     "name": "Gerard Valkyrie",
     "aliases": [
@@ -597,10 +589,6 @@
       "Ushoda Hachigen"
     ]
   },
-  "bleach-hachigen-ushouda": {
-    "name": "Hachigen Ushouda",
-    "aliases": []
-  },
   "bleach-hagimichi-ukitake": {
     "name": "Hagimichi Ukitake",
     "aliases": []
@@ -628,10 +616,6 @@
       "Yamada Hanataro"
     ]
   },
-  "bleach-hanatarou-yamada": {
-    "name": "Hanatarou Yamada",
-    "aliases": []
-  },
   "bleach-hanza-nukui": {
     "name": "Hanza Nukui",
     "aliases": []
@@ -650,10 +634,6 @@
       "Harunobu",
       "Ogido Harunobu"
     ]
-  },
-  "bleach-harunobu-ogidou": {
-    "name": "Harunobu Ogidou",
-    "aliases": []
   },
   "bleach-harutoki-ide": {
     "name": "Harutoki Ide",
@@ -901,10 +881,6 @@
       "Jidanbo"
     ]
   },
-  "bleach-jidanbou-ikkanzaka": {
-    "name": "Jidanbou Ikkanzaka",
-    "aliases": []
-  },
   "bleach-jin-kariya": {
     "name": "Jin Kariya",
     "aliases": []
@@ -943,10 +919,6 @@
       "Ukitake Jushiro"
     ]
   },
-  "bleach-juushirou-ukitake": {
-    "name": "Juushirou Ukitake",
-    "aliases": []
-  },
   "bleach-juuzou-ukitake": {
     "name": "Juuzou Ukitake",
     "aliases": []
@@ -984,10 +956,6 @@
       "Tosen Kaname"
     ]
   },
-  "bleach-kaname-tousen": {
-    "name": "Kaname Tousen",
-    "aliases": []
-  },
   "bleach-kanan-ogura": {
     "name": "Kanan Ogura",
     "aliases": []
@@ -1019,10 +987,6 @@
     "aliases": [
       "Katen Kyokotsu: Karamatsu Shinju"
     ]
-  },
-  "bleach-katen-kyoukotsu": {
-    "name": "Katen Kyoukotsu",
-    "aliases": []
   },
   "bleach-kazeshini": {
     "name": "Kazeshini",
@@ -1169,14 +1133,6 @@
     "name": "Kuroud",
     "aliases": []
   },
-  "bleach-kuugo-ginjou": {
-    "name": "Kuugo Ginjou",
-    "aliases": []
-  },
-  "bleach-kuukaku-shiba": {
-    "name": "Kuukaku Shiba",
-    "aliases": []
-  },
   "bleach-kuzuryuu": {
     "name": "Kuzuryuu",
     "aliases": []
@@ -1225,10 +1181,6 @@
       "Lisa",
       "Yadomaru Lisa"
     ]
-  },
-  "bleach-lisa-yadoumaru": {
-    "name": "Lisa Yadoumaru",
-    "aliases": []
   },
   "loly-aivirrne": {
     "name": "Loly Aivirrne",
@@ -1301,10 +1253,6 @@
       "Makizo"
     ]
   },
-  "bleach-makizou-aramaki": {
-    "name": "Makizou Aramaki",
-    "aliases": []
-  },
   "bleach-makoto-kibune": {
     "name": "Makoto Kibune",
     "aliases": []
@@ -1319,10 +1267,6 @@
       "Marechiyo",
       "Omaeda Marechiyo"
     ]
-  },
-  "bleach-marechiyo-oomaeda": {
-    "name": "Marechiyo Oomaeda",
-    "aliases": []
   },
   "bleach-mareyo-oomaeda": {
     "name": "Mareyo Oomaeda",
@@ -1626,10 +1570,6 @@
     "name": "Oscar Joaquin Dela Rossa",
     "aliases": []
   },
-  "bleach-ouetsu-nimaiya": {
-    "name": "Ouetsu Nimaiya",
-    "aliases": []
-  },
   "bleach-ouko-yushima": {
     "name": "Ouko Yushima",
     "aliases": []
@@ -1760,10 +1700,6 @@
     "name": "Roka Paramia",
     "aliases": []
   },
-  "bleach-roujuurou-otoribashi": {
-    "name": "Roujuurou Otoribashi",
-    "aliases": []
-  },
   "royd-lloyd": {
     "name": "Royd Lloyd",
     "aliases": [
@@ -1802,10 +1738,6 @@
       "Ryo"
     ]
   },
-  "bleach-ryou-kunieda": {
-    "name": "Ryou Kunieda",
-    "aliases": []
-  },
   "bleach-ryou-utagawa": {
     "name": "Ryou Utagawa",
     "aliases": []
@@ -1829,14 +1761,6 @@
       "Ryunosuke",
       "Yuki Ryunosuke"
     ]
-  },
-  "bleach-ryuuken-ishida": {
-    "name": "Ryuuken Ishida",
-    "aliases": []
-  },
-  "bleach-ryuunosuke-yuki": {
-    "name": "Ryuunosuke Yuki",
-    "aliases": []
   },
   "bleach-ryuusei-kenzaki": {
     "name": "Ryuusei Kenzaki",
@@ -1924,10 +1848,6 @@
       "Kotsubaki Sentaro",
       "Sentaro"
     ]
-  },
-  "bleach-sentarou-kotsubaki": {
-    "name": "Sentarou Kotsubaki",
-    "aliases": []
   },
   "shawlong-koufang": {
     "name": "Shawlong Koufang",
@@ -2053,14 +1973,6 @@
     "name": "Shuu Kannogi",
     "aliases": []
   },
-  "bleach-shuuhei-hisagi": {
-    "name": "Shuuhei Hisagi",
-    "aliases": []
-  },
-  "bleach-shuukurou-tsukishima": {
-    "name": "Shuukurou Tsukishima",
-    "aliases": []
-  },
   "bleach-shuusuke-amagai": {
     "name": "Shuusuke Amagai",
     "aliases": []
@@ -2123,23 +2035,11 @@
       "Sosuke"
     ]
   },
-  "bleach-sougyo-no-kotowari": {
-    "name": "Sougyo no Kotowari",
-    "aliases": []
-  },
-  "bleach-souken-ishida": {
-    "name": "Souken Ishida",
-    "aliases": []
-  },
   "soul-king": {
     "name": "Soul King",
     "aliases": [
       "Reiō"
     ]
-  },
-  "bleach-sousuke-aizen": {
-    "name": "Sousuke Aizen",
-    "aliases": []
   },
   "squad-1": {
     "name": "Squad 1",
@@ -2341,10 +2241,6 @@
     "name": "Tengumaru (Bleach)",
     "aliases": []
   },
-  "bleach-tenjiirou-kirinji": {
-    "name": "Tenjiirou Kirinji",
-    "aliases": []
-  },
   "tenjiro-kirinji": {
     "name": "Tenjiro Kirinji",
     "aliases": [
@@ -2440,10 +2336,6 @@
     "name": "Touba",
     "aliases": []
   },
-  "bleach-toushirou-hitsugaya": {
-    "name": "Toushirou Hitsugaya",
-    "aliases": []
-  },
   "trepadora": {
     "name": "Trepadora (Bleach)",
     "aliases": []
@@ -2494,10 +2386,6 @@
       "Ishida Uryu",
       "Uryu"
     ]
-  },
-  "bleach-uryuu-ishida": {
-    "name": "Uryuu Ishida",
-    "aliases": []
   },
   "bleach-verona": {
     "name": "Verona",
@@ -2593,10 +2481,6 @@
       "Yoruichi"
     ]
   },
-  "bleach-yoruichi-shihouin": {
-    "name": "Yoruichi Shihouin",
-    "aliases": []
-  },
   "bleach-yoshi": {
     "name": "Yoshi",
     "aliases": []
@@ -2628,10 +2512,6 @@
       "Ayasegawa Yumichika",
       "Yumichika"
     ]
-  },
-  "bleach-yuuichi-shibata": {
-    "name": "Yuuichi Shibata",
-    "aliases": []
   },
   "bleach-yuushirou-sakimune-shihouin": {
     "name": "Yuushirou Sakimune Shihouin",

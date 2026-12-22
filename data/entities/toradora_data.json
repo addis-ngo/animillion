@@ -19,10 +19,6 @@
     "name": "Koji Haruta",
     "aliases": []
   },
-  "toradora-kouji-haruta": {
-    "name": "Kouji Haruta",
-    "aliases": []
-  },
   "toradora-kouta-tomiie": {
     "name": "Kouta Tomiie",
     "aliases": []
@@ -55,14 +51,6 @@
     "name": "Ryuji Takasu",
     "aliases": []
   },
-  "toradora-ryuuji-takasu": {
-    "name": "Ryuuji Takasu",
-    "aliases": []
-  },
-  "toradora-sakura-kano": {
-    "name": "Sakura Kano",
-    "aliases": []
-  },
   "toradora-sakura-kanou": {
     "name": "Sakura Kanou",
     "aliases": []
@@ -81,10 +69,6 @@
   },
   "toradora-sumire-kano": {
     "name": "Sumire Kano",
-    "aliases": []
-  },
-  "toradora-sumire-kanou": {
-    "name": "Sumire Kanou",
     "aliases": []
   },
   "toradora-taiga-aisaka": {
@@ -109,10 +93,6 @@
   },
   "toradora-yuu-aisaka": {
     "name": "Yuu Aisaka",
-    "aliases": []
-  },
-  "toradora-yuusaku-kitamura": {
-    "name": "Yuusaku Kitamura",
     "aliases": []
   }
 }

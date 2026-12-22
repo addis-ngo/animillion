@@ -536,10 +536,6 @@
     "name": "Gosunkugi",
     "aliases": []
   },
-  "naruto-gouzu": {
-    "name": "Gouzu",
-    "aliases": []
-  },
   "naruto-gozu": {
     "name": "Gozu",
     "aliases": []
@@ -630,10 +626,6 @@
       "Hayate"
     ]
   },
-  "naruto-hayate-gekkou": {
-    "name": "Hayate Gekkou",
-    "aliases": []
-  },
   "naruto-heiji": {
     "name": "Heiji",
     "aliases": []
@@ -668,10 +660,6 @@
       "Hinata",
       "Hyuga Hinata"
     ]
-  },
-  "naruto-hinata-hyuuga": {
-    "name": "Hinata Hyuuga",
-    "aliases": []
   },
   "naruto-hinoe": {
     "name": "Hinoe",
@@ -1565,10 +1553,6 @@
       "Neji"
     ]
   },
-  "naruto-neji-hyuuga": {
-    "name": "Neji Hyuuga",
-    "aliases": []
-  },
   "naruto-nekobaa": {
     "name": "Nekobaa",
     "aliases": []
@@ -1921,10 +1905,6 @@
   },
   "naruto-shii": {
     "name": "Shii",
-    "aliases": []
-  },
-  "naruto-shiin": {
-    "name": "Shiin",
     "aliases": []
   },
   "naruto-shikaku-nara": {

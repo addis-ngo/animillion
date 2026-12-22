@@ -107,10 +107,6 @@
     "name": "Ginro",
     "aliases": []
   },
-  "dr-stone-ginrou": {
-    "name": "Ginrou",
-    "aliases": []
-  },
   "dr-stone-gozan": {
     "name": "Gozan",
     "aliases": []
@@ -141,10 +137,6 @@
   },
   "kinro": {
     "name": "Kinro",
-    "aliases": []
-  },
-  "dr-stone-kinrou": {
-    "name": "Kinrou",
     "aliases": []
   },
   "dr-stone-kirisame": {
@@ -267,10 +259,6 @@
       "Senku"
     ]
   },
-  "dr-stone-senkuu-ishigami": {
-    "name": "Senkuu Ishigami",
-    "aliases": []
-  },
   "dr-stone-shamil-volkov": {
     "name": "Shamil Volkov",
     "aliases": []
@@ -315,10 +303,6 @@
       "Taiju"
     ]
   },
-  "dr-stone-taiju-ooki": {
-    "name": "Taiju Ooki",
-    "aliases": []
-  },
   "dr-stone-tetsuken": {
     "name": "Tetsuken",
     "aliases": []
@@ -334,10 +318,6 @@
       "Shishio Tsukasa",
       "Tsukasa"
     ]
-  },
-  "dr-stone-tsukasa-shishiou": {
-    "name": "Tsukasa Shishiou",
-    "aliases": []
   },
   "dr-stone-turquoise": {
     "name": "Turquoise",

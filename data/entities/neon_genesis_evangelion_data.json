@@ -5,20 +5,12 @@
       "Asuka"
     ]
   },
-  "neon-genesis-evangelion-asuka-langley-souryuu": {
-    "name": "Asuka Langley Souryuu",
-    "aliases": []
-  },
   "gendo-ikari": {
     "name": "Gendo Ikari",
     "aliases": [
       "Gendo",
       "Ikari Gendo"
     ]
-  },
-  "neon-genesis-evangelion-gendou-ikari": {
-    "name": "Gendou Ikari",
-    "aliases": []
   },
   "kaworu-nagisa": {
     "name": "Kaworu Nagisa",
@@ -90,10 +82,6 @@
       "Kaji Ryoji",
       "Ryoji"
     ]
-  },
-  "neon-genesis-evangelion-ryouji-kaji": {
-    "name": "Ryouji Kaji",
-    "aliases": []
   },
   "neon-genesis-evangelion-shinji-ikari": {
     "name": "Shinji Ikari",

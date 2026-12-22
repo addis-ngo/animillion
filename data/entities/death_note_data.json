@@ -95,10 +95,6 @@
       "Mogi Kanzo"
     ]
   },
-  "death-note-kanzou-mogi": {
-    "name": "Kanzou Mogi",
-    "aliases": []
-  },
   "death-note-kiichiro-osoreda": {
     "name": "Kiichiro Osoreda",
     "aliases": []
@@ -266,20 +262,12 @@
       "Shuichi"
     ]
   },
-  "death-note-shuuichi-aizawa": {
-    "name": "Shuuichi Aizawa",
-    "aliases": []
-  },
   "soichiro-yagami": {
     "name": "Soichiro Yagami",
     "aliases": [
       "Soichiro",
       "Yagami Soichiro"
     ]
-  },
-  "death-note-souichirou-yagami": {
-    "name": "Souichirou Yagami",
-    "aliases": []
   },
   "death-note-stephen-loud": {
     "name": "Stephen Loud",

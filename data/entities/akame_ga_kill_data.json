@@ -23,10 +23,6 @@
     "name": "Budo",
     "aliases": []
   },
-  "akame-ga-kill-budou": {
-    "name": "Budou",
-    "aliases": []
-  },
   "akame-ga-kill-bulat": {
     "name": "Bulat",
     "aliases": []
@@ -193,10 +189,6 @@
   },
   "akame-ga-kill-seryu-ubiquitous": {
     "name": "Seryu Ubiquitous",
-    "aliases": []
-  },
-  "akame-ga-kill-seryuu-ubiquitous": {
-    "name": "Seryuu Ubiquitous",
     "aliases": []
   },
   "akame-ga-kill-sheele": {

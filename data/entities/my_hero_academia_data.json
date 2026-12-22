@@ -215,10 +215,6 @@
       "Red Riot"
     ]
   },
-  "my-hero-academia-eijirou-kirishima": {
-    "name": "Eijirou Kirishima",
-    "aliases": []
-  },
   "my-hero-academia-electoplant": {
     "name": "Electoplant",
     "aliases": []
@@ -521,10 +517,6 @@
       "Katsuki Bakugou"
     ]
   },
-  "my-hero-academia-katsuki-bakugou": {
-    "name": "Katsuki Bakugou",
-    "aliases": []
-  },
   "my-hero-academia-katsuma-shimano": {
     "name": "Katsuma Shimano",
     "aliases": []
@@ -586,10 +578,6 @@
     "name": "Komari Ikoma",
     "aliases": []
   },
-  "my-hero-academia-kouji-kouda": {
-    "name": "Kouji Kouda",
-    "aliases": []
-  },
   "my-hero-academia-koukuu-hanabata": {
     "name": "Koukuu Hanabata",
     "aliases": []
@@ -634,10 +622,6 @@
       "Jiro Kyoka",
       "Kyoka"
     ]
-  },
-  "my-hero-academia-kyouka-jirou": {
-    "name": "Kyouka Jirou",
-    "aliases": []
   },
   "my-hero-academia-kyoutoku-jirou": {
     "name": "Kyoutoku Jirou",
@@ -712,10 +696,6 @@
       "Shoji",
       "Shoji Mezo"
     ]
-  },
-  "my-hero-academia-mezou-shouji": {
-    "name": "Mezou Shouji",
-    "aliases": []
   },
   "midnight": {
     "name": "Midnight",
@@ -939,10 +919,6 @@
       "Sugarman"
     ]
   },
-  "my-hero-academia-rikidou-satou": {
-    "name": "Rikidou Satou",
-    "aliases": []
-  },
   "my-hero-academia-rikiya-katsukame": {
     "name": "Rikiya Katsukame",
     "aliases": []
@@ -1091,10 +1067,6 @@
     "name": "Shouta Aizawa",
     "aliases": []
   },
-  "my-hero-academia-shouto-todoroki": {
-    "name": "Shouto Todoroki",
-    "aliases": []
-  },
   "my-hero-academia-shuuichi-iguchi": {
     "name": "Shuuichi Iguchi",
     "aliases": []
@@ -1216,10 +1188,6 @@
     "name": "Tomura Shigaraki",
     "aliases": []
   },
-  "my-hero-academia-tooru-hagakure": {
-    "name": "Tooru Hagakure",
-    "aliases": []
-  },
   "toru-hagakure": {
     "name": "Toru Hagakure",
     "aliases": [
@@ -1321,10 +1289,6 @@
   },
   "my-hero-academia-yuu-takeyama": {
     "name": "Yuu Takeyama",
-    "aliases": []
-  },
-  "my-hero-academia-yuuga-aoyama": {
-    "name": "Yuuga Aoyama",
     "aliases": []
   },
   "my-hero-academia-yuyu-haya": {

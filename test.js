@@ -3,7 +3,8 @@ assert.equal(new Set(bank.prompts.map(q=>q.id)).size,300)
 for (const q of bank.prompts.filter(q => Number(q.id.slice(1)) >= 1)) {
  const byTier = Object.fromEntries(['common', 'uncommon', 'rare', 'mythic', 'legendary'].map(tier => [tier, q.answers.filter(answer => answer.rarity === tier).length]))
  assert.equal(byTier.legendary, 1, `${q.id} must have exactly one legendary answer`)
- assert(byTier.rare + byTier.mythic > byTier.common + byTier.uncommon + byTier.legendary, `${q.id} must favor rare and mythic answers`)
+ assert(byTier.common >= 2 && byTier.uncommon >= 2, `${q.id} needs multiple common and uncommon answers`)
+ assert(byTier.rare >= 1 && byTier.mythic >= 1, `${q.id} needs both rare and mythic answers`)
 }
 for(let q of bank.prompts){
  let keys=new Set()
@@ -14,6 +15,13 @@ for(let q of bank.prompts){
 }
 assert.equal(match(bank.prompts[0],'Ichgio').hint,'Ichigo Kurosaki')
 assert.equal(match(bank.prompts[9],'Elric').ans?.name,'Edward Elric')
+assert.equal(match(bank.prompts.find(q=>q.id==='p031'),'stanley').ans?.name,'Stanley Snyder')
+assert.equal(match(bank.prompts.find(q=>q.id==='p031'),'snyder').ans?.name,'Stanley Snyder')
+assert.equal(match(bank.prompts.find(q=>q.id==='p084'),'zangetsu').ans?.name,'Zangetsu (Bleach)')
+assert.equal(match({category:'casts',answers:[{name:'Anna Smith',aliases:[]},{name:'John Smith',aliases:[]}]},'smith').ambiguous,true)
+assert.equal(match({category:'specific',answers:[{name:'Moonblade (Bleach)',aliases:[]}]},'moonblade').ans?.name,'Moonblade (Bleach)')
+const tierTotals=bank.prompts.flatMap(q=>q.answers).reduce((totals,a)=>(totals[a.rarity]++,totals),{common:0,uncommon:0,rare:0,mythic:0,legendary:0})
+assert(tierTotals.rare+tierTotals.mythic>tierTotals.common+tierTotals.uncommon+tierTotals.legendary)
 let last=[]
 for(let day=20807;day<20907;day++){
  let qs=questions(bank,day),ids=qs.map(q=>q.id)

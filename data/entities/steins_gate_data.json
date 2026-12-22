@@ -107,10 +107,6 @@
       "Moeka"
     ]
   },
-  "steins-gate-moeka-kiryuu": {
-    "name": "Moeka Kiryuu",
-    "aliases": []
-  },
   "nae-tennouji": {
     "name": "Nae Tennouji",
     "aliases": [
@@ -187,10 +183,6 @@
   },
   "steins-gate-yukitaka-akiha": {
     "name": "Yukitaka Akiha",
-    "aliases": []
-  },
-  "steins-gate-yuugo-tennouji": {
-    "name": "Yuugo Tennouji",
     "aliases": []
   }
 }

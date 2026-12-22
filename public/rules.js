@@ -9,14 +9,32 @@ return M[a.length][b.length]}
 function match(q,input){
 let a=norm(input),min=4,best=null
 if(!a)return {}
-for(let ans of q.answers)for(let word of [ans.name,...ans.aliases]){
-let b=norm(word);if(a===b)return {ans}
+const canonical=new Set(),alias=new Set(),bareMatches=new Set(),short=new Set()
+const person=q.category==='casts'||q.category==='specific'&&/member|captain|student|hero|hashira|homunculus|alchemist|espada/i.test(q.prompt)
+for(let ans of q.answers){
+ const words=[ans.name,...ans.aliases]
+ for(let index=0;index<words.length;index++){
+let word=words[index],b=norm(word);if(a===b)(index===0?canonical:alias).add(ans)
+const bare=word.replace(/\s*\([^)]*\)\s*$/u,'')
+if(bare!==word&&a===norm(bare))bareMatches.add(ans)
 let len=Math.min(a.length,b.length),cap=len<4?0:len<8?1:len<13?2:3
 if(!cap||absDiff(a.length,b.length)>cap)continue
 let n=edits(a,b)
 if(n>cap||n*4>Math.max(a.length,b.length))continue
 if(n<min){min=n;best=ans.name}else if(n===min&&best!==ans.name)best=null
 }
+ if(person&&a.length>=3){
+  const parts=ans.name.replace(/\s*\([^)]*\)\s*$/u,'').split(/[\s-]+/u)
+  if(parts.length>1&&parts.some(part=>norm(part)===a))short.add(ans)
+ }
+}
+if(canonical.size===1)return {ans:[...canonical][0]}
+if(canonical.size>1)return {ambiguous:true}
+if(alias.size===1)return {ans:[...alias][0]}
+if(alias.size>1)return {ambiguous:true}
+if(bareMatches.size===1)return {ans:[...bareMatches][0]}
+if(bareMatches.size>1||short.size>1)return {ambiguous:true}
+if(short.size===1)return {ans:[...short][0]}
 return {hint:best,ambiguous:!best&&min<4}}
 function absDiff(x,y){return Math.abs(x-y)}
 function questions(bank,day){

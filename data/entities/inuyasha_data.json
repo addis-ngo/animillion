@@ -231,10 +231,6 @@
     "name": "Hosenki I",
     "aliases": []
   },
-  "inuyasha-hosenki-ii": {
-    "name": "Hosenki II",
-    "aliases": []
-  },
   "inuyasha-hoshiyomi": {
     "name": "Hoshiyomi",
     "aliases": []
@@ -357,10 +353,6 @@
   },
   "kikyo": {
     "name": "Kikyo",
-    "aliases": []
-  },
-  "inuyasha-kikyou": {
-    "name": "Kikyou",
     "aliases": []
   },
   "inuyasha-kinka": {
@@ -527,16 +519,8 @@
     "name": "Muso",
     "aliases": []
   },
-  "inuyasha-musou": {
-    "name": "Musou",
-    "aliases": []
-  },
   "myoga": {
     "name": "Myoga",
-    "aliases": []
-  },
-  "inuyasha-myouga": {
-    "name": "Myouga",
     "aliases": []
   },
   "inuyasha-nagasaki-hitomi": {
@@ -715,10 +699,6 @@
     "name": "Sesshomaru",
     "aliases": []
   },
-  "inuyasha-sesshoumaru": {
-    "name": "Sesshoumaru",
-    "aliases": []
-  },
   "inuyasha-seukichi": {
     "name": "Seukichi",
     "aliases": []
@@ -753,10 +733,6 @@
   },
   "inuyasha-shiori": {
     "name": "Shiori",
-    "aliases": []
-  },
-  "shippo": {
-    "name": "Shippo",
     "aliases": []
   },
   "inuyasha-shippou": {
