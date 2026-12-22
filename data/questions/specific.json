@@ -1,0 +1,944 @@
+[
+  {
+    "id": "p081",
+    "category": "specific",
+    "prompt": "Name a member of the Straw Hat crew through Wano.",
+    "answers": {
+      "common": [
+        "monkey-d-luffy",
+        "roronoa-zoro"
+      ],
+      "uncommon": [
+        "nami",
+        "sanji"
+      ],
+      "rare": [
+        "tony-tony-chopper",
+        "nico-robin"
+      ],
+      "mythic": [
+        "usopp",
+        "brook"
+      ],
+      "legendary": [
+        "franky",
+        "jinbe"
+      ]
+    },
+    "aliasOverrides": {
+      "tony-tony-chopper": [
+        "Chopper"
+      ],
+      "franky": [
+        "Cutty Flam"
+      ],
+      "jinbe": [
+        "Jimbei",
+        "Jinbei"
+      ]
+    }
+  },
+  {
+    "id": "p082",
+    "category": "specific",
+    "prompt": "Name a One Piece Devil Fruit in English or Japanese.",
+    "answers": {
+      "common": [
+        "gum-gum-fruit",
+        "flame-flame-fruit"
+      ],
+      "uncommon": [
+        "op-op-fruit",
+        "dark-dark-fruit"
+      ],
+      "rare": [
+        "tremor-tremor-fruit",
+        "flower-flower-fruit"
+      ],
+      "mythic": [
+        "sand-sand-fruit",
+        "ice-ice-fruit"
+      ],
+      "legendary": [
+        "soap-soap-fruit",
+        "door-door-fruit"
+      ]
+    }
+  },
+  {
+    "id": "p083",
+    "category": "specific",
+    "prompt": "Name a destination visited by the Straw Hats.",
+    "answers": {
+      "common": [
+        "wano",
+        "dressrosa"
+      ],
+      "uncommon": [
+        "whole-cake-island",
+        "skypiea",
+        "alabasta",
+        "fish-man-island",
+        "thriller-bark",
+        "enies-lobby"
+      ],
+      "rare": [
+        "water-7",
+        "drum-island",
+        "zou",
+        "egghead",
+        "arlong-park",
+        "loguetown"
+      ],
+      "mythic": [
+        "sabaody-archipelago",
+        "little-garden"
+      ],
+      "legendary": [
+        "long-ring-long-land",
+        "jaya"
+      ]
+    }
+  },
+  {
+    "id": "p084",
+    "category": "specific",
+    "prompt": "Name a Bleach Zanpakuto by its own name.",
+    "answers": {
+      "common": [
+        "zangetsu",
+        "senbonzakura"
+      ],
+      "uncommon": [
+        "kyoka-suigetsu",
+        "hyorinmaru",
+        "ryujin-jakka",
+        "katen-kyokotsu",
+        "minazuki",
+        "nozarashi"
+      ],
+      "rare": [
+        "sode-no-shirayuki",
+        "zabimaru"
+      ],
+      "mythic": [
+        "benihime",
+        "shinso"
+      ],
+      "legendary": [
+        "wabisuke",
+        "tobiume"
+      ]
+    }
+  },
+  {
+    "id": "p085",
+    "category": "specific",
+    "prompt": "Name an Espada in Bleach including former members.",
+    "answers": {
+      "common": [
+        "ulquiorra-cifer",
+        "grimmjow-jaegerjaquez"
+      ],
+      "uncommon": [
+        "coyote-starrk",
+        "nelliel-tu-odelschwanck",
+        "luppi-antenor",
+        "yammy-llargo"
+      ],
+      "rare": [
+        "tier-harribel",
+        "nnoitra-gilga"
+      ],
+      "mythic": [
+        "baraggan-louisenbairn",
+        "szayelaporro-granz"
+      ],
+      "legendary": [
+        "zommari-rureaux",
+        "aaroniero-arruruerie"
+      ]
+    },
+    "aliasOverrides": {
+      "ulquiorra-cifer": [
+        "Ulquiorra Schiffer",
+        "Cifer Ulquiorra",
+        "Ulquiorra",
+        "Cifer"
+      ],
+      "coyote-starrk": [
+        "Stark",
+        "Starrk Coyote",
+        "Starrk"
+      ],
+      "nelliel-tu-odelschwanck": [
+        "Nel",
+        "Nelliel"
+      ],
+      "tier-harribel": [
+        "Halibel",
+        "Harribel"
+      ],
+      "baraggan-louisenbairn": [
+        "Barragan",
+        "Louisenbairn Baraggan",
+        "Baraggan",
+        "Louisenbairn"
+      ]
+    }
+  },
+  {
+    "id": "p086",
+    "category": "specific",
+    "prompt": "Name a Gotei 13 captain at the start of the Soul Society arc.",
+    "answers": {
+      "common": [
+        "byakuya-kuchiki",
+        "kenpachi-zaraki",
+        "toshiro-hitsugaya"
+      ],
+      "uncommon": [
+        "sosuke-aizen",
+        "gin-ichimaru",
+        "shunsui-kyoraku"
+      ],
+      "rare": [
+        "mayuri-kurotsuchi",
+        "retsu-unohana"
+      ],
+      "mythic": [
+        "jushiro-ukitake",
+        "kaname-tosen",
+        "soi-fon"
+      ],
+      "legendary": [
+        "sajin-komamura",
+        "genryusai-yamamoto"
+      ]
+    },
+    "aliasOverrides": {
+      "byakuya-kuchiki": [
+        "Kuchiki Byakuya",
+        "Byakuya",
+        "Kuchiki"
+      ],
+      "soi-fon": [
+        "Sui Feng",
+        "Fon Soi",
+        "Soi",
+        "Fon"
+      ]
+    }
+  },
+  {
+    "id": "p087",
+    "category": "specific",
+    "prompt": "Name an original U.A. Class 1-A student.",
+    "answers": {
+      "common": [
+        "izuku-midoriya",
+        "katsuki-bakugo",
+        "shoto-todoroki",
+        "ochaco-uraraka"
+      ],
+      "uncommon": [
+        "tenya-iida",
+        "tsuyu-asui",
+        "eijiro-kirishima",
+        "momo-yaoyorozu"
+      ],
+      "rare": [
+        "denki-kaminari",
+        "fumikage-tokoyami",
+        "mina-ashido",
+        "kyoka-jiro"
+      ],
+      "mythic": [
+        "minoru-mineta",
+        "toru-hagakure",
+        "yuga-aoyama",
+        "hanta-sero"
+      ],
+      "legendary": [
+        "mashirao-ojiro",
+        "mezo-shoji",
+        "koji-koda",
+        "rikido-sato"
+      ]
+    },
+    "aliasOverrides": {
+      "ochaco-uraraka": [
+        "Uraraka",
+        "Ochako",
+        "Uravity",
+        "Uraraka Ochaco",
+        "Ochaco"
+      ],
+      "tenya-iida": [
+        "Ida",
+        "Iida Tenya",
+        "Tenya",
+        "Iida"
+      ],
+      "eijiro-kirishima": [
+        "Red Riot",
+        "Kirishima Eijiro",
+        "Eijiro",
+        "Kirishima"
+      ],
+      "momo-yaoyorozu": [
+        "Creati",
+        "Yaoyorozu Momo",
+        "Momo",
+        "Yaoyorozu"
+      ],
+      "denki-kaminari": [
+        "Chargebolt",
+        "Kaminari Denki",
+        "Denki",
+        "Kaminari"
+      ],
+      "fumikage-tokoyami": [
+        "Tsukuyomi",
+        "Tokoyami Fumikage",
+        "Fumikage",
+        "Tokoyami"
+      ],
+      "mina-ashido": [
+        "Pinky",
+        "Ashido Mina",
+        "Mina",
+        "Ashido"
+      ],
+      "kyoka-jiro": [
+        "Earphone Jack",
+        "Jiro Kyoka",
+        "Kyoka",
+        "Jiro"
+      ],
+      "minoru-mineta": [
+        "Grape Juice",
+        "Mineta Minoru",
+        "Minoru",
+        "Mineta"
+      ],
+      "toru-hagakure": [
+        "Invisible Girl",
+        "Hagakure Toru",
+        "Toru",
+        "Hagakure"
+      ],
+      "yuga-aoyama": [
+        "Can't Stop Twinkling",
+        "Aoyama Yuga",
+        "Yuga",
+        "Aoyama"
+      ],
+      "hanta-sero": [
+        "Cellophane",
+        "Sero Hanta",
+        "Hanta",
+        "Sero"
+      ],
+      "mashirao-ojiro": [
+        "Tailman",
+        "Ojiro Mashirao",
+        "Mashirao",
+        "Ojiro"
+      ],
+      "mezo-shoji": [
+        "Dupli-Arms",
+        "Shoji Mezo",
+        "Mezo",
+        "Shoji"
+      ],
+      "koji-koda": [
+        "Anima",
+        "Koda Koji",
+        "Koji",
+        "Koda"
+      ],
+      "rikido-sato": [
+        "Sugarman",
+        "Sato Rikido",
+        "Rikido",
+        "Sato"
+      ]
+    }
+  },
+  {
+    "id": "p088",
+    "category": "specific",
+    "prompt": "Name a Quirk used by an original Class 1-A student.",
+    "answers": {
+      "common": [
+        "one-for-all",
+        "explosion",
+        "half-cold-half-hot",
+        "zero-gravity"
+      ],
+      "uncommon": [
+        "engine",
+        "frog",
+        "hardening",
+        "creation"
+      ],
+      "rare": [
+        "electrification",
+        "dark-shadow",
+        "acid",
+        "earphone-jack"
+      ],
+      "mythic": [
+        "pop-off",
+        "invisibility",
+        "navel-laser",
+        "tape"
+      ],
+      "legendary": [
+        "tail",
+        "dupli-arms",
+        "anivoice",
+        "sugar-rush"
+      ]
+    }
+  },
+  {
+    "id": "p089",
+    "category": "specific",
+    "prompt": "Name a pro hero in My Hero Academia by hero name.",
+    "answers": {
+      "common": [
+        "all-might",
+        "endeavor"
+      ],
+      "uncommon": [
+        "hawks",
+        "eraser-head",
+        "mt-lady",
+        "fat-gum",
+        "gran-torino",
+        "sir-nighteye"
+      ],
+      "rare": [
+        "mirko",
+        "best-jeanist"
+      ],
+      "mythic": [
+        "present-mic",
+        "midnight"
+      ],
+      "legendary": [
+        "edgeshot",
+        "kamui-woods"
+      ]
+    },
+    "aliasOverrides": {
+      "all-might": [],
+      "eraser-head": [],
+      "mirko": [
+        "Miruko"
+      ],
+      "best-jeanist": [],
+      "present-mic": [],
+      "kamui-woods": []
+    }
+  },
+  {
+    "id": "p090",
+    "category": "specific",
+    "prompt": "Name a jutsu from Naruto.",
+    "answers": {
+      "common": [
+        "rasengan",
+        "shadow-clone-jutsu"
+      ],
+      "uncommon": [
+        "chidori",
+        "amaterasu",
+        "rasenshuriken",
+        "tsukuyomi",
+        "susanoo",
+        "kamui"
+      ],
+      "rare": [
+        "lightning-blade",
+        "summoning-jutsu",
+        "transformation-jutsu",
+        "sexy-jutsu"
+      ],
+      "mythic": [
+        "reanimation-jutsu",
+        "great-fireball-technique"
+      ],
+      "legendary": [
+        "hidden-mist-jutsu",
+        "water-prison-jutsu"
+      ]
+    }
+  },
+  {
+    "id": "p091",
+    "category": "specific",
+    "prompt": "Name an Akatsuki member from Naruto Shippuden including former members.",
+    "answers": {
+      "common": [
+        "itachi-uchiha",
+        "pain",
+        "obito-uchiha"
+      ],
+      "uncommon": [
+        "kisame-hoshigaki",
+        "deidara"
+      ],
+      "rare": [
+        "sasori",
+        "konan",
+        "hidan"
+      ],
+      "mythic": [
+        "kakuzu",
+        "zetsu"
+      ],
+      "legendary": [
+        "orochimaru",
+        "yahiko"
+      ]
+    },
+    "aliasOverrides": {
+      "pain": [
+        "Nagato"
+      ],
+      "obito-uchiha": [
+        "Tobi",
+        "Uchiha Obito",
+        "Obito"
+      ]
+    }
+  },
+  {
+    "id": "p092",
+    "category": "specific",
+    "prompt": "Name a hidden village in Naruto.",
+    "answers": {
+      "common": [
+        "konohagakure",
+        "sunagakure"
+      ],
+      "uncommon": [
+        "kirigakure",
+        "kumogakure"
+      ],
+      "rare": [
+        "iwagakure",
+        "amegakure"
+      ],
+      "mythic": [
+        "otogakure",
+        "takigakure"
+      ],
+      "legendary": [
+        "kusagakure",
+        "yugakure"
+      ]
+    }
+  },
+  {
+    "id": "p093",
+    "category": "specific",
+    "prompt": "Name a Breathing Style from Demon Slayer.",
+    "answers": {
+      "common": [
+        "water-breathing",
+        "sun-breathing",
+        "thunder-breathing"
+      ],
+      "uncommon": [
+        "flame-breathing",
+        "beast-breathing",
+        "mist-breathing"
+      ],
+      "rare": [
+        "love-breathing",
+        "sound-breathing",
+        "serpent-breathing"
+      ],
+      "mythic": [
+        "stone-breathing",
+        "wind-breathing",
+        "flower-breathing"
+      ],
+      "legendary": [
+        "insect-breathing",
+        "moon-breathing"
+      ]
+    }
+  },
+  {
+    "id": "p094",
+    "category": "specific",
+    "prompt": "Name a current or former Hashira in Demon Slayer.",
+    "answers": {
+      "common": [
+        "kyojuro-rengoku",
+        "giyu-tomioka",
+        "shinobu-kocho"
+      ],
+      "uncommon": [
+        "mitsuri-kanroji",
+        "tengen-uzui",
+        "muichiro-tokito"
+      ],
+      "rare": [
+        "sanemi-shinazugawa",
+        "obanai-iguro"
+      ],
+      "mythic": [
+        "gyomei-himejima",
+        "sakonji-urokodaki",
+        "jigoro-kuwajima"
+      ],
+      "legendary": [
+        "kanae-kocho",
+        "shinjuro-rengoku"
+      ]
+    }
+  },
+  {
+    "id": "p095",
+    "category": "specific",
+    "prompt": "Name a member of the Phantom Troupe in Hunter x Hunter including past members.",
+    "answers": {
+      "common": [
+        "chrollo-lucilfer",
+        "hisoka-morow",
+        "feitan-portor"
+      ],
+      "uncommon": [
+        "machi-komacine",
+        "shizuku-murasaki",
+        "uvogin"
+      ],
+      "rare": [
+        "nobunaga-hazama",
+        "phinks-magcub",
+        "pakunoda"
+      ],
+      "mythic": [
+        "franklin-bordeau",
+        "shalnark",
+        "bonolenov-ndongo"
+      ],
+      "legendary": [
+        "kortopi",
+        "kalluto-zoldyck"
+      ]
+    }
+  },
+  {
+    "id": "p096",
+    "category": "specific",
+    "prompt": "Name a Stand from JoJo’s Bizarre Adventure.",
+    "answers": {
+      "common": [
+        "star-platinum",
+        "the-world"
+      ],
+      "uncommon": [
+        "crazy-diamond",
+        "gold-experience"
+      ],
+      "rare": [
+        "killer-queen",
+        "king-crimson"
+      ],
+      "mythic": [
+        "silver-chariot",
+        "hierophant-green"
+      ],
+      "legendary": [
+        "moody-blues",
+        "super-fly"
+      ]
+    }
+  },
+  {
+    "id": "p097",
+    "category": "specific",
+    "prompt": "Name a Dragon Ball attack or combat technique.",
+    "answers": {
+      "common": [
+        "kamehameha",
+        "spirit-bomb"
+      ],
+      "uncommon": [
+        "final-flash",
+        "galick-gun"
+      ],
+      "rare": [
+        "special-beam-cannon",
+        "destructo-disc"
+      ],
+      "mythic": [
+        "solar-flare",
+        "big-bang-attack"
+      ],
+      "legendary": [
+        "wolf-fang-fist",
+        "tri-beam"
+      ]
+    }
+  },
+  {
+    "id": "p098",
+    "category": "specific",
+    "prompt": "Name a Pokémon from the original 151.",
+    "answers": {
+      "common": [
+        "pikachu",
+        "charizard"
+      ],
+      "uncommon": [
+        "bulbasaur",
+        "squirtle",
+        "mew",
+        "venusaur",
+        "blastoise",
+        "charmander",
+        "jigglypuff",
+        "psyduck",
+        "meowth",
+        "onix",
+        "magikarp",
+        "gyarados",
+        "ditto",
+        "dragonite",
+        "vaporeon",
+        "jolteon",
+        "flareon",
+        "raichu"
+      ],
+      "rare": [
+        "eevee",
+        "mewtwo",
+        "ivysaur",
+        "charmeleon",
+        "wartortle",
+        "butterfree",
+        "beedrill",
+        "pidgeot",
+        "rattata",
+        "arbok",
+        "vulpix",
+        "ninetales",
+        "zubat",
+        "oddish",
+        "diglett",
+        "growlithe",
+        "arcanine",
+        "abra",
+        "alakazam",
+        "machamp",
+        "geodude",
+        "slowpoke",
+        "gastly",
+        "haunter",
+        "cubone",
+        "scyther",
+        "lapras",
+        "articuno",
+        "zapdos",
+        "moltres",
+        "dratini"
+      ],
+      "mythic": [
+        "snorlax",
+        "gengar",
+        "caterpie",
+        "metapod",
+        "weedle",
+        "kakuna",
+        "pidgey",
+        "pidgeotto",
+        "raticate",
+        "spearow",
+        "fearow",
+        "ekans",
+        "sandshrew",
+        "sandslash",
+        "nidoran-female",
+        "nidorina",
+        "nidoqueen",
+        "nidoran-male",
+        "nidorino",
+        "nidoking",
+        "clefairy",
+        "clefable",
+        "wigglytuff",
+        "golbat",
+        "gloom",
+        "vileplume",
+        "paras",
+        "dugtrio",
+        "persian",
+        "golduck",
+        "mankey",
+        "primeape",
+        "poliwag",
+        "poliwhirl",
+        "poliwrath",
+        "kadabra",
+        "machop",
+        "machoke",
+        "bellsprout",
+        "victreebel",
+        "tentacool",
+        "graveler",
+        "golem",
+        "ponyta",
+        "rapidash",
+        "slowbro",
+        "magnemite",
+        "magneton",
+        "doduo",
+        "seel",
+        "muk",
+        "shellder",
+        "cloyster",
+        "drowzee",
+        "hypno",
+        "krabby",
+        "voltorb",
+        "electrode",
+        "exeggutor",
+        "marowak",
+        "hitmonlee",
+        "hitmonchan",
+        "lickitung",
+        "koffing",
+        "weezing",
+        "rhyhorn",
+        "rhydon",
+        "chansey",
+        "kangaskhan",
+        "horsea",
+        "goldeen",
+        "staryu",
+        "starmie",
+        "mr-mime",
+        "jynx",
+        "electabuzz",
+        "magmar",
+        "pinsir",
+        "tauros",
+        "porygon",
+        "omanyte",
+        "kabuto",
+        "aerodactyl",
+        "dragonair"
+      ],
+      "legendary": [
+        "farfetchd",
+        "tangela",
+        "parasect",
+        "venonat",
+        "venomoth",
+        "weepinbell",
+        "tentacruel",
+        "dodrio",
+        "dewgong",
+        "grimer",
+        "kingler",
+        "exeggcute",
+        "seadra",
+        "seaking",
+        "omastar",
+        "kabutops"
+      ]
+    }
+  },
+  {
+    "id": "p099",
+    "category": "specific",
+    "prompt": "Name a Pokémon type from the original Generation I games.",
+    "answers": {
+      "common": [
+        "fire-type",
+        "water-type",
+        "grass-type"
+      ],
+      "uncommon": [
+        "electric-type",
+        "psychic-type",
+        "dragon-type"
+      ],
+      "rare": [
+        "normal-type",
+        "flying-type",
+        "ice-type"
+      ],
+      "mythic": [
+        "ground-type",
+        "rock-type",
+        "fighting-type"
+      ],
+      "legendary": [
+        "ghost-type",
+        "poison-type",
+        "bug-type"
+      ]
+    }
+  },
+  {
+    "id": "p100",
+    "category": "specific",
+    "prompt": "Name a homunculus or State Alchemist from Fullmetal Alchemist Brotherhood.",
+    "answers": {
+      "common": [
+        "edward-elric",
+        "roy-mustang",
+        "greed"
+      ],
+      "uncommon": [
+        "envy",
+        "lust"
+      ],
+      "rare": [
+        "wrath",
+        "gluttony",
+        "pride"
+      ],
+      "mythic": [
+        "sloth",
+        "solf-j-kimblee"
+      ],
+      "legendary": [
+        "alex-louis-armstrong",
+        "shou-tucker"
+      ]
+    },
+    "aliasOverrides": {
+      "edward-elric": [
+        "Fullmetal Alchemist",
+        "Elric Edward",
+        "Edward",
+        "Elric"
+      ],
+      "roy-mustang": [
+        "Flame Alchemist",
+        "Mustang Roy",
+        "Roy",
+        "Mustang"
+      ],
+      "pride": [
+        "Selim Bradley"
+      ],
+      "solf-j-kimblee": [
+        "Kimblee"
+      ],
+      "alex-louis-armstrong": [
+        "Armstrong"
+      ]
+    }
+  }
+]

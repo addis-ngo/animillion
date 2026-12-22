@@ -1,0 +1,663 @@
+[
+  {
+    "id": "p041",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with A. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "attack-on-titan",
+        "akira"
+      ],
+      "uncommon": [
+        "a-silent-voice",
+        "assassination-classroom"
+      ],
+      "rare": [
+        "another",
+        "angel-beats",
+        "afro-samurai"
+      ],
+      "mythic": [
+        "a-certain-magical-index",
+        "aria-the-animation",
+        "akb0048",
+        "aggretsuko"
+      ],
+      "legendary": [
+        "astra-lost-in-space",
+        "acca-13-territory-inspection-dept",
+        "antique-bakery",
+        "animation-runner-kuromi"
+      ]
+    }
+  },
+  {
+    "id": "p042",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with B. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "bleach",
+        "black-clover",
+        "bocchi-the-rock",
+        "boruto",
+        "bakuman"
+      ],
+      "uncommon": [
+        "blue-lock",
+        "berserk",
+        "bungo-stray-dogs",
+        "beastars"
+      ],
+      "rare": [
+        "black-butler",
+        "blue-exorcist"
+      ],
+      "mythic": [
+        "baccano",
+        "banana-fish",
+        "blood",
+        "basilisk"
+      ],
+      "legendary": [
+        "barakamon",
+        "bokurano",
+        "beck-mongolian-chop-squad",
+        "blue-giant",
+        "beautiful-bones-sakurakos-investigation"
+      ]
+    }
+  },
+  {
+    "id": "p043",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with C. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "chainsaw-man",
+        "cowboy-bebop"
+      ],
+      "uncommon": [
+        "code-geass",
+        "clannad",
+        "campfire-cooking-in-another-world-with-my-absurd-skill",
+        "cardcaptor-sakura"
+      ],
+      "rare": [
+        "charlotte",
+        "cyberpunk-edgerunners",
+        "call-of-the-night",
+        "children-who-chase-lost-voices",
+        "cells-at-work"
+      ],
+      "mythic": [
+        "claymore",
+        "chobits",
+        "carole-tuesday",
+        "comic-girls"
+      ],
+      "legendary": [
+        "casshern-sins",
+        "canaan",
+        "chihayafuru",
+        "corrector-yui"
+      ]
+    }
+  },
+  {
+    "id": "p044",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with D. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "death-note",
+        "demon-slayer",
+        "delicious-in-dungeon",
+        "detective-conan"
+      ],
+      "uncommon": [
+        "dragon-ball",
+        "dr-stone",
+        "dragon-ball-z"
+      ],
+      "rare": [
+        "dandadan",
+        "death-parade",
+        "darling-in-the-franxx"
+      ],
+      "mythic": [
+        "dorohedoro",
+        "devilman-crybaby",
+        "dororo"
+      ],
+      "legendary": [
+        "dennou-coil",
+        "deca-dence",
+        "diary-of-our-days-at-the-breakwater"
+      ]
+    },
+    "aliasOverrides": {
+      "delicious-in-dungeon": [],
+      "detective-conan": []
+    }
+  },
+  {
+    "id": "p045",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with E. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "erased",
+        "elfen-lied"
+      ],
+      "uncommon": [
+        "edens-zero",
+        "ergo-proxy"
+      ],
+      "rare": [
+        "eureka-seven",
+        "excel-saga"
+      ],
+      "mythic": [
+        "eden-of-the-east",
+        "emma-a-victorian-romance"
+      ],
+      "legendary": [
+        "earth-maiden-arjuna",
+        "estab-life-great-escape"
+      ]
+    }
+  },
+  {
+    "id": "p046",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with F. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "fullmetal-alchemist",
+        "fairy-tail",
+        "food-wars"
+      ],
+      "uncommon": [
+        "frieren-beyond-journeys-end",
+        "fruits-basket",
+        "fullmetal-alchemist-brotherhood"
+      ],
+      "rare": [
+        "fire-force",
+        "fate-zero"
+      ],
+      "mythic": [
+        "flcl",
+        "free",
+        "full-metal-panic"
+      ],
+      "legendary": [
+        "flying-witch",
+        "flip-flappers"
+      ]
+    },
+    "aliasOverrides": {
+      "food-wars": []
+    }
+  },
+  {
+    "id": "p047",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with G. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "ghost-in-the-shell",
+        "gintama"
+      ],
+      "uncommon": [
+        "goblin-slayer",
+        "gurren-lagann"
+      ],
+      "rare": [
+        "golden-kamuy",
+        "great-teacher-onizuka"
+      ],
+      "mythic": [
+        "given",
+        "gosick"
+      ],
+      "legendary": [
+        "gankutsuou",
+        "gatchaman-crowds"
+      ]
+    }
+  },
+  {
+    "id": "p048",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with H. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "hunter-x-hunter",
+        "haikyu",
+        "highschool-of-the-dead"
+      ],
+      "uncommon": [
+        "hellsing",
+        "horimiya",
+        "hells-paradise"
+      ],
+      "rare": [
+        "high-school-dxd",
+        "howls-moving-castle",
+        "hajime-no-ippo"
+      ],
+      "mythic": [
+        "hyouka",
+        "hinamatsuri"
+      ],
+      "legendary": [
+        "haibane-renmei",
+        "hakumei-and-mikochi",
+        "house-of-five-leaves"
+      ]
+    }
+  },
+  {
+    "id": "p049",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with I. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "inuyasha",
+        "initial-d"
+      ],
+      "uncommon": [
+        "inazuma-eleven",
+        "i-want-to-eat-your-pancreas"
+      ],
+      "rare": [
+        "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon",
+        "infinite-stratos",
+        "is-this-a-zombie"
+      ],
+      "mythic": [
+        "inuyashiki",
+        "insomniacs-after-school",
+        "isekai-izakaya-japanese-food-from-another-world"
+      ],
+      "legendary": [
+        "id-invaded",
+        "iria-zeiram-the-animation",
+        "idoly-pride"
+      ]
+    },
+    "nameOverrides": {
+      "id-invaded": "Id Invaded"
+    }
+  },
+  {
+    "id": "p050",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with J. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "jujutsu-kaisen",
+        "jojos-bizarre-adventure"
+      ],
+      "uncommon": [
+        "josee-the-tiger-and-the-fish",
+        "junji-ito-collection"
+      ],
+      "rare": [
+        "jormungand",
+        "jellyfish-cant-swim-in-the-night"
+      ],
+      "mythic": [
+        "juni-taisen-zodiac-war",
+        "just-because"
+      ],
+      "legendary": [
+        "jin-roh-the-wolf-brigade",
+        "junkers-come-here"
+      ]
+    }
+  },
+  {
+    "id": "p051",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with K. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "kaguya-sama-love-is-war",
+        "konosuba"
+      ],
+      "uncommon": [
+        "k-on",
+        "kikis-delivery-service"
+      ],
+      "rare": [
+        "kill-la-kill",
+        "kurokos-basketball",
+        "kakushigoto"
+      ],
+      "mythic": [
+        "kakegurui",
+        "kinos-journey",
+        "kids-on-the-slope",
+        "keep-your-hands-off-eizouken"
+      ],
+      "legendary": [
+        "kaiba",
+        "kemonozume",
+        "knights-of-sidonia"
+      ]
+    }
+  },
+  {
+    "id": "p052",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with M. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "my-hero-academia",
+        "mob-psycho-100",
+        "mobile-suit-gundam"
+      ],
+      "uncommon": [
+        "monster",
+        "my-neighbor-totoro",
+        "mushoku-tensei"
+      ],
+      "rare": [
+        "made-in-abyss",
+        "mashle-magic-and-muscles",
+        "my-dress-up-darling",
+        "macross-frontier",
+        "monthly-girls-nozaki-kun"
+      ],
+      "mythic": [
+        "mushishi",
+        "march-comes-in-like-a-lion",
+        "my-love-story",
+        "magical-girl-lyrical-nanoha"
+      ],
+      "legendary": [
+        "mononoke",
+        "michiko-hatchin",
+        "my-neighbors-the-yamadas"
+      ]
+    }
+  },
+  {
+    "id": "p053",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with N. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "naruto",
+        "neon-genesis-evangelion"
+      ],
+      "uncommon": [
+        "naruto-shippuden",
+        "no-game-no-life"
+      ],
+      "rare": [
+        "noragami",
+        "nana",
+        "ninja-scroll"
+      ],
+      "mythic": [
+        "nichijou",
+        "natsumes-book-of-friends",
+        "ninja-kamui"
+      ],
+      "legendary": [
+        "noein",
+        "niea-7",
+        "ninja-hattori-kun",
+        "nabari-no-ou"
+      ]
+    }
+  },
+  {
+    "id": "p054",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with O. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "one-punch-man"
+      ],
+      "uncommon": [
+        "oshi-no-ko",
+        "overlord"
+      ],
+      "rare": [
+        "ouran-high-school-host-club",
+        "orange",
+        "outlaw-star"
+      ],
+      "mythic": [
+        "odd-taxi",
+        "oreimo"
+      ],
+      "legendary": [
+        "oban-star-racers",
+        "one-outs",
+        "only-yesterday",
+        "otaku-no-video"
+      ]
+    }
+  },
+  {
+    "id": "p055",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with P. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "pokemon",
+        "ponyo",
+        "puella-magi-madoka-magica"
+      ],
+      "uncommon": [
+        "princess-mononoke",
+        "parasyte-the-maxim",
+        "pretty-cure"
+      ],
+      "rare": [
+        "psycho-pass",
+        "perfect-blue"
+      ],
+      "mythic": [
+        "paprika",
+        "pluto",
+        "princess-tutu"
+      ],
+      "legendary": [
+        "planetes",
+        "ping-pong-the-animation",
+        "patlabor"
+      ]
+    },
+    "aliasOverrides": {
+      "puella-magi-madoka-magica": [],
+      "pretty-cure": []
+    }
+  },
+  {
+    "id": "p056",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with R. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "re-zero",
+        "rascal-does-not-dream-of-bunny-girl-senpai"
+      ],
+      "uncommon": [
+        "ranma-half",
+        "rurouni-kenshin"
+      ],
+      "rare": [
+        "relife",
+        "ranking-of-kings",
+        "restaurant-to-another-world"
+      ],
+      "mythic": [
+        "revolutionary-girl-utena",
+        "redline",
+        "run-with-the-wind"
+      ],
+      "legendary": [
+        "rahxephon",
+        "rainbow"
+      ]
+    }
+  },
+  {
+    "id": "p057",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with S. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "spy-x-family",
+        "sword-art-online",
+        "suzume"
+      ],
+      "uncommon": [
+        "sailor-moon",
+        "spirited-away",
+        "slam-dunk",
+        "seraph-of-the-end",
+        "school-live"
+      ],
+      "rare": [
+        "steins-gate",
+        "soul-eater",
+        "sound-euphonium",
+        "sweetness-and-lightning",
+        "shugo-chara",
+        "samurai-deeper-kyo"
+      ],
+      "mythic": [
+        "samurai-champloo",
+        "serial-experiments-lain",
+        "summer-time-rendering",
+        "shiki",
+        "sankarea-undying-love",
+        "space-brothers",
+        "samurai-7",
+        "so-im-a-spider-so-what"
+      ],
+      "legendary": [
+        "sonny-boy",
+        "shirobako",
+        "sakurada-reset",
+        "space-dandy",
+        "shigurui",
+        "she-and-her-cat",
+        "someones-gaze"
+      ]
+    }
+  },
+  {
+    "id": "p058",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with T. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "tokyo-ghoul",
+        "tokyo-revengers",
+        "that-time-i-got-reincarnated-as-a-slime"
+      ],
+      "uncommon": [
+        "toradora",
+        "the-promised-neverland",
+        "toriko",
+        "the-idolmaster"
+      ],
+      "rare": [
+        "the-apothecary-diaries",
+        "trigun",
+        "the-big-o",
+        "the-girl-who-leapt-through-time",
+        "the-case-study-of-vanitas",
+        "the-millionaire-detective-balance-unlimited",
+        "tokyo-mew-mew",
+        "the-garden-of-words"
+      ],
+      "mythic": [
+        "terror-in-resonance",
+        "the-tatami-galaxy",
+        "the-wind-rises",
+        "the-rising-of-the-shield-hero",
+        "the-empire-of-corpses",
+        "the-kindaichi-case-files",
+        "the-place-promised-in-our-early-days",
+        "the-comic-artist-and-his-assistants"
+      ],
+      "legendary": [
+        "texhnolyze",
+        "tsuritama",
+        "the-twelve-kingdoms",
+        "the-vision-of-escaflowne",
+        "the-tatami-time-machine-blues",
+        "tsuki-ga-kirei",
+        "trinity-blood",
+        "todays-menu-for-the-emiya-family"
+      ]
+    }
+  },
+  {
+    "id": "p059",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with V. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "vinland-saga",
+        "violet-evergarden"
+      ],
+      "uncommon": [
+        "vampire-knight",
+        "violet-evergarden-the-movie"
+      ],
+      "rare": [
+        "vivy-fluorite-eyes-song",
+        "vampire-hunter-d"
+      ],
+      "mythic": [
+        "vandread",
+        "valvrave-the-liberator",
+        "voices-of-a-distant-star"
+      ],
+      "legendary": [
+        "venus-wars",
+        "video-girl-ai",
+        "vampire-princess-miyu"
+      ]
+    }
+  },
+  {
+    "id": "p060",
+    "category": "letters",
+    "prompt": "Name an anime whose listed title starts with Y. Count the first word, including articles.",
+    "answers": {
+      "common": [
+        "your-name",
+        "your-lie-in-april"
+      ],
+      "uncommon": [
+        "yu-gi-oh",
+        "yu-yu-hakusho"
+      ],
+      "rare": [
+        "yuri-on-ice",
+        "yona-of-the-dawn"
+      ],
+      "mythic": [
+        "yuru-camp",
+        "yamada-kun-and-the-seven-witches"
+      ],
+      "legendary": [
+        "yakitate-japan",
+        "yokohama-kaidashi-kikou"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1229 @@
+[
+  {
+    "id": "p001",
+    "category": "casts",
+    "prompt": "Name a character from Bleach.",
+    "answers": {
+      "common": [
+        "ichigo-kurosaki",
+        "rukia-kuchiki"
+      ],
+      "uncommon": [
+        "renji-abarai",
+        "orihime-inoue",
+        "ulquiorra-cifer",
+        "grimmjow-jaegerjaquez",
+        "byakuya-kuchiki",
+        "kenpachi-zaraki",
+        "toshiro-hitsugaya",
+        "uryu-ishida",
+        "chad",
+        "kon",
+        "isshin-kurosaki"
+      ],
+      "rare": [
+        "kisuke-urahara",
+        "yoruichi-shihoin",
+        "coyote-starrk",
+        "nelliel-tu-odelschwanck",
+        "sosuke-aizen",
+        "gin-ichimaru",
+        "shunsui-kyoraku",
+        "masaki-kurosaki",
+        "yhwach"
+      ],
+      "mythic": [
+        "izuru-kira",
+        "momo-hinamori",
+        "tier-harribel",
+        "nnoitra-gilga",
+        "mayuri-kurotsuchi",
+        "retsu-unohana"
+      ],
+      "legendary": [
+        "hanataro-yamada",
+        "don-kanonji",
+        "baraggan-louisenbairn",
+        "szayelaporro-granz",
+        "zommari-rureaux",
+        "aaroniero-arruruerie",
+        "jushiro-ukitake",
+        "kaname-tosen",
+        "soi-fon",
+        "sajin-komamura",
+        "genryusai-yamamoto"
+      ]
+    }
+  },
+  {
+    "id": "p002",
+    "category": "casts",
+    "prompt": "Name a character from My Hero Academia.",
+    "answers": {
+      "common": [
+        "izuku-midoriya",
+        "katsuki-bakugo"
+      ],
+      "uncommon": [
+        "shoto-todoroki",
+        "all-might",
+        "ochaco-uraraka",
+        "endeavor"
+      ],
+      "rare": [
+        "tsuyu-asui",
+        "denki-kaminari",
+        "tenya-iida",
+        "eijiro-kirishima",
+        "momo-yaoyorozu",
+        "hawks",
+        "eraser-head"
+      ],
+      "mythic": [
+        "neito-monoma",
+        "mei-hatsume",
+        "fumikage-tokoyami",
+        "mina-ashido",
+        "kyoka-jiro",
+        "mirko",
+        "best-jeanist"
+      ],
+      "legendary": [
+        "kinoko-komori",
+        "sen-kaibara",
+        "minoru-mineta",
+        "toru-hagakure",
+        "yuga-aoyama",
+        "hanta-sero",
+        "mashirao-ojiro",
+        "mezo-shoji",
+        "koji-koda",
+        "rikido-sato",
+        "present-mic",
+        "midnight",
+        "edgeshot",
+        "kamui-woods"
+      ]
+    }
+  },
+  {
+    "id": "p003",
+    "category": "casts",
+    "prompt": "Name a character from Naruto.",
+    "answers": {
+      "common": [
+        "naruto-uzumaki",
+        "sasuke-uchiha"
+      ],
+      "uncommon": [
+        "kakashi-hatake",
+        "sakura-haruno",
+        "itachi-uchiha",
+        "pain",
+        "obito-uchiha",
+        "hinata-hyuga",
+        "jiraiya",
+        "tsunade",
+        "minato-namikaze"
+      ],
+      "rare": [
+        "rock-lee",
+        "shikamaru-nara",
+        "kisame-hoshigaki",
+        "deidara",
+        "madara-uchiha",
+        "gaara",
+        "neji-hyuga",
+        "ino-yamanaka"
+      ],
+      "mythic": [
+        "shino-aburame",
+        "anko-mitarashi",
+        "sasori",
+        "konan",
+        "hidan",
+        "kiba-inuzuka",
+        "choji-akimichi"
+      ],
+      "legendary": [
+        "genma-shiranui",
+        "hayate-gekko",
+        "kakuzu",
+        "zetsu",
+        "orochimaru",
+        "yahiko"
+      ]
+    }
+  },
+  {
+    "id": "p004",
+    "category": "casts",
+    "prompt": "Name a character from One Piece.",
+    "answers": {
+      "common": [
+        "monkey-d-luffy",
+        "roronoa-zoro"
+      ],
+      "uncommon": [
+        "nami",
+        "sanji",
+        "portgas-d-ace",
+        "shanks",
+        "whitebeard",
+        "blackbeard"
+      ],
+      "rare": [
+        "trafalgar-law",
+        "boa-hancock",
+        "gol-d-roger"
+      ],
+      "mythic": [
+        "koby",
+        "perona",
+        "tony-tony-chopper",
+        "nico-robin"
+      ],
+      "legendary": [
+        "gaimon",
+        "chouchou",
+        "usopp",
+        "brook",
+        "franky",
+        "jinbe"
+      ]
+    }
+  },
+  {
+    "id": "p005",
+    "category": "casts",
+    "prompt": "Name a character from Dragon Ball Z.",
+    "answers": {
+      "common": [
+        "goku",
+        "vegeta"
+      ],
+      "uncommon": [
+        "gohan",
+        "piccolo",
+        "frieza",
+        "cell",
+        "majin-buu",
+        "bulma"
+      ],
+      "rare": [
+        "krillin",
+        "trunks",
+        "yamcha",
+        "tien-shinhan",
+        "master-roshi"
+      ],
+      "mythic": [
+        "dende",
+        "videl"
+      ],
+      "legendary": [
+        "pui-pui",
+        "yakon"
+      ]
+    }
+  },
+  {
+    "id": "p006",
+    "category": "casts",
+    "prompt": "Name a character from Jujutsu Kaisen.",
+    "answers": {
+      "common": [
+        "satoru-gojo",
+        "yuji-itadori"
+      ],
+      "uncommon": [
+        "megumi-fushiguro",
+        "ryomen-sukuna",
+        "yuta-okkotsu",
+        "maki-zenin",
+        "suguru-geto",
+        "toji-fushiguro"
+      ],
+      "rare": [
+        "nobara-kugisaki",
+        "kento-nanami",
+        "aoi-todo",
+        "toge-inumaki",
+        "panda",
+        "mahito"
+      ],
+      "mythic": [
+        "kasumi-miwa",
+        "utahime-iori",
+        "choso"
+      ],
+      "legendary": [
+        "akari-nitta",
+        "takuma-ino"
+      ]
+    }
+  },
+  {
+    "id": "p007",
+    "category": "casts",
+    "prompt": "Name a character from Demon Slayer.",
+    "answers": {
+      "common": [
+        "tanjiro-kamado",
+        "nezuko-kamado"
+      ],
+      "uncommon": [
+        "zenitsu-agatsuma",
+        "inosuke-hashibira",
+        "muzan-kibutsuji",
+        "akaza",
+        "rui",
+        "daki"
+      ],
+      "rare": [
+        "giyu-tomioka",
+        "kyojuro-rengoku",
+        "gyutaro"
+      ],
+      "mythic": [
+        "genya-shinazugawa",
+        "kanao-tsuyuri"
+      ],
+      "legendary": [
+        "hotaru-haganezuka",
+        "murata"
+      ]
+    }
+  },
+  {
+    "id": "p008",
+    "category": "casts",
+    "prompt": "Name a character from Attack on Titan.",
+    "answers": {
+      "common": [
+        "eren-yeager",
+        "levi-ackerman"
+      ],
+      "uncommon": [
+        "mikasa-ackerman",
+        "armin-arlert",
+        "reiner-braun",
+        "annie-leonhart",
+        "hange-zoe",
+        "historia-reiss"
+      ],
+      "rare": [
+        "sasha-blouse",
+        "erwin-smith",
+        "zeke-yeager",
+        "jean-kirstein"
+      ],
+      "mythic": [
+        "marco-bott",
+        "hitch-dreyse"
+      ],
+      "legendary": [
+        "moblit-berner",
+        "rico-brzenska"
+      ]
+    }
+  },
+  {
+    "id": "p009",
+    "category": "casts",
+    "prompt": "Name a character from Hunter x Hunter.",
+    "answers": {
+      "common": [
+        "gon-freecss",
+        "killua-zoldyck"
+      ],
+      "uncommon": [
+        "hisoka-morow",
+        "kurapika",
+        "feitan-portor",
+        "meruem",
+        "isaac-netero",
+        "neferpitou"
+      ],
+      "rare": [
+        "leorio-paradinight",
+        "chrollo-lucilfer",
+        "machi-komacine",
+        "shizuku-murasaki",
+        "uvogin"
+      ],
+      "mythic": [
+        "biscuit-krueger",
+        "wing",
+        "nobunaga-hazama",
+        "phinks-magcub",
+        "pakunoda"
+      ],
+      "legendary": [
+        "zushi",
+        "melody",
+        "franklin-bordeau",
+        "shalnark",
+        "bonolenov-ndongo",
+        "kortopi",
+        "kalluto-zoldyck"
+      ]
+    }
+  },
+  {
+    "id": "p010",
+    "category": "casts",
+    "prompt": "Name a character from Fullmetal Alchemist Brotherhood.",
+    "answers": {
+      "common": [
+        "edward-elric",
+        "alphonse-elric"
+      ],
+      "uncommon": [
+        "roy-mustang",
+        "winry-rockbell",
+        "greed"
+      ],
+      "rare": [
+        "riza-hawkeye",
+        "scar",
+        "envy",
+        "lust"
+      ],
+      "mythic": [
+        "maes-hughes",
+        "ling-yao",
+        "wrath",
+        "gluttony",
+        "pride"
+      ],
+      "legendary": [
+        "heymans-breda",
+        "vato-falman",
+        "sloth",
+        "solf-j-kimblee",
+        "alex-louis-armstrong",
+        "shou-tucker"
+      ]
+    }
+  },
+  {
+    "id": "p011",
+    "category": "casts",
+    "prompt": "Name a character from Death Note.",
+    "answers": {
+      "common": [
+        "light-yagami",
+        "l"
+      ],
+      "uncommon": [
+        "ryuk",
+        "misa-amane",
+        "rem-death-note",
+        "soichiro-yagami",
+        "naomi-misora"
+      ],
+      "rare": [
+        "near",
+        "mello"
+      ],
+      "mythic": [
+        "touta-matsuda",
+        "teru-mikami"
+      ],
+      "legendary": [
+        "shuichi-aizawa",
+        "kanzo-mogi"
+      ]
+    }
+  },
+  {
+    "id": "p012",
+    "category": "casts",
+    "prompt": "Name a character from Haikyu!!.",
+    "answers": {
+      "common": [
+        "shoyo-hinata",
+        "tobio-kageyama"
+      ],
+      "uncommon": [
+        "toru-oikawa",
+        "kenma-kozume"
+      ],
+      "rare": [
+        "yu-nishinoya",
+        "kei-tsukishima"
+      ],
+      "mythic": [
+        "tadashi-yamaguchi",
+        "asahi-azumane"
+      ],
+      "legendary": [
+        "hisashi-kinoshita",
+        "kazuhito-narita"
+      ]
+    }
+  },
+  {
+    "id": "p013",
+    "category": "casts",
+    "prompt": "Name a character from Blue Lock.",
+    "answers": {
+      "common": [
+        "yoichi-isagi",
+        "meguru-bachira"
+      ],
+      "uncommon": [
+        "seishiro-nagi",
+        "rin-itoshi"
+      ],
+      "rare": [
+        "hyoma-chigiri",
+        "reo-mikage"
+      ],
+      "mythic": [
+        "gin-gagamaru",
+        "ikki-niko"
+      ],
+      "legendary": [
+        "jingo-raichi",
+        "yudai-imamura"
+      ]
+    }
+  },
+  {
+    "id": "p014",
+    "category": "casts",
+    "prompt": "Name a character from Spy x Family.",
+    "answers": {
+      "common": [
+        "anya-forger",
+        "loid-forger"
+      ],
+      "uncommon": [
+        "yor-forger",
+        "bond-forger"
+      ],
+      "rare": [
+        "damian-desmond",
+        "becky-blackbell"
+      ],
+      "mythic": [
+        "franky-franklin",
+        "fiona-frost"
+      ],
+      "legendary": [
+        "henry-henderson",
+        "sylvia-sherwood"
+      ]
+    }
+  },
+  {
+    "id": "p015",
+    "category": "casts",
+    "prompt": "Name a character from Chainsaw Man.",
+    "answers": {
+      "common": [
+        "denji",
+        "power"
+      ],
+      "uncommon": [
+        "makima",
+        "aki-hayakawa"
+      ],
+      "rare": [
+        "pochita",
+        "himeno"
+      ],
+      "mythic": [
+        "kobeni-higashiyama",
+        "kishibe"
+      ],
+      "legendary": [
+        "hirokazu-arai",
+        "madoka"
+      ]
+    }
+  },
+  {
+    "id": "p016",
+    "category": "casts",
+    "prompt": "Name a character from Frieren Beyond Journey’s End.",
+    "answers": {
+      "common": [
+        "frieren",
+        "fern"
+      ],
+      "uncommon": [
+        "stark",
+        "himmel",
+        "ubel",
+        "denken",
+        "flamme"
+      ],
+      "rare": [
+        "eisen",
+        "heiter"
+      ],
+      "mythic": [
+        "sein",
+        "serie"
+      ],
+      "legendary": [
+        "richter",
+        "kanne"
+      ]
+    }
+  },
+  {
+    "id": "p017",
+    "category": "casts",
+    "prompt": "Name a character from The Apothecary Diaries.",
+    "answers": {
+      "common": [
+        "maomao",
+        "jinshi"
+      ],
+      "uncommon": [
+        "gaoshun",
+        "gyokuyou"
+      ],
+      "rare": [
+        "lihua",
+        "xiaolan"
+      ],
+      "mythic": [
+        "lakan",
+        "luomen"
+      ],
+      "legendary": [
+        "ah-duo",
+        "yinghua"
+      ]
+    }
+  },
+  {
+    "id": "p018",
+    "category": "casts",
+    "prompt": "Name a character from One Punch Man.",
+    "answers": {
+      "common": [
+        "saitama",
+        "genos"
+      ],
+      "uncommon": [
+        "garou",
+        "tatsumaki"
+      ],
+      "rare": [
+        "king",
+        "fubuki"
+      ],
+      "mythic": [
+        "mumen-rider",
+        "speed-o-sound-sonic"
+      ],
+      "legendary": [
+        "stinger",
+        "lightning-max"
+      ]
+    }
+  },
+  {
+    "id": "p019",
+    "category": "casts",
+    "prompt": "Name a character from Mob Psycho 100.",
+    "answers": {
+      "common": [
+        "shigeo-kageyama",
+        "arataka-reigen"
+      ],
+      "uncommon": [
+        "dimple",
+        "ritsu-kageyama"
+      ],
+      "rare": [
+        "teruki-hanazawa",
+        "tome-kurata"
+      ],
+      "mythic": [
+        "musashi-goda",
+        "katsuya-serizawa"
+      ],
+      "legendary": [
+        "ichi-mezato",
+        "tenga-onigawara"
+      ]
+    }
+  },
+  {
+    "id": "p020",
+    "category": "casts",
+    "prompt": "Name a character from Fairy Tail.",
+    "answers": {
+      "common": [
+        "natsu-dragneel",
+        "lucy-heartfilia"
+      ],
+      "uncommon": [
+        "erza-scarlet",
+        "gray-fullbuster"
+      ],
+      "rare": [
+        "happy",
+        "wendy-marvell"
+      ],
+      "mythic": [
+        "gajeel-redfox",
+        "juvia-lockser"
+      ],
+      "legendary": [
+        "max-alors",
+        "warren-rocko"
+      ]
+    }
+  },
+  {
+    "id": "p021",
+    "category": "casts",
+    "prompt": "Name a character from Black Clover.",
+    "answers": {
+      "common": [
+        "asta",
+        "yuno"
+      ],
+      "uncommon": [
+        "yami-sukehiro",
+        "noelle-silva"
+      ],
+      "rare": [
+        "mimosa-vermillion",
+        "julius-novachrono"
+      ],
+      "mythic": [
+        "finral-roulacase",
+        "gordon-agrippa"
+      ],
+      "legendary": [
+        "sekke-bronzazza",
+        "magna-swing"
+      ]
+    }
+  },
+  {
+    "id": "p022",
+    "category": "casts",
+    "prompt": "Name a character from Tokyo Ghoul.",
+    "answers": {
+      "common": [
+        "ken-kaneki",
+        "touka-kirishima"
+      ],
+      "uncommon": [
+        "juuzou-suzuya",
+        "rize-kamishiro"
+      ],
+      "rare": [
+        "hideyoshi-nagachika",
+        "shu-tsukiyama"
+      ],
+      "mythic": [
+        "hinami-fueguchi",
+        "renji-yomo"
+      ],
+      "legendary": [
+        "nishiki-nishio",
+        "kimi-nishino"
+      ]
+    }
+  },
+  {
+    "id": "p023",
+    "category": "casts",
+    "prompt": "Name a character from Tokyo Revengers.",
+    "answers": {
+      "common": [
+        "manjiro-sano",
+        "takemichi-hanagaki"
+      ],
+      "uncommon": [
+        "ken-ryuguji",
+        "chifuyu-matsuno"
+      ],
+      "rare": [
+        "keisuke-baji",
+        "takashi-mitsuya"
+      ],
+      "mythic": [
+        "hinata-tachibana",
+        "naoto-tachibana"
+      ],
+      "legendary": [
+        "atsushi-sendo",
+        "takuya-yamamoto"
+      ]
+    }
+  },
+  {
+    "id": "p024",
+    "category": "casts",
+    "prompt": "Name a character from Sword Art Online.",
+    "answers": {
+      "common": [
+        "kirito",
+        "asuna"
+      ],
+      "uncommon": [
+        "sinon",
+        "leafa"
+      ],
+      "rare": [
+        "yui",
+        "klein"
+      ],
+      "mythic": [
+        "agil",
+        "lisbeth"
+      ],
+      "legendary": [
+        "sakuya",
+        "sachi"
+      ]
+    }
+  },
+  {
+    "id": "p025",
+    "category": "casts",
+    "prompt": "Name a character from Re:Zero.",
+    "answers": {
+      "common": [
+        "subaru-natsuki",
+        "rem-re-zero"
+      ],
+      "uncommon": [
+        "emilia",
+        "ram",
+        "puck",
+        "roswaal-l-mathers",
+        "reinhard-van-astrea"
+      ],
+      "rare": [
+        "beatrice",
+        "echidna"
+      ],
+      "mythic": [
+        "otto-suwen",
+        "felix-argyle"
+      ],
+      "legendary": [
+        "petra-leyte",
+        "old-man-rom"
+      ]
+    }
+  },
+  {
+    "id": "p026",
+    "category": "casts",
+    "prompt": "Name a character from Steins;Gate.",
+    "answers": {
+      "common": [
+        "rintaro-okabe",
+        "kurisu-makise"
+      ],
+      "uncommon": [
+        "mayuri-shiina",
+        "itaru-hashida"
+      ],
+      "rare": [
+        "suzuha-amane",
+        "moeka-kiryu"
+      ],
+      "mythic": [
+        "luka-urushibara",
+        "faris-nyannyan"
+      ],
+      "legendary": [
+        "yugo-tennouji",
+        "nae-tennouji"
+      ]
+    }
+  },
+  {
+    "id": "p027",
+    "category": "casts",
+    "prompt": "Name a character from Neon Genesis Evangelion.",
+    "answers": {
+      "common": [
+        "shinji-ikari",
+        "asuka-langley-soryu"
+      ],
+      "uncommon": [
+        "rei-ayanami",
+        "misato-katsuragi"
+      ],
+      "rare": [
+        "kaworu-nagisa",
+        "gendo-ikari"
+      ],
+      "mythic": [
+        "ritsuko-akagi",
+        "ryoji-kaji"
+      ],
+      "legendary": [
+        "maya-ibuki",
+        "makoto-hyuga"
+      ]
+    }
+  },
+  {
+    "id": "p028",
+    "category": "casts",
+    "prompt": "Name a character from Cowboy Bebop.",
+    "answers": {
+      "common": [
+        "spike-spiegel",
+        "faye-valentine"
+      ],
+      "uncommon": [
+        "jet-black",
+        "ed"
+      ],
+      "rare": [
+        "ein",
+        "vicious"
+      ],
+      "mythic": [
+        "julia",
+        "grencia-mars-elijah-guo-eckener"
+      ],
+      "legendary": [
+        "annie",
+        "lin"
+      ]
+    }
+  },
+  {
+    "id": "p029",
+    "category": "casts",
+    "prompt": "Name a character from Code Geass.",
+    "answers": {
+      "common": [
+        "lelouch-lamperouge",
+        "c-c"
+      ],
+      "uncommon": [
+        "suzaku-kururugi",
+        "kallen-stadtfeld"
+      ],
+      "rare": [
+        "nunnally-lamperouge",
+        "euphemia-li-britannia"
+      ],
+      "mythic": [
+        "jeremiah-gottwald",
+        "cornelia-li-britannia"
+      ],
+      "legendary": [
+        "shirley-fenette",
+        "milly-ashford"
+      ]
+    }
+  },
+  {
+    "id": "p030",
+    "category": "casts",
+    "prompt": "Name a character from Vinland Saga.",
+    "answers": {
+      "common": [
+        "thorfinn",
+        "askeladd"
+      ],
+      "uncommon": [
+        "thors",
+        "canute"
+      ],
+      "rare": [
+        "thorkell",
+        "einar"
+      ],
+      "mythic": [
+        "leif-erikson",
+        "bjorn"
+      ],
+      "legendary": [
+        "arnheid",
+        "snake"
+      ]
+    }
+  },
+  {
+    "id": "p031",
+    "category": "casts",
+    "prompt": "Name a character from Dr. Stone.",
+    "answers": {
+      "common": [
+        "senku-ishigami",
+        "gen-asagiri"
+      ],
+      "uncommon": [
+        "taiju-oki",
+        "kohaku"
+      ],
+      "rare": [
+        "chrome",
+        "tsukasa-shishio"
+      ],
+      "mythic": [
+        "suika",
+        "kaseki"
+      ],
+      "legendary": [
+        "kinro",
+        "ginro"
+      ]
+    }
+  },
+  {
+    "id": "p032",
+    "category": "casts",
+    "prompt": "Name a character from Kaguya-sama Love Is War.",
+    "answers": {
+      "common": [
+        "kaguya-shinomiya",
+        "miyuki-shirogane"
+      ],
+      "uncommon": [
+        "chika-fujiwara",
+        "yu-ishigami"
+      ],
+      "rare": [
+        "ai-hayasaka",
+        "miko-iino"
+      ],
+      "mythic": [
+        "kei-shirogane",
+        "tsubame-koyasu"
+      ],
+      "legendary": [
+        "nagisa-kashiwagi",
+        "kobachi-osaragi"
+      ]
+    }
+  },
+  {
+    "id": "p033",
+    "category": "casts",
+    "prompt": "Name a character from Fruits Basket.",
+    "answers": {
+      "common": [
+        "tohru-honda",
+        "kyo-sohma"
+      ],
+      "uncommon": [
+        "yuki-sohma",
+        "shigure-sohma"
+      ],
+      "rare": [
+        "akito-sohma",
+        "momiji-sohma"
+      ],
+      "mythic": [
+        "hatsuharu-sohma",
+        "hatori-sohma"
+      ],
+      "legendary": [
+        "kisa-sohma",
+        "ritsu-sohma"
+      ]
+    }
+  },
+  {
+    "id": "p034",
+    "category": "casts",
+    "prompt": "Name a character from Sailor Moon.",
+    "answers": {
+      "common": [
+        "usagi-tsukino",
+        "mamoru-chiba"
+      ],
+      "uncommon": [
+        "ami-mizuno",
+        "rei-hino"
+      ],
+      "rare": [
+        "makoto-kino",
+        "minako-aino"
+      ],
+      "mythic": [
+        "luna",
+        "artemis"
+      ],
+      "legendary": [
+        "naru-osaka",
+        "umino-gurio"
+      ]
+    }
+  },
+  {
+    "id": "p035",
+    "category": "casts",
+    "prompt": "Name a character from Yu Yu Hakusho.",
+    "answers": {
+      "common": [
+        "yusuke-urameshi",
+        "hiei"
+      ],
+      "uncommon": [
+        "kurama",
+        "kazuma-kuwabara"
+      ],
+      "rare": [
+        "botan",
+        "genkai"
+      ],
+      "mythic": [
+        "koenma",
+        "yukina"
+      ],
+      "legendary": [
+        "jin",
+        "chu"
+      ]
+    }
+  },
+  {
+    "id": "p036",
+    "category": "casts",
+    "prompt": "Name a character from Inuyasha.",
+    "answers": {
+      "common": [
+        "inuyasha-character",
+        "kagome-higurashi"
+      ],
+      "uncommon": [
+        "sesshomaru",
+        "kikyo"
+      ],
+      "rare": [
+        "sango",
+        "miroku"
+      ],
+      "mythic": [
+        "shippo",
+        "naraku"
+      ],
+      "legendary": [
+        "jaken",
+        "myoga"
+      ]
+    }
+  },
+  {
+    "id": "p037",
+    "category": "casts",
+    "prompt": "Name a character from JoJo’s Bizarre Adventure.",
+    "answers": {
+      "common": [
+        "jotaro-kujo",
+        "dio-brando"
+      ],
+      "uncommon": [
+        "joseph-joestar",
+        "giorno-giovanna"
+      ],
+      "rare": [
+        "jonathan-joestar",
+        "josuke-higashikata"
+      ],
+      "mythic": [
+        "jean-pierre-polnareff",
+        "noriaki-kakyoin"
+      ],
+      "legendary": [
+        "robert-e-o-speedwagon",
+        "tonio-trussardi"
+      ]
+    }
+  },
+  {
+    "id": "p038",
+    "category": "casts",
+    "prompt": "Name a character from Assassination Classroom.",
+    "answers": {
+      "common": [
+        "koro-sensei",
+        "nagisa-shiota"
+      ],
+      "uncommon": [
+        "karma-akabane",
+        "kaede-kayano"
+      ],
+      "rare": [
+        "tadaomi-karasuma",
+        "irina-jelavic"
+      ],
+      "mythic": [
+        "ritsu",
+        "ryunosuke-chiba"
+      ],
+      "legendary": [
+        "manami-okuda",
+        "hiroto-maehara"
+      ]
+    }
+  },
+  {
+    "id": "p039",
+    "category": "casts",
+    "prompt": "Name a character from Soul Eater.",
+    "answers": {
+      "common": [
+        "maka-albarn",
+        "soul-evans"
+      ],
+      "uncommon": [
+        "death-the-kid",
+        "black-star"
+      ],
+      "rare": [
+        "tsubaki-nakatsukasa",
+        "crona"
+      ],
+      "mythic": [
+        "liz-thompson",
+        "patty-thompson"
+      ],
+      "legendary": [
+        "spirit-albarn",
+        "blair"
+      ]
+    }
+  },
+  {
+    "id": "p040",
+    "category": "casts",
+    "prompt": "Name a character from Oshi no Ko.",
+    "answers": {
+      "common": [
+        "ai-hoshino",
+        "aqua-hoshino"
+      ],
+      "uncommon": [
+        "ruby-hoshino",
+        "kana-arima"
+      ],
+      "rare": [
+        "akane-kurokawa",
+        "mem-cho"
+      ],
+      "mythic": [
+        "miyako-saito",
+        "taishi-gotanda"
+      ],
+      "legendary": [
+        "frill-shiranui",
+        "minami-kotobuki"
+      ]
+    }
+  }
+]

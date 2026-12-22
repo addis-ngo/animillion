@@ -1,0 +1,670 @@
+{
+  "pikachu": {
+    "name": "Pikachu",
+    "aliases": []
+  },
+  "charizard": {
+    "name": "Charizard",
+    "aliases": []
+  },
+  "bulbasaur": {
+    "name": "Bulbasaur",
+    "aliases": []
+  },
+  "squirtle": {
+    "name": "Squirtle",
+    "aliases": []
+  },
+  "eevee": {
+    "name": "Eevee",
+    "aliases": []
+  },
+  "mewtwo": {
+    "name": "Mewtwo",
+    "aliases": []
+  },
+  "snorlax": {
+    "name": "Snorlax",
+    "aliases": []
+  },
+  "gengar": {
+    "name": "Gengar",
+    "aliases": []
+  },
+  "farfetchd": {
+    "name": "Farfetch’d",
+    "aliases": []
+  },
+  "tangela": {
+    "name": "Tangela",
+    "aliases": []
+  },
+  "mew": {
+    "name": "Mew",
+    "aliases": []
+  },
+  "venusaur": {
+    "name": "Venusaur",
+    "aliases": []
+  },
+  "blastoise": {
+    "name": "Blastoise",
+    "aliases": []
+  },
+  "charmander": {
+    "name": "Charmander",
+    "aliases": []
+  },
+  "jigglypuff": {
+    "name": "Jigglypuff",
+    "aliases": []
+  },
+  "psyduck": {
+    "name": "Psyduck",
+    "aliases": []
+  },
+  "meowth": {
+    "name": "Meowth",
+    "aliases": []
+  },
+  "onix": {
+    "name": "Onix",
+    "aliases": []
+  },
+  "magikarp": {
+    "name": "Magikarp",
+    "aliases": []
+  },
+  "gyarados": {
+    "name": "Gyarados",
+    "aliases": []
+  },
+  "ditto": {
+    "name": "Ditto",
+    "aliases": []
+  },
+  "dragonite": {
+    "name": "Dragonite",
+    "aliases": []
+  },
+  "vaporeon": {
+    "name": "Vaporeon",
+    "aliases": []
+  },
+  "jolteon": {
+    "name": "Jolteon",
+    "aliases": []
+  },
+  "flareon": {
+    "name": "Flareon",
+    "aliases": []
+  },
+  "raichu": {
+    "name": "Raichu",
+    "aliases": []
+  },
+  "ivysaur": {
+    "name": "Ivysaur",
+    "aliases": []
+  },
+  "charmeleon": {
+    "name": "Charmeleon",
+    "aliases": []
+  },
+  "wartortle": {
+    "name": "Wartortle",
+    "aliases": []
+  },
+  "butterfree": {
+    "name": "Butterfree",
+    "aliases": []
+  },
+  "beedrill": {
+    "name": "Beedrill",
+    "aliases": []
+  },
+  "pidgeot": {
+    "name": "Pidgeot",
+    "aliases": []
+  },
+  "rattata": {
+    "name": "Rattata",
+    "aliases": []
+  },
+  "arbok": {
+    "name": "Arbok",
+    "aliases": []
+  },
+  "vulpix": {
+    "name": "Vulpix",
+    "aliases": []
+  },
+  "ninetales": {
+    "name": "Ninetales",
+    "aliases": []
+  },
+  "zubat": {
+    "name": "Zubat",
+    "aliases": []
+  },
+  "oddish": {
+    "name": "Oddish",
+    "aliases": []
+  },
+  "diglett": {
+    "name": "Diglett",
+    "aliases": []
+  },
+  "growlithe": {
+    "name": "Growlithe",
+    "aliases": []
+  },
+  "arcanine": {
+    "name": "Arcanine",
+    "aliases": []
+  },
+  "abra": {
+    "name": "Abra",
+    "aliases": []
+  },
+  "alakazam": {
+    "name": "Alakazam",
+    "aliases": []
+  },
+  "machamp": {
+    "name": "Machamp",
+    "aliases": []
+  },
+  "geodude": {
+    "name": "Geodude",
+    "aliases": []
+  },
+  "slowpoke": {
+    "name": "Slowpoke",
+    "aliases": []
+  },
+  "gastly": {
+    "name": "Gastly",
+    "aliases": []
+  },
+  "haunter": {
+    "name": "Haunter",
+    "aliases": []
+  },
+  "cubone": {
+    "name": "Cubone",
+    "aliases": []
+  },
+  "scyther": {
+    "name": "Scyther",
+    "aliases": []
+  },
+  "lapras": {
+    "name": "Lapras",
+    "aliases": []
+  },
+  "articuno": {
+    "name": "Articuno",
+    "aliases": []
+  },
+  "zapdos": {
+    "name": "Zapdos",
+    "aliases": []
+  },
+  "moltres": {
+    "name": "Moltres",
+    "aliases": []
+  },
+  "dratini": {
+    "name": "Dratini",
+    "aliases": []
+  },
+  "caterpie": {
+    "name": "Caterpie",
+    "aliases": []
+  },
+  "metapod": {
+    "name": "Metapod",
+    "aliases": []
+  },
+  "weedle": {
+    "name": "Weedle",
+    "aliases": []
+  },
+  "kakuna": {
+    "name": "Kakuna",
+    "aliases": []
+  },
+  "pidgey": {
+    "name": "Pidgey",
+    "aliases": []
+  },
+  "pidgeotto": {
+    "name": "Pidgeotto",
+    "aliases": []
+  },
+  "raticate": {
+    "name": "Raticate",
+    "aliases": []
+  },
+  "spearow": {
+    "name": "Spearow",
+    "aliases": []
+  },
+  "fearow": {
+    "name": "Fearow",
+    "aliases": []
+  },
+  "ekans": {
+    "name": "Ekans",
+    "aliases": []
+  },
+  "sandshrew": {
+    "name": "Sandshrew",
+    "aliases": []
+  },
+  "sandslash": {
+    "name": "Sandslash",
+    "aliases": []
+  },
+  "nidoran-female": {
+    "name": "Nidoran Female",
+    "aliases": [
+      "Nidoran F"
+    ]
+  },
+  "nidorina": {
+    "name": "Nidorina",
+    "aliases": []
+  },
+  "nidoqueen": {
+    "name": "Nidoqueen",
+    "aliases": []
+  },
+  "nidoran-male": {
+    "name": "Nidoran Male",
+    "aliases": [
+      "Nidoran M"
+    ]
+  },
+  "nidorino": {
+    "name": "Nidorino",
+    "aliases": []
+  },
+  "nidoking": {
+    "name": "Nidoking",
+    "aliases": []
+  },
+  "clefairy": {
+    "name": "Clefairy",
+    "aliases": []
+  },
+  "clefable": {
+    "name": "Clefable",
+    "aliases": []
+  },
+  "wigglytuff": {
+    "name": "Wigglytuff",
+    "aliases": []
+  },
+  "golbat": {
+    "name": "Golbat",
+    "aliases": []
+  },
+  "gloom": {
+    "name": "Gloom",
+    "aliases": []
+  },
+  "vileplume": {
+    "name": "Vileplume",
+    "aliases": []
+  },
+  "paras": {
+    "name": "Paras",
+    "aliases": []
+  },
+  "dugtrio": {
+    "name": "Dugtrio",
+    "aliases": []
+  },
+  "persian": {
+    "name": "Persian",
+    "aliases": []
+  },
+  "golduck": {
+    "name": "Golduck",
+    "aliases": []
+  },
+  "mankey": {
+    "name": "Mankey",
+    "aliases": []
+  },
+  "primeape": {
+    "name": "Primeape",
+    "aliases": []
+  },
+  "poliwag": {
+    "name": "Poliwag",
+    "aliases": []
+  },
+  "poliwhirl": {
+    "name": "Poliwhirl",
+    "aliases": []
+  },
+  "poliwrath": {
+    "name": "Poliwrath",
+    "aliases": []
+  },
+  "kadabra": {
+    "name": "Kadabra",
+    "aliases": []
+  },
+  "machop": {
+    "name": "Machop",
+    "aliases": []
+  },
+  "machoke": {
+    "name": "Machoke",
+    "aliases": []
+  },
+  "bellsprout": {
+    "name": "Bellsprout",
+    "aliases": []
+  },
+  "victreebel": {
+    "name": "Victreebel",
+    "aliases": []
+  },
+  "tentacool": {
+    "name": "Tentacool",
+    "aliases": []
+  },
+  "graveler": {
+    "name": "Graveler",
+    "aliases": []
+  },
+  "golem": {
+    "name": "Golem",
+    "aliases": []
+  },
+  "ponyta": {
+    "name": "Ponyta",
+    "aliases": []
+  },
+  "rapidash": {
+    "name": "Rapidash",
+    "aliases": []
+  },
+  "slowbro": {
+    "name": "Slowbro",
+    "aliases": []
+  },
+  "magnemite": {
+    "name": "Magnemite",
+    "aliases": []
+  },
+  "magneton": {
+    "name": "Magneton",
+    "aliases": []
+  },
+  "doduo": {
+    "name": "Doduo",
+    "aliases": []
+  },
+  "seel": {
+    "name": "Seel",
+    "aliases": []
+  },
+  "muk": {
+    "name": "Muk",
+    "aliases": []
+  },
+  "shellder": {
+    "name": "Shellder",
+    "aliases": []
+  },
+  "cloyster": {
+    "name": "Cloyster",
+    "aliases": []
+  },
+  "drowzee": {
+    "name": "Drowzee",
+    "aliases": []
+  },
+  "hypno": {
+    "name": "Hypno",
+    "aliases": []
+  },
+  "krabby": {
+    "name": "Krabby",
+    "aliases": []
+  },
+  "voltorb": {
+    "name": "Voltorb",
+    "aliases": []
+  },
+  "electrode": {
+    "name": "Electrode",
+    "aliases": []
+  },
+  "exeggutor": {
+    "name": "Exeggutor",
+    "aliases": []
+  },
+  "marowak": {
+    "name": "Marowak",
+    "aliases": []
+  },
+  "hitmonlee": {
+    "name": "Hitmonlee",
+    "aliases": []
+  },
+  "hitmonchan": {
+    "name": "Hitmonchan",
+    "aliases": []
+  },
+  "lickitung": {
+    "name": "Lickitung",
+    "aliases": []
+  },
+  "koffing": {
+    "name": "Koffing",
+    "aliases": []
+  },
+  "weezing": {
+    "name": "Weezing",
+    "aliases": []
+  },
+  "rhyhorn": {
+    "name": "Rhyhorn",
+    "aliases": []
+  },
+  "rhydon": {
+    "name": "Rhydon",
+    "aliases": []
+  },
+  "chansey": {
+    "name": "Chansey",
+    "aliases": []
+  },
+  "kangaskhan": {
+    "name": "Kangaskhan",
+    "aliases": []
+  },
+  "horsea": {
+    "name": "Horsea",
+    "aliases": []
+  },
+  "goldeen": {
+    "name": "Goldeen",
+    "aliases": []
+  },
+  "staryu": {
+    "name": "Staryu",
+    "aliases": []
+  },
+  "starmie": {
+    "name": "Starmie",
+    "aliases": []
+  },
+  "mr-mime": {
+    "name": "Mr. Mime",
+    "aliases": []
+  },
+  "jynx": {
+    "name": "Jynx",
+    "aliases": []
+  },
+  "electabuzz": {
+    "name": "Electabuzz",
+    "aliases": []
+  },
+  "magmar": {
+    "name": "Magmar",
+    "aliases": []
+  },
+  "pinsir": {
+    "name": "Pinsir",
+    "aliases": []
+  },
+  "tauros": {
+    "name": "Tauros",
+    "aliases": []
+  },
+  "porygon": {
+    "name": "Porygon",
+    "aliases": []
+  },
+  "omanyte": {
+    "name": "Omanyte",
+    "aliases": []
+  },
+  "kabuto": {
+    "name": "Kabuto",
+    "aliases": []
+  },
+  "aerodactyl": {
+    "name": "Aerodactyl",
+    "aliases": []
+  },
+  "dragonair": {
+    "name": "Dragonair",
+    "aliases": []
+  },
+  "parasect": {
+    "name": "Parasect",
+    "aliases": []
+  },
+  "venonat": {
+    "name": "Venonat",
+    "aliases": []
+  },
+  "venomoth": {
+    "name": "Venomoth",
+    "aliases": []
+  },
+  "weepinbell": {
+    "name": "Weepinbell",
+    "aliases": []
+  },
+  "tentacruel": {
+    "name": "Tentacruel",
+    "aliases": []
+  },
+  "dodrio": {
+    "name": "Dodrio",
+    "aliases": []
+  },
+  "dewgong": {
+    "name": "Dewgong",
+    "aliases": []
+  },
+  "grimer": {
+    "name": "Grimer",
+    "aliases": []
+  },
+  "kingler": {
+    "name": "Kingler",
+    "aliases": []
+  },
+  "exeggcute": {
+    "name": "Exeggcute",
+    "aliases": []
+  },
+  "seadra": {
+    "name": "Seadra",
+    "aliases": []
+  },
+  "seaking": {
+    "name": "Seaking",
+    "aliases": []
+  },
+  "omastar": {
+    "name": "Omastar",
+    "aliases": []
+  },
+  "kabutops": {
+    "name": "Kabutops",
+    "aliases": []
+  },
+  "fire-type": {
+    "name": "Fire",
+    "aliases": []
+  },
+  "water-type": {
+    "name": "Water",
+    "aliases": []
+  },
+  "grass-type": {
+    "name": "Grass",
+    "aliases": []
+  },
+  "electric-type": {
+    "name": "Electric",
+    "aliases": []
+  },
+  "psychic-type": {
+    "name": "Psychic",
+    "aliases": []
+  },
+  "dragon-type": {
+    "name": "Dragon",
+    "aliases": []
+  },
+  "normal-type": {
+    "name": "Normal",
+    "aliases": []
+  },
+  "flying-type": {
+    "name": "Flying",
+    "aliases": []
+  },
+  "ice-type": {
+    "name": "Ice",
+    "aliases": []
+  },
+  "ground-type": {
+    "name": "Ground",
+    "aliases": []
+  },
+  "rock-type": {
+    "name": "Rock",
+    "aliases": []
+  },
+  "fighting-type": {
+    "name": "Fighting",
+    "aliases": []
+  },
+  "ghost-type": {
+    "name": "Ghost",
+    "aliases": []
+  },
+  "poison-type": {
+    "name": "Poison",
+    "aliases": []
+  },
+  "bug-type": {
+    "name": "Bug",
+    "aliases": []
+  }
+}

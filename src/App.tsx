@@ -44,7 +44,7 @@ export function App() {
   const [answerInput, setAnswerInput] = useState('');
   const [noteMsg, setNoteMsg] = useState('');
   const [suggest, setSuggest] = useState('');
-  const [syncError, setSyncError] = useState(false);
+  const [syncError, setSyncError] = useState('');
   const [clockSec, setClockSec] = useState(25);
   const [clockFrac, setClockFrac] = useState(1);
   const [resetText, setResetText] = useState('');
@@ -164,6 +164,11 @@ export function App() {
           localStorage.akrun = JSON.stringify(a.state);
           return a;
         };
+        if (isPremium && !auth.currentUser) {
+          setSyncError('Sign in again to continue your unlimited run.');
+          setGameState(null);
+          return;
+        }
         const r = isPremium
           ? await unlimitedGame(auth.currentUser!, cmd)
           : navigator.locks ? await navigator.locks.request('akr', update) : update();
@@ -173,7 +178,7 @@ export function App() {
         stateRef.current = s;
         offsetTimeRef.current = r.now - Date.now();
         lastDayRef.current = Math.floor(r.now / 86400000);
-        setSyncError(false);
+        setSyncError('');
         setGameState(s);
         setDisplayDist(s.total || 0);
 
@@ -232,7 +237,7 @@ export function App() {
       } catch (err) {
         if (version !== accessVersionRef.current) return;
         console.error(err);
-        setSyncError(true);
+        setSyncError(err instanceof Error && err.message ? err.message : 'Couldn’t sync the run.');
         setGameState(null);
       } finally {
         if (version === accessVersionRef.current) busyRef.current = false;
@@ -423,7 +428,7 @@ export function App() {
           <div id="panel" aria-live="polite">
             {syncError ? (
               <>
-                <p>Couldn’t sync the run.</p>
+                <p>{syncError}</p>
                 <button className="primary wide" onClick={() => void act('sync')}>
                   Reconnect
                 </button>

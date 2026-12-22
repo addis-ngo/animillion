@@ -1,0 +1,204 @@
+{
+  "naruto-uzumaki": {
+    "name": "Naruto Uzumaki",
+    "aliases": [
+      "Uzumaki Naruto",
+      "Naruto",
+      "Uzumaki"
+    ]
+  },
+  "sasuke-uchiha": {
+    "name": "Sasuke Uchiha",
+    "aliases": [
+      "Uchiha Sasuke",
+      "Sasuke"
+    ]
+  },
+  "kakashi-hatake": {
+    "name": "Kakashi Hatake",
+    "aliases": [
+      "Hatake Kakashi",
+      "Kakashi",
+      "Hatake"
+    ]
+  },
+  "sakura-haruno": {
+    "name": "Sakura Haruno",
+    "aliases": [
+      "Haruno Sakura",
+      "Sakura",
+      "Haruno"
+    ]
+  },
+  "rock-lee": {
+    "name": "Rock Lee",
+    "aliases": [
+      "Lee Rock",
+      "Rock",
+      "Lee"
+    ]
+  },
+  "shikamaru-nara": {
+    "name": "Shikamaru Nara",
+    "aliases": [
+      "Nara Shikamaru",
+      "Shikamaru",
+      "Nara"
+    ]
+  },
+  "shino-aburame": {
+    "name": "Shino Aburame",
+    "aliases": [
+      "Aburame Shino",
+      "Shino",
+      "Aburame"
+    ]
+  },
+  "anko-mitarashi": {
+    "name": "Anko Mitarashi",
+    "aliases": [
+      "Mitarashi Anko",
+      "Anko",
+      "Mitarashi"
+    ]
+  },
+  "genma-shiranui": {
+    "name": "Genma Shiranui",
+    "aliases": [
+      "Shiranui Genma",
+      "Genma",
+      "Shiranui"
+    ]
+  },
+  "hayate-gekko": {
+    "name": "Hayate Gekko",
+    "aliases": [
+      "Gekko Hayate",
+      "Hayate",
+      "Gekko"
+    ]
+  },
+  "itachi-uchiha": {
+    "name": "Itachi Uchiha",
+    "aliases": [
+      "Uchiha Itachi",
+      "Itachi"
+    ]
+  },
+  "pain": {
+    "name": "Pain",
+    "aliases": []
+  },
+  "obito-uchiha": {
+    "name": "Obito Uchiha",
+    "aliases": [
+      "Uchiha Obito",
+      "Obito"
+    ]
+  },
+  "kisame-hoshigaki": {
+    "name": "Kisame Hoshigaki",
+    "aliases": [
+      "Hoshigaki Kisame",
+      "Kisame",
+      "Hoshigaki"
+    ]
+  },
+  "deidara": {
+    "name": "Deidara",
+    "aliases": []
+  },
+  "sasori": {
+    "name": "Sasori",
+    "aliases": []
+  },
+  "konan": {
+    "name": "Konan",
+    "aliases": []
+  },
+  "hidan": {
+    "name": "Hidan",
+    "aliases": []
+  },
+  "kakuzu": {
+    "name": "Kakuzu",
+    "aliases": []
+  },
+  "zetsu": {
+    "name": "Zetsu",
+    "aliases": []
+  },
+  "orochimaru": {
+    "name": "Orochimaru",
+    "aliases": []
+  },
+  "yahiko": {
+    "name": "Yahiko",
+    "aliases": []
+  },
+  "hinata-hyuga": {
+    "name": "Hinata Hyuga",
+    "aliases": [
+      "Hyuga Hinata",
+      "Hinata"
+    ]
+  },
+  "jiraiya": {
+    "name": "Jiraiya",
+    "aliases": []
+  },
+  "tsunade": {
+    "name": "Tsunade",
+    "aliases": []
+  },
+  "minato-namikaze": {
+    "name": "Minato Namikaze",
+    "aliases": [
+      "Namikaze Minato",
+      "Minato",
+      "Namikaze"
+    ]
+  },
+  "madara-uchiha": {
+    "name": "Madara Uchiha",
+    "aliases": [
+      "Uchiha Madara",
+      "Madara"
+    ]
+  },
+  "gaara": {
+    "name": "Gaara",
+    "aliases": []
+  },
+  "neji-hyuga": {
+    "name": "Neji Hyuga",
+    "aliases": [
+      "Hyuga Neji",
+      "Neji"
+    ]
+  },
+  "ino-yamanaka": {
+    "name": "Ino Yamanaka",
+    "aliases": [
+      "Yamanaka Ino",
+      "Ino",
+      "Yamanaka"
+    ]
+  },
+  "kiba-inuzuka": {
+    "name": "Kiba Inuzuka",
+    "aliases": [
+      "Inuzuka Kiba",
+      "Kiba",
+      "Inuzuka"
+    ]
+  },
+  "choji-akimichi": {
+    "name": "Choji Akimichi",
+    "aliases": [
+      "Akimichi Choji",
+      "Choji",
+      "Akimichi"
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "ichigo-kurosaki": {
+    "name": "Ichigo Kurosaki",
+    "aliases": [
+      "Kurosaki Ichigo",
+      "Ichigo"
+    ]
+  },
+  "rukia-kuchiki": {
+    "name": "Rukia Kuchiki",
+    "aliases": [
+      "Kuchiki Rukia",
+      "Rukia"
+    ]
+  },
+  "renji-abarai": {
+    "name": "Renji Abarai",
+    "aliases": [
+      "Abarai Renji",
+      "Renji",
+      "Abarai"
+    ]
+  },
+  "orihime-inoue": {
+    "name": "Orihime Inoue",
+    "aliases": [
+      "Inoue Orihime",
+      "Orihime",
+      "Inoue"
+    ]
+  },
+  "kisuke-urahara": {
+    "name": "Kisuke Urahara",
+    "aliases": [
+      "Urahara Kisuke",
+      "Kisuke",
+      "Urahara"
+    ]
+  },
+  "yoruichi-shihoin": {
+    "name": "Yoruichi Shihoin",
+    "aliases": [
+      "Shihoin Yoruichi",
+      "Yoruichi",
+      "Shihoin"
+    ]
+  },
+  "izuru-kira": {
+    "name": "Izuru Kira",
+    "aliases": [
+      "Kira Izuru",
+      "Izuru",
+      "Kira"
+    ]
+  },
+  "momo-hinamori": {
+    "name": "Momo Hinamori",
+    "aliases": [
+      "Hinamori Momo",
+      "Momo",
+      "Hinamori"
+    ]
+  },
+  "hanataro-yamada": {
+    "name": "Hanataro Yamada",
+    "aliases": [
+      "Yamada Hanataro",
+      "Hanataro",
+      "Yamada"
+    ]
+  },
+  "don-kanonji": {
+    "name": "Don Kanonji",
+    "aliases": [
+      "Kanonji"
+    ]
+  },
+  "ulquiorra-cifer": {
+    "name": "Ulquiorra Cifer",
+    "aliases": [
+      "Cifer Ulquiorra",
+      "Ulquiorra",
+      "Cifer"
+    ]
+  },
+  "grimmjow-jaegerjaquez": {
+    "name": "Grimmjow Jaegerjaquez",
+    "aliases": [
+      "Jaegerjaquez Grimmjow",
+      "Grimmjow",
+      "Jaegerjaquez"
+    ]
+  },
+  "coyote-starrk": {
+    "name": "Coyote Starrk",
+    "aliases": [
+      "Starrk Coyote",
+      "Starrk"
+    ]
+  },
+  "nelliel-tu-odelschwanck": {
+    "name": "Nelliel Tu Odelschwanck",
+    "aliases": [
+      "Nelliel"
+    ]
+  },
+  "tier-harribel": {
+    "name": "Tier Harribel",
+    "aliases": [
+      "Harribel"
+    ]
+  },
+  "nnoitra-gilga": {
+    "name": "Nnoitra Gilga",
+    "aliases": [
+      "Gilga Nnoitra",
+      "Nnoitra",
+      "Gilga"
+    ]
+  },
+  "baraggan-louisenbairn": {
+    "name": "Baraggan Louisenbairn",
+    "aliases": [
+      "Louisenbairn Baraggan",
+      "Baraggan",
+      "Louisenbairn"
+    ]
+  },
+  "szayelaporro-granz": {
+    "name": "Szayelaporro Granz",
+    "aliases": [
+      "Granz Szayelaporro",
+      "Szayelaporro",
+      "Granz"
+    ]
+  },
+  "zommari-rureaux": {
+    "name": "Zommari Rureaux",
+    "aliases": [
+      "Rureaux Zommari",
+      "Zommari",
+      "Rureaux"
+    ]
+  },
+  "aaroniero-arruruerie": {
+    "name": "Aaroniero Arruruerie",
+    "aliases": [
+      "Arruruerie Aaroniero",
+      "Aaroniero",
+      "Arruruerie"
+    ]
+  },
+  "byakuya-kuchiki": {
+    "name": "Byakuya Kuchiki",
+    "aliases": [
+      "Kuchiki Byakuya",
+      "Byakuya"
+    ]
+  },
+  "kenpachi-zaraki": {
+    "name": "Kenpachi Zaraki",
+    "aliases": [
+      "Zaraki Kenpachi",
+      "Kenpachi",
+      "Zaraki"
+    ]
+  },
+  "toshiro-hitsugaya": {
+    "name": "Toshiro Hitsugaya",
+    "aliases": [
+      "Hitsugaya Toshiro",
+      "Toshiro",
+      "Hitsugaya"
+    ]
+  },
+  "sosuke-aizen": {
+    "name": "Sosuke Aizen",
+    "aliases": [
+      "Aizen Sosuke",
+      "Sosuke",
+      "Aizen"
+    ]
+  },
+  "gin-ichimaru": {
+    "name": "Gin Ichimaru",
+    "aliases": [
+      "Ichimaru Gin",
+      "Gin",
+      "Ichimaru"
+    ]
+  },
+  "shunsui-kyoraku": {
+    "name": "Shunsui Kyoraku",
+    "aliases": [
+      "Kyoraku Shunsui",
+      "Shunsui",
+      "Kyoraku"
+    ]
+  },
+  "mayuri-kurotsuchi": {
+    "name": "Mayuri Kurotsuchi",
+    "aliases": [
+      "Kurotsuchi Mayuri",
+      "Mayuri",
+      "Kurotsuchi"
+    ]
+  },
+  "retsu-unohana": {
+    "name": "Retsu Unohana",
+    "aliases": [
+      "Unohana Retsu",
+      "Retsu",
+      "Unohana"
+    ]
+  },
+  "jushiro-ukitake": {
+    "name": "Jushiro Ukitake",
+    "aliases": [
+      "Ukitake Jushiro",
+      "Jushiro",
+      "Ukitake"
+    ]
+  },
+  "kaname-tosen": {
+    "name": "Kaname Tosen",
+    "aliases": [
+      "Tosen Kaname",
+      "Kaname",
+      "Tosen"
+    ]
+  },
+  "soi-fon": {
+    "name": "Soi Fon",
+    "aliases": [
+      "Fon Soi",
+      "Soi",
+      "Fon"
+    ]
+  },
+  "sajin-komamura": {
+    "name": "Sajin Komamura",
+    "aliases": [
+      "Komamura Sajin",
+      "Sajin",
+      "Komamura"
+    ]
+  },
+  "genryusai-yamamoto": {
+    "name": "Genryusai Yamamoto",
+    "aliases": [
+      "Yamamoto Genryusai",
+      "Genryusai",
+      "Yamamoto"
+    ]
+  },
+  "uryu-ishida": {
+    "name": "Uryu Ishida",
+    "aliases": [
+      "Uryu",
+      "Uryuu",
+      "Ishida Uryu",
+      "Ishida"
+    ]
+  },
+  "chad": {
+    "name": "Chad",
+    "aliases": [
+      "Yasutora Sado"
+    ]
+  },
+  "kon": {
+    "name": "Kon",
+    "aliases": []
+  },
+  "isshin-kurosaki": {
+    "name": "Isshin Kurosaki",
+    "aliases": [
+      "Kurosaki Isshin",
+      "Isshin"
+    ]
+  },
+  "masaki-kurosaki": {
+    "name": "Masaki Kurosaki",
+    "aliases": [
+      "Kurosaki Masaki",
+      "Masaki"
+    ]
+  },
+  "yhwach": {
+    "name": "Yhwach",
+    "aliases": []
+  },
+  "luppi-antenor": {
+    "name": "Luppi Antenor",
+    "aliases": [
+      "Antenor Luppi",
+      "Luppi",
+      "Antenor"
+    ]
+  },
+  "yammy-llargo": {
+    "name": "Yammy Llargo",
+    "aliases": [
+      "Llargo Yammy",
+      "Yammy",
+      "Llargo"
+    ]
+  }
+}

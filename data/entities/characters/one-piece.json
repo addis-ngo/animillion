@@ -1,0 +1,116 @@
+{
+  "monkey-d-luffy": {
+    "name": "Monkey D. Luffy",
+    "aliases": [
+      "Luffy",
+      "Monkey Luffy"
+    ]
+  },
+  "roronoa-zoro": {
+    "name": "Roronoa Zoro",
+    "aliases": [
+      "Zoro Roronoa",
+      "Roronoa",
+      "Zoro"
+    ]
+  },
+  "nami": {
+    "name": "Nami",
+    "aliases": []
+  },
+  "sanji": {
+    "name": "Sanji",
+    "aliases": []
+  },
+  "trafalgar-law": {
+    "name": "Trafalgar Law",
+    "aliases": [
+      "Trafalgar D Water Law",
+      "Law"
+    ]
+  },
+  "boa-hancock": {
+    "name": "Boa Hancock",
+    "aliases": [
+      "Hancock Boa",
+      "Boa",
+      "Hancock"
+    ]
+  },
+  "koby": {
+    "name": "Koby",
+    "aliases": [
+      "Coby"
+    ]
+  },
+  "perona": {
+    "name": "Perona",
+    "aliases": []
+  },
+  "gaimon": {
+    "name": "Gaimon",
+    "aliases": []
+  },
+  "chouchou": {
+    "name": "Chouchou",
+    "aliases": [
+      "Shushu"
+    ]
+  },
+  "tony-tony-chopper": {
+    "name": "Tony Tony Chopper",
+    "aliases": []
+  },
+  "nico-robin": {
+    "name": "Nico Robin",
+    "aliases": [
+      "Robin Nico",
+      "Nico",
+      "Robin"
+    ]
+  },
+  "usopp": {
+    "name": "Usopp",
+    "aliases": []
+  },
+  "brook": {
+    "name": "Brook",
+    "aliases": []
+  },
+  "franky": {
+    "name": "Franky",
+    "aliases": []
+  },
+  "jinbe": {
+    "name": "Jinbe",
+    "aliases": []
+  },
+  "portgas-d-ace": {
+    "name": "Portgas D. Ace",
+    "aliases": [
+      "Ace"
+    ]
+  },
+  "shanks": {
+    "name": "Shanks",
+    "aliases": []
+  },
+  "whitebeard": {
+    "name": "Whitebeard",
+    "aliases": [
+      "Edward Newgate"
+    ]
+  },
+  "blackbeard": {
+    "name": "Blackbeard",
+    "aliases": [
+      "Marshall D Teach"
+    ]
+  },
+  "gol-d-roger": {
+    "name": "Gol D. Roger",
+    "aliases": [
+      "Roger"
+    ]
+  }
+}

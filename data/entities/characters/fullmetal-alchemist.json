@@ -1,0 +1,124 @@
+{
+  "edward-elric": {
+    "name": "Edward Elric",
+    "aliases": [
+      "Ed",
+      "Elric Edward",
+      "Edward"
+    ]
+  },
+  "alphonse-elric": {
+    "name": "Alphonse Elric",
+    "aliases": [
+      "Al",
+      "Elric Alphonse",
+      "Alphonse"
+    ]
+  },
+  "roy-mustang": {
+    "name": "Roy Mustang",
+    "aliases": [
+      "Mustang Roy",
+      "Roy",
+      "Mustang"
+    ]
+  },
+  "winry-rockbell": {
+    "name": "Winry Rockbell",
+    "aliases": [
+      "Rockbell Winry",
+      "Winry",
+      "Rockbell"
+    ]
+  },
+  "riza-hawkeye": {
+    "name": "Riza Hawkeye",
+    "aliases": [
+      "Hawkeye Riza",
+      "Riza",
+      "Hawkeye"
+    ]
+  },
+  "scar": {
+    "name": "Scar",
+    "aliases": []
+  },
+  "maes-hughes": {
+    "name": "Maes Hughes",
+    "aliases": [
+      "Hughes Maes",
+      "Maes",
+      "Hughes"
+    ]
+  },
+  "ling-yao": {
+    "name": "Ling Yao",
+    "aliases": [
+      "Yao Ling",
+      "Ling",
+      "Yao"
+    ]
+  },
+  "heymans-breda": {
+    "name": "Heymans Breda",
+    "aliases": [
+      "Breda Heymans",
+      "Heymans",
+      "Breda"
+    ]
+  },
+  "vato-falman": {
+    "name": "Vato Falman",
+    "aliases": [
+      "Falman Vato",
+      "Vato",
+      "Falman"
+    ]
+  },
+  "greed": {
+    "name": "Greed",
+    "aliases": []
+  },
+  "envy": {
+    "name": "Envy",
+    "aliases": []
+  },
+  "lust": {
+    "name": "Lust",
+    "aliases": []
+  },
+  "wrath": {
+    "name": "Wrath",
+    "aliases": [
+      "King Bradley"
+    ]
+  },
+  "gluttony": {
+    "name": "Gluttony",
+    "aliases": []
+  },
+  "pride": {
+    "name": "Pride",
+    "aliases": []
+  },
+  "sloth": {
+    "name": "Sloth",
+    "aliases": []
+  },
+  "solf-j-kimblee": {
+    "name": "Solf J. Kimblee",
+    "aliases": []
+  },
+  "alex-louis-armstrong": {
+    "name": "Alex Louis Armstrong",
+    "aliases": []
+  },
+  "shou-tucker": {
+    "name": "Shou Tucker",
+    "aliases": [
+      "Tucker Shou",
+      "Shou",
+      "Tucker"
+    ]
+  }
+}

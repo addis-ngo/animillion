@@ -1,0 +1,542 @@
+[
+  {
+    "id": "p061",
+    "category": "themes",
+    "prompt": "Name a sports anime.",
+    "answers": {
+      "common": [
+        "haikyu",
+        "blue-lock"
+      ],
+      "uncommon": [
+        "kurokos-basketball",
+        "slam-dunk"
+      ],
+      "rare": [
+        "hajime-no-ippo",
+        "yuri-on-ice"
+      ],
+      "mythic": [
+        "free",
+        "run-with-the-wind"
+      ],
+      "legendary": [
+        "one-outs",
+        "chihayafuru"
+      ]
+    }
+  },
+  {
+    "id": "p062",
+    "category": "themes",
+    "prompt": "Name an anime about making or performing music.",
+    "answers": {
+      "common": [
+        "your-lie-in-april",
+        "bocchi-the-rock"
+      ],
+      "uncommon": [
+        "k-on",
+        "nana"
+      ],
+      "rare": [
+        "given",
+        "sound-euphonium"
+      ],
+      "mythic": [
+        "carole-tuesday",
+        "kids-on-the-slope"
+      ],
+      "legendary": [
+        "beck-mongolian-chop-squad",
+        "blue-giant"
+      ]
+    }
+  },
+  {
+    "id": "p063",
+    "category": "themes",
+    "prompt": "Name a Studio Ghibli feature film.",
+    "answers": {
+      "common": [
+        "spirited-away",
+        "my-neighbor-totoro"
+      ],
+      "uncommon": [
+        "howls-moving-castle",
+        "princess-mononoke"
+      ],
+      "rare": [
+        "ponyo",
+        "kikis-delivery-service"
+      ],
+      "mythic": [
+        "the-wind-rises",
+        "whisper-of-the-heart"
+      ],
+      "legendary": [
+        "only-yesterday",
+        "my-neighbors-the-yamadas"
+      ]
+    }
+  },
+  {
+    "id": "p064",
+    "category": "themes",
+    "prompt": "Name an anime where someone enters or is reborn in another world.",
+    "answers": {
+      "common": [
+        "re-zero",
+        "that-time-i-got-reincarnated-as-a-slime"
+      ],
+      "uncommon": [
+        "konosuba",
+        "mushoku-tensei"
+      ],
+      "rare": [
+        "overlord",
+        "no-game-no-life"
+      ],
+      "mythic": [
+        "the-rising-of-the-shield-hero",
+        "log-horizon"
+      ],
+      "legendary": [
+        "the-twelve-kingdoms",
+        "the-vision-of-escaflowne"
+      ]
+    }
+  },
+  {
+    "id": "p065",
+    "category": "themes",
+    "prompt": "Name an anime featuring piloted giant robots.",
+    "answers": {
+      "common": [
+        "neon-genesis-evangelion",
+        "mobile-suit-gundam"
+      ],
+      "uncommon": [
+        "code-geass",
+        "gurren-lagann"
+      ],
+      "rare": [
+        "darling-in-the-franxx",
+        "the-big-o"
+      ],
+      "mythic": [
+        "eureka-seven",
+        "full-metal-panic"
+      ],
+      "legendary": [
+        "patlabor",
+        "rahxephon"
+      ]
+    }
+  },
+  {
+    "id": "p066",
+    "category": "themes",
+    "prompt": "Name an anime featuring time travel or a time loop.",
+    "answers": {
+      "common": [
+        "steins-gate",
+        "tokyo-revengers"
+      ],
+      "uncommon": [
+        "erased",
+        "re-zero"
+      ],
+      "rare": [
+        "your-name",
+        "the-girl-who-leapt-through-time"
+      ],
+      "mythic": [
+        "summer-time-rendering",
+        "orange"
+      ],
+      "legendary": [
+        "the-tatami-time-machine-blues",
+        "sakurada-reset"
+      ]
+    }
+  },
+  {
+    "id": "p067",
+    "category": "themes",
+    "prompt": "Name an anime centered on romance.",
+    "answers": {
+      "common": [
+        "toradora",
+        "horimiya"
+      ],
+      "uncommon": [
+        "kaguya-sama-love-is-war",
+        "your-lie-in-april"
+      ],
+      "rare": [
+        "fruits-basket",
+        "my-dress-up-darling"
+      ],
+      "mythic": [
+        "clannad",
+        "my-love-story"
+      ],
+      "legendary": [
+        "lovely-complex",
+        "tsuki-ga-kirei"
+      ]
+    }
+  },
+  {
+    "id": "p068",
+    "category": "themes",
+    "prompt": "Name an anime featuring vampires.",
+    "answers": {
+      "common": [
+        "hellsing",
+        "vampire-knight"
+      ],
+      "uncommon": [
+        "jojos-bizarre-adventure",
+        "seraph-of-the-end"
+      ],
+      "rare": [
+        "the-case-study-of-vanitas",
+        "call-of-the-night"
+      ],
+      "mythic": [
+        "shiki",
+        "blood"
+      ],
+      "legendary": [
+        "trinity-blood",
+        "vampire-princess-miyu"
+      ]
+    }
+  },
+  {
+    "id": "p069",
+    "category": "themes",
+    "prompt": "Name an anime featuring zombies.",
+    "answers": {
+      "common": [
+        "highschool-of-the-dead",
+        "zom-100-bucket-list-of-the-dead"
+      ],
+      "uncommon": [
+        "zombie-land-saga",
+        "school-live"
+      ],
+      "rare": [
+        "is-this-a-zombie",
+        "zombie-land-saga-revenge"
+      ],
+      "mythic": [
+        "sankarea-undying-love",
+        "the-empire-of-corpses"
+      ],
+      "legendary": [
+        "zombie-loan",
+        "space-dandy"
+      ]
+    }
+  },
+  {
+    "id": "p070",
+    "category": "themes",
+    "prompt": "Name an anime about cooking or food.",
+    "answers": {
+      "common": [
+        "food-wars",
+        "delicious-in-dungeon"
+      ],
+      "uncommon": [
+        "campfire-cooking-in-another-world-with-my-absurd-skill",
+        "toriko"
+      ],
+      "rare": [
+        "restaurant-to-another-world",
+        "sweetness-and-lightning"
+      ],
+      "mythic": [
+        "yakitate-japan",
+        "isekai-izakaya-japanese-food-from-another-world"
+      ],
+      "legendary": [
+        "todays-menu-for-the-emiya-family",
+        "antique-bakery"
+      ]
+    }
+  },
+  {
+    "id": "p071",
+    "category": "themes",
+    "prompt": "Name an anime with a detective or investigator as a lead.",
+    "answers": {
+      "common": [
+        "death-note",
+        "detective-conan"
+      ],
+      "uncommon": [
+        "psycho-pass",
+        "bungo-stray-dogs"
+      ],
+      "rare": [
+        "the-millionaire-detective-balance-unlimited",
+        "id-invaded"
+      ],
+      "mythic": [
+        "the-kindaichi-case-files",
+        "undead-murder-farce"
+      ],
+      "legendary": [
+        "un-go",
+        "beautiful-bones-sakurakos-investigation"
+      ]
+    }
+  },
+  {
+    "id": "p072",
+    "category": "themes",
+    "prompt": "Name an anime set at least partly in outer space.",
+    "answers": {
+      "common": [
+        "cowboy-bebop",
+        "dragon-ball-z"
+      ],
+      "uncommon": [
+        "mobile-suit-gundam",
+        "space-dandy"
+      ],
+      "rare": [
+        "outlaw-star",
+        "astra-lost-in-space"
+      ],
+      "mythic": [
+        "legend-of-the-galactic-heroes",
+        "space-brothers"
+      ],
+      "legendary": [
+        "planetes",
+        "knights-of-sidonia"
+      ]
+    }
+  },
+  {
+    "id": "p073",
+    "category": "themes",
+    "prompt": "Name a magical girl anime.",
+    "answers": {
+      "common": [
+        "sailor-moon",
+        "puella-magi-madoka-magica"
+      ],
+      "uncommon": [
+        "cardcaptor-sakura",
+        "pretty-cure"
+      ],
+      "rare": [
+        "tokyo-mew-mew",
+        "shugo-chara"
+      ],
+      "mythic": [
+        "princess-tutu",
+        "magical-girl-lyrical-nanoha"
+      ],
+      "legendary": [
+        "corrector-yui",
+        "wedding-peach"
+      ]
+    }
+  },
+  {
+    "id": "p074",
+    "category": "themes",
+    "prompt": "Name an anime featuring ninjas.",
+    "answers": {
+      "common": [
+        "naruto",
+        "boruto"
+      ],
+      "uncommon": [
+        "naruto-shippuden",
+        "hells-paradise"
+      ],
+      "rare": [
+        "one-piece",
+        "ninja-scroll"
+      ],
+      "mythic": [
+        "basilisk",
+        "ninja-kamui"
+      ],
+      "legendary": [
+        "ninja-hattori-kun",
+        "nabari-no-ou"
+      ]
+    }
+  },
+  {
+    "id": "p075",
+    "category": "themes",
+    "prompt": "Name an anime featuring samurai.",
+    "answers": {
+      "common": [
+        "samurai-champloo",
+        "gintama"
+      ],
+      "uncommon": [
+        "rurouni-kenshin",
+        "one-piece"
+      ],
+      "rare": [
+        "samurai-deeper-kyo",
+        "afro-samurai"
+      ],
+      "mythic": [
+        "dororo",
+        "samurai-7"
+      ],
+      "legendary": [
+        "house-of-five-leaves",
+        "shigurui"
+      ]
+    }
+  },
+  {
+    "id": "p076",
+    "category": "themes",
+    "prompt": "Name an anime with an idol or idol group.",
+    "answers": {
+      "common": [
+        "oshi-no-ko",
+        "love-live-school-idol-project"
+      ],
+      "uncommon": [
+        "the-idolmaster",
+        "zombie-land-saga"
+      ],
+      "rare": [
+        "perfect-blue",
+        "macross-frontier"
+      ],
+      "mythic": [
+        "akb0048",
+        "wake-up-girls"
+      ],
+      "legendary": [
+        "idoly-pride",
+        "locodol"
+      ]
+    }
+  },
+  {
+    "id": "p077",
+    "category": "themes",
+    "prompt": "Name an anime that features a school club as a central focus.",
+    "answers": {
+      "common": [
+        "haikyu",
+        "k-on"
+      ],
+      "uncommon": [
+        "ouran-high-school-host-club",
+        "free"
+      ],
+      "rare": [
+        "hyouka",
+        "sound-euphonium"
+      ],
+      "mythic": [
+        "chihayafuru",
+        "keep-your-hands-off-eizouken"
+      ],
+      "legendary": [
+        "yuru-camp",
+        "diary-of-our-days-at-the-breakwater"
+      ]
+    }
+  },
+  {
+    "id": "p078",
+    "category": "themes",
+    "prompt": "Name an animated film of any length directed by Makoto Shinkai.",
+    "answers": {
+      "common": [
+        "your-name",
+        "suzume"
+      ],
+      "uncommon": [
+        "weathering-with-you",
+        "5-centimeters-per-second"
+      ],
+      "rare": [
+        "the-garden-of-words",
+        "children-who-chase-lost-voices"
+      ],
+      "mythic": [
+        "the-place-promised-in-our-early-days",
+        "voices-of-a-distant-star"
+      ],
+      "legendary": [
+        "she-and-her-cat",
+        "someones-gaze"
+      ]
+    }
+  },
+  {
+    "id": "p079",
+    "category": "themes",
+    "prompt": "Name an anime with a nonhuman protagonist.",
+    "answers": {
+      "common": [
+        "that-time-i-got-reincarnated-as-a-slime",
+        "frieren-beyond-journeys-end"
+      ],
+      "uncommon": [
+        "beastars",
+        "overlord"
+      ],
+      "rare": [
+        "inuyasha",
+        "cells-at-work"
+      ],
+      "mythic": [
+        "aggretsuko",
+        "so-im-a-spider-so-what"
+      ],
+      "legendary": [
+        "odd-taxi",
+        "land-of-the-lustrous"
+      ]
+    }
+  },
+  {
+    "id": "p080",
+    "category": "themes",
+    "prompt": "Name an anime where drawing or producing manga or anime drives the plot.",
+    "answers": {
+      "common": [
+        "bakuman",
+        "look-back"
+      ],
+      "uncommon": [
+        "keep-your-hands-off-eizouken",
+        "shirobako"
+      ],
+      "rare": [
+        "monthly-girls-nozaki-kun",
+        "kakushigoto"
+      ],
+      "mythic": [
+        "comic-girls",
+        "the-comic-artist-and-his-assistants"
+      ],
+      "legendary": [
+        "animation-runner-kuromi",
+        "otaku-no-video"
+      ]
+    }
+  }
+]

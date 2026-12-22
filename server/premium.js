@@ -1,7 +1,7 @@
 const jwt = require('jsonwebtoken')
 const firebaseConfig = require('../firebase-applet-config.json')
 const Stripe = require('stripe')
-const { configured, redis, entitlementKey, purchaseKey } = require('./redis')
+const { normalizeEnv, configured, redisConfigError, redis, entitlementKey, purchaseKey } = require('./redis')
 
 const FEATURE = 'anime_krillion_unlimited'
 const PRICE_CENTS = 500
@@ -78,11 +78,15 @@ function complimentary(user) {
 }
 
 function requireStorage() {
+  const configError = redisConfigError()
+  if (configError) throw new HttpError(503, configError)
   if (!configured()) throw new HttpError(503, 'Premium storage is not configured yet.')
 }
 
 async function entitlements(user) {
   if (complimentary(user)) return { tier: 'premium', features: [FEATURE] }
+  const configError = redisConfigError()
+  if (configError) throw new HttpError(503, configError)
   if (!configured()) return { tier: 'free', features: [] }
   const paid = await redis('GET', entitlementKey(user.uid))
   const features = paid === '1' || paid === 1 || complimentary(user) ? [FEATURE] : []
@@ -90,18 +94,25 @@ async function entitlements(user) {
 }
 
 function stripe() {
-  const key = process.env.STRIPE_SECRET_KEY || ''
+  const key = normalizeEnv(process.env.STRIPE_SECRET_KEY)
   const expectedPrefix = LIVE_MODE ? /^(sk|rk)_live_/ : /^(sk|rk)_test_/
   if (!expectedPrefix.test(key)) throw new HttpError(503, 'Checkout is not configured for this environment yet.')
   return new Stripe(key)
 }
 
 function appUrl() {
-  const value = process.env.APP_URL || (process.env.VERCEL_URL && 'https://' + process.env.VERCEL_URL)
+  const rawAppUrl = normalizeEnv(process.env.APP_URL)
+  const rawVercelUrl = normalizeEnv(process.env.VERCEL_URL)
+  const value = rawAppUrl || (rawVercelUrl && 'https://' + rawVercelUrl)
   if (!value) throw new HttpError(503, 'Checkout return URL is not configured yet.')
-  const url = new URL(value)
+  let url
+  try {
+    url = new URL(value)
+  } catch {
+    throw new HttpError(503, 'Checkout return URL must be a valid https:// URL.')
+  }
   if (url.protocol !== 'https:' && !(url.protocol === 'http:' && url.hostname === 'localhost')) {
-    throw new Error('Invalid app URL')
+    throw new HttpError(503, 'Checkout return URL must be a valid https:// URL.')
   }
   return url.origin
 }
@@ -129,9 +140,10 @@ async function fulfill(session, expectedUid) {
 }
 
 function respondError(res, error) {
-  const status = error instanceof HttpError ? error.status : 500
-  if (status === 500) console.error('Premium request failed:', error.code || error.name || 'error')
-  return res.status(status).json({ error: error instanceof HttpError ? error.message : 'Could not complete this request.' })
+  const exposed = error instanceof HttpError || (Boolean(error) && error.expose === true && Number.isInteger(error.status) && error.status >= 400 && error.status < 600)
+  const status = exposed ? error.status : 500
+  if (status === 500) console.error('Premium request failed:', error?.code || error?.name || 'error')
+  return res.status(status).json({ error: exposed ? error.message : 'Could not complete this request.' })
 }
 
 module.exports = {

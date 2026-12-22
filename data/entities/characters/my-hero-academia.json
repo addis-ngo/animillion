@@ -1,0 +1,273 @@
+{
+  "izuku-midoriya": {
+    "name": "Izuku Midoriya",
+    "aliases": [
+      "Deku",
+      "Midoriya Izuku",
+      "Izuku",
+      "Midoriya"
+    ]
+  },
+  "katsuki-bakugo": {
+    "name": "Katsuki Bakugo",
+    "aliases": [
+      "Kacchan",
+      "Bakugo",
+      "Bakugou",
+      "Katsuki Bakugou",
+      "Bakugo Katsuki",
+      "Katsuki"
+    ]
+  },
+  "shoto-todoroki": {
+    "name": "Shoto Todoroki",
+    "aliases": [
+      "Todoroki Shoto",
+      "Shoto",
+      "Todoroki"
+    ]
+  },
+  "all-might": {
+    "name": "All Might",
+    "aliases": [
+      "Toshinori Yagi"
+    ]
+  },
+  "tsuyu-asui": {
+    "name": "Tsuyu Asui",
+    "aliases": [
+      "Froppy",
+      "Asui Tsuyu",
+      "Tsuyu",
+      "Asui"
+    ]
+  },
+  "denki-kaminari": {
+    "name": "Denki Kaminari",
+    "aliases": [
+      "Kaminari Denki",
+      "Denki",
+      "Kaminari"
+    ]
+  },
+  "neito-monoma": {
+    "name": "Neito Monoma",
+    "aliases": [
+      "Monoma Neito",
+      "Neito",
+      "Monoma"
+    ]
+  },
+  "mei-hatsume": {
+    "name": "Mei Hatsume",
+    "aliases": [
+      "Hatsume Mei",
+      "Mei",
+      "Hatsume"
+    ]
+  },
+  "kinoko-komori": {
+    "name": "Kinoko Komori",
+    "aliases": [
+      "Komori Kinoko",
+      "Kinoko",
+      "Komori"
+    ]
+  },
+  "sen-kaibara": {
+    "name": "Sen Kaibara",
+    "aliases": [
+      "Kaibara Sen",
+      "Sen",
+      "Kaibara"
+    ]
+  },
+  "ochaco-uraraka": {
+    "name": "Ochaco Uraraka",
+    "aliases": [
+      "Uraraka Ochaco",
+      "Ochaco",
+      "Uraraka"
+    ]
+  },
+  "tenya-iida": {
+    "name": "Tenya Iida",
+    "aliases": [
+      "Iida Tenya",
+      "Tenya",
+      "Iida"
+    ]
+  },
+  "eijiro-kirishima": {
+    "name": "Eijiro Kirishima",
+    "aliases": [
+      "Kirishima Eijiro",
+      "Eijiro",
+      "Kirishima"
+    ]
+  },
+  "momo-yaoyorozu": {
+    "name": "Momo Yaoyorozu",
+    "aliases": [
+      "Yaoyorozu Momo",
+      "Momo",
+      "Yaoyorozu"
+    ]
+  },
+  "fumikage-tokoyami": {
+    "name": "Fumikage Tokoyami",
+    "aliases": [
+      "Tokoyami Fumikage",
+      "Fumikage",
+      "Tokoyami"
+    ]
+  },
+  "mina-ashido": {
+    "name": "Mina Ashido",
+    "aliases": [
+      "Ashido Mina",
+      "Mina",
+      "Ashido"
+    ]
+  },
+  "kyoka-jiro": {
+    "name": "Kyoka Jiro",
+    "aliases": [
+      "Jiro Kyoka",
+      "Kyoka",
+      "Jiro"
+    ]
+  },
+  "minoru-mineta": {
+    "name": "Minoru Mineta",
+    "aliases": [
+      "Mineta Minoru",
+      "Minoru",
+      "Mineta"
+    ]
+  },
+  "toru-hagakure": {
+    "name": "Toru Hagakure",
+    "aliases": [
+      "Hagakure Toru",
+      "Toru",
+      "Hagakure"
+    ]
+  },
+  "yuga-aoyama": {
+    "name": "Yuga Aoyama",
+    "aliases": [
+      "Aoyama Yuga",
+      "Yuga",
+      "Aoyama"
+    ]
+  },
+  "hanta-sero": {
+    "name": "Hanta Sero",
+    "aliases": [
+      "Sero Hanta",
+      "Hanta",
+      "Sero"
+    ]
+  },
+  "mashirao-ojiro": {
+    "name": "Mashirao Ojiro",
+    "aliases": [
+      "Ojiro Mashirao",
+      "Mashirao",
+      "Ojiro"
+    ]
+  },
+  "mezo-shoji": {
+    "name": "Mezo Shoji",
+    "aliases": [
+      "Shoji Mezo",
+      "Mezo",
+      "Shoji"
+    ]
+  },
+  "koji-koda": {
+    "name": "Koji Koda",
+    "aliases": [
+      "Koda Koji",
+      "Koji",
+      "Koda"
+    ]
+  },
+  "rikido-sato": {
+    "name": "Rikido Sato",
+    "aliases": [
+      "Sato Rikido",
+      "Rikido",
+      "Sato"
+    ]
+  },
+  "endeavor": {
+    "name": "Endeavor",
+    "aliases": []
+  },
+  "hawks": {
+    "name": "Hawks",
+    "aliases": []
+  },
+  "eraser-head": {
+    "name": "Eraser Head",
+    "aliases": [
+      "Head Eraser",
+      "Eraser",
+      "Head"
+    ]
+  },
+  "mirko": {
+    "name": "Mirko",
+    "aliases": []
+  },
+  "best-jeanist": {
+    "name": "Best Jeanist",
+    "aliases": [
+      "Jeanist Best",
+      "Best",
+      "Jeanist"
+    ]
+  },
+  "present-mic": {
+    "name": "Present Mic",
+    "aliases": [
+      "Mic Present",
+      "Present",
+      "Mic"
+    ]
+  },
+  "midnight": {
+    "name": "Midnight",
+    "aliases": []
+  },
+  "edgeshot": {
+    "name": "Edgeshot",
+    "aliases": []
+  },
+  "kamui-woods": {
+    "name": "Kamui Woods",
+    "aliases": [
+      "Woods Kamui",
+      "Kamui",
+      "Woods"
+    ]
+  },
+  "mt-lady": {
+    "name": "Mt. Lady",
+    "aliases": []
+  },
+  "fat-gum": {
+    "name": "Fat Gum",
+    "aliases": []
+  },
+  "gran-torino": {
+    "name": "Gran Torino",
+    "aliases": []
+  },
+  "sir-nighteye": {
+    "name": "Sir Nighteye",
+    "aliases": []
+  }
+}

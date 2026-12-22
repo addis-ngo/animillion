@@ -1,0 +1,165 @@
+{
+  "gon-freecss": {
+    "name": "Gon Freecss",
+    "aliases": [
+      "Freecss Gon",
+      "Gon",
+      "Freecss"
+    ]
+  },
+  "killua-zoldyck": {
+    "name": "Killua Zoldyck",
+    "aliases": [
+      "Zoldyck Killua",
+      "Killua"
+    ]
+  },
+  "hisoka-morow": {
+    "name": "Hisoka Morow",
+    "aliases": [
+      "Morow Hisoka",
+      "Hisoka",
+      "Morow"
+    ]
+  },
+  "kurapika": {
+    "name": "Kurapika",
+    "aliases": []
+  },
+  "leorio-paradinight": {
+    "name": "Leorio Paradinight",
+    "aliases": [
+      "Paradinight Leorio",
+      "Leorio",
+      "Paradinight"
+    ]
+  },
+  "chrollo-lucilfer": {
+    "name": "Chrollo Lucilfer",
+    "aliases": [
+      "Lucilfer Chrollo",
+      "Chrollo",
+      "Lucilfer"
+    ]
+  },
+  "biscuit-krueger": {
+    "name": "Biscuit Krueger",
+    "aliases": [
+      "Bisky",
+      "Krueger Biscuit",
+      "Biscuit",
+      "Krueger"
+    ]
+  },
+  "wing": {
+    "name": "Wing",
+    "aliases": []
+  },
+  "zushi": {
+    "name": "Zushi",
+    "aliases": []
+  },
+  "melody": {
+    "name": "Melody",
+    "aliases": [
+      "Senritsu"
+    ]
+  },
+  "feitan-portor": {
+    "name": "Feitan Portor",
+    "aliases": [
+      "Portor Feitan",
+      "Feitan",
+      "Portor"
+    ]
+  },
+  "machi-komacine": {
+    "name": "Machi Komacine",
+    "aliases": [
+      "Komacine Machi",
+      "Machi",
+      "Komacine"
+    ]
+  },
+  "shizuku-murasaki": {
+    "name": "Shizuku Murasaki",
+    "aliases": [
+      "Murasaki Shizuku",
+      "Shizuku",
+      "Murasaki"
+    ]
+  },
+  "uvogin": {
+    "name": "Uvogin",
+    "aliases": []
+  },
+  "nobunaga-hazama": {
+    "name": "Nobunaga Hazama",
+    "aliases": [
+      "Hazama Nobunaga",
+      "Nobunaga",
+      "Hazama"
+    ]
+  },
+  "phinks-magcub": {
+    "name": "Phinks Magcub",
+    "aliases": [
+      "Magcub Phinks",
+      "Phinks",
+      "Magcub"
+    ]
+  },
+  "pakunoda": {
+    "name": "Pakunoda",
+    "aliases": []
+  },
+  "franklin-bordeau": {
+    "name": "Franklin Bordeau",
+    "aliases": [
+      "Bordeau Franklin",
+      "Franklin",
+      "Bordeau"
+    ]
+  },
+  "shalnark": {
+    "name": "Shalnark",
+    "aliases": []
+  },
+  "bonolenov-ndongo": {
+    "name": "Bonolenov Ndongo",
+    "aliases": [
+      "Ndongo Bonolenov",
+      "Bonolenov",
+      "Ndongo"
+    ]
+  },
+  "kortopi": {
+    "name": "Kortopi",
+    "aliases": []
+  },
+  "kalluto-zoldyck": {
+    "name": "Kalluto Zoldyck",
+    "aliases": [
+      "Zoldyck Kalluto",
+      "Kalluto"
+    ]
+  },
+  "meruem": {
+    "name": "Meruem",
+    "aliases": []
+  },
+  "isaac-netero": {
+    "name": "Isaac Netero",
+    "aliases": [
+      "Netero Isaac",
+      "Isaac",
+      "Netero"
+    ]
+  },
+  "neferpitou": {
+    "name": "Neferpitou",
+    "aliases": [
+      "Pitou"
+    ]
+  }
+}

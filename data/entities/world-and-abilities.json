@@ -1,0 +1,654 @@
+{
+  "gum-gum-fruit": {
+    "name": "Gum-Gum Fruit",
+    "aliases": [
+      "Gomu Gomu no Mi",
+      "Gum-Gum"
+    ]
+  },
+  "flame-flame-fruit": {
+    "name": "Flame-Flame Fruit",
+    "aliases": [
+      "Mera Mera no Mi",
+      "Flame-Flame"
+    ]
+  },
+  "op-op-fruit": {
+    "name": "Op-Op Fruit",
+    "aliases": [
+      "Ope Ope no Mi",
+      "Op-Op"
+    ]
+  },
+  "dark-dark-fruit": {
+    "name": "Dark-Dark Fruit",
+    "aliases": [
+      "Yami Yami no Mi",
+      "Dark-Dark"
+    ]
+  },
+  "tremor-tremor-fruit": {
+    "name": "Tremor-Tremor Fruit",
+    "aliases": [
+      "Gura Gura no Mi",
+      "Tremor-Tremor"
+    ]
+  },
+  "flower-flower-fruit": {
+    "name": "Flower-Flower Fruit",
+    "aliases": [
+      "Hana Hana no Mi",
+      "Flower-Flower"
+    ]
+  },
+  "sand-sand-fruit": {
+    "name": "Sand-Sand Fruit",
+    "aliases": [
+      "Suna Suna no Mi",
+      "Sand-Sand"
+    ]
+  },
+  "ice-ice-fruit": {
+    "name": "Ice-Ice Fruit",
+    "aliases": [
+      "Hie Hie no Mi",
+      "Ice-Ice"
+    ]
+  },
+  "soap-soap-fruit": {
+    "name": "Soap-Soap Fruit",
+    "aliases": [
+      "Awa Awa no Mi",
+      "Soap-Soap"
+    ]
+  },
+  "door-door-fruit": {
+    "name": "Door-Door Fruit",
+    "aliases": [
+      "Doa Doa no Mi",
+      "Door-Door"
+    ]
+  },
+  "wano": {
+    "name": "Wano",
+    "aliases": [
+      "Wano Country"
+    ]
+  },
+  "dressrosa": {
+    "name": "Dressrosa",
+    "aliases": []
+  },
+  "whole-cake-island": {
+    "name": "Whole Cake Island",
+    "aliases": []
+  },
+  "skypiea": {
+    "name": "Skypiea",
+    "aliases": []
+  },
+  "water-7": {
+    "name": "Water 7",
+    "aliases": [
+      "Water Seven"
+    ]
+  },
+  "drum-island": {
+    "name": "Drum Island",
+    "aliases": []
+  },
+  "sabaody-archipelago": {
+    "name": "Sabaody Archipelago",
+    "aliases": []
+  },
+  "little-garden": {
+    "name": "Little Garden",
+    "aliases": []
+  },
+  "long-ring-long-land": {
+    "name": "Long Ring Long Land",
+    "aliases": []
+  },
+  "jaya": {
+    "name": "Jaya",
+    "aliases": []
+  },
+  "alabasta": {
+    "name": "Alabasta",
+    "aliases": [
+      "Arabasta"
+    ]
+  },
+  "fish-man-island": {
+    "name": "Fish-Man Island",
+    "aliases": []
+  },
+  "thriller-bark": {
+    "name": "Thriller Bark",
+    "aliases": []
+  },
+  "enies-lobby": {
+    "name": "Enies Lobby",
+    "aliases": []
+  },
+  "zou": {
+    "name": "Zou",
+    "aliases": []
+  },
+  "egghead": {
+    "name": "Egghead",
+    "aliases": []
+  },
+  "arlong-park": {
+    "name": "Arlong Park",
+    "aliases": []
+  },
+  "loguetown": {
+    "name": "Loguetown",
+    "aliases": []
+  },
+  "zangetsu": {
+    "name": "Zangetsu",
+    "aliases": []
+  },
+  "senbonzakura": {
+    "name": "Senbonzakura",
+    "aliases": []
+  },
+  "kyoka-suigetsu": {
+    "name": "Kyoka Suigetsu",
+    "aliases": []
+  },
+  "hyorinmaru": {
+    "name": "Hyōrinmaru",
+    "aliases": [
+      "Hyourinmaru"
+    ]
+  },
+  "sode-no-shirayuki": {
+    "name": "Sode no Shirayuki",
+    "aliases": []
+  },
+  "zabimaru": {
+    "name": "Zabimaru",
+    "aliases": []
+  },
+  "benihime": {
+    "name": "Benihime",
+    "aliases": []
+  },
+  "shinso": {
+    "name": "Shinso",
+    "aliases": []
+  },
+  "wabisuke": {
+    "name": "Wabisuke",
+    "aliases": []
+  },
+  "tobiume": {
+    "name": "Tobiume",
+    "aliases": []
+  },
+  "ryujin-jakka": {
+    "name": "Ryujin Jakka",
+    "aliases": []
+  },
+  "katen-kyokotsu": {
+    "name": "Katen Kyokotsu",
+    "aliases": []
+  },
+  "minazuki": {
+    "name": "Minazuki",
+    "aliases": []
+  },
+  "nozarashi": {
+    "name": "Nozarashi",
+    "aliases": []
+  },
+  "one-for-all": {
+    "name": "One For All",
+    "aliases": [
+      "OFA"
+    ]
+  },
+  "explosion": {
+    "name": "Explosion",
+    "aliases": []
+  },
+  "half-cold-half-hot": {
+    "name": "Half-Cold Half-Hot",
+    "aliases": []
+  },
+  "zero-gravity": {
+    "name": "Zero Gravity",
+    "aliases": []
+  },
+  "engine": {
+    "name": "Engine",
+    "aliases": []
+  },
+  "frog": {
+    "name": "Frog",
+    "aliases": []
+  },
+  "hardening": {
+    "name": "Hardening",
+    "aliases": []
+  },
+  "creation": {
+    "name": "Creation",
+    "aliases": []
+  },
+  "electrification": {
+    "name": "Electrification",
+    "aliases": []
+  },
+  "dark-shadow": {
+    "name": "Dark Shadow",
+    "aliases": []
+  },
+  "acid": {
+    "name": "Acid",
+    "aliases": []
+  },
+  "earphone-jack": {
+    "name": "Earphone Jack",
+    "aliases": []
+  },
+  "pop-off": {
+    "name": "Pop Off",
+    "aliases": []
+  },
+  "invisibility": {
+    "name": "Invisibility",
+    "aliases": []
+  },
+  "navel-laser": {
+    "name": "Navel Laser",
+    "aliases": []
+  },
+  "tape": {
+    "name": "Tape",
+    "aliases": []
+  },
+  "tail": {
+    "name": "Tail",
+    "aliases": []
+  },
+  "dupli-arms": {
+    "name": "Dupli-Arms",
+    "aliases": []
+  },
+  "anivoice": {
+    "name": "Anivoice",
+    "aliases": []
+  },
+  "sugar-rush": {
+    "name": "Sugar Rush",
+    "aliases": []
+  },
+  "rasengan": {
+    "name": "Rasengan",
+    "aliases": []
+  },
+  "shadow-clone-jutsu": {
+    "name": "Shadow Clone Jutsu",
+    "aliases": [
+      "Kage Bunshin no Jutsu"
+    ]
+  },
+  "chidori": {
+    "name": "Chidori",
+    "aliases": []
+  },
+  "amaterasu": {
+    "name": "Amaterasu",
+    "aliases": []
+  },
+  "lightning-blade": {
+    "name": "Lightning Blade",
+    "aliases": [
+      "Raikiri"
+    ]
+  },
+  "summoning-jutsu": {
+    "name": "Summoning Jutsu",
+    "aliases": [
+      "Kuchiyose no Jutsu"
+    ]
+  },
+  "reanimation-jutsu": {
+    "name": "Reanimation Jutsu",
+    "aliases": [
+      "Edo Tensei"
+    ]
+  },
+  "great-fireball-technique": {
+    "name": "Great Fireball Technique",
+    "aliases": [
+      "Fireball Jutsu"
+    ]
+  },
+  "hidden-mist-jutsu": {
+    "name": "Hidden Mist Jutsu",
+    "aliases": []
+  },
+  "water-prison-jutsu": {
+    "name": "Water Prison Jutsu",
+    "aliases": []
+  },
+  "rasenshuriken": {
+    "name": "Rasenshuriken",
+    "aliases": []
+  },
+  "tsukuyomi": {
+    "name": "Tsukuyomi",
+    "aliases": []
+  },
+  "susanoo": {
+    "name": "Susanoo",
+    "aliases": []
+  },
+  "kamui": {
+    "name": "Kamui",
+    "aliases": []
+  },
+  "transformation-jutsu": {
+    "name": "Transformation Jutsu",
+    "aliases": []
+  },
+  "sexy-jutsu": {
+    "name": "Sexy Jutsu",
+    "aliases": []
+  },
+  "konohagakure": {
+    "name": "Konohagakure",
+    "aliases": [
+      "Hidden Leaf",
+      "Leaf",
+      "Konoha",
+      "Hidden Leaf Village"
+    ]
+  },
+  "sunagakure": {
+    "name": "Sunagakure",
+    "aliases": [
+      "Hidden Sand",
+      "Sand",
+      "Suna",
+      "Hidden Sand Village"
+    ]
+  },
+  "kirigakure": {
+    "name": "Kirigakure",
+    "aliases": [
+      "Hidden Mist",
+      "Mist",
+      "Kiri",
+      "Hidden Mist Village"
+    ]
+  },
+  "kumogakure": {
+    "name": "Kumogakure",
+    "aliases": [
+      "Hidden Cloud",
+      "Cloud",
+      "Kumo",
+      "Hidden Cloud Village"
+    ]
+  },
+  "iwagakure": {
+    "name": "Iwagakure",
+    "aliases": [
+      "Hidden Stone",
+      "Stone",
+      "Iwa",
+      "Hidden Stone Village"
+    ]
+  },
+  "amegakure": {
+    "name": "Amegakure",
+    "aliases": [
+      "Hidden Rain",
+      "Rain",
+      "Ame",
+      "Hidden Rain Village"
+    ]
+  },
+  "otogakure": {
+    "name": "Otogakure",
+    "aliases": [
+      "Hidden Sound",
+      "Sound",
+      "Oto",
+      "Hidden Sound Village"
+    ]
+  },
+  "takigakure": {
+    "name": "Takigakure",
+    "aliases": [
+      "Hidden Waterfall",
+      "Waterfall",
+      "Taki",
+      "Hidden Waterfall Village"
+    ]
+  },
+  "kusagakure": {
+    "name": "Kusagakure",
+    "aliases": [
+      "Hidden Grass",
+      "Grass",
+      "Kusa",
+      "Hidden Grass Village"
+    ]
+  },
+  "yugakure": {
+    "name": "Yugakure",
+    "aliases": [
+      "Hidden Hot Water",
+      "Hidden Hot Springs",
+      "Hidden Hot Water Village",
+      "Hidden Hot Springs Village"
+    ]
+  },
+  "water-breathing": {
+    "name": "Water",
+    "aliases": [
+      "Water Breathing",
+      "Breath of Water"
+    ]
+  },
+  "sun-breathing": {
+    "name": "Sun",
+    "aliases": [
+      "Sun Breathing",
+      "Breath of Sun"
+    ]
+  },
+  "thunder-breathing": {
+    "name": "Thunder",
+    "aliases": [
+      "Thunder Breathing",
+      "Breath of Thunder"
+    ]
+  },
+  "flame-breathing": {
+    "name": "Flame",
+    "aliases": [
+      "Flame Breathing",
+      "Breath of Flame"
+    ]
+  },
+  "beast-breathing": {
+    "name": "Beast",
+    "aliases": [
+      "Beast Breathing",
+      "Breath of Beast"
+    ]
+  },
+  "mist-breathing": {
+    "name": "Mist",
+    "aliases": [
+      "Mist Breathing",
+      "Breath of Mist"
+    ]
+  },
+  "love-breathing": {
+    "name": "Love",
+    "aliases": [
+      "Love Breathing",
+      "Breath of Love"
+    ]
+  },
+  "sound-breathing": {
+    "name": "Sound",
+    "aliases": [
+      "Sound Breathing",
+      "Breath of Sound"
+    ]
+  },
+  "serpent-breathing": {
+    "name": "Serpent",
+    "aliases": [
+      "Serpent Breathing",
+      "Breath of Serpent"
+    ]
+  },
+  "stone-breathing": {
+    "name": "Stone",
+    "aliases": [
+      "Stone Breathing",
+      "Breath of Stone"
+    ]
+  },
+  "wind-breathing": {
+    "name": "Wind",
+    "aliases": [
+      "Wind Breathing",
+      "Breath of Wind"
+    ]
+  },
+  "flower-breathing": {
+    "name": "Flower",
+    "aliases": [
+      "Flower Breathing",
+      "Breath of Flower"
+    ]
+  },
+  "insect-breathing": {
+    "name": "Insect",
+    "aliases": [
+      "Insect Breathing",
+      "Breath of Insect"
+    ]
+  },
+  "moon-breathing": {
+    "name": "Moon",
+    "aliases": [
+      "Moon Breathing",
+      "Breath of Moon"
+    ]
+  },
+  "star-platinum": {
+    "name": "Star Platinum",
+    "aliases": []
+  },
+  "the-world": {
+    "name": "The World",
+    "aliases": [
+      "Za Warudo"
+    ]
+  },
+  "crazy-diamond": {
+    "name": "Crazy Diamond",
+    "aliases": [
+      "Shining Diamond"
+    ]
+  },
+  "gold-experience": {
+    "name": "Gold Experience",
+    "aliases": [
+      "Golden Wind"
+    ]
+  },
+  "killer-queen": {
+    "name": "Killer Queen",
+    "aliases": [
+      "Deadly Queen"
+    ]
+  },
+  "king-crimson": {
+    "name": "King Crimson",
+    "aliases": [
+      "Emperor Crimson"
+    ]
+  },
+  "silver-chariot": {
+    "name": "Silver Chariot",
+    "aliases": []
+  },
+  "hierophant-green": {
+    "name": "Hierophant Green",
+    "aliases": []
+  },
+  "moody-blues": {
+    "name": "Moody Blues",
+    "aliases": [
+      "Moody Jazz"
+    ]
+  },
+  "super-fly": {
+    "name": "Super Fly",
+    "aliases": []
+  },
+  "kamehameha": {
+    "name": "Kamehameha",
+    "aliases": []
+  },
+  "spirit-bomb": {
+    "name": "Spirit Bomb",
+    "aliases": [
+      "Genki Dama"
+    ]
+  },
+  "final-flash": {
+    "name": "Final Flash",
+    "aliases": []
+  },
+  "galick-gun": {
+    "name": "Galick Gun",
+    "aliases": []
+  },
+  "special-beam-cannon": {
+    "name": "Special Beam Cannon",
+    "aliases": [
+      "Makankosappo"
+    ]
+  },
+  "destructo-disc": {
+    "name": "Destructo Disc",
+    "aliases": [
+      "Kienzan"
+    ]
+  },
+  "solar-flare": {
+    "name": "Solar Flare",
+    "aliases": [
+      "Taiyoken"
+    ]
+  },
+  "big-bang-attack": {
+    "name": "Big Bang Attack",
+    "aliases": []
+  },
+  "wolf-fang-fist": {
+    "name": "Wolf Fang Fist",
+    "aliases": []
+  },
+  "tri-beam": {
+    "name": "Tri-Beam",
+    "aliases": [
+      "Kikoho"
+    ]
+  }
+}

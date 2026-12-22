@@ -6,11 +6,12 @@
     "node": "22.x"
   },
   "scripts": {
-    "test": "node test.js",
-    "validate-data": "node test.js",
-    "build": "node test.js && vite build",
+    "build-bank": "node scripts/build-bank.js",
+    "test": "node scripts/build-bank.js && node test.js",
+    "validate-data": "node scripts/build-bank.js --check && node test.js",
+    "build": "node scripts/build-bank.js && node test.js && vite build",
     "preview": "vite preview",
-    "dev": "tsx server.ts",
+    "dev": "node scripts/build-bank.js && tsx server.ts",
     "start": "node server.ts"
   },
   "dependencies": {

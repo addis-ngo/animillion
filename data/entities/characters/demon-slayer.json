@@ -1,0 +1,184 @@
+{
+  "tanjiro-kamado": {
+    "name": "Tanjiro Kamado",
+    "aliases": [
+      "Kamado Tanjiro",
+      "Tanjiro"
+    ]
+  },
+  "nezuko-kamado": {
+    "name": "Nezuko Kamado",
+    "aliases": [
+      "Kamado Nezuko",
+      "Nezuko"
+    ]
+  },
+  "zenitsu-agatsuma": {
+    "name": "Zenitsu Agatsuma",
+    "aliases": [
+      "Agatsuma Zenitsu",
+      "Zenitsu",
+      "Agatsuma"
+    ]
+  },
+  "inosuke-hashibira": {
+    "name": "Inosuke Hashibira",
+    "aliases": [
+      "Hashibira Inosuke",
+      "Inosuke",
+      "Hashibira"
+    ]
+  },
+  "giyu-tomioka": {
+    "name": "Giyu Tomioka",
+    "aliases": [
+      "Tomioka Giyu",
+      "Giyu",
+      "Tomioka"
+    ]
+  },
+  "kyojuro-rengoku": {
+    "name": "Kyojuro Rengoku",
+    "aliases": [
+      "Rengoku Kyojuro",
+      "Kyojuro"
+    ]
+  },
+  "genya-shinazugawa": {
+    "name": "Genya Shinazugawa",
+    "aliases": [
+      "Shinazugawa Genya",
+      "Genya",
+      "Shinazugawa"
+    ]
+  },
+  "kanao-tsuyuri": {
+    "name": "Kanao Tsuyuri",
+    "aliases": [
+      "Tsuyuri Kanao",
+      "Kanao",
+      "Tsuyuri"
+    ]
+  },
+  "hotaru-haganezuka": {
+    "name": "Hotaru Haganezuka",
+    "aliases": [
+      "Haganezuka Hotaru",
+      "Hotaru",
+      "Haganezuka"
+    ]
+  },
+  "murata": {
+    "name": "Murata",
+    "aliases": []
+  },
+  "muzan-kibutsuji": {
+    "name": "Muzan Kibutsuji",
+    "aliases": [
+      "Kibutsuji Muzan",
+      "Muzan",
+      "Kibutsuji"
+    ]
+  },
+  "akaza": {
+    "name": "Akaza",
+    "aliases": []
+  },
+  "rui": {
+    "name": "Rui",
+    "aliases": []
+  },
+  "daki": {
+    "name": "Daki",
+    "aliases": []
+  },
+  "gyutaro": {
+    "name": "Gyutaro",
+    "aliases": []
+  },
+  "shinobu-kocho": {
+    "name": "Shinobu Kocho",
+    "aliases": [
+      "Kocho Shinobu",
+      "Shinobu"
+    ]
+  },
+  "mitsuri-kanroji": {
+    "name": "Mitsuri Kanroji",
+    "aliases": [
+      "Kanroji Mitsuri",
+      "Mitsuri",
+      "Kanroji"
+    ]
+  },
+  "tengen-uzui": {
+    "name": "Tengen Uzui",
+    "aliases": [
+      "Uzui Tengen",
+      "Tengen",
+      "Uzui"
+    ]
+  },
+  "muichiro-tokito": {
+    "name": "Muichiro Tokito",
+    "aliases": [
+      "Tokito Muichiro",
+      "Muichiro",
+      "Tokito"
+    ]
+  },
+  "sanemi-shinazugawa": {
+    "name": "Sanemi Shinazugawa",
+    "aliases": [
+      "Shinazugawa Sanemi",
+      "Sanemi",
+      "Shinazugawa"
+    ]
+  },
+  "obanai-iguro": {
+    "name": "Obanai Iguro",
+    "aliases": [
+      "Iguro Obanai",
+      "Obanai",
+      "Iguro"
+    ]
+  },
+  "gyomei-himejima": {
+    "name": "Gyomei Himejima",
+    "aliases": [
+      "Himejima Gyomei",
+      "Gyomei",
+      "Himejima"
+    ]
+  },
+  "sakonji-urokodaki": {
+    "name": "Sakonji Urokodaki",
+    "aliases": [
+      "Urokodaki Sakonji",
+      "Sakonji",
+      "Urokodaki"
+    ]
+  },
+  "jigoro-kuwajima": {
+    "name": "Jigoro Kuwajima",
+    "aliases": [
+      "Kuwajima Jigoro",
+      "Jigoro",
+      "Kuwajima"
+    ]
+  },
+  "kanae-kocho": {
+    "name": "Kanae Kocho",
+    "aliases": [
+      "Kocho Kanae",
+      "Kanae"
+    ]
+  },
+  "shinjuro-rengoku": {
+    "name": "Shinjuro Rengoku",
+    "aliases": [
+      "Rengoku Shinjuro",
+      "Shinjuro"
+    ]
+  }
+}
