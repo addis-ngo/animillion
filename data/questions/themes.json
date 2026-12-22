@@ -9,7 +9,7 @@
         "blue-lock"
       ],
       "uncommon": [
-        "kurokos-basketball",
+        "kuroko-s-basketball",
         "slam-dunk"
       ],
       "rare": [
@@ -63,12 +63,12 @@
         "my-neighbor-totoro"
       ],
       "uncommon": [
-        "howls-moving-castle",
+        "howl-s-moving-castle",
         "princess-mononoke"
       ],
       "rare": [
         "ponyo",
-        "kikis-delivery-service"
+        "kiki-s-delivery-service"
       ],
       "mythic": [
         "the-wind-rises",
@@ -86,12 +86,12 @@
     "prompt": "Name an anime where someone enters or is reborn in another world.",
     "answers": {
       "common": [
-        "re-zero",
+        "re-zero-starting-life-in-another-world",
         "that-time-i-got-reincarnated-as-a-slime"
       ],
       "uncommon": [
         "konosuba",
-        "mushoku-tensei"
+        "mushoku-tensei-jobless-reincarnation"
       ],
       "rare": [
         "overlord",
@@ -117,7 +117,7 @@
         "mobile-suit-gundam"
       ],
       "uncommon": [
-        "code-geass",
+        "code-geass-lelouch-of-the-rebellion",
         "gurren-lagann"
       ],
       "rare": [
@@ -145,7 +145,7 @@
       ],
       "uncommon": [
         "erased",
-        "re-zero"
+        "re-zero-starting-life-in-another-world"
       ],
       "rare": [
         "your-name",
@@ -198,7 +198,7 @@
         "vampire-knight"
       ],
       "uncommon": [
-        "jojos-bizarre-adventure",
+        "jojo-s-bizarre-adventure",
         "seraph-of-the-end"
       ],
       "rare": [
@@ -221,12 +221,12 @@
     "prompt": "Name an anime featuring zombies.",
     "answers": {
       "common": [
-        "highschool-of-the-dead",
+        "high-school-of-the-dead",
         "zom-100-bucket-list-of-the-dead"
       ],
       "uncommon": [
         "zombie-land-saga",
-        "school-live"
+        "gakkou-gurashi"
       ],
       "rare": [
         "is-this-a-zombie",
@@ -248,7 +248,7 @@
     "prompt": "Name an anime about cooking or food.",
     "answers": {
       "common": [
-        "food-wars",
+        "food-wars-shokugeki-no-soma",
         "delicious-in-dungeon"
       ],
       "uncommon": [
@@ -357,11 +357,11 @@
     "answers": {
       "common": [
         "naruto",
-        "boruto"
+        "boruto-naruto-next-generations"
       ],
       "uncommon": [
         "naruto-shippuden",
-        "hells-paradise"
+        "hell-s-paradise"
       ],
       "rare": [
         "one-piece",
@@ -384,7 +384,7 @@
     "answers": {
       "common": [
         "samurai-champloo",
-        "gintama"
+        "gin-tama"
       ],
       "uncommon": [
         "rurouni-kenshin",
@@ -453,7 +453,7 @@
         "keep-your-hands-off-eizouken"
       ],
       "legendary": [
-        "yuru-camp",
+        "laid-back-camp",
         "diary-of-our-days-at-the-breakwater"
       ]
     }
@@ -492,7 +492,7 @@
     "answers": {
       "common": [
         "that-time-i-got-reincarnated-as-a-slime",
-        "frieren-beyond-journeys-end"
+        "frieren-beyond-journey-s-end"
       ],
       "uncommon": [
         "beastars",

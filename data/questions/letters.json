@@ -40,7 +40,7 @@
         "bleach",
         "black-clover",
         "bocchi-the-rock",
-        "boruto",
+        "boruto-naruto-next-generations",
         "bakuman"
       ],
       "uncommon": [
@@ -78,7 +78,7 @@
         "cowboy-bebop"
       ],
       "uncommon": [
-        "code-geass",
+        "code-geass-lelouch-of-the-rebellion",
         "clannad",
         "campfire-cooking-in-another-world-with-my-absurd-skill",
         "cardcaptor-sakura"
@@ -111,7 +111,7 @@
     "answers": {
       "common": [
         "death-note",
-        "demon-slayer",
+        "demon-slayer-kimetsu-no-yaiba",
         "delicious-in-dungeon",
         "detective-conan"
       ],
@@ -121,7 +121,7 @@
         "dragon-ball-z"
       ],
       "rare": [
-        "dandadan",
+        "dan-da-dan",
         "death-parade",
         "darling-in-the-franxx"
       ],
@@ -131,7 +131,7 @@
         "dororo"
       ],
       "legendary": [
-        "dennou-coil",
+        "den-noh-coil",
         "deca-dence",
         "diary-of-our-days-at-the-breakwater"
       ]
@@ -176,10 +176,10 @@
       "common": [
         "fullmetal-alchemist",
         "fairy-tail",
-        "food-wars"
+        "food-wars-shokugeki-no-soma"
       ],
       "uncommon": [
-        "frieren-beyond-journeys-end",
+        "frieren-beyond-journey-s-end",
         "fruits-basket",
         "fullmetal-alchemist-brotherhood"
       ],
@@ -198,7 +198,9 @@
       ]
     },
     "aliasOverrides": {
-      "food-wars": []
+      "food-wars-shokugeki-no-soma": [
+        "Food Wars"
+      ]
     }
   },
   {
@@ -208,7 +210,7 @@
     "answers": {
       "common": [
         "ghost-in-the-shell",
-        "gintama"
+        "gin-tama"
       ],
       "uncommon": [
         "goblin-slayer",
@@ -223,7 +225,7 @@
         "gosick"
       ],
       "legendary": [
-        "gankutsuou",
+        "gankutsuou-the-count-of-monte-cristo",
         "gatchaman-crowds"
       ]
     }
@@ -236,16 +238,16 @@
       "common": [
         "hunter-x-hunter",
         "haikyu",
-        "highschool-of-the-dead"
+        "high-school-of-the-dead"
       ],
       "uncommon": [
         "hellsing",
         "horimiya",
-        "hells-paradise"
+        "hell-s-paradise"
       ],
       "rare": [
         "high-school-dxd",
-        "howls-moving-castle",
+        "howl-s-moving-castle",
         "hajime-no-ippo"
       ],
       "mythic": [
@@ -299,7 +301,7 @@
     "answers": {
       "common": [
         "jujutsu-kaisen",
-        "jojos-bizarre-adventure"
+        "jojo-s-bizarre-adventure"
       ],
       "uncommon": [
         "josee-the-tiger-and-the-fish",
@@ -307,7 +309,7 @@
       ],
       "rare": [
         "jormungand",
-        "jellyfish-cant-swim-in-the-night"
+        "jellyfish-can-t-swim-in-the-night"
       ],
       "mythic": [
         "juni-taisen-zodiac-war",
@@ -330,16 +332,16 @@
       ],
       "uncommon": [
         "k-on",
-        "kikis-delivery-service"
+        "kiki-s-delivery-service"
       ],
       "rare": [
         "kill-la-kill",
-        "kurokos-basketball",
+        "kuroko-s-basketball",
         "kakushigoto"
       ],
       "mythic": [
         "kakegurui",
-        "kinos-journey",
+        "kino-s-journey",
         "kids-on-the-slope",
         "keep-your-hands-off-eizouken"
       ],
@@ -363,7 +365,7 @@
       "uncommon": [
         "monster",
         "my-neighbor-totoro",
-        "mushoku-tensei"
+        "mushoku-tensei-jobless-reincarnation"
       ],
       "rare": [
         "made-in-abyss",
@@ -487,11 +489,11 @@
     "prompt": "Name an anime whose listed title starts with R. Count the first word, including articles.",
     "answers": {
       "common": [
-        "re-zero",
+        "re-zero-starting-life-in-another-world",
         "rascal-does-not-dream-of-bunny-girl-senpai"
       ],
       "uncommon": [
-        "ranma-half",
+        "ranma-1-2",
         "rurouni-kenshin"
       ],
       "rare": [
@@ -506,7 +508,7 @@
       ],
       "legendary": [
         "rahxephon",
-        "rainbow"
+        "rainbow-nisha-rokubou-no-shichinin"
       ]
     }
   },
@@ -525,7 +527,7 @@
         "spirited-away",
         "slam-dunk",
         "seraph-of-the-end",
-        "school-live"
+        "gakkou-gurashi"
       ],
       "rare": [
         "steins-gate",
@@ -554,6 +556,12 @@
         "she-and-her-cat",
         "someones-gaze"
       ]
+    },
+    "nameOverrides": {
+      "gakkou-gurashi": "School-Live!"
+    },
+    "aliasOverrides": {
+      "gakkou-gurashi": []
     }
   },
   {
@@ -584,7 +592,7 @@
       ],
       "mythic": [
         "terror-in-resonance",
-        "the-tatami-galaxy",
+        "tatami-galaxy",
         "the-wind-rises",
         "the-rising-of-the-shield-hero",
         "the-empire-of-corpses",
@@ -602,6 +610,15 @@
         "trinity-blood",
         "todays-menu-for-the-emiya-family"
       ]
+    },
+    "nameOverrides": {
+      "tatami-galaxy": "The Tatami Galaxy"
+    },
+    "aliasOverrides": {
+      "tatami-galaxy": [
+        "Tatami Galaxy",
+        "Yojouhan Shinwa Taikei"
+      ]
     }
   },
   {
@@ -618,7 +635,7 @@
         "violet-evergarden-the-movie"
       ],
       "rare": [
-        "vivy-fluorite-eyes-song",
+        "vivy-fluorite-eye-s-song",
         "vampire-hunter-d"
       ],
       "mythic": [
@@ -651,13 +668,19 @@
         "yona-of-the-dawn"
       ],
       "mythic": [
-        "yuru-camp",
+        "laid-back-camp",
         "yamada-kun-and-the-seven-witches"
       ],
       "legendary": [
         "yakitate-japan",
         "yokohama-kaidashi-kikou"
       ]
+    },
+    "nameOverrides": {
+      "laid-back-camp": "Yuru Camp"
+    },
+    "aliasOverrides": {
+      "laid-back-camp": []
     }
   }
 ]

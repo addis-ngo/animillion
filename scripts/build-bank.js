@@ -283,13 +283,21 @@ function buildBank() {
         }
       }
 
-      // Detect exact alias collisions within this question
+      // Detect exact alias collisions within this question (including nameOverrides vs inherited aliases)
       const wordOwner = new Map();
       const allWords = [];
       for (const ans of resolvedAnswers) {
+        const ownSeen = new Map();
         for (const word of [ans.name, ...ans.aliases]) {
           const nw = norm(word);
           if (!nw) continue;
+          if (ownSeen.has(nw)) {
+            errors.push(
+              `Question "${q.id}" (${rel}): answer "${ans.name}" has duplicate normalized alias "${word}" (conflicts with "${ownSeen.get(nw)}").`
+            );
+            continue;
+          }
+          ownSeen.set(nw, word);
           if (wordOwner.has(nw) && wordOwner.get(nw) !== ans.name) {
             errors.push(
               `Question "${q.id}" (${rel}): ambiguous alias "${word}" matches both "${wordOwner.get(nw)}" and "${ans.name}".`
