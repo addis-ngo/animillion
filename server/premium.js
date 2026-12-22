@@ -82,7 +82,8 @@ function requireStorage() {
 }
 
 async function entitlements(user) {
-  requireStorage()
+  if (complimentary(user)) return { tier: 'premium', features: [FEATURE] }
+  if (!configured()) return { tier: 'free', features: [] }
   const paid = await redis('GET', entitlementKey(user.uid))
   const features = paid === '1' || paid === 1 || complimentary(user) ? [FEATURE] : []
   return { tier: features.length ? 'premium' : 'free', features }
