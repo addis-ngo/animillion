@@ -1,32 +1,4 @@
 {
-  "charlotte-nao-tomori": {
-    "name": "Nao Tomori",
-    "aliases": []
-  },
-  "charlotte-yuu-otosaka": {
-    "name": "Yuu Otosaka",
-    "aliases": []
-  },
-  "charlotte-ayumi-otosaka": {
-    "name": "Ayumi Otosaka",
-    "aliases": []
-  },
-  "charlotte-shunsuke-otosaka": {
-    "name": "Shunsuke Otosaka",
-    "aliases": []
-  },
-  "charlotte-misa-kurobane": {
-    "name": "Misa Kurobane",
-    "aliases": []
-  },
-  "charlotte-yusa-kurobane": {
-    "name": "Yusa Kurobane",
-    "aliases": []
-  },
-  "charlotte-joujirou-takajou": {
-    "name": "Joujirou Takajou",
-    "aliases": []
-  },
   "charlotte-aida": {
     "name": "Aida",
     "aliases": []
@@ -35,12 +7,16 @@
     "name": "Amamiya",
     "aliases": []
   },
-  "charlotte-chida": {
-    "name": "Chida",
-    "aliases": []
-  },
   "charlotte-arifumi-fukuyama": {
     "name": "Arifumi Fukuyama",
+    "aliases": []
+  },
+  "charlotte-ayumi-otosaka": {
+    "name": "Ayumi Otosaka",
+    "aliases": []
+  },
+  "charlotte-chida": {
+    "name": "Chida",
     "aliases": []
   },
   "charlotte-furuki": {
@@ -55,8 +31,20 @@
     "name": "Hiki",
     "aliases": []
   },
+  "charlotte-honoka": {
+    "name": "Honoka",
+    "aliases": []
+  },
   "charlotte-hosoyamada": {
     "name": "Hosoyamada",
+    "aliases": []
+  },
+  "charlotte-iori-sekiguchi": {
+    "name": "Iori Sekiguchi",
+    "aliases": []
+  },
+  "charlotte-joujirou-takajou": {
+    "name": "Joujirou Takajou",
     "aliases": []
   },
   "charlotte-kasai": {
@@ -65,6 +53,10 @@
   },
   "charlotte-kashiwabara": {
     "name": "Kashiwabara",
+    "aliases": []
+  },
+  "charlotte-kazuki-tomori": {
+    "name": "Kazuki Tomori",
     "aliases": []
   },
   "charlotte-kijima": {
@@ -87,16 +79,16 @@
     "name": "Kouta",
     "aliases": []
   },
-  "charlotte-takehito-kumagami": {
-    "name": "Takehito Kumagami",
-    "aliases": []
-  },
   "charlotte-maedomari": {
     "name": "Maedomari",
     "aliases": []
   },
   "charlotte-medoki": {
     "name": "Medoki",
+    "aliases": []
+  },
+  "charlotte-misa-kurobane": {
+    "name": "Misa Kurobane",
     "aliases": []
   },
   "charlotte-mishima": {
@@ -107,16 +99,16 @@
     "name": "Nako",
     "aliases": []
   },
+  "charlotte-nao-tomori": {
+    "name": "Nao Tomori",
+    "aliases": []
+  },
   "charlotte-nomura": {
     "name": "Nomura",
     "aliases": []
   },
   "charlotte-oikawa": {
     "name": "Oikawa",
-    "aliases": []
-  },
-  "charlotte-yoshiyuki-oomura": {
-    "name": "Yoshiyuki Oomura",
     "aliases": []
   },
   "charlotte-ryuuya": {
@@ -127,24 +119,24 @@
     "name": "Saitou",
     "aliases": []
   },
-  "charlotte-sawano": {
-    "name": "Sawano",
-    "aliases": []
-  },
   "charlotte-sara-shane": {
     "name": "Sara Shane",
+    "aliases": []
+  },
+  "charlotte-sawano": {
+    "name": "Sawano",
     "aliases": []
   },
   "charlotte-shichino": {
     "name": "Shichino",
     "aliases": []
   },
-  "charlotte-yumi-shirayanagi": {
-    "name": "Yumi Shirayanagi",
-    "aliases": []
-  },
   "charlotte-shou": {
     "name": "Shou",
+    "aliases": []
+  },
+  "charlotte-shunsuke-otosaka": {
+    "name": "Shunsuke Otosaka",
     "aliases": []
   },
   "charlotte-someda": {
@@ -159,12 +151,12 @@
     "name": "Takato",
     "aliases": []
   },
-  "charlotte-taki": {
-    "name": "Taki",
+  "charlotte-takehito-kumagami": {
+    "name": "Takehito Kumagami",
     "aliases": []
   },
-  "charlotte-kazuki-tomori": {
-    "name": "Kazuki Tomori",
+  "charlotte-taki": {
+    "name": "Taki",
     "aliases": []
   },
   "charlotte-tsutsumiuchi": {
@@ -179,16 +171,24 @@
     "name": "Yaginuma",
     "aliases": []
   },
+  "charlotte-yoshiyuki-oomura": {
+    "name": "Yoshiyuki Oomura",
+    "aliases": []
+  },
+  "charlotte-yumi-shirayanagi": {
+    "name": "Yumi Shirayanagi",
+    "aliases": []
+  },
+  "charlotte-yusa-kurobane": {
+    "name": "Yusa Kurobane",
+    "aliases": []
+  },
+  "charlotte-yuu-otosaka": {
+    "name": "Yuu Otosaka",
+    "aliases": []
+  },
   "charlotte-yuuki-no-shoujo": {
     "name": "Yuuki no Shoujo",
-    "aliases": []
-  },
-  "charlotte-iori-sekiguchi": {
-    "name": "Iori Sekiguchi",
-    "aliases": []
-  },
-  "charlotte-honoka": {
-    "name": "Honoka",
     "aliases": []
   }
 }

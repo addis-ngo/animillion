@@ -1,137 +1,14 @@
 {
-  "usagi-tsukino": {
-    "name": "Usagi Tsukino",
-    "aliases": [
-      "Sailor Moon",
-      "Serena",
-      "Tsukino Usagi",
-      "Usagi",
-      "Tsukino"
-    ]
-  },
-  "mamoru-chiba": {
-    "name": "Mamoru Chiba",
-    "aliases": [
-      "Tuxedo Mask",
-      "Chiba Mamoru",
-      "Mamoru",
-      "Chiba"
-    ]
-  },
-  "ami-mizuno": {
-    "name": "Ami Mizuno",
-    "aliases": [
-      "Sailor Mercury",
-      "Mizuno Ami",
-      "Ami",
-      "Mizuno"
-    ]
-  },
-  "rei-hino": {
-    "name": "Rei Hino",
-    "aliases": [
-      "Sailor Mars",
-      "Hino Rei",
-      "Rei",
-      "Hino"
-    ]
-  },
-  "makoto-kino": {
-    "name": "Makoto Kino",
-    "aliases": [
-      "Sailor Jupiter",
-      "Kino Makoto",
-      "Makoto",
-      "Kino"
-    ]
-  },
-  "minako-aino": {
-    "name": "Minako Aino",
-    "aliases": [
-      "Sailor Venus",
-      "Aino Minako",
-      "Minako",
-      "Aino"
-    ]
-  },
-  "luna": {
-    "name": "Luna",
-    "aliases": []
-  },
-  "artemis": {
-    "name": "Artemis",
-    "aliases": []
-  },
-  "naru-osaka": {
-    "name": "Naru Osaka",
-    "aliases": [
-      "Osaka Naru",
-      "Naru",
-      "Osaka"
-    ]
-  },
-  "umino-gurio": {
-    "name": "Umino Gurio",
-    "aliases": [
-      "Gurio Umino",
-      "Umino",
-      "Gurio"
-    ]
-  },
-  "sailor-moon-kobayashi": {
-    "name": "Kobayashi",
-    "aliases": []
-  },
-  "sailor-moon-yui": {
-    "name": "Yui",
-    "aliases": []
-  },
-  "sailor-moon-scar": {
-    "name": "Scar",
-    "aliases": []
-  },
-  "sailor-moon-hotaru-tomoe": {
-    "name": "Hotaru Tomoe",
-    "aliases": []
-  },
-  "sailor-moon-haruka-tenou": {
-    "name": "Haruka Tenou",
-    "aliases": []
-  },
-  "sailor-moon-michiru-kaiou": {
-    "name": "Michiru Kaiou",
-    "aliases": []
-  },
-  "sailor-moon-chibiusa": {
-    "name": "Chibiusa",
-    "aliases": []
-  },
-  "sailor-moon-setsuna-meiou": {
-    "name": "Setsuna Meiou",
-    "aliases": []
-  },
-  "sailor-moon-kou-seiya": {
-    "name": "Kou Seiya",
-    "aliases": []
-  },
-  "sailor-moon-sister": {
-    "name": "Sister",
-    "aliases": []
-  },
-  "sailor-moon-misha": {
-    "name": "Misha",
-    "aliases": []
-  },
-  "sailor-moon-aki": {
-    "name": "Aki",
-    "aliases": []
-  },
   "sailor-moon-ail": {
     "name": "Ail",
     "aliases": []
   },
   "sailor-moon-akane-gushiken": {
     "name": "Akane Gushiken",
+    "aliases": []
+  },
+  "sailor-moon-aki": {
+    "name": "Aki",
     "aliases": []
   },
   "sailor-moon-akiko-yanagi": {
@@ -158,12 +35,25 @@
     "name": "Amanju",
     "aliases": []
   },
+  "ami-mizuno": {
+    "name": "Ami Mizuno",
+    "aliases": [
+      "Ami",
+      "Mizuno",
+      "Mizuno Ami",
+      "Sailor Mercury"
+    ]
+  },
   "sailor-moon-an-ohara": {
     "name": "An Ohara",
     "aliases": []
   },
   "sailor-moon-ann": {
     "name": "Ann",
+    "aliases": []
+  },
+  "artemis": {
+    "name": "Artemis",
     "aliases": []
   },
   "sailor-moon-atsugessho": {
@@ -272,6 +162,10 @@
   },
   "sailor-moon-chibi-chibi": {
     "name": "Chibi Chibi",
+    "aliases": []
+  },
+  "sailor-moon-chibiusa": {
+    "name": "Chibiusa",
     "aliases": []
   },
   "sailor-moon-chikuon": {
@@ -466,6 +360,10 @@
     "name": "Haikyun",
     "aliases": []
   },
+  "sailor-moon-haruka-tenou": {
+    "name": "Haruka Tenou",
+    "aliases": []
+  },
   "sailor-moon-haruna-sakurada": {
     "name": "Haruna Sakurada",
     "aliases": []
@@ -496,6 +394,10 @@
   },
   "sailor-moon-hiromi-matsuno": {
     "name": "Hiromi Matsuno",
+    "aliases": []
+  },
+  "sailor-moon-hotaru-tomoe": {
+    "name": "Hotaru Tomoe",
     "aliases": []
   },
   "sailor-moon-housenka": {
@@ -634,8 +536,16 @@
     "name": "Kitakata",
     "aliases": []
   },
+  "sailor-moon-kobayashi": {
+    "name": "Kobayashi",
+    "aliases": []
+  },
   "sailor-moon-kotono-sarashina": {
     "name": "Kotono Sarashina",
+    "aliases": []
+  },
+  "sailor-moon-kou-seiya": {
+    "name": "Kou Seiya",
     "aliases": []
   },
   "sailor-moon-kou-taiki": {
@@ -686,6 +596,10 @@
     "name": "Lilika Hubert",
     "aliases": []
   },
+  "luna": {
+    "name": "Luna",
+    "aliases": []
+  },
   "sailor-moon-maid": {
     "name": "Maid",
     "aliases": []
@@ -693,6 +607,24 @@
   "sailor-moon-makaiju": {
     "name": "Makaiju",
     "aliases": []
+  },
+  "makoto-kino": {
+    "name": "Makoto Kino",
+    "aliases": [
+      "Kino",
+      "Kino Makoto",
+      "Makoto",
+      "Sailor Jupiter"
+    ]
+  },
+  "mamoru-chiba": {
+    "name": "Mamoru Chiba",
+    "aliases": [
+      "Chiba",
+      "Chiba Mamoru",
+      "Mamoru",
+      "Tuxedo Mask"
+    ]
   },
   "sailor-moon-manami": {
     "name": "Manami",
@@ -720,6 +652,10 @@
   },
   "sailor-moon-mayako": {
     "name": "Mayako",
+    "aliases": []
+  },
+  "sailor-moon-michiru-kaiou": {
+    "name": "Michiru Kaiou",
     "aliases": []
   },
   "sailor-moon-mie-sayama": {
@@ -754,6 +690,15 @@
     "name": "Mimete",
     "aliases": []
   },
+  "minako-aino": {
+    "name": "Minako Aino",
+    "aliases": [
+      "Aino",
+      "Aino Minako",
+      "Minako",
+      "Sailor Venus"
+    ]
+  },
   "sailor-moon-minotauron": {
     "name": "Minotauron",
     "aliases": []
@@ -764,6 +709,10 @@
   },
   "sailor-moon-misa": {
     "name": "Misa",
+    "aliases": []
+  },
+  "sailor-moon-misha": {
+    "name": "Misha",
     "aliases": []
   },
   "sailor-moon-mister-magic-pierrot": {
@@ -805,6 +754,14 @@
   "sailor-moon-naru-oosaka": {
     "name": "Naru Oosaka",
     "aliases": []
+  },
+  "naru-osaka": {
+    "name": "Naru Osaka",
+    "aliases": [
+      "Naru",
+      "Osaka",
+      "Osaka Naru"
+    ]
   },
   "sailor-moon-natsumi-ichinose": {
     "name": "Natsumi Ichinose",
@@ -954,6 +911,15 @@
     "name": "Redman",
     "aliases": []
   },
+  "rei-hino": {
+    "name": "Rei Hino",
+    "aliases": [
+      "Hino",
+      "Hino Rei",
+      "Rei",
+      "Sailor Mars"
+    ]
+  },
   "sailor-moon-reika-nishimura": {
     "name": "Reika Nishimura",
     "aliases": []
@@ -1062,12 +1028,20 @@
     "name": "Saphir",
     "aliases": []
   },
+  "sailor-moon-scar": {
+    "name": "Scar",
+    "aliases": []
+  },
   "sailor-moon-seiren": {
     "name": "Seiren",
     "aliases": []
   },
   "sailor-moon-sergei-azimov": {
     "name": "Sergei Azimov",
+    "aliases": []
+  },
+  "sailor-moon-setsuna-meiou": {
+    "name": "Setsuna Meiou",
     "aliases": []
   },
   "sailor-moon-shingo-tsukino": {
@@ -1088,6 +1062,10 @@
   },
   "sailor-moon-shun-hayase": {
     "name": "Shun Hayase",
+    "aliases": []
+  },
+  "sailor-moon-sister": {
+    "name": "Sister",
     "aliases": []
   },
   "sailor-moon-sister-maria": {
@@ -1234,9 +1212,27 @@
     "name": "Ukon Katakuri",
     "aliases": []
   },
+  "umino-gurio": {
+    "name": "Umino Gurio",
+    "aliases": [
+      "Gurio",
+      "Gurio Umino",
+      "Umino"
+    ]
+  },
   "sailor-moon-unazuki-furuhata": {
     "name": "Unazuki Furuhata",
     "aliases": []
+  },
+  "usagi-tsukino": {
+    "name": "Usagi Tsukino",
+    "aliases": [
+      "Sailor Moon",
+      "Serena",
+      "Tsukino",
+      "Tsukino Usagi",
+      "Usagi"
+    ]
   },
   "sailor-moon-usagi-s-friend": {
     "name": "Usagi's Friend",
@@ -1304,6 +1300,10 @@
   },
   "sailor-moon-yousaku-eda": {
     "name": "Yousaku Eda",
+    "aliases": []
+  },
+  "sailor-moon-yui": {
+    "name": "Yui",
     "aliases": []
   },
   "sailor-moon-yuji-kayama": {

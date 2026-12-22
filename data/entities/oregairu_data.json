@@ -1,42 +1,22 @@
 {
+  "oregairu-atsugi": {
+    "name": "Atsugi",
+    "aliases": []
+  },
+  "oregairu-chika-nakamachi": {
+    "name": "Chika Nakamachi",
+    "aliases": []
+  },
   "oregairu-hachiman-hikigaya": {
     "name": "Hachiman Hikigaya",
     "aliases": []
   },
-  "oregairu-yukino-yukinoshita": {
-    "name": "Yukino Yukinoshita",
-    "aliases": []
-  },
-  "oregairu-yui-yuigahama": {
-    "name": "Yui Yuigahama",
-    "aliases": []
-  },
-  "oregairu-iroha-isshiki": {
-    "name": "Iroha Isshiki",
-    "aliases": []
-  },
-  "oregairu-shizuka-hiratsuka": {
-    "name": "Shizuka Hiratsuka",
-    "aliases": []
-  },
-  "oregairu-saika-totsuka": {
-    "name": "Saika Totsuka",
-    "aliases": []
-  },
-  "oregairu-komachi-hikigaya": {
-    "name": "Komachi Hikigaya",
-    "aliases": []
-  },
-  "oregairu-saki-kawasaki": {
-    "name": "Saki Kawasaki",
+  "oregairu-haruka": {
+    "name": "Haruka",
     "aliases": []
   },
   "oregairu-haruno-yukinoshita": {
     "name": "Haruno Yukinoshita",
-    "aliases": []
-  },
-  "oregairu-hina-ebina": {
-    "name": "Hina Ebina",
     "aliases": []
   },
   "oregairu-hatano": {
@@ -47,52 +27,48 @@
     "name": "Hayato Hayama",
     "aliases": []
   },
-  "oregairu-taishi-kawasaki": {
-    "name": "Taishi Kawasaki",
+  "oregairu-hina-ebina": {
+    "name": "Hina Ebina",
     "aliases": []
   },
-  "oregairu-keika-kawasaki": {
-    "name": "Keika Kawasaki",
+  "oregairu-hitomi": {
+    "name": "Hitomi",
     "aliases": []
   },
-  "oregairu-yumiko-miura": {
-    "name": "Yumiko Miura",
-    "aliases": []
-  },
-  "oregairu-kaori-orimoto": {
-    "name": "Kaori Orimoto",
-    "aliases": []
-  },
-  "oregairu-sagami": {
-    "name": "Sagami",
-    "aliases": []
-  },
-  "oregairu-meguri-shiromeguri": {
-    "name": "Meguri Shiromeguri",
-    "aliases": []
-  },
-  "oregairu-tamanawa": {
-    "name": "Tamanawa",
+  "oregairu-iroha-isshiki": {
+    "name": "Iroha Isshiki",
     "aliases": []
   },
   "oregairu-kakeru-tobe": {
     "name": "Kakeru Tobe",
     "aliases": []
   },
-  "oregairu-yoshiteru-zaimokuza": {
-    "name": "Yoshiteru Zaimokuza",
+  "oregairu-kaori-orimoto": {
+    "name": "Kaori Orimoto",
     "aliases": []
   },
-  "oregairu-sawako-fujisawa": {
-    "name": "Sawako Fujisawa",
+  "oregairu-keika-kawasaki": {
+    "name": "Keika Kawasaki",
+    "aliases": []
+  },
+  "oregairu-komachi-hikigaya": {
+    "name": "Komachi Hikigaya",
     "aliases": []
   },
   "oregairu-makito-honmoku": {
     "name": "Makito Honmoku",
     "aliases": []
   },
-  "oregairu-chika-nakamachi": {
-    "name": "Chika Nakamachi",
+  "oregairu-meguri-shiromeguri": {
+    "name": "Meguri Shiromeguri",
+    "aliases": []
+  },
+  "oregairu-minami-sagami": {
+    "name": "Minami Sagami",
+    "aliases": []
+  },
+  "oregairu-mori": {
+    "name": "Mori",
     "aliases": []
   },
   "oregairu-oooka": {
@@ -103,40 +79,64 @@
     "name": "Rumi Tsurumi",
     "aliases": []
   },
+  "oregairu-sagami": {
+    "name": "Sagami",
+    "aliases": []
+  },
+  "oregairu-saika-totsuka": {
+    "name": "Saika Totsuka",
+    "aliases": []
+  },
+  "oregairu-saki-kawasaki": {
+    "name": "Saki Kawasaki",
+    "aliases": []
+  },
+  "oregairu-sawako-fujisawa": {
+    "name": "Sawako Fujisawa",
+    "aliases": []
+  },
+  "oregairu-shizuka-hiratsuka": {
+    "name": "Shizuka Hiratsuka",
+    "aliases": []
+  },
+  "oregairu-taishi-kawasaki": {
+    "name": "Taishi Kawasaki",
+    "aliases": []
+  },
+  "oregairu-tamanawa": {
+    "name": "Tamanawa",
+    "aliases": []
+  },
   "oregairu-yamato": {
     "name": "Yamato",
-    "aliases": []
-  },
-  "oregairu-atsugi": {
-    "name": "Atsugi",
-    "aliases": []
-  },
-  "oregairu-haruka": {
-    "name": "Haruka",
-    "aliases": []
-  },
-  "oregairu-hitomi": {
-    "name": "Hitomi",
-    "aliases": []
-  },
-  "oregairu-mori": {
-    "name": "Mori",
-    "aliases": []
-  },
-  "oregairu-minami-sagami": {
-    "name": "Minami Sagami",
     "aliases": []
   },
   "oregairu-yokko": {
     "name": "Yokko",
     "aliases": []
   },
+  "oregairu-yoshiteru-zaimokuza": {
+    "name": "Yoshiteru Zaimokuza",
+    "aliases": []
+  },
+  "oregairu-yui-yuigahama": {
+    "name": "Yui Yuigahama",
+    "aliases": []
+  },
   "oregairu-yuka": {
     "name": "Yuka",
     "aliases": []
   },
+  "oregairu-yukino-yukinoshita": {
+    "name": "Yukino Yukinoshita",
+    "aliases": []
+  },
   "oregairu-yukko": {
     "name": "Yukko",
+    "aliases": []
+  },
+  "oregairu-yumiko-miura": {
+    "name": "Yumiko Miura",
     "aliases": []
   }
 }

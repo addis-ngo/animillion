@@ -1,106 +1,4 @@
 {
-  "kurisu-makise": {
-    "name": "Kurisu Makise",
-    "aliases": [
-      "Christina",
-      "Makise Kurisu",
-      "Kurisu",
-      "Makise"
-    ]
-  },
-  "mayuri-shiina": {
-    "name": "Mayuri Shiina",
-    "aliases": [
-      "Shiina Mayuri",
-      "Mayuri",
-      "Shiina"
-    ]
-  },
-  "itaru-hashida": {
-    "name": "Itaru Hashida",
-    "aliases": [
-      "Daru",
-      "Hashida Itaru",
-      "Itaru",
-      "Hashida"
-    ]
-  },
-  "suzuha-amane": {
-    "name": "Suzuha Amane",
-    "aliases": [
-      "Amane Suzuha",
-      "Suzuha",
-      "Amane"
-    ]
-  },
-  "moeka-kiryu": {
-    "name": "Moeka Kiryu",
-    "aliases": [
-      "Kiryu Moeka",
-      "Moeka",
-      "Kiryu"
-    ]
-  },
-  "luka-urushibara": {
-    "name": "Luka Urushibara",
-    "aliases": [
-      "Ruka",
-      "Urushibara Luka",
-      "Luka",
-      "Urushibara"
-    ]
-  },
-  "faris-nyannyan": {
-    "name": "Faris NyanNyan",
-    "aliases": [
-      "Rumiho Akiha",
-      "NyanNyan Faris",
-      "Faris",
-      "NyanNyan"
-    ]
-  },
-  "yugo-tennouji": {
-    "name": "Yugo Tennouji",
-    "aliases": [
-      "Mr Braun",
-      "Tennouji Yugo",
-      "Yugo"
-    ]
-  },
-  "nae-tennouji": {
-    "name": "Nae Tennouji",
-    "aliases": [
-      "Tennouji Nae",
-      "Nae"
-    ]
-  },
-  "shinji-ikari": {
-    "name": "Shinji Ikari",
-    "aliases": [
-      "Ikari Shinji",
-      "Shinji"
-    ]
-  },
-  "steins-gate-rintarou-okabe": {
-    "name": "Rintarou Okabe",
-    "aliases": []
-  },
-  "steins-gate-ruka-urushibara": {
-    "name": "Ruka Urushibara",
-    "aliases": []
-  },
-  "steins-gate-maho-hiyajou": {
-    "name": "Maho Hiyajou",
-    "aliases": []
-  },
-  "steins-gate-rumiho-akiha": {
-    "name": "Rumiho Akiha",
-    "aliases": []
-  },
-  "steins-gate-moeka-kiryuu": {
-    "name": "Moeka Kiryuu",
-    "aliases": []
-  },
   "steins-gate-alexis-leskinen": {
     "name": "Alexis Leskinen",
     "aliases": []
@@ -117,9 +15,27 @@
     "name": "Eisuke Urushibara",
     "aliases": []
   },
+  "faris-nyannyan": {
+    "name": "Faris NyanNyan",
+    "aliases": [
+      "Faris",
+      "NyanNyan",
+      "NyanNyan Faris",
+      "Rumiho Akiha"
+    ]
+  },
   "steins-gate-immigration-official": {
     "name": "Immigration Official",
     "aliases": []
+  },
+  "itaru-hashida": {
+    "name": "Itaru Hashida",
+    "aliases": [
+      "Daru",
+      "Hashida",
+      "Hashida Itaru",
+      "Itaru"
+    ]
   },
   "steins-gate-john-titor": {
     "name": "John Titor",
@@ -141,8 +57,30 @@
     "name": "Katsumi Nakase",
     "aliases": []
   },
+  "kurisu-makise": {
+    "name": "Kurisu Makise",
+    "aliases": [
+      "Christina",
+      "Kurisu",
+      "Makise",
+      "Makise Kurisu"
+    ]
+  },
   "steins-gate-kuroki": {
     "name": "Kuroki",
+    "aliases": []
+  },
+  "luka-urushibara": {
+    "name": "Luka Urushibara",
+    "aliases": [
+      "Luka",
+      "Ruka",
+      "Urushibara",
+      "Urushibara Luka"
+    ]
+  },
+  "steins-gate-maho-hiyajou": {
+    "name": "Maho Hiyajou",
     "aliases": []
   },
   "steins-gate-maid-a": {
@@ -152,6 +90,33 @@
   "steins-gate-maid-b": {
     "name": "Maid B",
     "aliases": []
+  },
+  "mayuri-shiina": {
+    "name": "Mayuri Shiina",
+    "aliases": [
+      "Mayuri",
+      "Shiina",
+      "Shiina Mayuri"
+    ]
+  },
+  "moeka-kiryu": {
+    "name": "Moeka Kiryu",
+    "aliases": [
+      "Kiryu",
+      "Kiryu Moeka",
+      "Moeka"
+    ]
+  },
+  "steins-gate-moeka-kiryuu": {
+    "name": "Moeka Kiryuu",
+    "aliases": []
+  },
+  "nae-tennouji": {
+    "name": "Nae Tennouji",
+    "aliases": [
+      "Nae",
+      "Tennouji Nae"
+    ]
   },
   "steins-gate-nakabachi": {
     "name": "Nakabachi",
@@ -169,6 +134,33 @@
     "name": "Reporter",
     "aliases": []
   },
+  "steins-gate-rintarou-okabe": {
+    "name": "Rintarou Okabe",
+    "aliases": []
+  },
+  "steins-gate-ruka-urushibara": {
+    "name": "Ruka Urushibara",
+    "aliases": []
+  },
+  "steins-gate-rumiho-akiha": {
+    "name": "Rumiho Akiha",
+    "aliases": []
+  },
+  "shinji-ikari": {
+    "name": "Shinji Ikari",
+    "aliases": [
+      "Ikari Shinji",
+      "Shinji"
+    ]
+  },
+  "suzuha-amane": {
+    "name": "Suzuha Amane",
+    "aliases": [
+      "Amane",
+      "Amane Suzuha",
+      "Suzuha"
+    ]
+  },
   "steins-gate-viral-attacker-a": {
     "name": "Viral Attacker A",
     "aliases": []
@@ -180,6 +172,14 @@
   "steins-gate-viral-attacker-c": {
     "name": "Viral Attacker C",
     "aliases": []
+  },
+  "yugo-tennouji": {
+    "name": "Yugo Tennouji",
+    "aliases": [
+      "Mr Braun",
+      "Tennouji Yugo",
+      "Yugo"
+    ]
   },
   "steins-gate-yuki-amane": {
     "name": "Yuki Amane",

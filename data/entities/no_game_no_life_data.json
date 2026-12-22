@@ -1,60 +1,4 @@
 {
-  "no-game-no-life-sora": {
-    "name": "Sora",
-    "aliases": []
-  },
-  "no-game-no-life-shiro": {
-    "name": "Shiro",
-    "aliases": []
-  },
-  "no-game-no-life-stephanie-dola": {
-    "name": "Stephanie Dola",
-    "aliases": []
-  },
-  "no-game-no-life-jibril": {
-    "name": "Jibril",
-    "aliases": []
-  },
-  "no-game-no-life-izuna-hatsuse": {
-    "name": "Izuna Hatsuse",
-    "aliases": []
-  },
-  "no-game-no-life-ino-hatsuse": {
-    "name": "Ino Hatsuse",
-    "aliases": []
-  },
-  "no-game-no-life-chlammy-zell": {
-    "name": "Chlammy Zell",
-    "aliases": []
-  },
-  "no-game-no-life-fiel-nirvalen": {
-    "name": "Fiel Nirvalen",
-    "aliases": []
-  },
-  "no-game-no-life-tet": {
-    "name": "Tet",
-    "aliases": []
-  },
-  "no-game-no-life-kurami-zell": {
-    "name": "Kurami Zell",
-    "aliases": []
-  },
-  "no-game-no-life-plum": {
-    "name": "Plum",
-    "aliases": []
-  },
-  "no-game-no-life-azril": {
-    "name": "Azril",
-    "aliases": []
-  },
-  "no-game-no-life-schwi-dola": {
-    "name": "Schwi Dola",
-    "aliases": []
-  },
-  "no-game-no-life-riku-dola": {
-    "name": "Riku Dola",
-    "aliases": []
-  },
   "no-game-no-life-aley": {
     "name": "Aley",
     "aliases": []
@@ -67,12 +11,24 @@
     "name": "Azriel",
     "aliases": []
   },
+  "no-game-no-life-azril": {
+    "name": "Azril",
+    "aliases": []
+  },
+  "no-game-no-life-chlammy-zell": {
+    "name": "Chlammy Zell",
+    "aliases": []
+  },
   "no-game-no-life-couronne-dola": {
     "name": "Couronne Dola",
     "aliases": []
   },
   "no-game-no-life-einzig": {
     "name": "Einzig",
+    "aliases": []
+  },
+  "no-game-no-life-fiel-nirvalen": {
+    "name": "Fiel Nirvalen",
     "aliases": []
   },
   "no-game-no-life-former-king": {
@@ -83,8 +39,24 @@
     "name": "High Official",
     "aliases": []
   },
+  "no-game-no-life-ino-hatsuse": {
+    "name": "Ino Hatsuse",
+    "aliases": []
+  },
   "no-game-no-life-ivan-zell": {
     "name": "Ivan Zell",
+    "aliases": []
+  },
+  "no-game-no-life-izuna-hatsuse": {
+    "name": "Izuna Hatsuse",
+    "aliases": []
+  },
+  "no-game-no-life-jibril": {
+    "name": "Jibril",
+    "aliases": []
+  },
+  "no-game-no-life-kurami-zell": {
+    "name": "Kurami Zell",
     "aliases": []
   },
   "no-game-no-life-lily": {
@@ -107,6 +79,10 @@
     "name": "Nonna Zell",
     "aliases": []
   },
+  "no-game-no-life-plum": {
+    "name": "Plum",
+    "aliases": []
+  },
   "no-game-no-life-queen": {
     "name": "Queen",
     "aliases": []
@@ -115,12 +91,36 @@
     "name": "Rafil",
     "aliases": []
   },
+  "no-game-no-life-riku-dola": {
+    "name": "Riku Dola",
+    "aliases": []
+  },
   "no-game-no-life-robber": {
     "name": "Robber",
     "aliases": []
   },
   "no-game-no-life-sakaba-no-onna": {
     "name": "Sakaba no Onna",
+    "aliases": []
+  },
+  "no-game-no-life-schwi-dola": {
+    "name": "Schwi Dola",
+    "aliases": []
+  },
+  "no-game-no-life-shiro": {
+    "name": "Shiro",
+    "aliases": []
+  },
+  "no-game-no-life-sora": {
+    "name": "Sora",
+    "aliases": []
+  },
+  "no-game-no-life-stephanie-dola": {
+    "name": "Stephanie Dola",
+    "aliases": []
+  },
+  "no-game-no-life-tet": {
+    "name": "Tet",
     "aliases": []
   },
   "no-game-no-life-think-nirvalen": {

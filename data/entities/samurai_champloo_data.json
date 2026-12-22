@@ -1,18 +1,14 @@
 {
-  "samurai-champloo-mugen": {
-    "name": "Mugen",
-    "aliases": []
-  },
-  "samurai-champloo-jin": {
-    "name": "Jin",
-    "aliases": []
-  },
-  "samurai-champloo-fuu-kasumi": {
-    "name": "Fuu Kasumi",
+  "samurai-champloo-abner-doubleday": {
+    "name": "Abner Doubleday",
     "aliases": []
   },
   "samurai-champloo-akame": {
     "name": "Akame",
+    "aliases": []
+  },
+  "samurai-champloo-alexander-joy-cartwright": {
+    "name": "Alexander Joy Cartwright",
     "aliases": []
   },
   "samurai-champloo-aohabu": {
@@ -35,96 +31,104 @@
     "name": "Bundai",
     "aliases": []
   },
-  "samurai-champloo-alexander-joy-cartwright": {
-    "name": "Alexander Joy Cartwright",
+  "samurai-champloo-bunta-ogura": {
+    "name": "Bunta Ogura",
     "aliases": []
   },
   "samurai-champloo-daigorou": {
     "name": "Daigorou",
     "aliases": []
   },
-  "samurai-champloo-francisco-de-xavier-iii": {
-    "name": "Francisco de Xavier III",
-    "aliases": []
-  },
   "samurai-champloo-denkibo": {
     "name": "Denkibo",
     "aliases": []
   },
-  "samurai-champloo-abner-doubleday": {
-    "name": "Abner Doubleday",
+  "samurai-champloo-enshirou-mariya": {
+    "name": "Enshirou Mariya",
+    "aliases": []
+  },
+  "samurai-champloo-francisco-de-xavier-iii": {
+    "name": "Francisco de Xavier III",
+    "aliases": []
+  },
+  "samurai-champloo-fuu-kasumi": {
+    "name": "Fuu Kasumi",
     "aliases": []
   },
   "samurai-champloo-fuupa": {
     "name": "Fuupa",
     "aliases": []
   },
+  "samurai-champloo-ginsa-momochi": {
+    "name": "Ginsa Momochi",
+    "aliases": []
+  },
   "samurai-champloo-hanjiro": {
     "name": "Hanjiro",
-    "aliases": []
-  },
-  "samurai-champloo-otawa-hankichi": {
-    "name": "Otawa Hankichi",
-    "aliases": []
-  },
-  "samurai-champloo-shige-heike": {
-    "name": "Shige Heike",
-    "aliases": []
-  },
-  "samurai-champloo-hikoichi": {
-    "name": "Hikoichi",
-    "aliases": []
-  },
-  "samurai-champloo-moronobu-hishikawa": {
-    "name": "Moronobu Hishikawa",
-    "aliases": []
-  },
-  "samurai-champloo-hotaru": {
-    "name": "Hotaru",
-    "aliases": []
-  },
-  "samurai-champloo-ikitsuki-islander": {
-    "name": "Ikitsuki Islander",
-    "aliases": []
-  },
-  "samurai-champloo-yatsuha-imano": {
-    "name": "Yatsuha Imano",
-    "aliases": []
-  },
-  "samurai-champloo-inuyama": {
-    "name": "Inuyama",
-    "aliases": []
-  },
-  "samurai-champloo-ishimatsu": {
-    "name": "Ishimatsu",
-    "aliases": []
-  },
-  "samurai-champloo-kagemaru": {
-    "name": "Kagemaru",
-    "aliases": []
-  },
-  "samurai-champloo-kaikizou": {
-    "name": "Kaikizou",
-    "aliases": []
-  },
-  "samurai-champloo-kagetoki-kariya": {
-    "name": "Kagetoki Kariya",
-    "aliases": []
-  },
-  "samurai-champloo-seizou-kasumi": {
-    "name": "Seizou Kasumi",
-    "aliases": []
-  },
-  "samurai-champloo-kasumi-san": {
-    "name": "Kasumi-san",
     "aliases": []
   },
   "samurai-champloo-heitarou-kawara": {
     "name": "Heitarou Kawara",
     "aliases": []
   },
-  "samurai-champloo-sousuke-kawara": {
-    "name": "Sousuke Kawara",
+  "samurai-champloo-hikoichi": {
+    "name": "Hikoichi",
+    "aliases": []
+  },
+  "samurai-champloo-hotaru": {
+    "name": "Hotaru",
+    "aliases": []
+  },
+  "samurai-champloo-ichiemon-oshaberi": {
+    "name": "Ichiemon Oshaberi",
+    "aliases": []
+  },
+  "samurai-champloo-ikitsuki-islander": {
+    "name": "Ikitsuki Islander",
+    "aliases": []
+  },
+  "samurai-champloo-ingen-oshou": {
+    "name": "Ingen Oshou",
+    "aliases": []
+  },
+  "samurai-champloo-inuyama": {
+    "name": "Inuyama",
+    "aliases": []
+  },
+  "samurai-champloo-isaac-kitching": {
+    "name": "Isaac Kitching",
+    "aliases": []
+  },
+  "samurai-champloo-ishimatsu": {
+    "name": "Ishimatsu",
+    "aliases": []
+  },
+  "samurai-champloo-jin": {
+    "name": "Jin",
+    "aliases": []
+  },
+  "samurai-champloo-juunosuke-niwa": {
+    "name": "Juunosuke Niwa",
+    "aliases": []
+  },
+  "samurai-champloo-kagemaru": {
+    "name": "Kagemaru",
+    "aliases": []
+  },
+  "samurai-champloo-kagetoki-kariya": {
+    "name": "Kagetoki Kariya",
+    "aliases": []
+  },
+  "samurai-champloo-kaikizou": {
+    "name": "Kaikizou",
+    "aliases": []
+  },
+  "samurai-champloo-kasumi-san": {
+    "name": "Kasumi-san",
+    "aliases": []
+  },
+  "samurai-champloo-kazunosuke-niwa": {
+    "name": "Kazunosuke Niwa",
     "aliases": []
   },
   "samurai-champloo-ken": {
@@ -143,10 +147,6 @@
     "name": "Kinogasa",
     "aliases": []
   },
-  "samurai-champloo-isaac-kitching": {
-    "name": "Isaac Kitching",
-    "aliases": []
-  },
   "samurai-champloo-kogoro": {
     "name": "Kogoro",
     "aliases": []
@@ -163,44 +163,32 @@
     "name": "Machidoshiyori",
     "aliases": []
   },
-  "samurai-champloo-enshirou-mariya": {
-    "name": "Enshirou Mariya",
+  "samurai-champloo-manzou-sakami": {
+    "name": "Manzou Sakami",
     "aliases": []
   },
   "samurai-champloo-matagi": {
     "name": "Matagi",
     "aliases": []
   },
-  "samurai-champloo-ginsa-momochi": {
-    "name": "Ginsa Momochi",
+  "samurai-champloo-matsunosuke-shibui": {
+    "name": "Matsunosuke Shibui",
     "aliases": []
   },
-  "samurai-champloo-seishirou-momoi": {
-    "name": "Seishirou Momoi",
+  "samurai-champloo-moronobu-hishikawa": {
+    "name": "Moronobu Hishikawa",
+    "aliases": []
+  },
+  "samurai-champloo-mugen": {
+    "name": "Mugen",
     "aliases": []
   },
   "samurai-champloo-mukuro": {
     "name": "Mukuro",
     "aliases": []
   },
-  "samurai-champloo-tajima-munetada": {
-    "name": "Tajima Munetada",
-    "aliases": []
-  },
-  "samurai-champloo-rikiei-nagatomi": {
-    "name": "Rikiei Nagatomi",
-    "aliases": []
-  },
-  "samurai-champloo-kazunosuke-niwa": {
-    "name": "Kazunosuke Niwa",
-    "aliases": []
-  },
-  "samurai-champloo-tatsunoshin-niwa": {
-    "name": "Tatsunoshin Niwa",
-    "aliases": []
-  },
-  "samurai-champloo-juunosuke-niwa": {
-    "name": "Juunosuke Niwa",
+  "samurai-champloo-nagamitsu-sakonshougen": {
+    "name": "Nagamitsu Sakonshougen",
     "aliases": []
   },
   "samurai-champloo-nobu": {
@@ -215,10 +203,6 @@
     "name": "Ogin",
     "aliases": []
   },
-  "samurai-champloo-bunta-ogura": {
-    "name": "Bunta Ogura",
-    "aliases": []
-  },
   "samurai-champloo-okuru": {
     "name": "Okuru",
     "aliases": []
@@ -231,14 +215,6 @@
     "name": "Oryuu",
     "aliases": []
   },
-  "samurai-champloo-ichiemon-oshaberi": {
-    "name": "Ichiemon Oshaberi",
-    "aliases": []
-  },
-  "samurai-champloo-ingen-oshou": {
-    "name": "Ingen Oshou",
-    "aliases": []
-  },
   "samurai-champloo-oshou": {
     "name": "Oshou",
     "aliases": []
@@ -247,8 +223,16 @@
     "name": "Osuzu",
     "aliases": []
   },
+  "samurai-champloo-otawa-hankichi": {
+    "name": "Otawa Hankichi",
+    "aliases": []
+  },
   "samurai-champloo-penta": {
     "name": "Penta",
+    "aliases": []
+  },
+  "samurai-champloo-rikiei-nagatomi": {
+    "name": "Rikiei Nagatomi",
     "aliases": []
   },
   "samurai-champloo-roujyu": {
@@ -259,6 +243,10 @@
     "name": "Roukishi",
     "aliases": []
   },
+  "samurai-champloo-ryujiro-sasaki": {
+    "name": "Ryujiro Sasaki",
+    "aliases": []
+  },
   "samurai-champloo-ryuu": {
     "name": "Ryuu",
     "aliases": []
@@ -267,20 +255,8 @@
     "name": "Sabini",
     "aliases": []
   },
-  "samurai-champloo-manzou-sakami": {
-    "name": "Manzou Sakami",
-    "aliases": []
-  },
-  "samurai-champloo-nagamitsu-sakonshougen": {
-    "name": "Nagamitsu Sakonshougen",
-    "aliases": []
-  },
   "samurai-champloo-sara": {
     "name": "Sara",
-    "aliases": []
-  },
-  "samurai-champloo-ryujiro-sasaki": {
-    "name": "Ryujiro Sasaki",
     "aliases": []
   },
   "samurai-champloo-satsuma-official": {
@@ -291,12 +267,16 @@
     "name": "Sawa",
     "aliases": []
   },
-  "samurai-champloo-matsunosuke-shibui": {
-    "name": "Matsunosuke Shibui",
+  "samurai-champloo-seishirou-momoi": {
+    "name": "Seishirou Momoi",
     "aliases": []
   },
-  "samurai-champloo-tomonoshin-shibui": {
-    "name": "Tomonoshin Shibui",
+  "samurai-champloo-seizou-kasumi": {
+    "name": "Seizou Kasumi",
+    "aliases": []
+  },
+  "samurai-champloo-shige-heike": {
+    "name": "Shige Heike",
     "aliases": []
   },
   "samurai-champloo-shino": {
@@ -319,16 +299,32 @@
     "name": "Shoryu",
     "aliases": []
   },
-  "samurai-champloo-tanaka-sukeemon": {
-    "name": "Tanaka Sukeemon",
+  "samurai-champloo-sousuke-kawara": {
+    "name": "Sousuke Kawara",
     "aliases": []
   },
   "samurai-champloo-suzukichi": {
     "name": "Suzukichi",
     "aliases": []
   },
+  "samurai-champloo-tajima-munetada": {
+    "name": "Tajima Munetada",
+    "aliases": []
+  },
   "samurai-champloo-tamoto": {
     "name": "Tamoto",
+    "aliases": []
+  },
+  "samurai-champloo-tanaka-sukeemon": {
+    "name": "Tanaka Sukeemon",
+    "aliases": []
+  },
+  "samurai-champloo-tatsunoshin-niwa": {
+    "name": "Tatsunoshin Niwa",
+    "aliases": []
+  },
+  "samurai-champloo-tomonoshin-shibui": {
+    "name": "Tomonoshin Shibui",
     "aliases": []
   },
   "samurai-champloo-uhori": {
@@ -341,6 +337,10 @@
   },
   "samurai-champloo-yamane": {
     "name": "Yamane",
+    "aliases": []
+  },
+  "samurai-champloo-yatsuha-imano": {
+    "name": "Yatsuha Imano",
     "aliases": []
   },
   "samurai-champloo-yoshijiro": {

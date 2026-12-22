@@ -1,75 +1,4 @@
 {
-  "spike-spiegel": {
-    "name": "Spike Spiegel",
-    "aliases": [
-      "Spiegel Spike",
-      "Spike",
-      "Spiegel"
-    ]
-  },
-  "faye-valentine": {
-    "name": "Faye Valentine",
-    "aliases": [
-      "Valentine Faye",
-      "Faye",
-      "Valentine"
-    ]
-  },
-  "jet-black": {
-    "name": "Jet Black",
-    "aliases": [
-      "Black Jet",
-      "Jet"
-    ]
-  },
-  "ed": {
-    "name": "Ed",
-    "aliases": [
-      "Edward Wong Hau Pepelu Tivrusky IV"
-    ]
-  },
-  "ein": {
-    "name": "Ein",
-    "aliases": []
-  },
-  "vicious": {
-    "name": "Vicious",
-    "aliases": []
-  },
-  "julia": {
-    "name": "Julia",
-    "aliases": []
-  },
-  "grencia-mars-elijah-guo-eckener": {
-    "name": "Grencia Mars Elijah Guo Eckener",
-    "aliases": [
-      "Gren"
-    ]
-  },
-  "annie": {
-    "name": "Annie",
-    "aliases": []
-  },
-  "lin": {
-    "name": "Lin",
-    "aliases": []
-  },
-  "cowboy-bebop-edward-wong-hau-pepelu-tivrusky-iv": {
-    "name": "Edward Wong Hau Pepelu Tivrusky IV",
-    "aliases": []
-  },
-  "cowboy-bebop-shin": {
-    "name": "Shin",
-    "aliases": []
-  },
-  "cowboy-bebop-nero": {
-    "name": "Nero",
-    "aliases": []
-  },
-  "cowboy-bebop-ruth": {
-    "name": "Ruth",
-    "aliases": []
-  },
   "cowboy-bebop-abdul-hakim": {
     "name": "Abdul Hakim",
     "aliases": []
@@ -108,6 +37,10 @@
   },
   "cowboy-bebop-angel": {
     "name": "Angel",
+    "aliases": []
+  },
+  "annie": {
+    "name": "Annie",
     "aliases": []
   },
   "cowboy-bebop-antique-dealer": {
@@ -218,6 +151,20 @@
     "name": "Dr. Londes",
     "aliases": []
   },
+  "ed": {
+    "name": "Ed",
+    "aliases": [
+      "Edward Wong Hau Pepelu Tivrusky IV"
+    ]
+  },
+  "cowboy-bebop-edward-wong-hau-pepelu-tivrusky-iv": {
+    "name": "Edward Wong Hau Pepelu Tivrusky IV",
+    "aliases": []
+  },
+  "ein": {
+    "name": "Ein",
+    "aliases": []
+  },
   "cowboy-bebop-electra-ovilo": {
     "name": "Electra Ovilo",
     "aliases": []
@@ -233,6 +180,14 @@
   "cowboy-bebop-fatty-river": {
     "name": "Fatty River",
     "aliases": []
+  },
+  "faye-valentine": {
+    "name": "Faye Valentine",
+    "aliases": [
+      "Faye",
+      "Valentine",
+      "Valentine Faye"
+    ]
   },
   "cowboy-bebop-gang-boss": {
     "name": "Gang Boss",
@@ -253,6 +208,12 @@
   "cowboy-bebop-gordon": {
     "name": "Gordon",
     "aliases": []
+  },
+  "grencia-mars-elijah-guo-eckener": {
+    "name": "Grencia Mars Elijah Guo Eckener",
+    "aliases": [
+      "Gren"
+    ]
   },
   "cowboy-bebop-harman": {
     "name": "Harman",
@@ -286,6 +247,13 @@
     "name": "Jeffly Frank",
     "aliases": []
   },
+  "jet-black": {
+    "name": "Jet Black",
+    "aliases": [
+      "Black Jet",
+      "Jet"
+    ]
+  },
   "cowboy-bebop-jobim": {
     "name": "Jobim",
     "aliases": []
@@ -296,6 +264,10 @@
   },
   "cowboy-bebop-judy": {
     "name": "Judy",
+    "aliases": []
+  },
+  "julia": {
+    "name": "Julia",
     "aliases": []
   },
   "cowboy-bebop-julius": {
@@ -312,6 +284,10 @@
   },
   "cowboy-bebop-lee-samson": {
     "name": "Lee Samson",
+    "aliases": []
+  },
+  "lin": {
+    "name": "Lin",
     "aliases": []
   },
   "cowboy-bebop-louie": {
@@ -378,6 +354,10 @@
     "name": "Muriel",
     "aliases": []
   },
+  "cowboy-bebop-nero": {
+    "name": "Nero",
+    "aliases": []
+  },
   "cowboy-bebop-otto": {
     "name": "Otto",
     "aliases": []
@@ -438,6 +418,10 @@
     "name": "Ronny Spanngen",
     "aliases": []
   },
+  "cowboy-bebop-ruth": {
+    "name": "Ruth",
+    "aliases": []
+  },
   "cowboy-bebop-sally-yung": {
     "name": "Sally Yung",
     "aliases": []
@@ -462,6 +446,10 @@
     "name": "Shaft",
     "aliases": []
   },
+  "cowboy-bebop-shin": {
+    "name": "Shin",
+    "aliases": []
+  },
   "cowboy-bebop-sister-clara": {
     "name": "Sister Clara",
     "aliases": []
@@ -481,6 +469,14 @@
   "cowboy-bebop-spider-mike": {
     "name": "Spider Mike",
     "aliases": []
+  },
+  "spike-spiegel": {
+    "name": "Spike Spiegel",
+    "aliases": [
+      "Spiegel",
+      "Spiegel Spike",
+      "Spike"
+    ]
   },
   "cowboy-bebop-spy-a": {
     "name": "Spy A",
@@ -540,6 +536,10 @@
   },
   "cowboy-bebop-van-damme": {
     "name": "Van Damme",
+    "aliases": []
+  },
+  "vicious": {
+    "name": "Vicious",
     "aliases": []
   },
   "cowboy-bebop-victoria-terpsichore": {

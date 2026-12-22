@@ -1,470 +1,406 @@
 {
-  "psycho-pass-shinya-kougami": {
-    "name": "Shinya Kougami",
-    "aliases": []
-  },
-  "psycho-pass-shougo-makishima": {
-    "name": "Shougo Makishima",
-    "aliases": []
-  },
-  "psycho-pass-akane-tsunemori": {
-    "name": "Akane Tsunemori",
-    "aliases": []
-  },
-  "psycho-pass-nobuchika-ginoza": {
-    "name": "Nobuchika Ginoza",
-    "aliases": []
-  },
-  "psycho-pass-shuusei-kagari": {
-    "name": "Shuusei Kagari",
-    "aliases": []
-  },
-  "psycho-pass-tomomi-masaoka": {
-    "name": "Tomomi Masaoka",
-    "aliases": []
-  },
-  "psycho-pass-arata-shindou": {
-    "name": "Arata Shindou",
-    "aliases": []
-  },
-  "psycho-pass-shion-karanomori": {
-    "name": "Shion Karanomori",
-    "aliases": []
-  },
-  "psycho-pass-yayoi-kunizuka": {
-    "name": "Yayoi Kunizuka",
-    "aliases": []
-  },
-  "psycho-pass-risa-aoyanagi": {
-    "name": "Risa Aoyanagi",
-    "aliases": []
-  },
-  "psycho-pass-art-chief": {
-    "name": "Art Chief",
-    "aliases": []
-  },
-  "psycho-pass-kouichi-ashikaga": {
-    "name": "Kouichi Ashikaga",
-    "aliases": []
-  },
-  "psycho-pass-candy": {
-    "name": "Candy",
-    "aliases": []
-  },
-  "psycho-pass-guseong-choi": {
-    "name": "Guseong Choi",
-    "aliases": []
-  },
-  "psycho-pass-co-director": {
-    "name": "Co-Director",
-    "aliases": []
-  },
-  "psycho-pass-dominator": {
-    "name": "Dominator",
-    "aliases": []
-  },
-  "psycho-pass-hiroko-fujii": {
-    "name": "Hiroko Fujii",
-    "aliases": []
-  },
-  "psycho-pass-yuki-funahara": {
-    "name": "Yuki Funahara",
-    "aliases": []
-  },
-  "psycho-pass-kuraudo-gouda": {
-    "name": "Kuraudo Gouda",
-    "aliases": []
-  },
-  "psycho-pass-kimihiko-hayama": {
-    "name": "Kimihiko Hayama",
-    "aliases": []
-  },
-  "psycho-pass-junmei-itou": {
-    "name": "Junmei Itou",
-    "aliases": []
-  },
-  "psycho-pass-yuuji-kanehara": {
-    "name": "Yuuji Kanehara",
-    "aliases": []
-  },
-  "psycho-pass-joushuu-kasei": {
-    "name": "Joushuu Kasei",
-    "aliases": []
-  },
-  "psycho-pass-kagami-kawarazaki": {
-    "name": "Kagami Kawarazaki",
-    "aliases": []
-  },
-  "psycho-pass-komissa-chan": {
-    "name": "Komissa-chan",
-    "aliases": []
-  },
-  "psycho-pass-ryougo-kouzuki": {
-    "name": "Ryougo Kouzuki",
-    "aliases": []
-  },
-  "psycho-pass-nobuaki-kudama": {
-    "name": "Nobuaki Kudama",
-    "aliases": []
-  },
-  "psycho-pass-satsuki-kuzuhara": {
-    "name": "Satsuki Kuzuhara",
-    "aliases": []
-  },
-  "psycho-pass-masatake-midou": {
-    "name": "Masatake Midou",
-    "aliases": []
-  },
-  "psycho-pass-kaori-minase": {
-    "name": "Kaori Minase",
-    "aliases": []
-  },
-  "psycho-pass-riku-mukoujima": {
-    "name": "Riku Mukoujima",
-    "aliases": []
-  },
-  "psycho-pass-nursing-drone": {
-    "name": "Nursing Drone",
-    "aliases": []
-  },
-  "psycho-pass-yoshika-ookubo": {
-    "name": "Yoshika Ookubo",
-    "aliases": []
-  },
-  "psycho-pass-nobuo-ookura": {
-    "name": "Nobuo Ookura",
-    "aliases": []
-  },
-  "psycho-pass-rouichi-ouryou": {
-    "name": "Rouichi Ouryou",
-    "aliases": []
-  },
-  "psycho-pass-rikako-ouryou": {
-    "name": "Rikako Ouryou",
-    "aliases": []
-  },
-  "psycho-pass-jouji-saiga": {
-    "name": "Jouji Saiga",
-    "aliases": []
-  },
-  "psycho-pass-mitsuru-sasayama": {
-    "name": "Mitsuru Sasayama",
-    "aliases": []
-  },
-  "psycho-pass-toyohisa-senguuji": {
-    "name": "Toyohisa Senguuji",
-    "aliases": []
-  },
-  "psycho-pass-chika-shimazu": {
-    "name": "Chika Shimazu",
-    "aliases": []
-  },
-  "psycho-pass-mika-shimotsuki": {
-    "name": "Mika Shimotsuki",
-    "aliases": []
-  },
-  "psycho-pass-kaname-shinjou": {
-    "name": "Kaname Shinjou",
-    "aliases": []
-  },
-  "psycho-pass-shouko-sugawara": {
-    "name": "Shouko Sugawara",
-    "aliases": []
-  },
-  "psycho-pass-takahashi": {
-    "name": "Takahashi",
-    "aliases": []
-  },
-  "psycho-pass-rina-takizaki": {
-    "name": "Rina Takizaki",
-    "aliases": []
-  },
-  "psycho-pass-yuuichi-tokitou": {
-    "name": "Yuuichi Tokitou",
-    "aliases": []
-  },
-  "psycho-pass-kouzaburou-touma": {
-    "name": "Kouzaburou Touma",
-    "aliases": []
-  },
-  "psycho-pass-yayoi-s-friend": {
-    "name": "Yayoi's Friend",
-    "aliases": []
-  },
-  "psycho-pass-kouichi-azusawa": {
-    "name": "Kouichi Azusawa",
-    "aliases": []
-  },
-  "psycho-pass-kei-mikhail-ignatov": {
-    "name": "Kei Mikhail Ignatov",
-    "aliases": []
-  },
-  "psycho-pass-tetsuji-bandou": {
-    "name": "Tetsuji Bandou",
-    "aliases": []
-  },
-  "psycho-pass-frederica-hanashiro": {
-    "name": "Frederica Hanashiro",
-    "aliases": []
-  },
-  "psycho-pass-shou-hinakawa": {
-    "name": "Shou Hinakawa",
-    "aliases": []
-  },
-  "psycho-pass-shizuka-homura": {
-    "name": "Shizuka Homura",
-    "aliases": []
-  },
-  "psycho-pass-harumi-hosorogi": {
-    "name": "Harumi Hosorogi",
-    "aliases": []
-  },
-  "psycho-pass-kazumichi-irie": {
-    "name": "Kazumichi Irie",
-    "aliases": []
-  },
-  "psycho-pass-jackdaw": {
-    "name": "Jackdaw",
-    "aliases": []
-  },
-  "psycho-pass-mao-kisaragi": {
-    "name": "Mao Kisaragi",
-    "aliases": []
-  },
-  "psycho-pass-karina-komiya": {
-    "name": "Karina Komiya",
-    "aliases": []
-  },
-  "psycho-pass-mitsumori": {
-    "name": "Mitsumori",
-    "aliases": []
-  },
-  "psycho-pass-chiyo-obata": {
-    "name": "Chiyo Obata",
-    "aliases": []
-  },
-  "psycho-pass-en-owanee": {
-    "name": "En Owanee",
-    "aliases": []
-  },
-  "psycho-pass-round-robin": {
-    "name": "Round Robin",
-    "aliases": []
-  },
-  "psycho-pass-kasumi-senoo": {
-    "name": "Kasumi Senoo",
-    "aliases": []
-  },
-  "psycho-pass-atsushi-shindou": {
-    "name": "Atsushi Shindou",
-    "aliases": []
-  },
-  "psycho-pass-haruki-shirogane": {
-    "name": "Haruki Shirogane",
-    "aliases": []
-  },
-  "psycho-pass-maiko-maya-stronskaya": {
-    "name": "Maiko Maya Stronskaya",
-    "aliases": []
-  },
-  "psycho-pass-teppei-sugou": {
-    "name": "Teppei Sugou",
-    "aliases": []
-  },
-  "psycho-pass-tenma-todoroki": {
-    "name": "Tenma Todoroki",
-    "aliases": []
-  },
-  "psycho-pass-vixen": {
-    "name": "Vixen",
-    "aliases": []
-  },
-  "psycho-pass-tenzing-wangchuck": {
-    "name": "Tenzing Wangchuck",
-    "aliases": []
-  },
-  "psycho-pass-jean-marcel-belmondo": {
-    "name": "Jean-Marcel Belmondo",
-    "aliases": []
-  },
-  "psycho-pass-kinrei-dorj": {
-    "name": "Kinrei Dorj",
-    "aliases": []
-  },
-  "psycho-pass-guillermo-garcia": {
-    "name": "Guillermo Garcia",
-    "aliases": []
-  },
-  "psycho-pass-tshering-gurung": {
-    "name": "Tshering Gurung",
-    "aliases": []
-  },
-  "psycho-pass-bun": {
-    "name": "Bun",
-    "aliases": []
-  },
-  "psycho-pass-chuang-hang": {
-    "name": "Chuang Hang",
-    "aliases": []
-  },
-  "psycho-pass-yulia-hantuchov": {
-    "name": "Yulia Hantuchová",
-    "aliases": []
-  },
-  "psycho-pass-marr": {
-    "name": "Marr",
-    "aliases": []
-  },
-  "psycho-pass-tadao-miyazaki": {
-    "name": "Tadao Miyazaki",
-    "aliases": []
-  },
-  "psycho-pass-yeo-nhan": {
-    "name": "Yeo Nhan",
-    "aliases": []
-  },
-  "psycho-pass-desmond-rutaganda": {
-    "name": "Desmond Rutaganda",
-    "aliases": []
-  },
-  "psycho-pass-samrin": {
-    "name": "Samrin",
-    "aliases": []
-  },
-  "psycho-pass-sem": {
-    "name": "Sem",
-    "aliases": []
-  },
-  "psycho-pass-nicholas-wong": {
-    "name": "Nicholas Wong",
-    "aliases": []
-  },
-  "psycho-pass-houichirou-homura": {
-    "name": "Houichirou Homura",
-    "aliases": []
-  },
-  "psycho-pass-kai-mikhailov": {
-    "name": "Kai Mikhailov",
-    "aliases": []
-  },
-  "psycho-pass-isoya-muneo": {
-    "name": "Isoya Muneo",
-    "aliases": []
-  },
-  "psycho-pass-bokamoso-murray": {
-    "name": "Bokamoso Murray",
-    "aliases": []
-  },
-  "psycho-pass-kyouko-saionji": {
-    "name": "Kyouko Saionji",
-    "aliases": []
-  },
-  "psycho-pass-kouki-sarutobi": {
-    "name": "Kouki Sarutobi",
-    "aliases": []
-  },
-  "psycho-pass-milcia-stronskaya": {
-    "name": "Milcia Stronskaya",
-    "aliases": []
-  },
-  "psycho-pass-tsugumasa-tonami": {
-    "name": "Tsugumasa Tonami",
-    "aliases": []
-  },
-  "psycho-pass-shogo-yabuki": {
-    "name": "Shogo Yabuki",
-    "aliases": []
-  },
-  "psycho-pass-kyoukei-fukita": {
-    "name": "Kyoukei Fukita",
-    "aliases": []
-  },
-  "psycho-pass-monto-minatoya": {
-    "name": "Monto Minatoya",
-    "aliases": []
-  },
-  "psycho-pass-numazu": {
-    "name": "Numazu",
-    "aliases": []
-  },
-  "psycho-pass-rin-ootomo": {
-    "name": "Rin Ootomo",
-    "aliases": []
-  },
-  "psycho-pass-itsuki-ootomo": {
-    "name": "Itsuki Ootomo",
-    "aliases": []
-  },
-  "psycho-pass-yoshito-takaesu": {
-    "name": "Yoshito Takaesu",
-    "aliases": []
-  },
-  "psycho-pass-tomonagada": {
-    "name": "Tomonagada",
-    "aliases": []
-  },
-  "psycho-pass-yoshida": {
-    "name": "Yoshida",
+  "psycho-pass-adele-fellows": {
+    "name": "Adele Fellows",
     "aliases": []
   },
   "psycho-pass-ai-assistant": {
     "name": "AI Assistant",
     "aliases": []
   },
-  "psycho-pass-lee-aki": {
-    "name": "Lee Aki",
+  "psycho-pass-aiko-gentaku": {
+    "name": "Aiko Gentaku",
     "aliases": []
   },
-  "psycho-pass-torri-aschenbach": {
-    "name": "Torri Aschenbach",
+  "psycho-pass-aiko-kurosawa": {
+    "name": "Aiko Kurosawa",
     "aliases": []
   },
-  "psycho-pass-joseph-auma": {
-    "name": "Joseph Auma",
+  "psycho-pass-akane-tsunemori": {
+    "name": "Akane Tsunemori",
     "aliases": []
   },
-  "psycho-pass-ishak-cotard": {
-    "name": "Ishak Cotard",
+  "psycho-pass-akira-karasuma": {
+    "name": "Akira Karasuma",
     "aliases": []
   },
-  "psycho-pass-marcel-cotard": {
-    "name": "Marcel Cotard",
-    "aliases": []
-  },
-  "psycho-pass-haruki-enomiya": {
-    "name": "Haruki Enomiya",
-    "aliases": []
-  },
-  "psycho-pass-adele-fellows": {
-    "name": "Adele Fellows",
-    "aliases": []
-  },
-  "psycho-pass-asahi-fellows": {
-    "name": "Asahi Fellows",
+  "psycho-pass-akira-kitazawa": {
+    "name": "Akira Kitazawa",
     "aliases": []
   },
   "psycho-pass-akira-vasily-ignatov": {
     "name": "Akira Vasily Ignatov",
     "aliases": []
   },
-  "psycho-pass-yuan-kira": {
-    "name": "Yuan Kira",
+  "psycho-pass-akira-yamatoya": {
+    "name": "Akira Yamatoya",
+    "aliases": []
+  },
+  "psycho-pass-amane-shibazaki": {
+    "name": "Amane Shibazaki",
+    "aliases": []
+  },
+  "psycho-pass-aoi-tsunemori": {
+    "name": "Aoi Tsunemori",
+    "aliases": []
+  },
+  "psycho-pass-arata-shindou": {
+    "name": "Arata Shindou",
+    "aliases": []
+  },
+  "psycho-pass-art-chief": {
+    "name": "Art Chief",
+    "aliases": []
+  },
+  "psycho-pass-asahi-fellows": {
+    "name": "Asahi Fellows",
+    "aliases": []
+  },
+  "psycho-pass-atsushi-shindou": {
+    "name": "Atsushi Shindou",
+    "aliases": []
+  },
+  "psycho-pass-bazarov-triskov": {
+    "name": "Bazarov Triskov",
+    "aliases": []
+  },
+  "psycho-pass-bokamoso-murray": {
+    "name": "Bokamoso Murray",
+    "aliases": []
+  },
+  "psycho-pass-bun": {
+    "name": "Bun",
+    "aliases": []
+  },
+  "psycho-pass-candy": {
+    "name": "Candy",
+    "aliases": []
+  },
+  "psycho-pass-chika-shimazu": {
+    "name": "Chika Shimazu",
+    "aliases": []
+  },
+  "psycho-pass-chiyo-obata": {
+    "name": "Chiyo Obata",
+    "aliases": []
+  },
+  "psycho-pass-chuang-hang": {
+    "name": "Chuang Hang",
+    "aliases": []
+  },
+  "psycho-pass-co-director": {
+    "name": "Co-Director",
+    "aliases": []
+  },
+  "psycho-pass-desmond-rutaganda": {
+    "name": "Desmond Rutaganda",
+    "aliases": []
+  },
+  "psycho-pass-dominator": {
+    "name": "Dominator",
+    "aliases": []
+  },
+  "psycho-pass-en-owanee": {
+    "name": "En Owanee",
+    "aliases": []
+  },
+  "psycho-pass-frederica-hanashiro": {
+    "name": "Frederica Hanashiro",
+    "aliases": []
+  },
+  "psycho-pass-guillermo-garcia": {
+    "name": "Guillermo Garcia",
+    "aliases": []
+  },
+  "psycho-pass-guseong-choi": {
+    "name": "Guseong Choi",
+    "aliases": []
+  },
+  "psycho-pass-haruki-enomiya": {
+    "name": "Haruki Enomiya",
+    "aliases": []
+  },
+  "psycho-pass-haruki-shirogane": {
+    "name": "Haruki Shirogane",
+    "aliases": []
+  },
+  "psycho-pass-haruma-todoroki": {
+    "name": "Haruma Todoroki",
+    "aliases": []
+  },
+  "psycho-pass-harumi-hosorogi": {
+    "name": "Harumi Hosorogi",
+    "aliases": []
+  },
+  "psycho-pass-hiroko-fujii": {
+    "name": "Hiroko Fujii",
+    "aliases": []
+  },
+  "psycho-pass-hitoshi-yatsumata": {
+    "name": "Hitoshi Yatsumata",
+    "aliases": []
+  },
+  "psycho-pass-houichirou-homura": {
+    "name": "Houichirou Homura",
+    "aliases": []
+  },
+  "psycho-pass-ichidou-todoroki": {
+    "name": "Ichidou Todoroki",
+    "aliases": []
+  },
+  "psycho-pass-ishak-cotard": {
+    "name": "Ishak Cotard",
+    "aliases": []
+  },
+  "psycho-pass-isoya-muneo": {
+    "name": "Isoya Muneo",
+    "aliases": []
+  },
+  "psycho-pass-itsuki-ootomo": {
+    "name": "Itsuki Ootomo",
+    "aliases": []
+  },
+  "psycho-pass-izumi-yasaka": {
+    "name": "Izumi Yasaka",
+    "aliases": []
+  },
+  "psycho-pass-jackdaw": {
+    "name": "Jackdaw",
+    "aliases": []
+  },
+  "psycho-pass-jean-marcel-belmondo": {
+    "name": "Jean-Marcel Belmondo",
+    "aliases": []
+  },
+  "psycho-pass-joseph-auma": {
+    "name": "Joseph Auma",
+    "aliases": []
+  },
+  "psycho-pass-jouji-saiga": {
+    "name": "Jouji Saiga",
+    "aliases": []
+  },
+  "psycho-pass-joushuu-kasei": {
+    "name": "Joushuu Kasei",
+    "aliases": []
+  },
+  "psycho-pass-junmei-itou": {
+    "name": "Junmei Itou",
+    "aliases": []
+  },
+  "psycho-pass-kaede-hasuike": {
+    "name": "Kaede Hasuike",
+    "aliases": []
+  },
+  "psycho-pass-kagami-kawarazaki": {
+    "name": "Kagami Kawarazaki",
+    "aliases": []
+  },
+  "psycho-pass-kai-mikhailov": {
+    "name": "Kai Mikhailov",
+    "aliases": []
+  },
+  "psycho-pass-kaname-shinjou": {
+    "name": "Kaname Shinjou",
+    "aliases": []
+  },
+  "psycho-pass-kaori-minase": {
+    "name": "Kaori Minase",
+    "aliases": []
+  },
+  "psycho-pass-karina-komiya": {
+    "name": "Karina Komiya",
+    "aliases": []
+  },
+  "psycho-pass-kasumi-senoo": {
+    "name": "Kasumi Senoo",
+    "aliases": []
+  },
+  "psycho-pass-kazumichi-irie": {
+    "name": "Kazumichi Irie",
+    "aliases": []
+  },
+  "psycho-pass-kei-mikhail-ignatov": {
+    "name": "Kei Mikhail Ignatov",
+    "aliases": []
+  },
+  "psycho-pass-kimihiko-hayama": {
+    "name": "Kimihiko Hayama",
+    "aliases": []
+  },
+  "psycho-pass-kinrei-dorj": {
+    "name": "Kinrei Dorj",
+    "aliases": []
+  },
+  "psycho-pass-kirito-kamui": {
+    "name": "Kirito Kamui",
+    "aliases": []
+  },
+  "psycho-pass-koji-noto": {
+    "name": "Koji Noto",
+    "aliases": []
+  },
+  "psycho-pass-komissa-chan": {
+    "name": "Komissa-chan",
+    "aliases": []
+  },
+  "psycho-pass-kosuke-yakushiji": {
+    "name": "Kosuke Yakushiji",
+    "aliases": []
+  },
+  "psycho-pass-kouichi-ashikaga": {
+    "name": "Kouichi Ashikaga",
+    "aliases": []
+  },
+  "psycho-pass-kouichi-azusawa": {
+    "name": "Kouichi Azusawa",
+    "aliases": []
+  },
+  "psycho-pass-kouichi-hatano": {
+    "name": "Kouichi Hatano",
+    "aliases": []
+  },
+  "psycho-pass-kouichi-kuwashima": {
+    "name": "Kouichi Kuwashima",
+    "aliases": []
+  },
+  "psycho-pass-koujou-tsuchiya": {
+    "name": "Koujou Tsuchiya",
+    "aliases": []
+  },
+  "psycho-pass-kouki-mima": {
+    "name": "Kouki Mima",
+    "aliases": []
+  },
+  "psycho-pass-kouki-sarutobi": {
+    "name": "Kouki Sarutobi",
+    "aliases": []
+  },
+  "psycho-pass-koutoku-masuda": {
+    "name": "Koutoku Masuda",
+    "aliases": []
+  },
+  "psycho-pass-kouzaburou-touma": {
+    "name": "Kouzaburou Touma",
+    "aliases": []
+  },
+  "psycho-pass-kunihiro-takasaki": {
+    "name": "Kunihiro Takasaki",
+    "aliases": []
+  },
+  "psycho-pass-kuraudo-gouda": {
+    "name": "Kuraudo Gouda",
+    "aliases": []
+  },
+  "psycho-pass-kurisu-kyoji-o-brien": {
+    "name": "Kurisu Kyoji O'Brien",
+    "aliases": []
+  },
+  "psycho-pass-kyoka-tsujigai": {
+    "name": "Kyoka Tsujigai",
+    "aliases": []
+  },
+  "psycho-pass-kyouhei-ootsu": {
+    "name": "Kyouhei Ootsu",
+    "aliases": []
+  },
+  "psycho-pass-kyoukei-fukita": {
+    "name": "Kyoukei Fukita",
+    "aliases": []
+  },
+  "psycho-pass-kyouko-saionji": {
+    "name": "Kyouko Saionji",
+    "aliases": []
+  },
+  "psycho-pass-lee-aki": {
+    "name": "Lee Aki",
+    "aliases": []
+  },
+  "psycho-pass-maiko-maya-stronskaya": {
+    "name": "Maiko Maya Stronskaya",
+    "aliases": []
+  },
+  "psycho-pass-maki-shimizu": {
+    "name": "Maki Shimizu",
+    "aliases": []
+  },
+  "psycho-pass-mao-kisaragi": {
+    "name": "Mao Kisaragi",
+    "aliases": []
+  },
+  "psycho-pass-marcel-cotard": {
+    "name": "Marcel Cotard",
+    "aliases": []
+  },
+  "psycho-pass-marr": {
+    "name": "Marr",
+    "aliases": []
+  },
+  "psycho-pass-masatake-midou": {
+    "name": "Masatake Midou",
+    "aliases": []
+  },
+  "psycho-pass-mika-shimotsuki": {
+    "name": "Mika Shimotsuki",
+    "aliases": []
+  },
+  "psycho-pass-milcia-stronskaya": {
+    "name": "Milcia Stronskaya",
+    "aliases": []
+  },
+  "psycho-pass-misako-tougane": {
+    "name": "Misako Tougane",
+    "aliases": []
+  },
+  "psycho-pass-mitsumori": {
+    "name": "Mitsumori",
+    "aliases": []
+  },
+  "psycho-pass-mitsuru-sasayama": {
+    "name": "Mitsuru Sasayama",
+    "aliases": []
+  },
+  "psycho-pass-mizue-shisui": {
+    "name": "Mizue Shisui",
     "aliases": []
   },
   "psycho-pass-mob-boss": {
     "name": "Mob Boss",
     "aliases": []
   },
-  "psycho-pass-saburou-nihei": {
-    "name": "Saburou Nihei",
+  "psycho-pass-moe-suzuki": {
+    "name": "Moe Suzuki",
+    "aliases": []
+  },
+  "psycho-pass-monto-minatoya": {
+    "name": "Monto Minatoya",
+    "aliases": []
+  },
+  "psycho-pass-nicholas-wong": {
+    "name": "Nicholas Wong",
+    "aliases": []
+  },
+  "psycho-pass-nobuaki-kudama": {
+    "name": "Nobuaki Kudama",
+    "aliases": []
+  },
+  "psycho-pass-nobuchika-ginoza": {
+    "name": "Nobuchika Ginoza",
+    "aliases": []
+  },
+  "psycho-pass-nobuo-ookura": {
+    "name": "Nobuo Ookura",
     "aliases": []
   },
   "psycho-pass-numakura": {
     "name": "Numakura",
     "aliases": []
   },
-  "psycho-pass-kurisu-kyoji-o-brien": {
-    "name": "Kurisu Kyoji O'Brien",
+  "psycho-pass-numazu": {
+    "name": "Numazu",
+    "aliases": []
+  },
+  "psycho-pass-nursing-drone": {
+    "name": "Nursing Drone",
     "aliases": []
   },
   "psycho-pass-ooishi": {
@@ -475,6 +411,146 @@
     "name": "Osamu",
     "aliases": []
   },
+  "psycho-pass-rikako-ouryou": {
+    "name": "Rikako Ouryou",
+    "aliases": []
+  },
+  "psycho-pass-riku-mukoujima": {
+    "name": "Riku Mukoujima",
+    "aliases": []
+  },
+  "psycho-pass-rin-ootomo": {
+    "name": "Rin Ootomo",
+    "aliases": []
+  },
+  "psycho-pass-rina-takizaki": {
+    "name": "Rina Takizaki",
+    "aliases": []
+  },
+  "psycho-pass-risa-aoyanagi": {
+    "name": "Risa Aoyanagi",
+    "aliases": []
+  },
+  "psycho-pass-rojion-matsuki": {
+    "name": "Rojion Matsuki",
+    "aliases": []
+  },
+  "psycho-pass-rouichi-ouryou": {
+    "name": "Rouichi Ouryou",
+    "aliases": []
+  },
+  "psycho-pass-round-robin": {
+    "name": "Round Robin",
+    "aliases": []
+  },
+  "psycho-pass-ryougo-kouzuki": {
+    "name": "Ryougo Kouzuki",
+    "aliases": []
+  },
+  "psycho-pass-saburou-nihei": {
+    "name": "Saburou Nihei",
+    "aliases": []
+  },
+  "psycho-pass-sakuya-tougane": {
+    "name": "Sakuya Tougane",
+    "aliases": []
+  },
+  "psycho-pass-samrin": {
+    "name": "Samrin",
+    "aliases": []
+  },
+  "psycho-pass-satsuki-kuzuhara": {
+    "name": "Satsuki Kuzuhara",
+    "aliases": []
+  },
+  "psycho-pass-satsuki-ogino": {
+    "name": "Satsuki Ogino",
+    "aliases": []
+  },
+  "psycho-pass-sem": {
+    "name": "Sem",
+    "aliases": []
+  },
+  "psycho-pass-shinya-kougami": {
+    "name": "Shinya Kougami",
+    "aliases": []
+  },
+  "psycho-pass-shion-karanomori": {
+    "name": "Shion Karanomori",
+    "aliases": []
+  },
+  "psycho-pass-shizuka-homura": {
+    "name": "Shizuka Homura",
+    "aliases": []
+  },
+  "psycho-pass-shogo-yabuki": {
+    "name": "Shogo Yabuki",
+    "aliases": []
+  },
+  "psycho-pass-shou-hinakawa": {
+    "name": "Shou Hinakawa",
+    "aliases": []
+  },
+  "psycho-pass-shougo-makishima": {
+    "name": "Shougo Makishima",
+    "aliases": []
+  },
+  "psycho-pass-shouko-sugawara": {
+    "name": "Shouko Sugawara",
+    "aliases": []
+  },
+  "psycho-pass-shuuichirou-doumoto": {
+    "name": "Shuuichirou Doumoto",
+    "aliases": []
+  },
+  "psycho-pass-shuusei-kagari": {
+    "name": "Shuusei Kagari",
+    "aliases": []
+  },
+  "psycho-pass-souta-nakanishi": {
+    "name": "Souta Nakanishi",
+    "aliases": []
+  },
+  "psycho-pass-tadao-miyazaki": {
+    "name": "Tadao Miyazaki",
+    "aliases": []
+  },
+  "psycho-pass-takahashi": {
+    "name": "Takahashi",
+    "aliases": []
+  },
+  "psycho-pass-takayuki-haga": {
+    "name": "Takayuki Haga",
+    "aliases": []
+  },
+  "psycho-pass-takeya-kukuri": {
+    "name": "Takeya Kukuri",
+    "aliases": []
+  },
+  "psycho-pass-takumi-yonehara": {
+    "name": "Takumi Yonehara",
+    "aliases": []
+  },
+  "psycho-pass-tenma-todoroki": {
+    "name": "Tenma Todoroki",
+    "aliases": []
+  },
+  "psycho-pass-tenzing-wangchuck": {
+    "name": "Tenzing Wangchuck",
+    "aliases": []
+  },
+  "psycho-pass-teppei-sugou": {
+    "name": "Teppei Sugou",
+    "aliases": []
+  },
+  "psycho-pass-tetsuji-bandou": {
+    "name": "Tetsuji Bandou",
+    "aliases": []
+  },
+  "psycho-pass-tetsuya-hyoudou": {
+    "name": "Tetsuya Hyoudou",
+    "aliases": []
+  },
   "psycho-pass-tetsuya-sasagawa": {
     "name": "Tetsuya Sasagawa",
     "aliases": []
@@ -483,176 +559,100 @@
     "name": "Theresa Shinogi",
     "aliases": []
   },
-  "psycho-pass-haruma-todoroki": {
-    "name": "Haruma Todoroki",
+  "psycho-pass-tomomi-masaoka": {
+    "name": "Tomomi Masaoka",
     "aliases": []
   },
-  "psycho-pass-ichidou-todoroki": {
-    "name": "Ichidou Todoroki",
+  "psycho-pass-tomonagada": {
+    "name": "Tomonagada",
     "aliases": []
   },
-  "psycho-pass-bazarov-triskov": {
-    "name": "Bazarov Triskov",
+  "psycho-pass-torri-aschenbach": {
+    "name": "Torri Aschenbach",
     "aliases": []
   },
-  "psycho-pass-koujou-tsuchiya": {
-    "name": "Koujou Tsuchiya",
+  "psycho-pass-toyohisa-senguuji": {
+    "name": "Toyohisa Senguuji",
     "aliases": []
   },
-  "psycho-pass-kosuke-yakushiji": {
-    "name": "Kosuke Yakushiji",
-    "aliases": []
-  },
-  "psycho-pass-hitoshi-yatsumata": {
-    "name": "Hitoshi Yatsumata",
-    "aliases": []
-  },
-  "psycho-pass-takumi-yonehara": {
-    "name": "Takumi Yonehara",
-    "aliases": []
-  },
-  "psycho-pass-viktor-zaharias": {
-    "name": "Viktor Zaharias",
-    "aliases": []
-  },
-  "psycho-pass-vera-zaharias": {
-    "name": "Vera Zaharias",
-    "aliases": []
-  },
-  "psycho-pass-kirito-kamui": {
-    "name": "Kirito Kamui",
-    "aliases": []
-  },
-  "psycho-pass-sakuya-tougane": {
-    "name": "Sakuya Tougane",
+  "psycho-pass-tshering-gurung": {
+    "name": "Tshering Gurung",
     "aliases": []
   },
   "psycho-pass-tsubaki-aikawa": {
     "name": "Tsubaki Aikawa",
     "aliases": []
   },
-  "psycho-pass-shuuichirou-doumoto": {
-    "name": "Shuuichirou Doumoto",
+  "psycho-pass-tsugumasa-tonami": {
+    "name": "Tsugumasa Tonami",
     "aliases": []
   },
-  "psycho-pass-takayuki-haga": {
-    "name": "Takayuki Haga",
+  "psycho-pass-vera-zaharias": {
+    "name": "Vera Zaharias",
     "aliases": []
   },
-  "psycho-pass-kaede-hasuike": {
-    "name": "Kaede Hasuike",
+  "psycho-pass-viktor-zaharias": {
+    "name": "Viktor Zaharias",
     "aliases": []
   },
-  "psycho-pass-kouichi-hatano": {
-    "name": "Kouichi Hatano",
+  "psycho-pass-vixen": {
+    "name": "Vixen",
     "aliases": []
   },
-  "psycho-pass-tetsuya-hyoudou": {
-    "name": "Tetsuya Hyoudou",
+  "psycho-pass-yayoi-kunizuka": {
+    "name": "Yayoi Kunizuka",
     "aliases": []
   },
-  "psycho-pass-akira-kitazawa": {
-    "name": "Akira Kitazawa",
+  "psycho-pass-yayoi-s-friend": {
+    "name": "Yayoi's Friend",
     "aliases": []
   },
-  "psycho-pass-kouichi-kuwashima": {
-    "name": "Kouichi Kuwashima",
-    "aliases": []
-  },
-  "psycho-pass-koutoku-masuda": {
-    "name": "Koutoku Masuda",
-    "aliases": []
-  },
-  "psycho-pass-youhei-masuzaki": {
-    "name": "Youhei Masuzaki",
-    "aliases": []
-  },
-  "psycho-pass-kouki-mima": {
-    "name": "Kouki Mima",
-    "aliases": []
-  },
-  "psycho-pass-souta-nakanishi": {
-    "name": "Souta Nakanishi",
-    "aliases": []
-  },
-  "psycho-pass-satsuki-ogino": {
-    "name": "Satsuki Ogino",
-    "aliases": []
-  },
-  "psycho-pass-kyouhei-ootsu": {
-    "name": "Kyouhei Ootsu",
-    "aliases": []
-  },
-  "psycho-pass-yukiho-ooura": {
-    "name": "Yukiho Ooura",
-    "aliases": []
-  },
-  "psycho-pass-amane-shibazaki": {
-    "name": "Amane Shibazaki",
-    "aliases": []
-  },
-  "psycho-pass-maki-shimizu": {
-    "name": "Maki Shimizu",
-    "aliases": []
-  },
-  "psycho-pass-mizue-shisui": {
-    "name": "Mizue Shisui",
-    "aliases": []
-  },
-  "psycho-pass-moe-suzuki": {
-    "name": "Moe Suzuki",
-    "aliases": []
-  },
-  "psycho-pass-kunihiro-takasaki": {
-    "name": "Kunihiro Takasaki",
-    "aliases": []
-  },
-  "psycho-pass-misako-tougane": {
-    "name": "Misako Tougane",
-    "aliases": []
-  },
-  "psycho-pass-aoi-tsunemori": {
-    "name": "Aoi Tsunemori",
-    "aliases": []
-  },
-  "psycho-pass-akira-yamatoya": {
-    "name": "Akira Yamatoya",
+  "psycho-pass-yeo-nhan": {
+    "name": "Yeo Nhan",
     "aliases": []
   },
   "psycho-pass-yomogida": {
     "name": "Yomogida",
     "aliases": []
   },
-  "psycho-pass-aiko-gentaku": {
-    "name": "Aiko Gentaku",
+  "psycho-pass-yoshida": {
+    "name": "Yoshida",
     "aliases": []
   },
-  "psycho-pass-akira-karasuma": {
-    "name": "Akira Karasuma",
+  "psycho-pass-yoshika-ookubo": {
+    "name": "Yoshika Ookubo",
     "aliases": []
   },
-  "psycho-pass-takeya-kukuri": {
-    "name": "Takeya Kukuri",
+  "psycho-pass-yoshito-takaesu": {
+    "name": "Yoshito Takaesu",
     "aliases": []
   },
-  "psycho-pass-aiko-kurosawa": {
-    "name": "Aiko Kurosawa",
+  "psycho-pass-youhei-masuzaki": {
+    "name": "Youhei Masuzaki",
     "aliases": []
   },
-  "psycho-pass-rojion-matsuki": {
-    "name": "Rojion Matsuki",
+  "psycho-pass-yuan-kira": {
+    "name": "Yuan Kira",
     "aliases": []
   },
-  "psycho-pass-koji-noto": {
-    "name": "Koji Noto",
+  "psycho-pass-yuki-funahara": {
+    "name": "Yuki Funahara",
     "aliases": []
   },
-  "psycho-pass-kyoka-tsujigai": {
-    "name": "Kyoka Tsujigai",
+  "psycho-pass-yukiho-ooura": {
+    "name": "Yukiho Ooura",
     "aliases": []
   },
-  "psycho-pass-izumi-yasaka": {
-    "name": "Izumi Yasaka",
+  "psycho-pass-yulia-hantuchov": {
+    "name": "Yulia Hantuchová",
+    "aliases": []
+  },
+  "psycho-pass-yuuichi-tokitou": {
+    "name": "Yuuichi Tokitou",
+    "aliases": []
+  },
+  "psycho-pass-yuuji-kanehara": {
+    "name": "Yuuji Kanehara",
     "aliases": []
   }
 }

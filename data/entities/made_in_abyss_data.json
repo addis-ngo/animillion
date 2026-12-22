@@ -1,50 +1,42 @@
 {
-  "made-in-abyss-nanachi": {
-    "name": "Nanachi",
+  "made-in-abyss-ajapoka": {
+    "name": "Ajapoka",
+    "aliases": []
+  },
+  "made-in-abyss-belaf": {
+    "name": "Belaf",
+    "aliases": []
+  },
+  "made-in-abyss-bellmore": {
+    "name": "Bellmore",
     "aliases": []
   },
   "made-in-abyss-bondrewd": {
     "name": "Bondrewd",
     "aliases": []
   },
-  "made-in-abyss-ouzen": {
-    "name": "Ouzen",
-    "aliases": []
-  },
-  "made-in-abyss-reg": {
-    "name": "Reg",
+  "made-in-abyss-enbelietz": {
+    "name": "Enbelietz",
     "aliases": []
   },
   "made-in-abyss-faputa": {
     "name": "Faputa",
     "aliases": []
   },
-  "made-in-abyss-riko": {
-    "name": "Riko",
+  "made-in-abyss-gaburoon": {
+    "name": "Gaburoon",
     "aliases": []
   },
-  "made-in-abyss-vueroeruko": {
-    "name": "Vueroeruko",
+  "made-in-abyss-gaume": {
+    "name": "Gaume",
     "aliases": []
   },
-  "made-in-abyss-mitty": {
-    "name": "Mitty",
+  "made-in-abyss-gueira": {
+    "name": "Gueira",
     "aliases": []
   },
-  "made-in-abyss-prushka": {
-    "name": "Prushka",
-    "aliases": []
-  },
-  "made-in-abyss-maaa": {
-    "name": "Maaa",
-    "aliases": []
-  },
-  "made-in-abyss-lyza": {
-    "name": "Lyza",
-    "aliases": []
-  },
-  "made-in-abyss-bellmore": {
-    "name": "Bellmore",
+  "made-in-abyss-gyarike": {
+    "name": "Gyarike",
     "aliases": []
   },
   "made-in-abyss-habolg": {
@@ -59,8 +51,16 @@
     "name": "Inchou",
     "aliases": []
   },
+  "made-in-abyss-irumyuui": {
+    "name": "Irumyuui",
+    "aliases": []
+  },
   "made-in-abyss-jiruo": {
     "name": "Jiruo",
+    "aliases": []
+  },
+  "made-in-abyss-juroimoh": {
+    "name": "Juroimoh",
     "aliases": []
   },
   "made-in-abyss-kiyui": {
@@ -71,16 +71,80 @@
     "name": "Laffi",
     "aliases": []
   },
+  "made-in-abyss-lyza": {
+    "name": "Lyza",
+    "aliases": []
+  },
+  "made-in-abyss-maaa": {
+    "name": "Maaa",
+    "aliases": []
+  },
+  "made-in-abyss-majikaja": {
+    "name": "Majikaja",
+    "aliases": []
+  },
   "made-in-abyss-marulk": {
     "name": "Marulk",
+    "aliases": []
+  },
+  "made-in-abyss-meinya": {
+    "name": "Meinya",
+    "aliases": []
+  },
+  "made-in-abyss-mepopohon": {
+    "name": "Mepopohon",
     "aliases": []
   },
   "made-in-abyss-mio": {
     "name": "Mio",
     "aliases": []
   },
+  "made-in-abyss-miskeso": {
+    "name": "Miskeso",
+    "aliases": []
+  },
+  "made-in-abyss-mitty": {
+    "name": "Mitty",
+    "aliases": []
+  },
+  "made-in-abyss-moogie": {
+    "name": "Moogie",
+    "aliases": []
+  },
+  "made-in-abyss-nanachi": {
+    "name": "Nanachi",
+    "aliases": []
+  },
   "made-in-abyss-nat": {
     "name": "Nat",
+    "aliases": []
+  },
+  "made-in-abyss-ouzen": {
+    "name": "Ouzen",
+    "aliases": []
+  },
+  "made-in-abyss-pakkoyan": {
+    "name": "Pakkoyan",
+    "aliases": []
+  },
+  "made-in-abyss-poriyon": {
+    "name": "Poriyon",
+    "aliases": []
+  },
+  "made-in-abyss-prushka": {
+    "name": "Prushka",
+    "aliases": []
+  },
+  "made-in-abyss-reg": {
+    "name": "Reg",
+    "aliases": []
+  },
+  "made-in-abyss-riko": {
+    "name": "Riko",
+    "aliases": []
+  },
+  "made-in-abyss-sabassa": {
+    "name": "Sabassa",
     "aliases": []
   },
   "made-in-abyss-shiggy": {
@@ -95,88 +159,24 @@
     "name": "Tankutsuka",
     "aliases": []
   },
+  "made-in-abyss-vuelo-eluko": {
+    "name": "Vuelo Eluko",
+    "aliases": []
+  },
+  "made-in-abyss-vueroeruko": {
+    "name": "Vueroeruko",
+    "aliases": []
+  },
+  "made-in-abyss-wazukyan": {
+    "name": "Wazukyan",
+    "aliases": []
+  },
   "made-in-abyss-yelme": {
     "name": "Yelme",
     "aliases": []
   },
   "made-in-abyss-zapo-jii": {
     "name": "Zapo-jii",
-    "aliases": []
-  },
-  "made-in-abyss-gueira": {
-    "name": "Gueira",
-    "aliases": []
-  },
-  "made-in-abyss-gyarike": {
-    "name": "Gyarike",
-    "aliases": []
-  },
-  "made-in-abyss-meinya": {
-    "name": "Meinya",
-    "aliases": []
-  },
-  "made-in-abyss-ajapoka": {
-    "name": "Ajapoka",
-    "aliases": []
-  },
-  "made-in-abyss-belaf": {
-    "name": "Belaf",
-    "aliases": []
-  },
-  "made-in-abyss-vuelo-eluko": {
-    "name": "Vuelo Eluko",
-    "aliases": []
-  },
-  "made-in-abyss-enbelietz": {
-    "name": "Enbelietz",
-    "aliases": []
-  },
-  "made-in-abyss-gaburoon": {
-    "name": "Gaburoon",
-    "aliases": []
-  },
-  "made-in-abyss-gaume": {
-    "name": "Gaume",
-    "aliases": []
-  },
-  "made-in-abyss-irumyuui": {
-    "name": "Irumyuui",
-    "aliases": []
-  },
-  "made-in-abyss-juroimoh": {
-    "name": "Juroimoh",
-    "aliases": []
-  },
-  "made-in-abyss-majikaja": {
-    "name": "Majikaja",
-    "aliases": []
-  },
-  "made-in-abyss-mepopohon": {
-    "name": "Mepopohon",
-    "aliases": []
-  },
-  "made-in-abyss-miskeso": {
-    "name": "Miskeso",
-    "aliases": []
-  },
-  "made-in-abyss-moogie": {
-    "name": "Moogie",
-    "aliases": []
-  },
-  "made-in-abyss-pakkoyan": {
-    "name": "Pakkoyan",
-    "aliases": []
-  },
-  "made-in-abyss-poriyon": {
-    "name": "Poriyon",
-    "aliases": []
-  },
-  "made-in-abyss-sabassa": {
-    "name": "Sabassa",
-    "aliases": []
-  },
-  "made-in-abyss-wazukyan": {
-    "name": "Wazukyan",
     "aliases": []
   }
 }

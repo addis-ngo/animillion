@@ -1,146 +1,14 @@
 {
+  "overlord-agu": {
+    "name": "Agu",
+    "aliases": []
+  },
   "overlord-ainz-ooal-gown": {
     "name": "Ainz Ooal Gown",
     "aliases": []
   },
-  "overlord-momonga": {
-    "name": "Momonga",
-    "aliases": []
-  },
   "overlord-albedo": {
     "name": "Albedo",
-    "aliases": []
-  },
-  "overlord-shalltear-bloodfallen": {
-    "name": "Shalltear Bloodfallen",
-    "aliases": []
-  },
-  "overlord-demiurge": {
-    "name": "Demiurge",
-    "aliases": []
-  },
-  "overlord-cocytus": {
-    "name": "Cocytus",
-    "aliases": []
-  },
-  "overlord-aura-bella-fiora": {
-    "name": "Aura Bella Fiora",
-    "aliases": []
-  },
-  "overlord-mare-bello-fiore": {
-    "name": "Mare Bello Fiore",
-    "aliases": []
-  },
-  "overlord-sebas-tian": {
-    "name": "Sebas Tian",
-    "aliases": []
-  },
-  "overlord-pandoras-actor": {
-    "name": "Pandoras Actor",
-    "aliases": []
-  },
-  "overlord-narberal-gamma": {
-    "name": "Narberal Gamma",
-    "aliases": []
-  },
-  "overlord-lupusregina-beta": {
-    "name": "Lupusregina Beta",
-    "aliases": []
-  },
-  "overlord-solution-epsilon": {
-    "name": "Solution Epsilon",
-    "aliases": []
-  },
-  "overlord-entoma-vasilissa-zeta": {
-    "name": "Entoma Vasilissa Zeta",
-    "aliases": []
-  },
-  "overlord-yuri-alpha": {
-    "name": "Yuri Alpha",
-    "aliases": []
-  },
-  "overlord-cz2128-delta": {
-    "name": "CZ2128 Delta",
-    "aliases": []
-  },
-  "overlord-victim": {
-    "name": "Victim",
-    "aliases": []
-  },
-  "overlord-gargantua": {
-    "name": "Gargantua",
-    "aliases": []
-  },
-  "overlord-gazef-stronoff": {
-    "name": "Gazef Stronoff",
-    "aliases": []
-  },
-  "overlord-brain-unglaus": {
-    "name": "Brain Unglaus",
-    "aliases": []
-  },
-  "overlord-climb": {
-    "name": "Climb",
-    "aliases": []
-  },
-  "overlord-renner-theiere-chardelon-ryle-vaiself": {
-    "name": "Renner Theiere Chardelon Ryle Vaiself",
-    "aliases": []
-  },
-  "overlord-evileye": {
-    "name": "Evileye",
-    "aliases": []
-  },
-  "overlord-fluder-paradyne": {
-    "name": "Fluder Paradyne",
-    "aliases": []
-  },
-  "overlord-nfirea-bareare": {
-    "name": "Nfirea Bareare",
-    "aliases": []
-  },
-  "overlord-enri-emmot": {
-    "name": "Enri Emmot",
-    "aliases": []
-  },
-  "overlord-jircniv-rune-farlord-el-nix": {
-    "name": "Jircniv Rune Farlord El Nix",
-    "aliases": []
-  },
-  "overlord-zaryusu-shasha": {
-    "name": "Zaryusu Shasha",
-    "aliases": []
-  },
-  "overlord-crusch-lulu": {
-    "name": "Crusch Lulu",
-    "aliases": []
-  },
-  "overlord-shizu-delta": {
-    "name": "Shizu Delta",
-    "aliases": []
-  },
-  "overlord-zero": {
-    "name": "Zero",
-    "aliases": []
-  },
-  "overlord-luci-fer": {
-    "name": "Luci★Fer",
-    "aliases": []
-  },
-  "overlord-neia-baraja": {
-    "name": "Neia Baraja",
-    "aliases": []
-  },
-  "overlord-uketsukejou": {
-    "name": "Uketsukejou",
-    "aliases": []
-  },
-  "overlord-clementine": {
-    "name": "Clementine",
-    "aliases": []
-  },
-  "overlord-agu": {
-    "name": "Agu",
     "aliases": []
   },
   "overlord-antilene-heran-fouche": {
@@ -149,6 +17,10 @@
   },
   "overlord-arche-eeb-rile-furt": {
     "name": "Arche Eeb Rile Furt",
+    "aliases": []
+  },
+  "overlord-aura-bella-fiora": {
+    "name": "Aura Bella Fiora",
     "aliases": []
   },
   "overlord-azuth-aindra": {
@@ -195,6 +67,10 @@
     "name": "Boullope",
     "aliases": []
   },
+  "overlord-brain-unglaus": {
+    "name": "Brain Unglaus",
+    "aliases": []
+  },
   "overlord-brita": {
     "name": "Brita",
     "aliases": []
@@ -231,8 +107,20 @@
     "name": "Cixous",
     "aliases": []
   },
+  "overlord-clementine": {
+    "name": "Clementine",
+    "aliases": []
+  },
+  "overlord-climb": {
+    "name": "Climb",
+    "aliases": []
+  },
   "overlord-cocco-doll": {
     "name": "Cocco Doll",
+    "aliases": []
+  },
+  "overlord-cocytus": {
+    "name": "Cocytus",
     "aliases": []
   },
   "overlord-cona": {
@@ -243,8 +131,20 @@
     "name": "Count Naeura",
     "aliases": []
   },
+  "overlord-crusch-lulu": {
+    "name": "Crusch Lulu",
+    "aliases": []
+  },
+  "overlord-cz2128-delta": {
+    "name": "CZ2128 Delta",
+    "aliases": []
+  },
   "overlord-davernoch": {
     "name": "Davernoch",
+    "aliases": []
+  },
+  "overlord-demiurge": {
+    "name": "Demiurge",
     "aliases": []
   },
   "overlord-dominic-ihre-partouche": {
@@ -279,6 +179,14 @@
     "name": "Elias Brandt Dale Raeven",
     "aliases": []
   },
+  "overlord-enri-emmot": {
+    "name": "Enri Emmot",
+    "aliases": []
+  },
+  "overlord-entoma-vasilissa-zeta": {
+    "name": "Entoma Vasilissa Zeta",
+    "aliases": []
+  },
   "overlord-erya-uzruth": {
     "name": "Erya Uzruth",
     "aliases": []
@@ -291,8 +199,16 @@
     "name": "Evil Lord Wrath",
     "aliases": []
   },
+  "overlord-evileye": {
+    "name": "Evileye",
+    "aliases": []
+  },
   "overlord-fith": {
     "name": "Fith",
+    "aliases": []
+  },
+  "overlord-fluder-paradyne": {
+    "name": "Fluder Paradyne",
     "aliases": []
   },
   "overlord-foire": {
@@ -305,6 +221,14 @@
   },
   "overlord-gagaran": {
     "name": "Gagaran",
+    "aliases": []
+  },
+  "overlord-gargantua": {
+    "name": "Gargantua",
+    "aliases": []
+  },
+  "overlord-gazef-stronoff": {
+    "name": "Gazef Stronoff",
     "aliases": []
   },
   "overlord-gin-go": {
@@ -373,6 +297,10 @@
   },
   "overlord-isandro-sanchez": {
     "name": "Isandro Sanchez",
+    "aliases": []
+  },
+  "overlord-jircniv-rune-farlord-el-nix": {
+    "name": "Jircniv Rune Farlord El Nix",
     "aliases": []
   },
   "overlord-jugem": {
@@ -447,6 +375,10 @@
     "name": "Loune Vermillion",
     "aliases": []
   },
+  "overlord-luci-fer": {
+    "name": "Luci★Fer",
+    "aliases": []
+  },
   "overlord-lukeluther-volve": {
     "name": "Lukeluther Volve",
     "aliases": []
@@ -455,8 +387,16 @@
     "name": "Lumiere",
     "aliases": []
   },
+  "overlord-lupusregina-beta": {
+    "name": "Lupusregina Beta",
+    "aliases": []
+  },
   "overlord-malmvist": {
     "name": "Malmvist",
+    "aliases": []
+  },
+  "overlord-mare-bello-fiore": {
+    "name": "Mare Bello Fiore",
     "aliases": []
   },
   "overlord-maximilian-oreio-lagier": {
@@ -475,12 +415,24 @@
     "name": "Moknach",
     "aliases": []
   },
+  "overlord-momonga": {
+    "name": "Momonga",
+    "aliases": []
+  },
   "overlord-munuinia-ilyslym": {
     "name": "Munuinia Ilyslym",
     "aliases": []
   },
+  "overlord-narberal-gamma": {
+    "name": "Narberal Gamma",
+    "aliases": []
+  },
   "overlord-nasrene-belt-cure": {
     "name": "Nasrene Belt Cure",
+    "aliases": []
+  },
+  "overlord-neia-baraja": {
+    "name": "Neia Baraja",
     "aliases": []
   },
   "overlord-nemu-emmot": {
@@ -489,6 +441,10 @@
   },
   "overlord-neuronist-painkill": {
     "name": "Neuronist Painkill",
+    "aliases": []
+  },
+  "overlord-nfirea-bareare": {
+    "name": "Nfirea Bareare",
     "aliases": []
   },
   "overlord-nigredo": {
@@ -533,6 +489,10 @@
   },
   "overlord-pabel-baraja": {
     "name": "Pabel Baraja",
+    "aliases": []
+  },
+  "overlord-pandoras-actor": {
+    "name": "Pandoras Actor",
     "aliases": []
   },
   "overlord-parpatra-ogrion": {
@@ -599,6 +559,10 @@
     "name": "Remedios Custodio",
     "aliases": []
   },
+  "overlord-renner-theiere-chardelon-ryle-vaiself": {
+    "name": "Renner Theiere Chardelon Ryle Vaiself",
+    "aliases": []
+  },
   "overlord-rigrit-bers-caurau": {
     "name": "Rigrit Bers Caurau",
     "aliases": []
@@ -631,8 +595,24 @@
     "name": "Scama Elbero",
     "aliases": []
   },
+  "overlord-sebas-tian": {
+    "name": "Sebas Tian",
+    "aliases": []
+  },
+  "overlord-shalltear-bloodfallen": {
+    "name": "Shalltear Bloodfallen",
+    "aliases": []
+  },
   "overlord-shasuryu-shasha": {
     "name": "Shasuryu Shasha",
+    "aliases": []
+  },
+  "overlord-shizu-delta": {
+    "name": "Shizu Delta",
+    "aliases": []
+  },
+  "overlord-solution-epsilon": {
+    "name": "Solution Epsilon",
     "aliases": []
   },
   "overlord-staffan-heivish": {
@@ -671,6 +651,10 @@
     "name": "Tuareninya Veyron",
     "aliases": []
   },
+  "overlord-uketsukejou": {
+    "name": "Uketsukejou",
+    "aliases": []
+  },
   "overlord-ulbert-alain-odle": {
     "name": "Ulbert Alain Odle",
     "aliases": []
@@ -695,12 +679,20 @@
     "name": "Vianney Delvi",
     "aliases": []
   },
+  "overlord-victim": {
+    "name": "Victim",
+    "aliases": []
+  },
   "overlord-vijar-rajandala": {
     "name": "Vijar Rajandala",
     "aliases": []
   },
   "overlord-yoozu": {
     "name": "Yoozu",
+    "aliases": []
+  },
+  "overlord-yuri-alpha": {
+    "name": "Yuri Alpha",
     "aliases": []
   },
   "overlord-yvon-jasna-delacroix": {
@@ -715,8 +707,16 @@
     "name": "Zanac Varleon Igana Ryle Vaiself",
     "aliases": []
   },
+  "overlord-zaryusu-shasha": {
+    "name": "Zaryusu Shasha",
+    "aliases": []
+  },
   "overlord-zenberu-gugu": {
     "name": "Zenberu Gugu",
+    "aliases": []
+  },
+  "overlord-zero": {
+    "name": "Zero",
     "aliases": []
   },
   "overlord-zinedine-delan-guelfi": {

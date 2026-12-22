@@ -1,42 +1,50 @@
 {
-  "the-eminence-in-shadow-cid-kagenou": {
-    "name": "Cid Kagenou",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-delta": {
-    "name": "Delta",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-alpha": {
-    "name": "Alpha",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-beta": {
-    "name": "Beta",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-claire-kagenou": {
-    "name": "Claire Kagenou",
+  "the-eminence-in-shadow-akane-nishino": {
+    "name": "Akane Nishino",
     "aliases": []
   },
   "the-eminence-in-shadow-alexia-midgar": {
     "name": "Alexia Midgar",
     "aliases": []
   },
-  "the-eminence-in-shadow-epsilon": {
-    "name": "Epsilon",
+  "the-eminence-in-shadow-alpha": {
+    "name": "Alpha",
     "aliases": []
   },
-  "the-eminence-in-shadow-gamma": {
-    "name": "Gamma",
+  "the-eminence-in-shadow-annerose": {
+    "name": "Annerose",
     "aliases": []
   },
   "the-eminence-in-shadow-aurora": {
     "name": "Aurora",
     "aliases": []
   },
+  "the-eminence-in-shadow-beatrix": {
+    "name": "Beatrix",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-beta": {
+    "name": "Beta",
+    "aliases": []
+  },
   "the-eminence-in-shadow-chi": {
     "name": "Chi",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-cid-kagenou": {
+    "name": "Cid Kagenou",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-cid-s-father": {
+    "name": "Cid's Father",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-cid-s-mother": {
+    "name": "Cid's Mother",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-claire-kagenou": {
+    "name": "Claire Kagenou",
     "aliases": []
   },
   "the-eminence-in-shadow-claudia": {
@@ -47,24 +55,68 @@
     "name": "Crimson",
     "aliases": []
   },
+  "the-eminence-in-shadow-delta": {
+    "name": "Delta",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-doem-ketsuhat": {
+    "name": "Doem Ketsuhat",
+    "aliases": []
+  },
   "the-eminence-in-shadow-elisabeth": {
     "name": "Elisabeth",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-epsilon": {
+    "name": "Epsilon",
     "aliases": []
   },
   "the-eminence-in-shadow-eta": {
     "name": "Eta",
     "aliases": []
   },
-  "the-eminence-in-shadow-hyoro-gali": {
-    "name": "Hyoro Gali",
+  "the-eminence-in-shadow-gamma": {
+    "name": "Gamma",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-garter-kikuchi": {
+    "name": "Garter Kikuchi",
     "aliases": []
   },
   "the-eminence-in-shadow-gettan": {
     "name": "Gettan",
     "aliases": []
   },
+  "the-eminence-in-shadow-glenn": {
+    "name": "Glenn",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-goldoh-kinmeki": {
+    "name": "Goldoh Kinmeki",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-hakui-no-otoko": {
+    "name": "Hakui no Otoko",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-hyoro-gali": {
+    "name": "Hyoro Gali",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-iris-midgar": {
+    "name": "Iris Midgar",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-jack-nelson": {
+    "name": "Jack Nelson",
+    "aliases": []
+  },
   "the-eminence-in-shadow-jaga-imo": {
     "name": "Jaga Imo",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-jimina-seinen": {
+    "name": "Jimina Seinen",
     "aliases": []
   },
   "the-eminence-in-shadow-juggernaut": {
@@ -75,24 +127,24 @@
     "name": "Kana",
     "aliases": []
   },
-  "the-eminence-in-shadow-doem-ketsuhat": {
-    "name": "Doem Ketsuhat",
-    "aliases": []
-  },
   "the-eminence-in-shadow-kevin": {
     "name": "Kevin",
     "aliases": []
   },
-  "the-eminence-in-shadow-garter-kikuchi": {
-    "name": "Garter Kikuchi",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-goldoh-kinmeki": {
-    "name": "Goldoh Kinmeki",
+  "the-eminence-in-shadow-klaus-midgar": {
+    "name": "Klaus Midgar",
     "aliases": []
   },
   "the-eminence-in-shadow-lambda": {
     "name": "Lambda",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-ludo": {
+    "name": "Ludo",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-marco": {
+    "name": "Marco",
     "aliases": []
   },
   "the-eminence-in-shadow-margaret": {
@@ -107,8 +159,8 @@
     "name": "Mary",
     "aliases": []
   },
-  "the-eminence-in-shadow-iris-midgar": {
-    "name": "Iris Midgar",
+  "the-eminence-in-shadow-milia": {
+    "name": "Milia",
     "aliases": []
   },
   "the-eminence-in-shadow-mordred": {
@@ -119,32 +171,52 @@
     "name": "Natsu",
     "aliases": []
   },
-  "the-eminence-in-shadow-akane-nishino": {
-    "name": "Akane Nishino",
-    "aliases": []
-  },
   "the-eminence-in-shadow-nu": {
     "name": "Nu",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-olivier": {
+    "name": "Olivier",
     "aliases": []
   },
   "the-eminence-in-shadow-omega": {
     "name": "Omega",
     "aliases": []
   },
-  "the-eminence-in-shadow-raphael-oriana": {
-    "name": "Raphael Oriana",
+  "the-eminence-in-shadow-orba": {
+    "name": "Orba",
     "aliases": []
   },
-  "the-eminence-in-shadow-rose-oriana": {
-    "name": "Rose Oriana",
+  "the-eminence-in-shadow-quinton": {
+    "name": "Quinton",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-raphael-oriana": {
+    "name": "Raphael Oriana",
     "aliases": []
   },
   "the-eminence-in-shadow-reina-oriana": {
     "name": "Reina Oriana",
     "aliases": []
   },
-  "the-eminence-in-shadow-quinton": {
-    "name": "Quinton",
+  "the-eminence-in-shadow-rex": {
+    "name": "Rex",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-rose-oriana": {
+    "name": "Rose Oriana",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-ruslan-barnett": {
+    "name": "Ruslan Barnett",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-sherry-barnett": {
+    "name": "Sherry Barnett",
+    "aliases": []
+  },
+  "the-eminence-in-shadow-tsugide-mckenzie": {
+    "name": "Tsugide McKenzie",
     "aliases": []
   },
   "the-eminence-in-shadow-victoria": {
@@ -159,84 +231,12 @@
     "name": "Yukime",
     "aliases": []
   },
-  "the-eminence-in-shadow-zeta": {
-    "name": "Zeta",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-annerose": {
-    "name": "Annerose",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-sherry-barnett": {
-    "name": "Sherry Barnett",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-ruslan-barnett": {
-    "name": "Ruslan Barnett",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-beatrix": {
-    "name": "Beatrix",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-cid-s-father": {
-    "name": "Cid's Father",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-cid-s-mother": {
-    "name": "Cid's Mother",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-glenn": {
-    "name": "Glenn",
-    "aliases": []
-  },
   "the-eminence-in-shadow-zenon-griffey": {
     "name": "Zenon Griffey",
     "aliases": []
   },
-  "the-eminence-in-shadow-hakui-no-otoko": {
-    "name": "Hakui no Otoko",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-ludo": {
-    "name": "Ludo",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-marco": {
-    "name": "Marco",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-tsugide-mckenzie": {
-    "name": "Tsugide McKenzie",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-klaus-midgar": {
-    "name": "Klaus Midgar",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-milia": {
-    "name": "Milia",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-jack-nelson": {
-    "name": "Jack Nelson",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-olivier": {
-    "name": "Olivier",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-orba": {
-    "name": "Orba",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-rex": {
-    "name": "Rex",
-    "aliases": []
-  },
-  "the-eminence-in-shadow-jimina-seinen": {
-    "name": "Jimina Seinen",
+  "the-eminence-in-shadow-zeta": {
+    "name": "Zeta",
     "aliases": []
   }
 }

@@ -1,107 +1,4 @@
 {
-  "maka-albarn": {
-    "name": "Maka Albarn",
-    "aliases": [
-      "Albarn Maka",
-      "Maka"
-    ]
-  },
-  "soul-evans": {
-    "name": "Soul Evans",
-    "aliases": [
-      "Soul Eater",
-      "Evans Soul",
-      "Evans"
-    ]
-  },
-  "death-the-kid": {
-    "name": "Death the Kid",
-    "aliases": [
-      "Kid"
-    ]
-  },
-  "black-star": {
-    "name": "Black Star",
-    "aliases": []
-  },
-  "tsubaki-nakatsukasa": {
-    "name": "Tsubaki Nakatsukasa",
-    "aliases": [
-      "Nakatsukasa Tsubaki",
-      "Tsubaki",
-      "Nakatsukasa"
-    ]
-  },
-  "crona": {
-    "name": "Crona",
-    "aliases": []
-  },
-  "liz-thompson": {
-    "name": "Liz Thompson",
-    "aliases": [
-      "Elizabeth Thompson",
-      "Thompson Liz",
-      "Liz"
-    ]
-  },
-  "patty-thompson": {
-    "name": "Patty Thompson",
-    "aliases": [
-      "Patricia Thompson",
-      "Thompson Patty",
-      "Patty"
-    ]
-  },
-  "spirit-albarn": {
-    "name": "Spirit Albarn",
-    "aliases": [
-      "Albarn Spirit"
-    ]
-  },
-  "blair": {
-    "name": "Blair",
-    "aliases": []
-  },
-  "soul-eater-soul-eater-evans": {
-    "name": "Soul Eater Evans",
-    "aliases": []
-  },
-  "soul-eater-franken-stein": {
-    "name": "Franken Stein",
-    "aliases": []
-  },
-  "soul-eater-hiro": {
-    "name": "Hiro",
-    "aliases": []
-  },
-  "soul-eater-excalibur": {
-    "name": "Excalibur",
-    "aliases": []
-  },
-  "soul-eater-jack-the-ripper": {
-    "name": "Jack the Ripper",
-    "aliases": []
-  },
-  "soul-eater-shinigami": {
-    "name": "Shinigami",
-    "aliases": []
-  },
-  "soul-eater-medusa-gorgon": {
-    "name": "Medusa Gorgon",
-    "aliases": []
-  },
-  "soul-eater-patricia-thompson": {
-    "name": "Patricia Thompson",
-    "aliases": []
-  },
-  "soul-eater-mifune": {
-    "name": "Mifune",
-    "aliases": []
-  },
-  "soul-eater-asura": {
-    "name": "Asura",
-    "aliases": []
-  },
   "soul-eater-alcapone": {
     "name": "Alcapone",
     "aliases": []
@@ -118,6 +15,28 @@
     "name": "Arisa",
     "aliases": []
   },
+  "soul-eater-asura": {
+    "name": "Asura",
+    "aliases": []
+  },
+  "black-star": {
+    "name": "Black Star",
+    "aliases": []
+  },
+  "blair": {
+    "name": "Blair",
+    "aliases": []
+  },
+  "crona": {
+    "name": "Crona",
+    "aliases": []
+  },
+  "death-the-kid": {
+    "name": "Death the Kid",
+    "aliases": [
+      "Kid"
+    ]
+  },
   "soul-eater-eibon": {
     "name": "Eibon",
     "aliases": []
@@ -130,12 +49,20 @@
     "name": "Eruka Frog",
     "aliases": []
   },
+  "soul-eater-excalibur": {
+    "name": "Excalibur",
+    "aliases": []
+  },
   "soul-eater-fisher-king": {
     "name": "Fisher King",
     "aliases": []
   },
   "soul-eater-flying-dutchman": {
     "name": "Flying Dutchman",
+    "aliases": []
+  },
+  "soul-eater-franken-stein": {
+    "name": "Franken Stein",
     "aliases": []
   },
   "soul-eater-free": {
@@ -148,6 +75,14 @@
   },
   "soul-eater-harvar-d-clair": {
     "name": "Harvar D. Éclair",
+    "aliases": []
+  },
+  "soul-eater-hiro": {
+    "name": "Hiro",
+    "aliases": []
+  },
+  "soul-eater-jack-the-ripper": {
+    "name": "Jack the Ripper",
     "aliases": []
   },
   "soul-eater-jacqueline-o-lantern-dupr": {
@@ -174,6 +109,14 @@
     "name": "Little Demon",
     "aliases": []
   },
+  "liz-thompson": {
+    "name": "Liz Thompson",
+    "aliases": [
+      "Elizabeth Thompson",
+      "Liz",
+      "Thompson Liz"
+    ]
+  },
   "soul-eater-lupin": {
     "name": "Lupin",
     "aliases": []
@@ -182,12 +125,27 @@
     "name": "Mabaa",
     "aliases": []
   },
+  "maka-albarn": {
+    "name": "Maka Albarn",
+    "aliases": [
+      "Albarn Maka",
+      "Maka"
+    ]
+  },
   "soul-eater-marie-mjolnir": {
     "name": "Marie Mjolnir",
     "aliases": []
   },
   "soul-eater-masamune-nakatsukasa": {
     "name": "Masamune Nakatsukasa",
+    "aliases": []
+  },
+  "soul-eater-medusa-gorgon": {
+    "name": "Medusa Gorgon",
+    "aliases": []
+  },
+  "soul-eater-mifune": {
+    "name": "Mifune",
     "aliases": []
   },
   "soul-eater-mira-nygus": {
@@ -205,6 +163,18 @@
   "soul-eater-ox-ford": {
     "name": "Ox Ford",
     "aliases": []
+  },
+  "soul-eater-patricia-thompson": {
+    "name": "Patricia Thompson",
+    "aliases": []
+  },
+  "patty-thompson": {
+    "name": "Patty Thompson",
+    "aliases": [
+      "Patricia Thompson",
+      "Patty",
+      "Thompson Patty"
+    ]
   },
   "soul-eater-pharaoh": {
     "name": "Pharaoh",
@@ -238,6 +208,10 @@
     "name": "Samantha",
     "aliases": []
   },
+  "soul-eater-shinigami": {
+    "name": "Shinigami",
+    "aliases": []
+  },
   "soul-eater-sid-barrett": {
     "name": "Sid Barrett",
     "aliases": []
@@ -246,9 +220,35 @@
     "name": "Sonson J.",
     "aliases": []
   },
+  "soul-eater-soul-eater-evans": {
+    "name": "Soul Eater Evans",
+    "aliases": []
+  },
+  "soul-evans": {
+    "name": "Soul Evans",
+    "aliases": [
+      "Evans",
+      "Evans Soul",
+      "Soul Eater"
+    ]
+  },
+  "spirit-albarn": {
+    "name": "Spirit Albarn",
+    "aliases": [
+      "Albarn Spirit"
+    ]
+  },
   "soul-eater-tadpole-jackson": {
     "name": "Tadpole Jackson",
     "aliases": []
+  },
+  "tsubaki-nakatsukasa": {
+    "name": "Tsubaki Nakatsukasa",
+    "aliases": [
+      "Nakatsukasa",
+      "Nakatsukasa Tsubaki",
+      "Tsubaki"
+    ]
   },
   "soul-eater-vajra": {
     "name": "Vajra",

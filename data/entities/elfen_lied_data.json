@@ -1,26 +1,6 @@
 {
-  "elfen-lied-lucy": {
-    "name": "Lucy",
-    "aliases": []
-  },
-  "elfen-lied-nana": {
-    "name": "Nana",
-    "aliases": []
-  },
-  "elfen-lied-kouta": {
-    "name": "Kouta",
-    "aliases": []
-  },
-  "elfen-lied-mariko-kurama": {
-    "name": "Mariko Kurama",
-    "aliases": []
-  },
-  "elfen-lied-mayu": {
-    "name": "Mayu",
-    "aliases": []
-  },
-  "elfen-lied-yuka": {
-    "name": "Yuka",
+  "elfen-lied-aiko-takada": {
+    "name": "Aiko Takada",
     "aliases": []
   },
   "elfen-lied-arakawa": {
@@ -35,16 +15,16 @@
     "name": "Detective",
     "aliases": []
   },
+  "elfen-lied-hiromi-kurama": {
+    "name": "Hiromi Kurama",
+    "aliases": []
+  },
   "elfen-lied-isobe": {
     "name": "Isobe",
     "aliases": []
   },
   "elfen-lied-kakuzawa": {
     "name": "Kakuzawa",
-    "aliases": []
-  },
-  "elfen-lied-professor-kakuzawa": {
-    "name": "Professor Kakuzawa",
     "aliases": []
   },
   "elfen-lied-kanae": {
@@ -55,16 +35,32 @@
     "name": "Kisaragi",
     "aliases": []
   },
-  "elfen-lied-hiromi-kurama": {
-    "name": "Hiromi Kurama",
+  "elfen-lied-kouta": {
+    "name": "Kouta",
     "aliases": []
   },
   "elfen-lied-kurama": {
     "name": "Kurama",
     "aliases": []
   },
+  "elfen-lied-lucy": {
+    "name": "Lucy",
+    "aliases": []
+  },
+  "elfen-lied-mariko-kurama": {
+    "name": "Mariko Kurama",
+    "aliases": []
+  },
+  "elfen-lied-mayu": {
+    "name": "Mayu",
+    "aliases": []
+  },
   "elfen-lied-mayu-s-stepfather": {
     "name": "Mayu's Stepfather",
+    "aliases": []
+  },
+  "elfen-lied-nana": {
+    "name": "Nana",
     "aliases": []
   },
   "elfen-lied-oomori": {
@@ -73,6 +69,10 @@
   },
   "elfen-lied-pan-ya-no-tenin": {
     "name": "Pan-ya no Tenin",
+    "aliases": []
+  },
+  "elfen-lied-professor-kakuzawa": {
+    "name": "Professor Kakuzawa",
     "aliases": []
   },
   "elfen-lied-saitou": {
@@ -95,8 +95,8 @@
     "name": "Tomoo",
     "aliases": []
   },
-  "elfen-lied-aiko-takada": {
-    "name": "Aiko Takada",
+  "elfen-lied-yuka": {
+    "name": "Yuka",
     "aliases": []
   }
 }

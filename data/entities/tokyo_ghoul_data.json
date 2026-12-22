@@ -1,133 +1,4 @@
 {
-  "ken-kaneki": {
-    "name": "Ken Kaneki",
-    "aliases": [
-      "Kaneki Ken",
-      "Ken",
-      "Kaneki"
-    ]
-  },
-  "touka-kirishima": {
-    "name": "Touka Kirishima",
-    "aliases": [
-      "Kirishima Touka",
-      "Touka",
-      "Kirishima"
-    ]
-  },
-  "juuzou-suzuya": {
-    "name": "Juuzou Suzuya",
-    "aliases": [
-      "Suzuya Juuzou",
-      "Juuzou",
-      "Suzuya"
-    ]
-  },
-  "rize-kamishiro": {
-    "name": "Rize Kamishiro",
-    "aliases": [
-      "Kamishiro Rize",
-      "Rize",
-      "Kamishiro"
-    ]
-  },
-  "hideyoshi-nagachika": {
-    "name": "Hideyoshi Nagachika",
-    "aliases": [
-      "Hide",
-      "Nagachika Hideyoshi",
-      "Hideyoshi",
-      "Nagachika"
-    ]
-  },
-  "shu-tsukiyama": {
-    "name": "Shu Tsukiyama",
-    "aliases": [
-      "Tsukiyama Shu",
-      "Shu",
-      "Tsukiyama"
-    ]
-  },
-  "hinami-fueguchi": {
-    "name": "Hinami Fueguchi",
-    "aliases": [
-      "Fueguchi Hinami",
-      "Hinami",
-      "Fueguchi"
-    ]
-  },
-  "renji-yomo": {
-    "name": "Renji Yomo",
-    "aliases": [
-      "Yomo Renji",
-      "Renji",
-      "Yomo"
-    ]
-  },
-  "nishiki-nishio": {
-    "name": "Nishiki Nishio",
-    "aliases": [
-      "Nishio Nishiki",
-      "Nishiki",
-      "Nishio"
-    ]
-  },
-  "kimi-nishino": {
-    "name": "Kimi Nishino",
-    "aliases": [
-      "Nishino Kimi",
-      "Kimi",
-      "Nishino"
-    ]
-  },
-  "tokyo-ghoul-uta": {
-    "name": "Uta",
-    "aliases": []
-  },
-  "tokyo-ghoul-shuu-tsukiyama": {
-    "name": "Shuu Tsukiyama",
-    "aliases": []
-  },
-  "tokyo-ghoul-eto": {
-    "name": "Eto",
-    "aliases": []
-  },
-  "tokyo-ghoul-kishou-arima": {
-    "name": "Kishou Arima",
-    "aliases": []
-  },
-  "tokyo-ghoul-ayato-kirishima": {
-    "name": "Ayato Kirishima",
-    "aliases": []
-  },
-  "tokyo-ghoul-haru": {
-    "name": "Haru",
-    "aliases": []
-  },
-  "tokyo-ghoul-koutarou-amon": {
-    "name": "Koutarou Amon",
-    "aliases": []
-  },
-  "tokyo-ghoul-nico": {
-    "name": "Nico",
-    "aliases": []
-  },
-  "tokyo-ghoul-seidou-takizawa": {
-    "name": "Seidou Takizawa",
-    "aliases": []
-  },
-  "tokyo-ghoul-sen-takatsuki": {
-    "name": "Sen Takatsuki",
-    "aliases": []
-  },
-  "tokyo-ghoul-yoshimura": {
-    "name": "Yoshimura",
-    "aliases": []
-  },
-  "tokyo-ghoul-akira-mado": {
-    "name": "Akira Mado",
-    "aliases": []
-  },
   "tokyo-ghoul-aki-sasada": {
     "name": "Aki Sasada",
     "aliases": []
@@ -136,12 +7,20 @@
     "name": "Akihiro Kanou",
     "aliases": []
   },
+  "tokyo-ghoul-akira-mado": {
+    "name": "Akira Mado",
+    "aliases": []
+  },
   "tokyo-ghoul-arata-kirishima": {
     "name": "Arata Kirishima",
     "aliases": []
   },
   "tokyo-ghoul-asaki-fueguchi": {
     "name": "Asaki Fueguchi",
+    "aliases": []
+  },
+  "tokyo-ghoul-ayato-kirishima": {
+    "name": "Ayato Kirishima",
     "aliases": []
   },
   "tokyo-ghoul-ayumu-hogi": {
@@ -168,13 +47,46 @@
     "name": "Elder Sister Nishio",
     "aliases": []
   },
+  "tokyo-ghoul-eto": {
+    "name": "Eto",
+    "aliases": []
+  },
   "tokyo-ghoul-fujishige-iba": {
     "name": "Fujishige Iba",
+    "aliases": []
+  },
+  "tokyo-ghoul-ginshi-shirazu": {
+    "name": "Ginshi Shirazu",
     "aliases": []
   },
   "tokyo-ghoul-goumasa-tokage": {
     "name": "Goumasa Tokage",
     "aliases": []
+  },
+  "tokyo-ghoul-haise-sasaki": {
+    "name": "Haise Sasaki",
+    "aliases": []
+  },
+  "tokyo-ghoul-haru": {
+    "name": "Haru",
+    "aliases": []
+  },
+  "hideyoshi-nagachika": {
+    "name": "Hideyoshi Nagachika",
+    "aliases": [
+      "Hide",
+      "Hideyoshi",
+      "Nagachika",
+      "Nagachika Hideyoshi"
+    ]
+  },
+  "hinami-fueguchi": {
+    "name": "Hinami Fueguchi",
+    "aliases": [
+      "Fueguchi",
+      "Fueguchi Hinami",
+      "Hinami"
+    ]
   },
   "tokyo-ghoul-hisashi-ogura": {
     "name": "Hisashi Ogura",
@@ -208,6 +120,14 @@
     "name": "Jiro",
     "aliases": []
   },
+  "juuzou-suzuya": {
+    "name": "Juuzou Suzuya",
+    "aliases": [
+      "Juuzou",
+      "Suzuya",
+      "Suzuya Juuzou"
+    ]
+  },
   "tokyo-ghoul-kaiko": {
     "name": "Kaiko",
     "aliases": []
@@ -232,8 +152,28 @@
     "name": "Kazuo Yoshida",
     "aliases": []
   },
+  "ken-kaneki": {
+    "name": "Ken Kaneki",
+    "aliases": [
+      "Kaneki",
+      "Kaneki Ken",
+      "Ken"
+    ]
+  },
   "tokyo-ghoul-kie-muramatsu": {
     "name": "Kie Muramatsu",
+    "aliases": []
+  },
+  "kimi-nishino": {
+    "name": "Kimi Nishino",
+    "aliases": [
+      "Kimi",
+      "Nishino",
+      "Nishino Kimi"
+    ]
+  },
+  "tokyo-ghoul-kishou-arima": {
+    "name": "Kishou Arima",
     "aliases": []
   },
   "tokyo-ghoul-kiyoko-aura": {
@@ -254,6 +194,14 @@
   },
   "tokyo-ghoul-kousuke-houji": {
     "name": "Kousuke Houji",
+    "aliases": []
+  },
+  "tokyo-ghoul-koutarou-amon": {
+    "name": "Koutarou Amon",
+    "aliases": []
+  },
+  "tokyo-ghoul-kuki-urie": {
+    "name": "Kuki Urie",
     "aliases": []
   },
   "tokyo-ghoul-kuramoto-itou": {
@@ -304,6 +252,22 @@
     "name": "Nashiro Yasuhisa",
     "aliases": []
   },
+  "tokyo-ghoul-nico": {
+    "name": "Nico",
+    "aliases": []
+  },
+  "tokyo-ghoul-nimura-furuta": {
+    "name": "Nimura Furuta",
+    "aliases": []
+  },
+  "nishiki-nishio": {
+    "name": "Nishiki Nishio",
+    "aliases": [
+      "Nishiki",
+      "Nishio",
+      "Nishio Nishiki"
+    ]
+  },
   "tokyo-ghoul-noro": {
     "name": "Noro",
     "aliases": []
@@ -311,6 +275,22 @@
   "tokyo-ghoul-older-bin-brother": {
     "name": "Older Bin-Brother",
     "aliases": []
+  },
+  "renji-yomo": {
+    "name": "Renji Yomo",
+    "aliases": [
+      "Renji",
+      "Yomo",
+      "Yomo Renji"
+    ]
+  },
+  "rize-kamishiro": {
+    "name": "Rize Kamishiro",
+    "aliases": [
+      "Kamishiro",
+      "Kamishiro Rize",
+      "Rize"
+    ]
   },
   "tokyo-ghoul-roma-hoito": {
     "name": "Roma Hoito",
@@ -324,12 +304,36 @@
     "name": "Ryouko Fueguchi",
     "aliases": []
   },
+  "tokyo-ghoul-saiko-yonebayashi": {
+    "name": "Saiko Yonebayashi",
+    "aliases": []
+  },
   "tokyo-ghoul-sante": {
     "name": "Sante",
     "aliases": []
   },
+  "tokyo-ghoul-seidou-takizawa": {
+    "name": "Seidou Takizawa",
+    "aliases": []
+  },
+  "tokyo-ghoul-sen-takatsuki": {
+    "name": "Sen Takatsuki",
+    "aliases": []
+  },
+  "shu-tsukiyama": {
+    "name": "Shu Tsukiyama",
+    "aliases": [
+      "Shu",
+      "Tsukiyama",
+      "Tsukiyama Shu"
+    ]
+  },
   "tokyo-ghoul-shuu": {
     "name": "Shuu",
+    "aliases": []
+  },
+  "tokyo-ghoul-shuu-tsukiyama": {
+    "name": "Shuu Tsukiyama",
     "aliases": []
   },
   "tokyo-ghoul-soba-shopkeeper": {
@@ -364,6 +368,18 @@
     "name": "Tatara",
     "aliases": []
   },
+  "tokyo-ghoul-tooru-mutsuki": {
+    "name": "Tooru Mutsuki",
+    "aliases": []
+  },
+  "touka-kirishima": {
+    "name": "Touka Kirishima",
+    "aliases": [
+      "Kirishima",
+      "Kirishima Touka",
+      "Touka"
+    ]
+  },
   "tokyo-ghoul-tsuneyoshi-washuu": {
     "name": "Tsuneyoshi Washuu",
     "aliases": []
@@ -374,6 +390,10 @@
   },
   "tokyo-ghoul-uruka-minami": {
     "name": "Uruka Minami",
+    "aliases": []
+  },
+  "tokyo-ghoul-uta": {
+    "name": "Uta",
     "aliases": []
   },
   "tokyo-ghoul-yakumo-oomori": {
@@ -388,6 +408,10 @@
     "name": "Yoriko Kosaka",
     "aliases": []
   },
+  "tokyo-ghoul-yoshimura": {
+    "name": "Yoshimura",
+    "aliases": []
+  },
   "tokyo-ghoul-yoshitoki-washuu": {
     "name": "Yoshitoki Washuu",
     "aliases": []
@@ -398,30 +422,6 @@
   },
   "tokyo-ghoul-yukinori-shinohara": {
     "name": "Yukinori Shinohara",
-    "aliases": []
-  },
-  "tokyo-ghoul-haise-sasaki": {
-    "name": "Haise Sasaki",
-    "aliases": []
-  },
-  "tokyo-ghoul-nimura-furuta": {
-    "name": "Nimura Furuta",
-    "aliases": []
-  },
-  "tokyo-ghoul-saiko-yonebayashi": {
-    "name": "Saiko Yonebayashi",
-    "aliases": []
-  },
-  "tokyo-ghoul-kuki-urie": {
-    "name": "Kuki Urie",
-    "aliases": []
-  },
-  "tokyo-ghoul-tooru-mutsuki": {
-    "name": "Tooru Mutsuki",
-    "aliases": []
-  },
-  "tokyo-ghoul-ginshi-shirazu": {
-    "name": "Ginshi Shirazu",
     "aliases": []
   }
 }

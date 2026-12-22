@@ -1,70 +1,38 @@
 {
-  "devil-is-a-part-timer-sadao-maou": {
-    "name": "Sadao Maou",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-emi-yusa": {
-    "name": "Emi Yusa",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-chiho-sasaki": {
-    "name": "Chiho Sasaki",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-shiro-ashiya": {
-    "name": "Shiro Ashiya",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-hanzou-urushihara": {
-    "name": "Hanzou Urushihara",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-suzuno-kamazuki": {
-    "name": "Suzuno Kamazuki",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-rika-suzuki": {
-    "name": "Rika Suzuki",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-mayumi-kisaki": {
-    "name": "Mayumi Kisaki",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-emeralda-etuva": {
-    "name": "Emeralda Etuva",
+  "devil-is-a-part-timer-alas-ramus": {
+    "name": "Alas Ramus",
     "aliases": []
   },
   "devil-is-a-part-timer-albert-ende": {
     "name": "Albert Ende",
     "aliases": []
   },
-  "devil-is-a-part-timer-alas-ramus": {
-    "name": "Alas Ramus",
+  "devil-is-a-part-timer-amane-ohguro": {
+    "name": "Amane Ohguro",
     "aliases": []
   },
-  "devil-is-a-part-timer-gabriel": {
-    "name": "Gabriel",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-laila": {
-    "name": "Laila",
-    "aliases": []
-  },
-  "devil-is-a-part-timer-sariel": {
-    "name": "Sariel",
+  "devil-is-a-part-timer-chiho-sasaki": {
+    "name": "Chiho Sasaki",
     "aliases": []
   },
   "devil-is-a-part-timer-crestia-bell": {
     "name": "Crestia Bell",
     "aliases": []
   },
-  "devil-is-a-part-timer-amane-ohguro": {
-    "name": "Amane Ohguro",
+  "devil-is-a-part-timer-emeralda-etuva": {
+    "name": "Emeralda Etuva",
     "aliases": []
   },
-  "devil-is-a-part-timer-shirou-ashiya": {
-    "name": "Shirou Ashiya",
+  "devil-is-a-part-timer-emi-yusa": {
+    "name": "Emi Yusa",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-gabriel": {
+    "name": "Gabriel",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-hanzou-urushihara": {
+    "name": "Hanzou Urushihara",
     "aliases": []
   },
   "devil-is-a-part-timer-kaori-shouji": {
@@ -77,6 +45,14 @@
   },
   "devil-is-a-part-timer-kuryuu": {
     "name": "Kuryuu",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-laila": {
+    "name": "Laila",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-mayumi-kisaki": {
+    "name": "Mayumi Kisaki",
     "aliases": []
   },
   "devil-is-a-part-timer-miki-shiba": {
@@ -103,8 +79,20 @@
     "name": "Riho Sasaki",
     "aliases": []
   },
+  "devil-is-a-part-timer-rika-suzuki": {
+    "name": "Rika Suzuki",
+    "aliases": []
+  },
   "devil-is-a-part-timer-robertio-iguno-valentia": {
     "name": "Robertio Iguno Valentia",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-sadao-maou": {
+    "name": "Sadao Maou",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-sariel": {
+    "name": "Sariel",
     "aliases": []
   },
   "devil-is-a-part-timer-senichi-sasaki": {
@@ -113,6 +101,18 @@
   },
   "devil-is-a-part-timer-servantes-reberiz": {
     "name": "Servantes Reberiz",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-shiro-ashiya": {
+    "name": "Shiro Ashiya",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-shirou-ashiya": {
+    "name": "Shirou Ashiya",
+    "aliases": []
+  },
+  "devil-is-a-part-timer-suzuno-kamazuki": {
+    "name": "Suzuno Kamazuki",
     "aliases": []
   },
   "devil-is-a-part-timer-takefumi-kawada": {

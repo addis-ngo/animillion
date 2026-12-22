@@ -1,94 +1,10 @@
 {
-  "promised-neverland-emma": {
-    "name": "Emma",
-    "aliases": []
-  },
-  "promised-neverland-norman": {
-    "name": "Norman",
-    "aliases": []
-  },
-  "promised-neverland-ray": {
-    "name": "Ray",
-    "aliases": []
-  },
-  "promised-neverland-isabella": {
-    "name": "Isabella",
-    "aliases": []
-  },
-  "promised-neverland-krone": {
-    "name": "Krone",
-    "aliases": []
-  },
-  "promised-neverland-don": {
-    "name": "Don",
-    "aliases": []
-  },
-  "promised-neverland-gilda": {
-    "name": "Gilda",
-    "aliases": []
-  },
-  "promised-neverland-phil": {
-    "name": "Phil",
-    "aliases": []
-  },
-  "promised-neverland-nat": {
-    "name": "Nat",
+  "promised-neverland-alicia": {
+    "name": "Alicia",
     "aliases": []
   },
   "promised-neverland-anna": {
     "name": "Anna",
-    "aliases": []
-  },
-  "promised-neverland-thoma": {
-    "name": "Thoma",
-    "aliases": []
-  },
-  "promised-neverland-lannion": {
-    "name": "Lannion",
-    "aliases": []
-  },
-  "promised-neverland-conny": {
-    "name": "Conny",
-    "aliases": []
-  },
-  "promised-neverland-mujika": {
-    "name": "Mujika",
-    "aliases": []
-  },
-  "promised-neverland-sonju": {
-    "name": "Sonju",
-    "aliases": []
-  },
-  "promised-neverland-yuugo": {
-    "name": "Yuugo",
-    "aliases": []
-  },
-  "promised-neverland-lucas": {
-    "name": "Lucas",
-    "aliases": []
-  },
-  "promised-neverland-peter-ratri": {
-    "name": "Peter Ratri",
-    "aliases": []
-  },
-  "promised-neverland-william-minerva": {
-    "name": "William Minerva",
-    "aliases": []
-  },
-  "promised-neverland-leuvis": {
-    "name": "Leuvis",
-    "aliases": []
-  },
-  "promised-neverland-simon": {
-    "name": "Simon",
-    "aliases": []
-  },
-  "promised-neverland-sister-krone": {
-    "name": "Sister Krone",
-    "aliases": []
-  },
-  "promised-neverland-alicia": {
-    "name": "Alicia",
     "aliases": []
   },
   "promised-neverland-carol": {
@@ -103,6 +19,10 @@
     "name": "Christy",
     "aliases": []
   },
+  "promised-neverland-conny": {
+    "name": "Conny",
+    "aliases": []
+  },
   "promised-neverland-damdin": {
     "name": "Damdin",
     "aliases": []
@@ -115,28 +35,84 @@
     "name": "Dominic",
     "aliases": []
   },
+  "promised-neverland-don": {
+    "name": "Don",
+    "aliases": []
+  },
+  "promised-neverland-emma": {
+    "name": "Emma",
+    "aliases": []
+  },
   "promised-neverland-eugene": {
     "name": "Eugene",
+    "aliases": []
+  },
+  "promised-neverland-gilda": {
+    "name": "Gilda",
+    "aliases": []
+  },
+  "promised-neverland-isabella": {
+    "name": "Isabella",
     "aliases": []
   },
   "promised-neverland-jemima": {
     "name": "Jemima",
     "aliases": []
   },
+  "promised-neverland-krone": {
+    "name": "Krone",
+    "aliases": []
+  },
+  "promised-neverland-lannion": {
+    "name": "Lannion",
+    "aliases": []
+  },
   "promised-neverland-leslie": {
     "name": "Leslie",
+    "aliases": []
+  },
+  "promised-neverland-leuvis": {
+    "name": "Leuvis",
+    "aliases": []
+  },
+  "promised-neverland-lucas": {
+    "name": "Lucas",
     "aliases": []
   },
   "promised-neverland-mark": {
     "name": "Mark",
     "aliases": []
   },
+  "promised-neverland-mujika": {
+    "name": "Mujika",
+    "aliases": []
+  },
   "promised-neverland-naila": {
     "name": "Naila",
     "aliases": []
   },
+  "promised-neverland-nat": {
+    "name": "Nat",
+    "aliases": []
+  },
   "promised-neverland-nina": {
     "name": "Nina",
+    "aliases": []
+  },
+  "promised-neverland-norman": {
+    "name": "Norman",
+    "aliases": []
+  },
+  "promised-neverland-peter-ratri": {
+    "name": "Peter Ratri",
+    "aliases": []
+  },
+  "promised-neverland-phil": {
+    "name": "Phil",
+    "aliases": []
+  },
+  "promised-neverland-ray": {
+    "name": "Ray",
     "aliases": []
   },
   "promised-neverland-rossi": {
@@ -149,6 +125,30 @@
   },
   "promised-neverland-sherry": {
     "name": "Sherry",
+    "aliases": []
+  },
+  "promised-neverland-simon": {
+    "name": "Simon",
+    "aliases": []
+  },
+  "promised-neverland-sister-krone": {
+    "name": "Sister Krone",
+    "aliases": []
+  },
+  "promised-neverland-sonju": {
+    "name": "Sonju",
+    "aliases": []
+  },
+  "promised-neverland-thoma": {
+    "name": "Thoma",
+    "aliases": []
+  },
+  "promised-neverland-william-minerva": {
+    "name": "William Minerva",
+    "aliases": []
+  },
+  "promised-neverland-yuugo": {
+    "name": "Yuugo",
     "aliases": []
   },
   "promised-neverland-yvette": {

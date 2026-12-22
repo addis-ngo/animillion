@@ -1,206 +1,6 @@
 {
-  "gintama-gintoki-sakata": {
-    "name": "Gintoki Sakata",
-    "aliases": []
-  },
-  "gintama-shinpachi-shimura": {
-    "name": "Shinpachi Shimura",
-    "aliases": []
-  },
-  "gintama-kagura": {
-    "name": "Kagura",
-    "aliases": []
-  },
-  "gintama-sadaharu": {
-    "name": "Sadaharu",
-    "aliases": []
-  },
-  "gintama-tae-shimura": {
-    "name": "Tae Shimura",
-    "aliases": []
-  },
-  "gintama-kotaro-katsura": {
-    "name": "Kotaro Katsura",
-    "aliases": []
-  },
-  "gintama-elizabeth": {
-    "name": "Elizabeth",
-    "aliases": []
-  },
-  "gintama-tatsuma-sakamoto": {
-    "name": "Tatsuma Sakamoto",
-    "aliases": []
-  },
-  "gintama-toshiro-hijikata": {
-    "name": "Toshiro Hijikata",
-    "aliases": []
-  },
-  "gintama-sogo-okita": {
-    "name": "Sogo Okita",
-    "aliases": []
-  },
-  "gintama-isao-kondo": {
-    "name": "Isao Kondo",
-    "aliases": []
-  },
-  "gintama-sagaru-yamazaki": {
-    "name": "Sagaru Yamazaki",
-    "aliases": []
-  },
-  "gintama-mitsuba-okita": {
-    "name": "Mitsuba Okita",
-    "aliases": []
-  },
-  "gintama-ayame-sarutobi": {
-    "name": "Ayame Sarutobi",
-    "aliases": []
-  },
-  "gintama-tsukuyo": {
-    "name": "Tsukuyo",
-    "aliases": []
-  },
-  "gintama-otose": {
-    "name": "Otose",
-    "aliases": []
-  },
-  "gintama-catherine": {
-    "name": "Catherine",
-    "aliases": []
-  },
-  "gintama-tama": {
-    "name": "Tama",
-    "aliases": []
-  },
-  "gintama-hasegawa-taizo": {
-    "name": "Hasegawa Taizo",
-    "aliases": []
-  },
-  "gintama-madao": {
-    "name": "Madao",
-    "aliases": []
-  },
-  "gintama-yoshida-shoyo": {
-    "name": "Yoshida Shoyo",
-    "aliases": []
-  },
-  "gintama-shinsuke-takasugi": {
-    "name": "Shinsuke Takasugi",
-    "aliases": []
-  },
-  "gintama-bansai-kawakami": {
-    "name": "Bansai Kawakami",
-    "aliases": []
-  },
-  "gintama-matako-kijima": {
-    "name": "Matako Kijima",
-    "aliases": []
-  },
-  "gintama-henpeita-takechi": {
-    "name": "Henpeita Takechi",
-    "aliases": []
-  },
-  "gintama-nizo-okada": {
-    "name": "Nizo Okada",
-    "aliases": []
-  },
-  "gintama-kamui": {
-    "name": "Kamui",
-    "aliases": []
-  },
-  "gintama-umibozu": {
-    "name": "Umibozu",
-    "aliases": []
-  },
-  "gintama-kouka": {
-    "name": "Kouka",
-    "aliases": []
-  },
   "gintama-abuto": {
     "name": "Abuto",
-    "aliases": []
-  },
-  "gintama-housen": {
-    "name": "Housen",
-    "aliases": []
-  },
-  "gintama-jirocho-doromizu": {
-    "name": "Jirocho Doromizu",
-    "aliases": []
-  },
-  "gintama-nobume-imai": {
-    "name": "Nobume Imai",
-    "aliases": []
-  },
-  "gintama-isaburo-sasaki": {
-    "name": "Isaburo Sasaki",
-    "aliases": []
-  },
-  "gintama-soyo-tokugawa": {
-    "name": "Soyo Tokugawa",
-    "aliases": []
-  },
-  "gintama-shige-shige-tokugawa": {
-    "name": "Shige Shige Tokugawa",
-    "aliases": []
-  },
-  "gintama-nobunobu-hitotsubashi": {
-    "name": "Nobunobu Hitotsubashi",
-    "aliases": []
-  },
-  "gintama-utsuro": {
-    "name": "Utsuro",
-    "aliases": []
-  },
-  "gintama-oboro": {
-    "name": "Oboro",
-    "aliases": []
-  },
-  "gintama-kintoki-sakata": {
-    "name": "Kintoki Sakata",
-    "aliases": []
-  },
-  "gintama-seita": {
-    "name": "Seita",
-    "aliases": []
-  },
-  "gintama-zenzou-hattori": {
-    "name": "Zenzou Hattori",
-    "aliases": []
-  },
-  "gintama-kyuubei-yagyu": {
-    "name": "Kyuubei Yagyu",
-    "aliases": []
-  },
-  "gintama-binbokusai-yagyu": {
-    "name": "Binbokusai Yagyu",
-    "aliases": []
-  },
-  "gintama-otae": {
-    "name": "Otae",
-    "aliases": []
-  },
-  "gintama-kobayashi": {
-    "name": "Kobayashi",
-    "aliases": []
-  },
-  "gintama-hana": {
-    "name": "Hana",
-    "aliases": []
-  },
-  "gintama-nobunaga-oda": {
-    "name": "Nobunaga Oda",
-    "aliases": []
-  },
-  "gintama-lucifer": {
-    "name": "Lucifer",
-    "aliases": []
-  },
-  "gintama-rei": {
-    "name": "Rei",
-    "aliases": []
-  },
-  "gintama-kirara": {
-    "name": "Kirara",
     "aliases": []
   },
   "gintama-akage": {
@@ -219,8 +19,20 @@
     "name": "Atsumasuke Watanabe",
     "aliases": []
   },
+  "gintama-ayame-sarutobi": {
+    "name": "Ayame Sarutobi",
+    "aliases": []
+  },
+  "gintama-bansai-kawakami": {
+    "name": "Bansai Kawakami",
+    "aliases": []
+  },
   "gintama-ben": {
     "name": "Ben",
+    "aliases": []
+  },
+  "gintama-binbokusai-yagyu": {
+    "name": "Binbokusai Yagyu",
     "aliases": []
   },
   "gintama-breeza": {
@@ -229,6 +41,10 @@
   },
   "gintama-captain-turtle": {
     "name": "Captain Turtle",
+    "aliases": []
+  },
+  "gintama-catherine": {
+    "name": "Catherine",
     "aliases": []
   },
   "gintama-cello": {
@@ -275,6 +91,10 @@
     "name": "Ebina",
     "aliases": []
   },
+  "gintama-elizabeth": {
+    "name": "Elizabeth",
+    "aliases": []
+  },
   "gintama-enmi": {
     "name": "Enmi",
     "aliases": []
@@ -295,6 +115,10 @@
     "name": "Gindou Shoji",
     "aliases": []
   },
+  "gintama-gintoki-sakata": {
+    "name": "Gintoki Sakata",
+    "aliases": []
+  },
   "gintama-goemon": {
     "name": "Goemon",
     "aliases": []
@@ -307,12 +131,24 @@
     "name": "Grandpa",
     "aliases": []
   },
+  "gintama-hana": {
+    "name": "Hana",
+    "aliases": []
+  },
   "gintama-hanako": {
     "name": "Hanako",
     "aliases": []
   },
+  "gintama-hasegawa-taizo": {
+    "name": "Hasegawa Taizo",
+    "aliases": []
+  },
   "gintama-heidi": {
     "name": "Heidi",
+    "aliases": []
+  },
+  "gintama-henpeita-takechi": {
+    "name": "Henpeita Takechi",
     "aliases": []
   },
   "gintama-hideyoshi-toyotomi": {
@@ -325,6 +161,10 @@
   },
   "gintama-houichi": {
     "name": "Houichi",
+    "aliases": []
+  },
+  "gintama-housen": {
+    "name": "Housen",
     "aliases": []
   },
   "gintama-ichi-terakado": {
@@ -351,6 +191,18 @@
     "name": "Inoue",
     "aliases": []
   },
+  "gintama-isaburo-sasaki": {
+    "name": "Isaburo Sasaki",
+    "aliases": []
+  },
+  "gintama-isao-kondo": {
+    "name": "Isao Kondo",
+    "aliases": []
+  },
+  "gintama-isao-kondou": {
+    "name": "Isao Kondou",
+    "aliases": []
+  },
   "gintama-ishida-genpachi-zaemon": {
     "name": "Ishida Genpachi Zaemon",
     "aliases": []
@@ -371,8 +223,16 @@
     "name": "Jii",
     "aliases": []
   },
+  "gintama-jirocho-doromizu": {
+    "name": "Jirocho Doromizu",
+    "aliases": []
+  },
   "gintama-juurouta": {
     "name": "Juurouta",
+    "aliases": []
+  },
+  "gintama-kagura": {
+    "name": "Kagura",
     "aliases": []
   },
   "gintama-kaguzo-mashiroi": {
@@ -413,6 +273,10 @@
   },
   "gintama-kamotarou-itou": {
     "name": "Kamotarou Itou",
+    "aliases": []
+  },
+  "gintama-kamui": {
+    "name": "Kamui",
     "aliases": []
   },
   "gintama-kanbei": {
@@ -467,12 +331,36 @@
     "name": "Kintaro",
     "aliases": []
   },
+  "gintama-kintoki-sakata": {
+    "name": "Kintoki Sakata",
+    "aliases": []
+  },
+  "gintama-kirara": {
+    "name": "Kirara",
+    "aliases": []
+  },
   "gintama-kirie-rokkaku": {
     "name": "Kirie Rokkaku",
     "aliases": []
   },
+  "gintama-kobayashi": {
+    "name": "Kobayashi",
+    "aliases": []
+  },
   "gintama-koishi": {
     "name": "Koishi",
+    "aliases": []
+  },
+  "gintama-kotaro-katsura": {
+    "name": "Kotaro Katsura",
+    "aliases": []
+  },
+  "gintama-kotarou-katsura": {
+    "name": "Kotarou Katsura",
+    "aliases": []
+  },
+  "gintama-kouka": {
+    "name": "Kouka",
     "aliases": []
   },
   "gintama-kurikan": {
@@ -491,12 +379,28 @@
     "name": "Kyojiro Nakamura",
     "aliases": []
   },
+  "gintama-kyuubei-yagyu": {
+    "name": "Kyuubei Yagyu",
+    "aliases": []
+  },
+  "gintama-kyuubei-yagyuu": {
+    "name": "Kyuubei Yagyuu",
+    "aliases": []
+  },
   "gintama-lake-toya": {
     "name": "Lake Toya",
     "aliases": []
   },
   "gintama-leukocyte-king": {
     "name": "Leukocyte King",
+    "aliases": []
+  },
+  "gintama-lucifer": {
+    "name": "Lucifer",
+    "aliases": []
+  },
+  "gintama-madao": {
+    "name": "Madao",
     "aliases": []
   },
   "gintama-magistrate": {
@@ -513,6 +417,10 @@
   },
   "gintama-marinosuke": {
     "name": "Marinosuke",
+    "aliases": []
+  },
+  "gintama-matako-kijima": {
+    "name": "Matako Kijima",
     "aliases": []
   },
   "gintama-matsuko-matsubara": {
@@ -535,6 +443,10 @@
     "name": "Mikako Nakajima",
     "aliases": []
   },
+  "gintama-mitsuba-okita": {
+    "name": "Mitsuba Okita",
+    "aliases": []
+  },
   "gintama-mitsuhide-akechi": {
     "name": "Mitsuhide Akechi",
     "aliases": []
@@ -555,12 +467,32 @@
     "name": "Ner-san",
     "aliases": []
   },
+  "gintama-nizo-okada": {
+    "name": "Nizo Okada",
+    "aliases": []
+  },
   "gintama-nizou-okada": {
     "name": "Nizou Okada",
     "aliases": []
   },
+  "gintama-nobume-imai": {
+    "name": "Nobume Imai",
+    "aliases": []
+  },
+  "gintama-nobunaga-oda": {
+    "name": "Nobunaga Oda",
+    "aliases": []
+  },
+  "gintama-nobunobu-hitotsubashi": {
+    "name": "Nobunobu Hitotsubashi",
+    "aliases": []
+  },
   "gintama-nostradamus": {
     "name": "Nostradamus",
+    "aliases": []
+  },
+  "gintama-oboro": {
+    "name": "Oboro",
     "aliases": []
   },
   "gintama-ochi-san": {
@@ -583,8 +515,16 @@
     "name": "Oragon",
     "aliases": []
   },
+  "gintama-otae": {
+    "name": "Otae",
+    "aliases": []
+  },
   "gintama-otohime": {
     "name": "Otohime",
+    "aliases": []
+  },
+  "gintama-otose": {
+    "name": "Otose",
     "aliases": []
   },
   "gintama-prince-hata": {
@@ -597,6 +537,10 @@
   },
   "gintama-puu": {
     "name": "Puu",
+    "aliases": []
+  },
+  "gintama-rei": {
+    "name": "Rei",
     "aliases": []
   },
   "gintama-reporter": {
@@ -613,6 +557,14 @@
   },
   "gintama-saburou-hiraga": {
     "name": "Saburou Hiraga",
+    "aliases": []
+  },
+  "gintama-sadaharu": {
+    "name": "Sadaharu",
+    "aliases": []
+  },
+  "gintama-sagaru-yamazaki": {
+    "name": "Sagaru Yamazaki",
     "aliases": []
   },
   "gintama-saizou": {
@@ -635,6 +587,10 @@
     "name": "Seimei Ketsuno",
     "aliases": []
   },
+  "gintama-seita": {
+    "name": "Seita",
+    "aliases": []
+  },
   "gintama-seizou-kumanaku": {
     "name": "Seizou Kumanaku",
     "aliases": []
@@ -647,6 +603,10 @@
     "name": "Shichibei",
     "aliases": []
   },
+  "gintama-shige-shige-tokugawa": {
+    "name": "Shige Shige Tokugawa",
+    "aliases": []
+  },
   "gintama-shimomoto": {
     "name": "Shimomoto",
     "aliases": []
@@ -655,8 +615,20 @@
     "name": "Shinnoshin Shinohara",
     "aliases": []
   },
+  "gintama-shinpachi-shimura": {
+    "name": "Shinpachi Shimura",
+    "aliases": []
+  },
+  "gintama-shinsuke-takasugi": {
+    "name": "Shinsuke Takasugi",
+    "aliases": []
+  },
   "gintama-shishimura": {
     "name": "Shishimura",
+    "aliases": []
+  },
+  "gintama-shouyou-yoshida": {
+    "name": "Shouyou Yoshida",
     "aliases": []
   },
   "gintama-shunnosuke-oguri": {
@@ -665,6 +637,18 @@
   },
   "gintama-shuwa": {
     "name": "Shuwa",
+    "aliases": []
+  },
+  "gintama-sogo-okita": {
+    "name": "Sogo Okita",
+    "aliases": []
+  },
+  "gintama-sougo-okita": {
+    "name": "Sougo Okita",
+    "aliases": []
+  },
+  "gintama-soyo-tokugawa": {
+    "name": "Soyo Tokugawa",
     "aliases": []
   },
   "gintama-space-boss": {
@@ -691,6 +675,14 @@
     "name": "Suitsu Andromeda",
     "aliases": []
   },
+  "gintama-tae-shimura": {
+    "name": "Tae Shimura",
+    "aliases": []
+  },
+  "gintama-taizou-hasegawa": {
+    "name": "Taizou Hasegawa",
+    "aliases": []
+  },
   "gintama-taka-tin": {
     "name": "Taka-tin",
     "aliases": []
@@ -699,8 +691,16 @@
     "name": "Taki",
     "aliases": []
   },
+  "gintama-tama": {
+    "name": "Tama",
+    "aliases": []
+  },
   "gintama-tasuke": {
     "name": "Tasuke",
+    "aliases": []
+  },
+  "gintama-tatsuma-sakamoto": {
+    "name": "Tatsuma Sakamoto",
     "aliases": []
   },
   "gintama-tendou-soutatsu": {
@@ -723,16 +723,32 @@
     "name": "Tomu",
     "aliases": []
   },
+  "gintama-toshiro-hijikata": {
+    "name": "Toshiro Hijikata",
+    "aliases": []
+  },
   "gintama-touma-kuraba": {
     "name": "Touma Kuraba",
+    "aliases": []
+  },
+  "gintama-toushirou-hijikata": {
+    "name": "Toushirou Hijikata",
     "aliases": []
   },
   "gintama-tsukamu-nishino": {
     "name": "Tsukamu Nishino",
     "aliases": []
   },
+  "gintama-tsukuyo": {
+    "name": "Tsukuyo",
+    "aliases": []
+  },
   "gintama-uchino": {
     "name": "Uchino",
+    "aliases": []
+  },
+  "gintama-umibozu": {
+    "name": "Umibozu",
     "aliases": []
   },
   "gintama-ungyou": {
@@ -741,6 +757,10 @@
   },
   "gintama-urara": {
     "name": "Urara",
+    "aliases": []
+  },
+  "gintama-utsuro": {
+    "name": "Utsuro",
     "aliases": []
   },
   "gintama-utsuzo-mashiroi": {
@@ -763,36 +783,16 @@
     "name": "Yashichi",
     "aliases": []
   },
+  "gintama-yoshida-shoyo": {
+    "name": "Yoshida Shoyo",
+    "aliases": []
+  },
   "gintama-yuri-chan": {
     "name": "Yuri-chan",
     "aliases": []
   },
-  "gintama-kotarou-katsura": {
-    "name": "Kotarou Katsura",
-    "aliases": []
-  },
-  "gintama-toushirou-hijikata": {
-    "name": "Toushirou Hijikata",
-    "aliases": []
-  },
-  "gintama-sougo-okita": {
-    "name": "Sougo Okita",
-    "aliases": []
-  },
-  "gintama-taizou-hasegawa": {
-    "name": "Taizou Hasegawa",
-    "aliases": []
-  },
-  "gintama-isao-kondou": {
-    "name": "Isao Kondou",
-    "aliases": []
-  },
-  "gintama-kyuubei-yagyuu": {
-    "name": "Kyuubei Yagyuu",
-    "aliases": []
-  },
-  "gintama-shouyou-yoshida": {
-    "name": "Shouyou Yoshida",
+  "gintama-zenzou-hattori": {
+    "name": "Zenzou Hattori",
     "aliases": []
   }
 }

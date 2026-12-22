@@ -3,28 +3,28 @@
     "name": "Arisu Yamabuki",
     "aliases": []
   },
-  "tune-in-to-the-midnight-heart-shinobu-uzuki": {
-    "name": "Shinobu Uzuki",
-    "aliases": []
-  },
   "tune-in-to-the-midnight-heart-iko-kirino": {
     "name": "Iko Kirino",
+    "aliases": []
+  },
+  "tune-in-to-the-midnight-heart-mito-yamabuki": {
+    "name": "Mito Yamabuki",
     "aliases": []
   },
   "tune-in-to-the-midnight-heart-nene-himekawa": {
     "name": "Nene Himekawa",
     "aliases": []
   },
-  "tune-in-to-the-midnight-heart-rikka-inohana": {
-    "name": "Rikka Inohana",
-    "aliases": []
-  },
   "tune-in-to-the-midnight-heart-riina-yamabuki": {
     "name": "Riina Yamabuki",
     "aliases": []
   },
-  "tune-in-to-the-midnight-heart-mito-yamabuki": {
-    "name": "Mito Yamabuki",
+  "tune-in-to-the-midnight-heart-rikka-inohana": {
+    "name": "Rikka Inohana",
+    "aliases": []
+  },
+  "tune-in-to-the-midnight-heart-shinobu-uzuki": {
+    "name": "Shinobu Uzuki",
     "aliases": []
   }
 }

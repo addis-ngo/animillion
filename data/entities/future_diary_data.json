@@ -1,34 +1,10 @@
 {
-  "future-diary-yuno-gasai": {
-    "name": "Yuno Gasai",
-    "aliases": []
-  },
-  "future-diary-minene-uryuu": {
-    "name": "Minene Uryuu",
+  "future-diary-ai-mikami": {
+    "name": "Ai Mikami",
     "aliases": []
   },
   "future-diary-aru-akise": {
     "name": "Aru Akise",
-    "aliases": []
-  },
-  "future-diary-yukiteru-amano": {
-    "name": "Yukiteru Amano",
-    "aliases": []
-  },
-  "future-diary-yomotsu-hirasaka": {
-    "name": "Yomotsu Hirasaka",
-    "aliases": []
-  },
-  "future-diary-kurou-amano": {
-    "name": "Kurou Amano",
-    "aliases": []
-  },
-  "future-diary-rea-amano": {
-    "name": "Rea Amano",
-    "aliases": []
-  },
-  "future-diary-john-bacchus": {
-    "name": "John Bacchus",
     "aliases": []
   },
   "future-diary-deus-ex-machina": {
@@ -39,60 +15,52 @@
     "name": "Funatsu",
     "aliases": []
   },
-  "future-diary-ushio-gasai": {
-    "name": "Ushio Gasai",
-    "aliases": []
-  },
-  "future-diary-saika-gasai": {
-    "name": "Saika Gasai",
-    "aliases": []
-  },
   "future-diary-hinata-hino": {
     "name": "Hinata Hino",
-    "aliases": []
-  },
-  "future-diary-takao-hiyama": {
-    "name": "Takao Hiyama",
-    "aliases": []
-  },
-  "future-diary-reisuke-houjou": {
-    "name": "Reisuke Houjou",
     "aliases": []
   },
   "future-diary-iijima": {
     "name": "Iijima",
     "aliases": []
   },
-  "future-diary-marco-ikusaba": {
-    "name": "Marco Ikusaba",
+  "future-diary-john-bacchus": {
+    "name": "John Bacchus",
     "aliases": []
   },
-  "future-diary-tsubaki-kasugano": {
-    "name": "Tsubaki Kasugano",
+  "future-diary-kamado-ueshita": {
+    "name": "Kamado Ueshita",
     "aliases": []
   },
-  "future-diary-ouji-kousaka": {
-    "name": "Ouji Kousaka",
-    "aliases": []
-  },
-  "future-diary-ryuuji-kurosaki": {
-    "name": "Ryuuji Kurosaki",
+  "future-diary-karyuudo-tsukishima": {
+    "name": "Karyuudo Tsukishima",
     "aliases": []
   },
   "future-diary-keigo-kurusu": {
     "name": "Keigo Kurusu",
     "aliases": []
   },
-  "future-diary-naoko-kurusu": {
-    "name": "Naoko Kurusu",
+  "future-diary-kurou-amano": {
+    "name": "Kurou Amano",
     "aliases": []
   },
-  "future-diary-ai-mikami": {
-    "name": "Ai Mikami",
+  "future-diary-mao-nonosaka": {
+    "name": "Mao Nonosaka",
     "aliases": []
   },
-  "future-diary-orin-miyashiro": {
-    "name": "Orin Miyashiro",
+  "future-diary-marco-ikusaba": {
+    "name": "Marco Ikusaba",
+    "aliases": []
+  },
+  "future-diary-masumi-nishijima": {
+    "name": "Masumi Nishijima",
+    "aliases": []
+  },
+  "future-diary-minene-uryuu": {
+    "name": "Minene Uryuu",
+    "aliases": []
+  },
+  "future-diary-moe-wakaba": {
+    "name": "Moe Wakaba",
     "aliases": []
   },
   "future-diary-moriya": {
@@ -103,16 +71,12 @@
     "name": "Mur Mur",
     "aliases": []
   },
-  "future-diary-tarou-nanba": {
-    "name": "Tarou Nanba",
+  "future-diary-naoko-kurusu": {
+    "name": "Naoko Kurusu",
     "aliases": []
   },
-  "future-diary-masumi-nishijima": {
-    "name": "Masumi Nishijima",
-    "aliases": []
-  },
-  "future-diary-mao-nonosaka": {
-    "name": "Mao Nonosaka",
+  "future-diary-natsuko-ooshima": {
+    "name": "Natsuko Ooshima",
     "aliases": []
   },
   "future-diary-observer": {
@@ -123,8 +87,28 @@
     "name": "Old Lady",
     "aliases": []
   },
-  "future-diary-natsuko-ooshima": {
-    "name": "Natsuko Ooshima",
+  "future-diary-orin-miyashiro": {
+    "name": "Orin Miyashiro",
+    "aliases": []
+  },
+  "future-diary-ouji-kousaka": {
+    "name": "Ouji Kousaka",
+    "aliases": []
+  },
+  "future-diary-rea-amano": {
+    "name": "Rea Amano",
+    "aliases": []
+  },
+  "future-diary-reisuke-houjou": {
+    "name": "Reisuke Houjou",
+    "aliases": []
+  },
+  "future-diary-ryuuji-kurosaki": {
+    "name": "Ryuuji Kurosaki",
+    "aliases": []
+  },
+  "future-diary-saika-gasai": {
+    "name": "Saika Gasai",
     "aliases": []
   },
   "future-diary-satonaka": {
@@ -135,12 +119,20 @@
     "name": "Shiraishi",
     "aliases": []
   },
+  "future-diary-takao-hiyama": {
+    "name": "Takao Hiyama",
+    "aliases": []
+  },
   "future-diary-takeshi": {
     "name": "Takeshi",
     "aliases": []
   },
-  "future-diary-karyuudo-tsukishima": {
-    "name": "Karyuudo Tsukishima",
+  "future-diary-tarou-nanba": {
+    "name": "Tarou Nanba",
+    "aliases": []
+  },
+  "future-diary-tsubaki-kasugano": {
+    "name": "Tsubaki Kasugano",
     "aliases": []
   },
   "future-diary-twelfth-blue": {
@@ -159,12 +151,20 @@
     "name": "Twelfth Yellow",
     "aliases": []
   },
-  "future-diary-kamado-ueshita": {
-    "name": "Kamado Ueshita",
+  "future-diary-ushio-gasai": {
+    "name": "Ushio Gasai",
     "aliases": []
   },
-  "future-diary-moe-wakaba": {
-    "name": "Moe Wakaba",
+  "future-diary-yomotsu-hirasaka": {
+    "name": "Yomotsu Hirasaka",
+    "aliases": []
+  },
+  "future-diary-yukiteru-amano": {
+    "name": "Yukiteru Amano",
+    "aliases": []
+  },
+  "future-diary-yuno-gasai": {
+    "name": "Yuno Gasai",
     "aliases": []
   }
 }

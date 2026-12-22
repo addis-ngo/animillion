@@ -1,338 +1,10 @@
 {
-  "tanjiro-kamado": {
-    "name": "Tanjiro Kamado",
-    "aliases": [
-      "Kamado Tanjiro",
-      "Tanjiro"
-    ]
-  },
-  "nezuko-kamado": {
-    "name": "Nezuko Kamado",
-    "aliases": [
-      "Kamado Nezuko",
-      "Nezuko"
-    ]
-  },
-  "zenitsu-agatsuma": {
-    "name": "Zenitsu Agatsuma",
-    "aliases": [
-      "Agatsuma Zenitsu",
-      "Zenitsu",
-      "Agatsuma"
-    ]
-  },
-  "inosuke-hashibira": {
-    "name": "Inosuke Hashibira",
-    "aliases": [
-      "Hashibira Inosuke",
-      "Inosuke",
-      "Hashibira"
-    ]
-  },
-  "giyu-tomioka": {
-    "name": "Giyu Tomioka",
-    "aliases": [
-      "Tomioka Giyu",
-      "Giyu",
-      "Tomioka"
-    ]
-  },
-  "kyojuro-rengoku": {
-    "name": "Kyojuro Rengoku",
-    "aliases": [
-      "Rengoku Kyojuro",
-      "Kyojuro"
-    ]
-  },
-  "genya-shinazugawa": {
-    "name": "Genya Shinazugawa",
-    "aliases": [
-      "Shinazugawa Genya",
-      "Genya",
-      "Shinazugawa"
-    ]
-  },
-  "kanao-tsuyuri": {
-    "name": "Kanao Tsuyuri",
-    "aliases": [
-      "Tsuyuri Kanao",
-      "Kanao",
-      "Tsuyuri"
-    ]
-  },
-  "hotaru-haganezuka": {
-    "name": "Hotaru Haganezuka",
-    "aliases": [
-      "Haganezuka Hotaru",
-      "Hotaru",
-      "Haganezuka"
-    ]
-  },
-  "murata": {
-    "name": "Murata",
+  "demon-slayer-aizetsu": {
+    "name": "Aizetsu",
     "aliases": []
-  },
-  "muzan-kibutsuji": {
-    "name": "Muzan Kibutsuji",
-    "aliases": [
-      "Kibutsuji Muzan",
-      "Muzan",
-      "Kibutsuji"
-    ]
   },
   "akaza": {
     "name": "Akaza",
-    "aliases": []
-  },
-  "rui": {
-    "name": "Rui",
-    "aliases": []
-  },
-  "daki": {
-    "name": "Daki",
-    "aliases": []
-  },
-  "gyutaro": {
-    "name": "Gyutaro",
-    "aliases": []
-  },
-  "shinobu-kocho": {
-    "name": "Shinobu Kocho",
-    "aliases": [
-      "Kocho Shinobu",
-      "Shinobu"
-    ]
-  },
-  "mitsuri-kanroji": {
-    "name": "Mitsuri Kanroji",
-    "aliases": [
-      "Kanroji Mitsuri",
-      "Mitsuri",
-      "Kanroji"
-    ]
-  },
-  "tengen-uzui": {
-    "name": "Tengen Uzui",
-    "aliases": [
-      "Uzui Tengen",
-      "Tengen",
-      "Uzui"
-    ]
-  },
-  "muichiro-tokito": {
-    "name": "Muichiro Tokito",
-    "aliases": [
-      "Tokito Muichiro",
-      "Muichiro",
-      "Tokito"
-    ]
-  },
-  "sanemi-shinazugawa": {
-    "name": "Sanemi Shinazugawa",
-    "aliases": [
-      "Shinazugawa Sanemi",
-      "Sanemi",
-      "Shinazugawa"
-    ]
-  },
-  "obanai-iguro": {
-    "name": "Obanai Iguro",
-    "aliases": [
-      "Iguro Obanai",
-      "Obanai",
-      "Iguro"
-    ]
-  },
-  "gyomei-himejima": {
-    "name": "Gyomei Himejima",
-    "aliases": [
-      "Himejima Gyomei",
-      "Gyomei",
-      "Himejima"
-    ]
-  },
-  "sakonji-urokodaki": {
-    "name": "Sakonji Urokodaki",
-    "aliases": [
-      "Urokodaki Sakonji",
-      "Sakonji",
-      "Urokodaki"
-    ]
-  },
-  "jigoro-kuwajima": {
-    "name": "Jigoro Kuwajima",
-    "aliases": [
-      "Kuwajima Jigoro",
-      "Jigoro",
-      "Kuwajima"
-    ]
-  },
-  "kanae-kocho": {
-    "name": "Kanae Kocho",
-    "aliases": [
-      "Kocho Kanae",
-      "Kanae"
-    ]
-  },
-  "shinjuro-rengoku": {
-    "name": "Shinjuro Rengoku",
-    "aliases": [
-      "Rengoku Shinjuro",
-      "Shinjuro"
-    ]
-  },
-  "water-breathing": {
-    "name": "Water",
-    "aliases": [
-      "Water Breathing",
-      "Breath of Water"
-    ]
-  },
-  "sun-breathing": {
-    "name": "Sun",
-    "aliases": [
-      "Sun Breathing",
-      "Breath of Sun"
-    ]
-  },
-  "thunder-breathing": {
-    "name": "Thunder",
-    "aliases": [
-      "Thunder Breathing",
-      "Breath of Thunder"
-    ]
-  },
-  "flame-breathing": {
-    "name": "Flame",
-    "aliases": [
-      "Flame Breathing",
-      "Breath of Flame"
-    ]
-  },
-  "beast-breathing": {
-    "name": "Beast",
-    "aliases": [
-      "Beast Breathing",
-      "Breath of Beast"
-    ]
-  },
-  "mist-breathing": {
-    "name": "Mist",
-    "aliases": [
-      "Mist Breathing",
-      "Breath of Mist"
-    ]
-  },
-  "love-breathing": {
-    "name": "Love",
-    "aliases": [
-      "Love Breathing",
-      "Breath of Love"
-    ]
-  },
-  "sound-breathing": {
-    "name": "Sound",
-    "aliases": [
-      "Sound Breathing",
-      "Breath of Sound"
-    ]
-  },
-  "serpent-breathing": {
-    "name": "Serpent",
-    "aliases": [
-      "Serpent Breathing",
-      "Breath of Serpent"
-    ]
-  },
-  "stone-breathing": {
-    "name": "Stone",
-    "aliases": [
-      "Stone Breathing",
-      "Breath of Stone"
-    ]
-  },
-  "wind-breathing": {
-    "name": "Wind",
-    "aliases": [
-      "Wind Breathing",
-      "Breath of Wind"
-    ]
-  },
-  "flower-breathing": {
-    "name": "Flower",
-    "aliases": [
-      "Flower Breathing",
-      "Breath of Flower"
-    ]
-  },
-  "insect-breathing": {
-    "name": "Insect",
-    "aliases": [
-      "Insect Breathing",
-      "Breath of Insect"
-    ]
-  },
-  "moon-breathing": {
-    "name": "Moon",
-    "aliases": [
-      "Moon Breathing",
-      "Breath of Moon"
-    ]
-  },
-  "demon-slayer-tanjirou-kamado": {
-    "name": "Tanjirou Kamado",
-    "aliases": []
-  },
-  "demon-slayer-kyoujurou-rengoku": {
-    "name": "Kyoujurou Rengoku",
-    "aliases": []
-  },
-  "demon-slayer-shinobu-kochou": {
-    "name": "Shinobu Kochou",
-    "aliases": []
-  },
-  "demon-slayer-giyuu-tomioka": {
-    "name": "Giyuu Tomioka",
-    "aliases": []
-  },
-  "demon-slayer-muichirou-tokitou": {
-    "name": "Muichirou Tokitou",
-    "aliases": []
-  },
-  "demon-slayer-tatsu": {
-    "name": "Tatsu",
-    "aliases": []
-  },
-  "demon-slayer-yoriichi-tsugikuni": {
-    "name": "Yoriichi Tsugikuni",
-    "aliases": []
-  },
-  "demon-slayer-douma": {
-    "name": "Douma",
-    "aliases": []
-  },
-  "demon-slayer-kokushibou": {
-    "name": "Kokushibou",
-    "aliases": []
-  },
-  "demon-slayer-sabito": {
-    "name": "Sabito",
-    "aliases": []
-  },
-  "demon-slayer-gyoumei-himejima": {
-    "name": "Gyoumei Himejima",
-    "aliases": []
-  },
-  "demon-slayer-gyuutarou": {
-    "name": "Gyuutarou",
-    "aliases": []
-  },
-  "demon-slayer-enmu": {
-    "name": "Enmu",
-    "aliases": []
-  },
-  "demon-slayer-aizetsu": {
-    "name": "Aizetsu",
     "aliases": []
   },
   "demon-slayer-alerting-swordsmith": {
@@ -354,6 +26,13 @@
   "demon-slayer-averse-fiance": {
     "name": "Averse Fiance",
     "aliases": []
+  },
+  "beast-breathing": {
+    "name": "Beast",
+    "aliases": [
+      "Beast Breathing",
+      "Breath of Beast"
+    ]
   },
   "demon-slayer-blind-retainer": {
     "name": "Blind Retainer",
@@ -387,12 +66,24 @@
     "name": "Confused Conductor",
     "aliases": []
   },
+  "daki": {
+    "name": "Daki",
+    "aliases": []
+  },
+  "demon-slayer-douma": {
+    "name": "Douma",
+    "aliases": []
+  },
   "demon-slayer-douma-s-retainer": {
     "name": "Douma's Retainer",
     "aliases": []
   },
   "demon-slayer-eldest-sister-spider-demon": {
     "name": "Eldest Sister Spider Demon",
+    "aliases": []
+  },
+  "demon-slayer-enmu": {
+    "name": "Enmu",
     "aliases": []
   },
   "demon-slayer-female-kakushi": {
@@ -407,8 +98,42 @@
     "name": "Feudal Lord",
     "aliases": []
   },
+  "flame-breathing": {
+    "name": "Flame",
+    "aliases": [
+      "Breath of Flame",
+      "Flame Breathing"
+    ]
+  },
+  "flower-breathing": {
+    "name": "Flower",
+    "aliases": [
+      "Breath of Flower",
+      "Flower Breathing"
+    ]
+  },
   "demon-slayer-fuku": {
     "name": "Fuku",
+    "aliases": []
+  },
+  "genya-shinazugawa": {
+    "name": "Genya Shinazugawa",
+    "aliases": [
+      "Genya",
+      "Shinazugawa",
+      "Shinazugawa Genya"
+    ]
+  },
+  "giyu-tomioka": {
+    "name": "Giyu Tomioka",
+    "aliases": [
+      "Giyu",
+      "Tomioka",
+      "Tomioka Giyu"
+    ]
+  },
+  "demon-slayer-giyuu-tomioka": {
+    "name": "Giyuu Tomioka",
     "aliases": []
   },
   "demon-slayer-gotou": {
@@ -417,6 +142,26 @@
   },
   "demon-slayer-gyokko": {
     "name": "Gyokko",
+    "aliases": []
+  },
+  "gyomei-himejima": {
+    "name": "Gyomei Himejima",
+    "aliases": [
+      "Gyomei",
+      "Himejima",
+      "Himejima Gyomei"
+    ]
+  },
+  "demon-slayer-gyoumei-himejima": {
+    "name": "Gyoumei Himejima",
+    "aliases": []
+  },
+  "gyutaro": {
+    "name": "Gyutaro",
+    "aliases": []
+  },
+  "demon-slayer-gyuutarou": {
+    "name": "Gyuutarou",
     "aliases": []
   },
   "demon-slayer-hanako-kamado": {
@@ -459,6 +204,37 @@
     "name": "Horned Demon",
     "aliases": []
   },
+  "hotaru-haganezuka": {
+    "name": "Hotaru Haganezuka",
+    "aliases": [
+      "Haganezuka",
+      "Haganezuka Hotaru",
+      "Hotaru"
+    ]
+  },
+  "inosuke-hashibira": {
+    "name": "Inosuke Hashibira",
+    "aliases": [
+      "Hashibira",
+      "Hashibira Inosuke",
+      "Inosuke"
+    ]
+  },
+  "insect-breathing": {
+    "name": "Insect",
+    "aliases": [
+      "Breath of Insect",
+      "Insect Breathing"
+    ]
+  },
+  "jigoro-kuwajima": {
+    "name": "Jigoro Kuwajima",
+    "aliases": [
+      "Jigoro",
+      "Kuwajima",
+      "Kuwajima Jigoro"
+    ]
+  },
   "demon-slayer-jigorou-kuwajima": {
     "name": "Jigorou Kuwajima",
     "aliases": []
@@ -475,6 +251,13 @@
     "name": "Kamanue",
     "aliases": []
   },
+  "kanae-kocho": {
+    "name": "Kanae Kocho",
+    "aliases": [
+      "Kanae",
+      "Kocho Kanae"
+    ]
+  },
   "demon-slayer-kanae-kochou": {
     "name": "Kanae Kochou",
     "aliases": []
@@ -482,6 +265,14 @@
   "demon-slayer-kaname": {
     "name": "Kaname",
     "aliases": []
+  },
+  "kanao-tsuyuri": {
+    "name": "Kanao Tsuyuri",
+    "aliases": [
+      "Kanao",
+      "Tsuyuri",
+      "Tsuyuri Kanao"
+    ]
   },
   "demon-slayer-kanata-ubuyashiki": {
     "name": "Kanata Ubuyashiki",
@@ -519,6 +310,10 @@
     "name": "Koinatsu",
     "aliases": []
   },
+  "demon-slayer-kokushibou": {
+    "name": "Kokushibou",
+    "aliases": []
+  },
   "demon-slayer-kotetsu": {
     "name": "Kotetsu",
     "aliases": []
@@ -543,6 +338,13 @@
     "name": "Kyogoku House Master",
     "aliases": []
   },
+  "kyojuro-rengoku": {
+    "name": "Kyojuro Rengoku",
+    "aliases": [
+      "Kyojuro",
+      "Rengoku Kyojuro"
+    ]
+  },
   "demon-slayer-kyougai": {
     "name": "Kyougai",
     "aliases": []
@@ -551,9 +353,20 @@
     "name": "Kyougo Shinazugawa",
     "aliases": []
   },
+  "demon-slayer-kyoujurou-rengoku": {
+    "name": "Kyoujurou Rengoku",
+    "aliases": []
+  },
   "demon-slayer-lecherous-tourist": {
     "name": "Lecherous Tourist",
     "aliases": []
+  },
+  "love-breathing": {
+    "name": "Love",
+    "aliases": [
+      "Breath of Love",
+      "Love Breathing"
+    ]
   },
   "demon-slayer-maid": {
     "name": "Maid",
@@ -579,9 +392,31 @@
     "name": "Matsuemon Tennouji",
     "aliases": []
   },
+  "mist-breathing": {
+    "name": "Mist",
+    "aliases": [
+      "Breath of Mist",
+      "Mist Breathing"
+    ]
+  },
+  "mitsuri-kanroji": {
+    "name": "Mitsuri Kanroji",
+    "aliases": [
+      "Kanroji",
+      "Kanroji Mitsuri",
+      "Mitsuri"
+    ]
+  },
   "demon-slayer-mitsuri-s-kakushi": {
     "name": "Mitsuri's Kakushi",
     "aliases": []
+  },
+  "moon-breathing": {
+    "name": "Moon",
+    "aliases": [
+      "Breath of Moon",
+      "Moon Breathing"
+    ]
   },
   "demon-slayer-mugen-conductor": {
     "name": "Mugen Conductor",
@@ -591,9 +426,33 @@
     "name": "Mugen Engineer",
     "aliases": []
   },
+  "muichiro-tokito": {
+    "name": "Muichiro Tokito",
+    "aliases": [
+      "Muichiro",
+      "Tokito",
+      "Tokito Muichiro"
+    ]
+  },
+  "demon-slayer-muichirou-tokitou": {
+    "name": "Muichirou Tokitou",
+    "aliases": []
+  },
   "demon-slayer-mukago": {
     "name": "Mukago",
     "aliases": []
+  },
+  "murata": {
+    "name": "Murata",
+    "aliases": []
+  },
+  "muzan-kibutsuji": {
+    "name": "Muzan Kibutsuji",
+    "aliases": [
+      "Kibutsuji",
+      "Kibutsuji Muzan",
+      "Muzan"
+    ]
   },
   "demon-slayer-naho-takada": {
     "name": "Naho Takada",
@@ -603,9 +462,24 @@
     "name": "Nakime",
     "aliases": []
   },
+  "nezuko-kamado": {
+    "name": "Nezuko Kamado",
+    "aliases": [
+      "Kamado Nezuko",
+      "Nezuko"
+    ]
+  },
   "demon-slayer-nichika-ubuyashiki": {
     "name": "Nichika Ubuyashiki",
     "aliases": []
+  },
+  "obanai-iguro": {
+    "name": "Obanai Iguro",
+    "aliases": [
+      "Iguro",
+      "Iguro Obanai",
+      "Obanai"
+    ]
   },
   "demon-slayer-older-brother-spider-demon": {
     "name": "Older Brother Spider Demon",
@@ -655,13 +529,37 @@
     "name": "Rokuta Kamado",
     "aliases": []
   },
+  "rui": {
+    "name": "Rui",
+    "aliases": []
+  },
   "demon-slayer-ruka-rengoku": {
     "name": "Ruka Rengoku",
+    "aliases": []
+  },
+  "demon-slayer-sabito": {
+    "name": "Sabito",
     "aliases": []
   },
   "demon-slayer-saburo": {
     "name": "Saburo",
     "aliases": []
+  },
+  "sakonji-urokodaki": {
+    "name": "Sakonji Urokodaki",
+    "aliases": [
+      "Sakonji",
+      "Urokodaki",
+      "Urokodaki Sakonji"
+    ]
+  },
+  "sanemi-shinazugawa": {
+    "name": "Sanemi Shinazugawa",
+    "aliases": [
+      "Sanemi",
+      "Shinazugawa",
+      "Shinazugawa Sanemi"
+    ]
   },
   "demon-slayer-sekido": {
     "name": "Sekido",
@@ -671,12 +569,37 @@
     "name": "Senjurou Rengoku",
     "aliases": []
   },
+  "serpent-breathing": {
+    "name": "Serpent",
+    "aliases": [
+      "Breath of Serpent",
+      "Serpent Breathing"
+    ]
+  },
   "demon-slayer-shigeru-kamado": {
     "name": "Shigeru Kamado",
     "aliases": []
   },
+  "shinjuro-rengoku": {
+    "name": "Shinjuro Rengoku",
+    "aliases": [
+      "Rengoku Shinjuro",
+      "Shinjuro"
+    ]
+  },
   "demon-slayer-shinjurou-rengoku": {
     "name": "Shinjurou Rengoku",
+    "aliases": []
+  },
+  "shinobu-kocho": {
+    "name": "Shinobu Kocho",
+    "aliases": [
+      "Kocho Shinobu",
+      "Shinobu"
+    ]
+  },
+  "demon-slayer-shinobu-kochou": {
+    "name": "Shinobu Kochou",
     "aliases": []
   },
   "demon-slayer-shizu-shinazugawa": {
@@ -695,6 +618,20 @@
     "name": "Slasher",
     "aliases": []
   },
+  "sound-breathing": {
+    "name": "Sound",
+    "aliases": [
+      "Breath of Sound",
+      "Sound Breathing"
+    ]
+  },
+  "stone-breathing": {
+    "name": "Stone",
+    "aliases": [
+      "Breath of Stone",
+      "Stone Breathing"
+    ]
+  },
   "demon-slayer-suma": {
     "name": "Suma",
     "aliases": []
@@ -710,6 +647,13 @@
   "demon-slayer-sumiyoshi": {
     "name": "Sumiyoshi",
     "aliases": []
+  },
+  "sun-breathing": {
+    "name": "Sun",
+    "aliases": [
+      "Breath of Sun",
+      "Sun Breathing"
+    ]
   },
   "demon-slayer-susamaru": {
     "name": "Susamaru",
@@ -735,8 +679,23 @@
     "name": "Tamayo",
     "aliases": []
   },
+  "tanjiro-kamado": {
+    "name": "Tanjiro Kamado",
+    "aliases": [
+      "Kamado Tanjiro",
+      "Tanjiro"
+    ]
+  },
+  "demon-slayer-tanjirou-kamado": {
+    "name": "Tanjirou Kamado",
+    "aliases": []
+  },
   "demon-slayer-tanjuurou-kamado": {
     "name": "Tanjuurou Kamado",
+    "aliases": []
+  },
+  "demon-slayer-tatsu": {
+    "name": "Tatsu",
     "aliases": []
   },
   "demon-slayer-tecchin-tecchikawahara": {
@@ -750,6 +709,14 @@
   "demon-slayer-temple-demon": {
     "name": "Temple Demon",
     "aliases": []
+  },
+  "tengen-uzui": {
+    "name": "Tengen Uzui",
+    "aliases": [
+      "Tengen",
+      "Uzui",
+      "Uzui Tengen"
+    ]
   },
   "demon-slayer-teruko": {
     "name": "Teruko",
@@ -766,6 +733,13 @@
   "demon-slayer-tetsuido": {
     "name": "Tetsuido",
     "aliases": []
+  },
+  "thunder-breathing": {
+    "name": "Thunder",
+    "aliases": [
+      "Breath of Thunder",
+      "Thunder Breathing"
+    ]
   },
   "demon-slayer-tokie": {
     "name": "Tokie",
@@ -807,6 +781,20 @@
     "name": "Wakuraba",
     "aliases": []
   },
+  "water-breathing": {
+    "name": "Water",
+    "aliases": [
+      "Breath of Water",
+      "Water Breathing"
+    ]
+  },
+  "wind-breathing": {
+    "name": "Wind",
+    "aliases": [
+      "Breath of Wind",
+      "Wind Breathing"
+    ]
+  },
   "demon-slayer-ya-chan": {
     "name": "Ya-chan",
     "aliases": []
@@ -827,6 +815,10 @@
     "name": "Yellow-Robed Courtesan",
     "aliases": []
   },
+  "demon-slayer-yoriichi-tsugikuni": {
+    "name": "Yoriichi Tsugikuni",
+    "aliases": []
+  },
   "demon-slayer-young-engineer": {
     "name": "Young Engineer",
     "aliases": []
@@ -838,6 +830,14 @@
   "demon-slayer-yuuichirou-tokitou": {
     "name": "Yuuichirou Tokitou",
     "aliases": []
+  },
+  "zenitsu-agatsuma": {
+    "name": "Zenitsu Agatsuma",
+    "aliases": [
+      "Agatsuma",
+      "Agatsuma Zenitsu",
+      "Zenitsu"
+    ]
   },
   "demon-slayer-zohakuten": {
     "name": "Zohakuten",

@@ -1,46 +1,26 @@
 {
-  "your-lie-in-april-kaori-miyazono": {
-    "name": "Kaori Miyazono",
-    "aliases": []
-  },
-  "your-lie-in-april-kousei-arima": {
-    "name": "Kousei Arima",
-    "aliases": []
-  },
-  "your-lie-in-april-tsubaki-sawabe": {
-    "name": "Tsubaki Sawabe",
-    "aliases": []
-  },
-  "your-lie-in-april-ryouta-watari": {
-    "name": "Ryouta Watari",
+  "your-lie-in-april-akira-takayanagi": {
+    "name": "Akira Takayanagi",
     "aliases": []
   },
   "your-lie-in-april-emi-igawa": {
     "name": "Emi Igawa",
     "aliases": []
   },
-  "your-lie-in-april-nagi-aiza": {
-    "name": "Nagi Aiza",
-    "aliases": []
-  },
-  "your-lie-in-april-takeshi-aiza": {
-    "name": "Takeshi Aiza",
-    "aliases": []
-  },
-  "your-lie-in-april-saki-arima": {
-    "name": "Saki Arima",
-    "aliases": []
-  },
-  "your-lie-in-april-junzou-ibata": {
-    "name": "Junzou Ibata",
+  "your-lie-in-april-hiroko-seto": {
+    "name": "Hiroko Seto",
     "aliases": []
   },
   "your-lie-in-april-izumi": {
     "name": "Izumi",
     "aliases": []
   },
-  "your-lie-in-april-nao-kashiwagi": {
-    "name": "Nao Kashiwagi",
+  "your-lie-in-april-junzou-ibata": {
+    "name": "Junzou Ibata",
+    "aliases": []
+  },
+  "your-lie-in-april-kaori-miyazono": {
+    "name": "Kaori Miyazono",
     "aliases": []
   },
   "your-lie-in-april-kazama": {
@@ -51,60 +31,56 @@
     "name": "Keiko",
     "aliases": []
   },
+  "your-lie-in-april-koharu-seto": {
+    "name": "Koharu Seto",
+    "aliases": []
+  },
   "your-lie-in-april-komugi": {
     "name": "Komugi",
     "aliases": []
   },
-  "your-lie-in-april-megu": {
-    "name": "Megu",
-    "aliases": []
-  },
-  "your-lie-in-april-toshiya-miike": {
-    "name": "Toshiya Miike",
-    "aliases": []
-  },
-  "your-lie-in-april-ryouko-miyazono": {
-    "name": "Ryouko Miyazono",
-    "aliases": []
-  },
-  "your-lie-in-april-yoshiyuki-miyazono": {
-    "name": "Yoshiyuki Miyazono",
-    "aliases": []
-  },
-  "your-lie-in-april-nashida": {
-    "name": "Nashida",
-    "aliases": []
-  },
-  "your-lie-in-april-yuriko-ochiai": {
-    "name": "Yuriko Ochiai",
+  "your-lie-in-april-kousei-arima": {
+    "name": "Kousei Arima",
     "aliases": []
   },
   "your-lie-in-april-kousuke-oka": {
     "name": "Kousuke Oka",
     "aliases": []
   },
+  "your-lie-in-april-megu": {
+    "name": "Megu",
+    "aliases": []
+  },
+  "your-lie-in-april-nagi-aiza": {
+    "name": "Nagi Aiza",
+    "aliases": []
+  },
+  "your-lie-in-april-nao-kashiwagi": {
+    "name": "Nao Kashiwagi",
+    "aliases": []
+  },
+  "your-lie-in-april-nashida": {
+    "name": "Nashida",
+    "aliases": []
+  },
+  "your-lie-in-april-ryouko-miyazono": {
+    "name": "Ryouko Miyazono",
+    "aliases": []
+  },
+  "your-lie-in-april-ryouta-watari": {
+    "name": "Ryouta Watari",
+    "aliases": []
+  },
   "your-lie-in-april-saitou": {
     "name": "Saitou",
     "aliases": []
   },
+  "your-lie-in-april-saki-arima": {
+    "name": "Saki Arima",
+    "aliases": []
+  },
   "your-lie-in-april-satsuki": {
     "name": "Satsuki",
-    "aliases": []
-  },
-  "your-lie-in-april-hiroko-seto": {
-    "name": "Hiroko Seto",
-    "aliases": []
-  },
-  "your-lie-in-april-koharu-seto": {
-    "name": "Koharu Seto",
-    "aliases": []
-  },
-  "your-lie-in-april-akira-takayanagi": {
-    "name": "Akira Takayanagi",
-    "aliases": []
-  },
-  "your-lie-in-april-takahiko-arima": {
-    "name": "Takahiko Arima",
     "aliases": []
   },
   "your-lie-in-april-sawa": {
@@ -113,6 +89,30 @@
   },
   "your-lie-in-april-setsuko": {
     "name": "Setsuko",
+    "aliases": []
+  },
+  "your-lie-in-april-takahiko-arima": {
+    "name": "Takahiko Arima",
+    "aliases": []
+  },
+  "your-lie-in-april-takeshi-aiza": {
+    "name": "Takeshi Aiza",
+    "aliases": []
+  },
+  "your-lie-in-april-toshiya-miike": {
+    "name": "Toshiya Miike",
+    "aliases": []
+  },
+  "your-lie-in-april-tsubaki-sawabe": {
+    "name": "Tsubaki Sawabe",
+    "aliases": []
+  },
+  "your-lie-in-april-yoshiyuki-miyazono": {
+    "name": "Yoshiyuki Miyazono",
+    "aliases": []
+  },
+  "your-lie-in-april-yuriko-ochiai": {
+    "name": "Yuriko Ochiai",
     "aliases": []
   }
 }

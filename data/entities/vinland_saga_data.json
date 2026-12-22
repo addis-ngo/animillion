@@ -1,52 +1,4 @@
 {
-  "thorfinn": {
-    "name": "Thorfinn",
-    "aliases": []
-  },
-  "askeladd": {
-    "name": "Askeladd",
-    "aliases": []
-  },
-  "thors": {
-    "name": "Thors",
-    "aliases": []
-  },
-  "canute": {
-    "name": "Canute",
-    "aliases": []
-  },
-  "thorkell": {
-    "name": "Thorkell",
-    "aliases": []
-  },
-  "einar": {
-    "name": "Einar",
-    "aliases": []
-  },
-  "leif-erikson": {
-    "name": "Leif Erikson",
-    "aliases": [
-      "Erikson Leif",
-      "Leif",
-      "Erikson"
-    ]
-  },
-  "bjorn": {
-    "name": "Bjorn",
-    "aliases": []
-  },
-  "arnheid": {
-    "name": "Arnheid",
-    "aliases": []
-  },
-  "snake": {
-    "name": "Snake",
-    "aliases": []
-  },
-  "vinland-saga-emma": {
-    "name": "Emma",
-    "aliases": []
-  },
   "vinland-saga-ake": {
     "name": "Ake",
     "aliases": []
@@ -59,8 +11,16 @@
     "name": "Ari",
     "aliases": []
   },
+  "arnheid": {
+    "name": "Arnheid",
+    "aliases": []
+  },
   "vinland-saga-asgeir": {
     "name": "Asgeir",
+    "aliases": []
+  },
+  "askeladd": {
+    "name": "Askeladd",
     "aliases": []
   },
   "vinland-saga-asser": {
@@ -75,6 +35,10 @@
     "name": "Badger",
     "aliases": []
   },
+  "bjorn": {
+    "name": "Bjorn",
+    "aliases": []
+  },
   "vinland-saga-bj-rn": {
     "name": "Björn",
     "aliases": []
@@ -87,12 +51,24 @@
     "name": "Bug-Eyes",
     "aliases": []
   },
+  "canute": {
+    "name": "Canute",
+    "aliases": []
+  },
   "vinland-saga-drott": {
     "name": "Drott",
     "aliases": []
   },
   "vinland-saga-ear": {
     "name": "Ear",
+    "aliases": []
+  },
+  "einar": {
+    "name": "Einar",
+    "aliases": []
+  },
+  "vinland-saga-emma": {
+    "name": "Emma",
     "aliases": []
   },
   "vinland-saga-estrid": {
@@ -159,6 +135,14 @@
     "name": "Kjallakr",
     "aliases": []
   },
+  "leif-erikson": {
+    "name": "Leif Erikson",
+    "aliases": [
+      "Erikson",
+      "Erikson Leif",
+      "Leif"
+    ]
+  },
   "vinland-saga-lizard": {
     "name": "Lizard",
     "aliases": []
@@ -203,6 +187,10 @@
     "name": "Runaway Slave",
     "aliases": []
   },
+  "snake": {
+    "name": "Snake",
+    "aliases": []
+  },
   "vinland-saga-spider": {
     "name": "Spider",
     "aliases": []
@@ -223,8 +211,20 @@
     "name": "Thora",
     "aliases": []
   },
+  "thorfinn": {
+    "name": "Thorfinn",
+    "aliases": []
+  },
   "vinland-saga-thorgil": {
     "name": "Thorgil",
+    "aliases": []
+  },
+  "thorkell": {
+    "name": "Thorkell",
+    "aliases": []
+  },
+  "thors": {
+    "name": "Thors",
     "aliases": []
   },
   "vinland-saga-tore": {

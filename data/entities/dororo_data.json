@@ -1,16 +1,4 @@
 {
-  "dororo-hyakkimaru": {
-    "name": "Hyakkimaru",
-    "aliases": []
-  },
-  "dororo-dororo": {
-    "name": "Dororo",
-    "aliases": []
-  },
-  "dororo-mio": {
-    "name": "Mio",
-    "aliases": []
-  },
   "dororo-bandai": {
     "name": "Bandai",
     "aliases": []
@@ -19,12 +7,24 @@
     "name": "Biwamaru",
     "aliases": []
   },
+  "dororo-daigo-kagemitsu": {
+    "name": "Daigo Kagemitsu",
+    "aliases": []
+  },
   "dororo-denkichi": {
     "name": "Denkichi",
     "aliases": []
   },
+  "dororo-dororo": {
+    "name": "Dororo",
+    "aliases": []
+  },
   "dororo-hibukuro": {
     "name": "Hibukuro",
+    "aliases": []
+  },
+  "dororo-hyakkimaru": {
+    "name": "Hyakkimaru",
     "aliases": []
   },
   "dororo-hyogo": {
@@ -47,10 +47,6 @@
     "name": "Jukai",
     "aliases": []
   },
-  "dororo-daigo-kagemitsu": {
-    "name": "Daigo Kagemitsu",
-    "aliases": []
-  },
   "dororo-kaname": {
     "name": "Kaname",
     "aliases": []
@@ -69,6 +65,10 @@
   },
   "dororo-midoro": {
     "name": "Midoro",
+    "aliases": []
+  },
+  "dororo-mio": {
+    "name": "Mio",
     "aliases": []
   },
   "dororo-munetsuna": {

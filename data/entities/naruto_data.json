@@ -1,482 +1,4 @@
 {
-  "naruto-uzumaki": {
-    "name": "Naruto Uzumaki",
-    "aliases": [
-      "Uzumaki Naruto",
-      "Naruto",
-      "Uzumaki"
-    ]
-  },
-  "sasuke-uchiha": {
-    "name": "Sasuke Uchiha",
-    "aliases": [
-      "Uchiha Sasuke",
-      "Sasuke"
-    ]
-  },
-  "kakashi-hatake": {
-    "name": "Kakashi Hatake",
-    "aliases": [
-      "Hatake Kakashi",
-      "Kakashi",
-      "Hatake"
-    ]
-  },
-  "sakura-haruno": {
-    "name": "Sakura Haruno",
-    "aliases": [
-      "Haruno Sakura",
-      "Sakura",
-      "Haruno"
-    ]
-  },
-  "rock-lee": {
-    "name": "Rock Lee",
-    "aliases": [
-      "Lee Rock",
-      "Rock",
-      "Lee"
-    ]
-  },
-  "shikamaru-nara": {
-    "name": "Shikamaru Nara",
-    "aliases": [
-      "Nara Shikamaru",
-      "Shikamaru",
-      "Nara"
-    ]
-  },
-  "shino-aburame": {
-    "name": "Shino Aburame",
-    "aliases": [
-      "Aburame Shino",
-      "Shino",
-      "Aburame"
-    ]
-  },
-  "anko-mitarashi": {
-    "name": "Anko Mitarashi",
-    "aliases": [
-      "Mitarashi Anko",
-      "Anko",
-      "Mitarashi"
-    ]
-  },
-  "genma-shiranui": {
-    "name": "Genma Shiranui",
-    "aliases": [
-      "Shiranui Genma",
-      "Genma",
-      "Shiranui"
-    ]
-  },
-  "hayate-gekko": {
-    "name": "Hayate Gekko",
-    "aliases": [
-      "Gekko Hayate",
-      "Hayate",
-      "Gekko"
-    ]
-  },
-  "itachi-uchiha": {
-    "name": "Itachi Uchiha",
-    "aliases": [
-      "Uchiha Itachi",
-      "Itachi"
-    ]
-  },
-  "pain": {
-    "name": "Pain",
-    "aliases": []
-  },
-  "obito-uchiha": {
-    "name": "Obito Uchiha",
-    "aliases": [
-      "Uchiha Obito",
-      "Obito"
-    ]
-  },
-  "kisame-hoshigaki": {
-    "name": "Kisame Hoshigaki",
-    "aliases": [
-      "Hoshigaki Kisame",
-      "Kisame",
-      "Hoshigaki"
-    ]
-  },
-  "deidara": {
-    "name": "Deidara",
-    "aliases": []
-  },
-  "sasori": {
-    "name": "Sasori",
-    "aliases": []
-  },
-  "konan": {
-    "name": "Konan",
-    "aliases": []
-  },
-  "hidan": {
-    "name": "Hidan",
-    "aliases": []
-  },
-  "kakuzu": {
-    "name": "Kakuzu",
-    "aliases": []
-  },
-  "zetsu": {
-    "name": "Zetsu",
-    "aliases": []
-  },
-  "orochimaru": {
-    "name": "Orochimaru",
-    "aliases": []
-  },
-  "yahiko": {
-    "name": "Yahiko",
-    "aliases": []
-  },
-  "hinata-hyuga": {
-    "name": "Hinata Hyuga",
-    "aliases": [
-      "Hyuga Hinata",
-      "Hinata"
-    ]
-  },
-  "jiraiya": {
-    "name": "Jiraiya",
-    "aliases": []
-  },
-  "tsunade": {
-    "name": "Tsunade",
-    "aliases": []
-  },
-  "minato-namikaze": {
-    "name": "Minato Namikaze",
-    "aliases": [
-      "Namikaze Minato",
-      "Minato",
-      "Namikaze"
-    ]
-  },
-  "madara-uchiha": {
-    "name": "Madara Uchiha",
-    "aliases": [
-      "Uchiha Madara",
-      "Madara"
-    ]
-  },
-  "gaara": {
-    "name": "Gaara",
-    "aliases": []
-  },
-  "neji-hyuga": {
-    "name": "Neji Hyuga",
-    "aliases": [
-      "Hyuga Neji",
-      "Neji"
-    ]
-  },
-  "ino-yamanaka": {
-    "name": "Ino Yamanaka",
-    "aliases": [
-      "Yamanaka Ino",
-      "Ino",
-      "Yamanaka"
-    ]
-  },
-  "kiba-inuzuka": {
-    "name": "Kiba Inuzuka",
-    "aliases": [
-      "Inuzuka Kiba",
-      "Kiba",
-      "Inuzuka"
-    ]
-  },
-  "choji-akimichi": {
-    "name": "Choji Akimichi",
-    "aliases": [
-      "Akimichi Choji",
-      "Choji",
-      "Akimichi"
-    ]
-  },
-  "rasengan": {
-    "name": "Rasengan",
-    "aliases": []
-  },
-  "shadow-clone-jutsu": {
-    "name": "Shadow Clone Jutsu",
-    "aliases": [
-      "Kage Bunshin no Jutsu"
-    ]
-  },
-  "chidori": {
-    "name": "Chidori",
-    "aliases": []
-  },
-  "amaterasu": {
-    "name": "Amaterasu",
-    "aliases": []
-  },
-  "rasenshuriken": {
-    "name": "Rasenshuriken",
-    "aliases": []
-  },
-  "tsukuyomi": {
-    "name": "Tsukuyomi",
-    "aliases": []
-  },
-  "susanoo": {
-    "name": "Susanoo",
-    "aliases": []
-  },
-  "kamui": {
-    "name": "Kamui",
-    "aliases": []
-  },
-  "lightning-blade": {
-    "name": "Lightning Blade",
-    "aliases": [
-      "Raikiri"
-    ]
-  },
-  "summoning-jutsu": {
-    "name": "Summoning Jutsu",
-    "aliases": [
-      "Kuchiyose no Jutsu"
-    ]
-  },
-  "transformation-jutsu": {
-    "name": "Transformation Jutsu",
-    "aliases": []
-  },
-  "sexy-jutsu": {
-    "name": "Sexy Jutsu",
-    "aliases": []
-  },
-  "reanimation-jutsu": {
-    "name": "Reanimation Jutsu",
-    "aliases": [
-      "Edo Tensei"
-    ]
-  },
-  "great-fireball-technique": {
-    "name": "Great Fireball Technique",
-    "aliases": [
-      "Fireball Jutsu"
-    ]
-  },
-  "hidden-mist-jutsu": {
-    "name": "Hidden Mist Jutsu",
-    "aliases": []
-  },
-  "water-prison-jutsu": {
-    "name": "Water Prison Jutsu",
-    "aliases": []
-  },
-  "konohagakure": {
-    "name": "Konohagakure",
-    "aliases": [
-      "Hidden Leaf",
-      "Leaf",
-      "Konoha",
-      "Hidden Leaf Village"
-    ]
-  },
-  "sunagakure": {
-    "name": "Sunagakure",
-    "aliases": [
-      "Hidden Sand",
-      "Sand",
-      "Suna",
-      "Hidden Sand Village"
-    ]
-  },
-  "kirigakure": {
-    "name": "Kirigakure",
-    "aliases": [
-      "Hidden Mist",
-      "Mist",
-      "Kiri",
-      "Hidden Mist Village"
-    ]
-  },
-  "kumogakure": {
-    "name": "Kumogakure",
-    "aliases": [
-      "Hidden Cloud",
-      "Cloud",
-      "Kumo",
-      "Hidden Cloud Village"
-    ]
-  },
-  "iwagakure": {
-    "name": "Iwagakure",
-    "aliases": [
-      "Hidden Stone",
-      "Stone",
-      "Iwa",
-      "Hidden Stone Village"
-    ]
-  },
-  "amegakure": {
-    "name": "Amegakure",
-    "aliases": [
-      "Hidden Rain",
-      "Rain",
-      "Ame",
-      "Hidden Rain Village"
-    ]
-  },
-  "otogakure": {
-    "name": "Otogakure",
-    "aliases": [
-      "Hidden Sound",
-      "Sound",
-      "Oto",
-      "Hidden Sound Village"
-    ]
-  },
-  "takigakure": {
-    "name": "Takigakure",
-    "aliases": [
-      "Hidden Waterfall",
-      "Waterfall",
-      "Taki",
-      "Hidden Waterfall Village"
-    ]
-  },
-  "kusagakure": {
-    "name": "Kusagakure",
-    "aliases": [
-      "Hidden Grass",
-      "Grass",
-      "Kusa",
-      "Hidden Grass Village"
-    ]
-  },
-  "yugakure": {
-    "name": "Yugakure",
-    "aliases": [
-      "Hidden Hot Water",
-      "Hidden Hot Springs",
-      "Hidden Hot Water Village",
-      "Hidden Hot Springs Village"
-    ]
-  },
-  "naruto-sora": {
-    "name": "Sora",
-    "aliases": []
-  },
-  "naruto-shin": {
-    "name": "Shin",
-    "aliases": []
-  },
-  "naruto-shisui-uchiha": {
-    "name": "Shisui Uchiha",
-    "aliases": []
-  },
-  "naruto-shion": {
-    "name": "Shion",
-    "aliases": []
-  },
-  "naruto-ebisu": {
-    "name": "Ebisu",
-    "aliases": []
-  },
-  "naruto-tobirama-senju": {
-    "name": "Tobirama Senju",
-    "aliases": []
-  },
-  "naruto-hashirama-senju": {
-    "name": "Hashirama Senju",
-    "aliases": []
-  },
-  "naruto-suika": {
-    "name": "Suika",
-    "aliases": []
-  },
-  "naruto-miroku": {
-    "name": "Miroku",
-    "aliases": []
-  },
-  "naruto-killer-bee": {
-    "name": "Killer Bee",
-    "aliases": []
-  },
-  "naruto-narrator": {
-    "name": "Narrator",
-    "aliases": []
-  },
-  "naruto-hina": {
-    "name": "Hina",
-    "aliases": []
-  },
-  "naruto-setsuna": {
-    "name": "Setsuna",
-    "aliases": []
-  },
-  "naruto-chiyo": {
-    "name": "Chiyo",
-    "aliases": []
-  },
-  "naruto-kimimaro": {
-    "name": "Kimimaro",
-    "aliases": []
-  },
-  "naruto-yuudachi": {
-    "name": "Yuudachi",
-    "aliases": []
-  },
-  "naruto-tora": {
-    "name": "Tora",
-    "aliases": []
-  },
-  "naruto-mifune": {
-    "name": "Mifune",
-    "aliases": []
-  },
-  "naruto-toki": {
-    "name": "Toki",
-    "aliases": []
-  },
-  "naruto-haruna": {
-    "name": "Haruna",
-    "aliases": []
-  },
-  "naruto-konohamaru-sarutobi": {
-    "name": "Konohamaru Sarutobi",
-    "aliases": []
-  },
-  "naruto-benten": {
-    "name": "Benten",
-    "aliases": []
-  },
-  "naruto-ran": {
-    "name": "Ran",
-    "aliases": []
-  },
-  "naruto-karura": {
-    "name": "Karura",
-    "aliases": []
-  },
-  "naruto-leo": {
-    "name": "Leo",
-    "aliases": []
-  },
-  "naruto-kagari": {
-    "name": "Kagari",
-    "aliases": []
-  },
-  "naruto-teuchi": {
-    "name": "Teuchi",
-    "aliases": []
-  },
-  "naruto-oboro": {
-    "name": "Oboro",
-    "aliases": []
-  },
   "naruto-a-first-raikage": {
     "name": "A (First Raikage)",
     "aliases": []
@@ -513,6 +35,10 @@
     "name": "Akahoshi",
     "aliases": []
   },
+  "naruto-akamaru": {
+    "name": "Akamaru",
+    "aliases": []
+  },
   "naruto-akane": {
     "name": "Akane",
     "aliases": []
@@ -537,6 +63,19 @@
     "name": "Amaru",
     "aliases": []
   },
+  "amaterasu": {
+    "name": "Amaterasu",
+    "aliases": []
+  },
+  "amegakure": {
+    "name": "Amegakure",
+    "aliases": [
+      "Ame",
+      "Hidden Rain",
+      "Hidden Rain Village",
+      "Rain"
+    ]
+  },
   "naruto-ameno": {
     "name": "Ameno",
     "aliases": []
@@ -548,6 +87,14 @@
   "naruto-ami": {
     "name": "Ami",
     "aliases": []
+  },
+  "anko-mitarashi": {
+    "name": "Anko Mitarashi",
+    "aliases": [
+      "Anko",
+      "Mitarashi",
+      "Mitarashi Anko"
+    ]
   },
   "naruto-aoba-yamashiro": {
     "name": "Aoba Yamashiro",
@@ -567,6 +114,10 @@
   },
   "naruto-ashura-ootsutsuki": {
     "name": "Ashura Ootsutsuki",
+    "aliases": []
+  },
+  "naruto-asuma-sarutobi": {
+    "name": "Asuma Sarutobi",
     "aliases": []
   },
   "naruto-atsui": {
@@ -613,6 +164,10 @@
     "name": "Bekkou",
     "aliases": []
   },
+  "naruto-benten": {
+    "name": "Benten",
+    "aliases": []
+  },
   "naruto-bisuke": {
     "name": "Bisuke",
     "aliases": []
@@ -641,6 +196,10 @@
     "name": "Chen",
     "aliases": []
   },
+  "chidori": {
+    "name": "Chidori",
+    "aliases": []
+  },
   "naruto-chikara": {
     "name": "Chikara",
     "aliases": []
@@ -656,6 +215,18 @@
   "naruto-chishima": {
     "name": "Chishima",
     "aliases": []
+  },
+  "naruto-chiyo": {
+    "name": "Chiyo",
+    "aliases": []
+  },
+  "choji-akimichi": {
+    "name": "Choji Akimichi",
+    "aliases": [
+      "Akimichi",
+      "Akimichi Choji",
+      "Choji"
+    ]
   },
   "naruto-chouhan": {
     "name": "Chouhan",
@@ -713,6 +284,10 @@
     "name": "Darui",
     "aliases": []
   },
+  "deidara": {
+    "name": "Deidara",
+    "aliases": []
+  },
   "naruto-dengaku": {
     "name": "Dengaku",
     "aliases": []
@@ -739,6 +314,10 @@
   },
   "naruto-dotou-kazahana": {
     "name": "Dotou Kazahana",
+    "aliases": []
+  },
+  "naruto-ebisu": {
+    "name": "Ebisu",
     "aliases": []
   },
   "naruto-ebizou": {
@@ -849,6 +428,10 @@
     "name": "Fuzz",
     "aliases": []
   },
+  "gaara": {
+    "name": "Gaara",
+    "aliases": []
+  },
   "naruto-gamabunta": {
     "name": "Gamabunta",
     "aliases": []
@@ -909,6 +492,14 @@
     "name": "Gengo",
     "aliases": []
   },
+  "genma-shiranui": {
+    "name": "Genma Shiranui",
+    "aliases": [
+      "Genma",
+      "Shiranui",
+      "Shiranui Genma"
+    ]
+  },
   "naruto-genno": {
     "name": "Genno",
     "aliases": []
@@ -953,12 +544,22 @@
     "name": "Gozu",
     "aliases": []
   },
+  "great-fireball-technique": {
+    "name": "Great Fireball Technique",
+    "aliases": [
+      "Fireball Jutsu"
+    ]
+  },
   "naruto-guren": {
     "name": "Guren",
     "aliases": []
   },
   "naruto-guruko": {
     "name": "Guruko",
+    "aliases": []
+  },
+  "naruto-guy-might": {
+    "name": "Guy Might",
     "aliases": []
   },
   "naruto-gyuuki": {
@@ -971,6 +572,10 @@
   },
   "naruto-hakkaku": {
     "name": "Hakkaku",
+    "aliases": []
+  },
+  "naruto-haku": {
+    "name": "Haku",
     "aliases": []
   },
   "naruto-hamura-ootsutsuki": {
@@ -1001,13 +606,29 @@
     "name": "Hanzou",
     "aliases": []
   },
+  "naruto-haruna": {
+    "name": "Haruna",
+    "aliases": []
+  },
   "naruto-harusame": {
     "name": "Harusame",
+    "aliases": []
+  },
+  "naruto-hashirama-senju": {
+    "name": "Hashirama Senju",
     "aliases": []
   },
   "naruto-hayama-shirakumo": {
     "name": "Hayama Shirakumo",
     "aliases": []
+  },
+  "hayate-gekko": {
+    "name": "Hayate Gekko",
+    "aliases": [
+      "Gekko",
+      "Gekko Hayate",
+      "Hayate"
+    ]
   },
   "naruto-hayate-gekkou": {
     "name": "Hayate Gekkou",
@@ -1025,8 +646,31 @@
     "name": "Hibachi",
     "aliases": []
   },
+  "hidan": {
+    "name": "Hidan",
+    "aliases": []
+  },
+  "hidden-mist-jutsu": {
+    "name": "Hidden Mist Jutsu",
+    "aliases": []
+  },
   "naruto-himushi": {
     "name": "Himushi",
+    "aliases": []
+  },
+  "naruto-hina": {
+    "name": "Hina",
+    "aliases": []
+  },
+  "hinata-hyuga": {
+    "name": "Hinata Hyuga",
+    "aliases": [
+      "Hinata",
+      "Hyuga Hinata"
+    ]
+  },
+  "naruto-hinata-hyuuga": {
+    "name": "Hinata Hyuuga",
     "aliases": []
   },
   "naruto-hinoe": {
@@ -1137,12 +781,24 @@
     "name": "Indra Ootsutsuki",
     "aliases": []
   },
+  "ino-yamanaka": {
+    "name": "Ino Yamanaka",
+    "aliases": [
+      "Ino",
+      "Yamanaka",
+      "Yamanaka Ino"
+    ]
+  },
   "naruto-inoichi-yamanaka": {
     "name": "Inoichi Yamanaka",
     "aliases": []
   },
   "naruto-iou": {
     "name": "Iou",
+    "aliases": []
+  },
+  "naruto-iruka-umino": {
+    "name": "Iruka Umino",
     "aliases": []
   },
   "naruto-isaribi": {
@@ -1165,6 +821,13 @@
     "name": "Isono",
     "aliases": []
   },
+  "itachi-uchiha": {
+    "name": "Itachi Uchiha",
+    "aliases": [
+      "Itachi",
+      "Uchiha Itachi"
+    ]
+  },
   "naruto-itama-senju": {
     "name": "Itama Senju",
     "aliases": []
@@ -1180,6 +843,15 @@
   "naruto-iwa-kunoichi": {
     "name": "Iwa Kunoichi",
     "aliases": []
+  },
+  "iwagakure": {
+    "name": "Iwagakure",
+    "aliases": [
+      "Hidden Stone",
+      "Hidden Stone Village",
+      "Iwa",
+      "Stone"
+    ]
   },
   "naruto-iwana-akame": {
     "name": "Iwana Akame",
@@ -1233,6 +905,10 @@
     "name": "Jinpachi Munashi",
     "aliases": []
   },
+  "jiraiya": {
+    "name": "Jiraiya",
+    "aliases": []
+  },
   "naruto-jiroubou": {
     "name": "Jiroubou",
     "aliases": []
@@ -1249,8 +925,16 @@
     "name": "Juuzou Biwa",
     "aliases": []
   },
+  "naruto-kabuto-yakushi": {
+    "name": "Kabuto Yakushi",
+    "aliases": []
+  },
   "naruto-kagami-uchiha": {
     "name": "Kagami Uchiha",
+    "aliases": []
+  },
+  "naruto-kagari": {
+    "name": "Kagari",
     "aliases": []
   },
   "naruto-kagero": {
@@ -1261,12 +945,28 @@
     "name": "Kaiza",
     "aliases": []
   },
+  "kakashi-hatake": {
+    "name": "Kakashi Hatake",
+    "aliases": [
+      "Hatake",
+      "Hatake Kakashi",
+      "Kakashi"
+    ]
+  },
   "naruto-kakkou": {
     "name": "Kakkou",
     "aliases": []
   },
+  "kakuzu": {
+    "name": "Kakuzu",
+    "aliases": []
+  },
   "naruto-kamikiri-fuuma": {
     "name": "Kamikiri Fuuma",
+    "aliases": []
+  },
+  "kamui": {
+    "name": "Kamui",
     "aliases": []
   },
   "naruto-kanabun": {
@@ -1275,6 +975,10 @@
   },
   "naruto-kandachi": {
     "name": "Kandachi",
+    "aliases": []
+  },
+  "naruto-kankurou": {
+    "name": "Kankurou",
     "aliases": []
   },
   "naruto-kanna": {
@@ -1291,6 +995,10 @@
   },
   "naruto-karui": {
     "name": "Karui",
+    "aliases": []
+  },
+  "naruto-karura": {
+    "name": "Karura",
     "aliases": []
   },
   "naruto-katazu": {
@@ -1325,6 +1033,14 @@
     "name": "Kazan",
     "aliases": []
   },
+  "kiba-inuzuka": {
+    "name": "Kiba Inuzuka",
+    "aliases": [
+      "Inuzuka",
+      "Inuzuka Kiba",
+      "Kiba"
+    ]
+  },
   "naruto-kidoumaru": {
     "name": "Kidoumaru",
     "aliases": []
@@ -1341,6 +1057,14 @@
     "name": "Kikunojou",
     "aliases": []
   },
+  "naruto-killer-bee": {
+    "name": "Killer Bee",
+    "aliases": []
+  },
+  "naruto-kimimaro": {
+    "name": "Kimimaro",
+    "aliases": []
+  },
   "naruto-kin-tsuchi": {
     "name": "Kin Tsuchi",
     "aliases": []
@@ -1352,6 +1076,23 @@
   "naruto-kiri": {
     "name": "Kiri",
     "aliases": []
+  },
+  "kirigakure": {
+    "name": "Kirigakure",
+    "aliases": [
+      "Hidden Mist",
+      "Hidden Mist Village",
+      "Kiri",
+      "Mist"
+    ]
+  },
+  "kisame-hoshigaki": {
+    "name": "Kisame Hoshigaki",
+    "aliases": [
+      "Hoshigaki",
+      "Hoshigaki Kisame",
+      "Kisame"
+    ]
   },
   "naruto-kisuke-maboroshi": {
     "name": "Kisuke Maboroshi",
@@ -1391,6 +1132,23 @@
   },
   "naruto-komushi": {
     "name": "Komushi",
+    "aliases": []
+  },
+  "konan": {
+    "name": "Konan",
+    "aliases": []
+  },
+  "konohagakure": {
+    "name": "Konohagakure",
+    "aliases": [
+      "Hidden Leaf",
+      "Hidden Leaf Village",
+      "Konoha",
+      "Leaf"
+    ]
+  },
+  "naruto-konohamaru-sarutobi": {
+    "name": "Konohamaru Sarutobi",
     "aliases": []
   },
   "naruto-korobi": {
@@ -1433,12 +1191,25 @@
     "name": "Kujaku",
     "aliases": []
   },
+  "kumogakure": {
+    "name": "Kumogakure",
+    "aliases": [
+      "Cloud",
+      "Hidden Cloud",
+      "Hidden Cloud Village",
+      "Kumo"
+    ]
+  },
   "naruto-kunihisa": {
     "name": "Kunihisa",
     "aliases": []
   },
   "naruto-kunijirou": {
     "name": "Kunijirou",
+    "aliases": []
+  },
+  "naruto-kurama": {
+    "name": "Kurama",
     "aliases": []
   },
   "naruto-kurobachi-kamizuru": {
@@ -1457,8 +1228,21 @@
     "name": "Kusabi",
     "aliases": []
   },
+  "kusagakure": {
+    "name": "Kusagakure",
+    "aliases": [
+      "Grass",
+      "Hidden Grass",
+      "Hidden Grass Village",
+      "Kusa"
+    ]
+  },
   "naruto-kushimaru-kuriarare": {
     "name": "Kushimaru Kuriarare",
+    "aliases": []
+  },
+  "naruto-kushina-uzumaki": {
+    "name": "Kushina Uzumaki",
     "aliases": []
   },
   "naruto-kusuna": {
@@ -1509,6 +1293,16 @@
     "name": "Land of Wind Daimyo",
     "aliases": []
   },
+  "naruto-leo": {
+    "name": "Leo",
+    "aliases": []
+  },
+  "lightning-blade": {
+    "name": "Lightning Blade",
+    "aliases": [
+      "Raikiri"
+    ]
+  },
   "naruto-mabui": {
     "name": "Mabui",
     "aliases": []
@@ -1516,6 +1310,13 @@
   "naruto-madam-shijimi": {
     "name": "Madam Shijimi",
     "aliases": []
+  },
+  "madara-uchiha": {
+    "name": "Madara Uchiha",
+    "aliases": [
+      "Madara",
+      "Uchiha Madara"
+    ]
   },
   "naruto-mai-kagetsu": {
     "name": "Mai Kagetsu",
@@ -1577,6 +1378,10 @@
     "name": "Midare",
     "aliases": []
   },
+  "naruto-mifune": {
+    "name": "Mifune",
+    "aliases": []
+  },
   "naruto-mii": {
     "name": "Mii",
     "aliases": []
@@ -1585,8 +1390,20 @@
     "name": "Miina",
     "aliases": []
   },
+  "minato-namikaze": {
+    "name": "Minato Namikaze",
+    "aliases": [
+      "Minato",
+      "Namikaze",
+      "Namikaze Minato"
+    ]
+  },
   "naruto-mirai-sarutobi": {
     "name": "Mirai Sarutobi",
+    "aliases": []
+  },
+  "naruto-miroku": {
+    "name": "Miroku",
     "aliases": []
   },
   "naruto-miru": {
@@ -1713,6 +1530,18 @@
     "name": "Naori Uchiha",
     "aliases": []
   },
+  "naruto-narrator": {
+    "name": "Narrator",
+    "aliases": []
+  },
+  "naruto-uzumaki": {
+    "name": "Naruto Uzumaki",
+    "aliases": [
+      "Naruto",
+      "Uzumaki",
+      "Uzumaki Naruto"
+    ]
+  },
   "naruto-natsu": {
     "name": "Natsu",
     "aliases": []
@@ -1727,6 +1556,17 @@
   },
   "naruto-nawaki": {
     "name": "Nawaki",
+    "aliases": []
+  },
+  "neji-hyuga": {
+    "name": "Neji Hyuga",
+    "aliases": [
+      "Hyuga Neji",
+      "Neji"
+    ]
+  },
+  "naruto-neji-hyuuga": {
+    "name": "Neji Hyuuga",
     "aliases": []
   },
   "naruto-nekobaa": {
@@ -1757,6 +1597,17 @@
     "name": "Nurui",
     "aliases": []
   },
+  "obito-uchiha": {
+    "name": "Obito Uchiha",
+    "aliases": [
+      "Obito",
+      "Uchiha Obito"
+    ]
+  },
+  "naruto-oboro": {
+    "name": "Oboro",
+    "aliases": []
+  },
   "naruto-okisuke": {
     "name": "Okisuke",
     "aliases": []
@@ -1769,8 +1620,25 @@
     "name": "Oowashi",
     "aliases": []
   },
+  "orochimaru": {
+    "name": "Orochimaru",
+    "aliases": []
+  },
   "naruto-osoi": {
     "name": "Osoi",
+    "aliases": []
+  },
+  "otogakure": {
+    "name": "Otogakure",
+    "aliases": [
+      "Hidden Sound",
+      "Hidden Sound Village",
+      "Oto",
+      "Sound"
+    ]
+  },
+  "pain": {
+    "name": "Pain",
     "aliases": []
   },
   "naruto-pakkun": {
@@ -1801,6 +1669,10 @@
     "name": "Raijin",
     "aliases": []
   },
+  "naruto-ran": {
+    "name": "Ran",
+    "aliases": []
+  },
   "naruto-ranka": {
     "name": "Ranka",
     "aliases": []
@@ -1813,6 +1685,20 @@
     "name": "Rasa",
     "aliases": []
   },
+  "rasengan": {
+    "name": "Rasengan",
+    "aliases": []
+  },
+  "rasenshuriken": {
+    "name": "Rasenshuriken",
+    "aliases": []
+  },
+  "reanimation-jutsu": {
+    "name": "Reanimation Jutsu",
+    "aliases": [
+      "Edo Tensei"
+    ]
+  },
   "naruto-renga": {
     "name": "Renga",
     "aliases": []
@@ -1824,6 +1710,14 @@
   "naruto-rinji": {
     "name": "Rinji",
     "aliases": []
+  },
+  "rock-lee": {
+    "name": "Rock Lee",
+    "aliases": [
+      "Lee",
+      "Lee Rock",
+      "Rock"
+    ]
   },
   "naruto-rokkaku-ryuudouin": {
     "name": "Rokkaku Ryuudouin",
@@ -1885,6 +1779,10 @@
     "name": "Sagiri",
     "aliases": []
   },
+  "naruto-sai": {
+    "name": "Sai",
+    "aliases": []
+  },
   "naruto-saiken": {
     "name": "Saiken",
     "aliases": []
@@ -1900,6 +1798,14 @@
   "naruto-sakumo-hatake": {
     "name": "Sakumo Hatake",
     "aliases": []
+  },
+  "sakura-haruno": {
+    "name": "Sakura Haruno",
+    "aliases": [
+      "Haruno",
+      "Haruno Sakura",
+      "Sakura"
+    ]
   },
   "naruto-samui": {
     "name": "Samui",
@@ -1937,6 +1843,17 @@
     "name": "Sasame Fuuma",
     "aliases": []
   },
+  "sasori": {
+    "name": "Sasori",
+    "aliases": []
+  },
+  "sasuke-uchiha": {
+    "name": "Sasuke Uchiha",
+    "aliases": [
+      "Sasuke",
+      "Uchiha Sasuke"
+    ]
+  },
   "naruto-sazanami": {
     "name": "Sazanami",
     "aliases": []
@@ -1956,6 +1873,20 @@
   "naruto-senta": {
     "name": "Senta",
     "aliases": []
+  },
+  "naruto-setsuna": {
+    "name": "Setsuna",
+    "aliases": []
+  },
+  "sexy-jutsu": {
+    "name": "Sexy Jutsu",
+    "aliases": []
+  },
+  "shadow-clone-jutsu": {
+    "name": "Shadow Clone Jutsu",
+    "aliases": [
+      "Kage Bunshin no Jutsu"
+    ]
   },
   "naruto-shamon": {
     "name": "Shamon",
@@ -1997,12 +1928,24 @@
     "name": "Shikaku Nara",
     "aliases": []
   },
+  "shikamaru-nara": {
+    "name": "Shikamaru Nara",
+    "aliases": [
+      "Nara",
+      "Nara Shikamaru",
+      "Shikamaru"
+    ]
+  },
   "naruto-shima": {
     "name": "Shima",
     "aliases": []
   },
   "naruto-shimon-hijiri": {
     "name": "Shimon Hijiri",
+    "aliases": []
+  },
+  "naruto-shin": {
+    "name": "Shin",
     "aliases": []
   },
   "naruto-shin-emon": {
@@ -2023,6 +1966,18 @@
   },
   "naruto-shinnou": {
     "name": "Shinnou",
+    "aliases": []
+  },
+  "shino-aburame": {
+    "name": "Shino Aburame",
+    "aliases": [
+      "Aburame",
+      "Aburame Shino",
+      "Shino"
+    ]
+  },
+  "naruto-shion": {
+    "name": "Shion",
     "aliases": []
   },
   "naruto-shiore": {
@@ -2047,6 +2002,10 @@
   },
   "naruto-shisou": {
     "name": "Shisou",
+    "aliases": []
+  },
+  "naruto-shisui-uchiha": {
+    "name": "Shisui Uchiha",
     "aliases": []
   },
   "naruto-shizuka": {
@@ -2089,6 +2048,10 @@
     "name": "Son Gokuu",
     "aliases": []
   },
+  "naruto-sora": {
+    "name": "Sora",
+    "aliases": []
+  },
   "naruto-sousetsu-kazehana": {
     "name": "Sousetsu Kazehana",
     "aliases": []
@@ -2099,6 +2062,14 @@
   },
   "naruto-suguro": {
     "name": "Suguro",
+    "aliases": []
+  },
+  "naruto-suigetsu-hoozuki": {
+    "name": "Suigetsu Hoozuki",
+    "aliases": []
+  },
+  "naruto-suika": {
+    "name": "Suika",
     "aliases": []
   },
   "naruto-suiko": {
@@ -2129,6 +2100,25 @@
     "name": "Sumaru",
     "aliases": []
   },
+  "summoning-jutsu": {
+    "name": "Summoning Jutsu",
+    "aliases": [
+      "Kuchiyose no Jutsu"
+    ]
+  },
+  "sunagakure": {
+    "name": "Sunagakure",
+    "aliases": [
+      "Hidden Sand",
+      "Hidden Sand Village",
+      "Sand",
+      "Suna"
+    ]
+  },
+  "susanoo": {
+    "name": "Susanoo",
+    "aliases": []
+  },
   "naruto-suzume": {
     "name": "Suzume",
     "aliases": []
@@ -2148,6 +2138,15 @@
   "naruto-tajima-uchiha": {
     "name": "Tajima Uchiha",
     "aliases": []
+  },
+  "takigakure": {
+    "name": "Takigakure",
+    "aliases": [
+      "Hidden Waterfall",
+      "Hidden Waterfall Village",
+      "Taki",
+      "Waterfall"
+    ]
   },
   "naruto-tamaki": {
     "name": "Tamaki",
@@ -2197,6 +2196,10 @@
     "name": "Tekuno Kanden",
     "aliases": []
   },
+  "naruto-temari": {
+    "name": "Temari",
+    "aliases": []
+  },
   "naruto-tenga": {
     "name": "Tenga",
     "aliases": []
@@ -2209,16 +2212,36 @@
     "name": "Tenma Izumo",
     "aliases": []
   },
+  "naruto-tenten": {
+    "name": "Tenten",
+    "aliases": []
+  },
+  "naruto-teuchi": {
+    "name": "Teuchi",
+    "aliases": []
+  },
   "naruto-teyaki-uchiha": {
     "name": "Teyaki Uchiha",
+    "aliases": []
+  },
+  "naruto-tobi": {
+    "name": "Tobi",
     "aliases": []
   },
   "naruto-tobio": {
     "name": "Tobio",
     "aliases": []
   },
+  "naruto-tobirama-senju": {
+    "name": "Tobirama Senju",
+    "aliases": []
+  },
   "naruto-todoroki": {
     "name": "Todoroki",
+    "aliases": []
+  },
+  "naruto-toki": {
+    "name": "Toki",
     "aliases": []
   },
   "naruto-tokiwa": {
@@ -2245,6 +2268,10 @@
     "name": "Tonton",
     "aliases": []
   },
+  "naruto-tora": {
+    "name": "Tora",
+    "aliases": []
+  },
   "naruto-toroi": {
     "name": "Toroi",
     "aliases": []
@@ -2265,6 +2292,10 @@
     "name": "Touka Senju",
     "aliases": []
   },
+  "transformation-jutsu": {
+    "name": "Transformation Jutsu",
+    "aliases": []
+  },
   "naruto-tsubaki": {
     "name": "Tsubaki",
     "aliases": []
@@ -2277,8 +2308,16 @@
     "name": "Tsukiko Kagetsu",
     "aliases": []
   },
+  "tsukuyomi": {
+    "name": "Tsukuyomi",
+    "aliases": []
+  },
   "naruto-tsume-inuzuka": {
     "name": "Tsume Inuzuka",
+    "aliases": []
+  },
+  "tsunade": {
+    "name": "Tsunade",
     "aliases": []
   },
   "naruto-tsunami": {
@@ -2337,8 +2376,16 @@
     "name": "Watase",
     "aliases": []
   },
+  "water-prison-jutsu": {
+    "name": "Water Prison Jutsu",
+    "aliases": []
+  },
   "naruto-yagura": {
     "name": "Yagura",
+    "aliases": []
+  },
+  "yahiko": {
+    "name": "Yahiko",
     "aliases": []
   },
   "naruto-yajirobee": {
@@ -2355,6 +2402,10 @@
   },
   "naruto-yakumo-kurama": {
     "name": "Yakumo Kurama",
+    "aliases": []
+  },
+  "naruto-yamato": {
+    "name": "Yamato",
     "aliases": []
   },
   "naruto-yaoki": {
@@ -2401,6 +2452,15 @@
     "name": "Yotaka",
     "aliases": []
   },
+  "yugakure": {
+    "name": "Yugakure",
+    "aliases": [
+      "Hidden Hot Springs",
+      "Hidden Hot Springs Village",
+      "Hidden Hot Water",
+      "Hidden Hot Water Village"
+    ]
+  },
   "naruto-yugao-uzuki": {
     "name": "Yugao Uzuki",
     "aliases": []
@@ -2437,6 +2497,10 @@
     "name": "Yurui",
     "aliases": []
   },
+  "naruto-yuudachi": {
+    "name": "Yuudachi",
+    "aliases": []
+  },
   "naruto-yuuki-minazuki": {
     "name": "Yuuki Minazuki",
     "aliases": []
@@ -2449,6 +2513,10 @@
     "name": "Yuusuke",
     "aliases": []
   },
+  "naruto-zabuza-momochi": {
+    "name": "Zabuza Momochi",
+    "aliases": []
+  },
   "naruto-zaji": {
     "name": "Zaji",
     "aliases": []
@@ -2457,84 +2525,16 @@
     "name": "Zaku Abumi",
     "aliases": []
   },
+  "zetsu": {
+    "name": "Zetsu",
+    "aliases": []
+  },
   "naruto-zou": {
     "name": "Zou",
     "aliases": []
   },
   "naruto-zouri": {
     "name": "Zouri",
-    "aliases": []
-  },
-  "naruto-hinata-hyuuga": {
-    "name": "Hinata Hyuuga",
-    "aliases": []
-  },
-  "naruto-neji-hyuuga": {
-    "name": "Neji Hyuuga",
-    "aliases": []
-  },
-  "naruto-guy-might": {
-    "name": "Guy Might",
-    "aliases": []
-  },
-  "naruto-tobi": {
-    "name": "Tobi",
-    "aliases": []
-  },
-  "naruto-temari": {
-    "name": "Temari",
-    "aliases": []
-  },
-  "naruto-zabuza-momochi": {
-    "name": "Zabuza Momochi",
-    "aliases": []
-  },
-  "naruto-kushina-uzumaki": {
-    "name": "Kushina Uzumaki",
-    "aliases": []
-  },
-  "naruto-sai": {
-    "name": "Sai",
-    "aliases": []
-  },
-  "naruto-kurama": {
-    "name": "Kurama",
-    "aliases": []
-  },
-  "naruto-haku": {
-    "name": "Haku",
-    "aliases": []
-  },
-  "naruto-tenten": {
-    "name": "Tenten",
-    "aliases": []
-  },
-  "naruto-kabuto-yakushi": {
-    "name": "Kabuto Yakushi",
-    "aliases": []
-  },
-  "naruto-suigetsu-hoozuki": {
-    "name": "Suigetsu Hoozuki",
-    "aliases": []
-  },
-  "naruto-iruka-umino": {
-    "name": "Iruka Umino",
-    "aliases": []
-  },
-  "naruto-asuma-sarutobi": {
-    "name": "Asuma Sarutobi",
-    "aliases": []
-  },
-  "naruto-yamato": {
-    "name": "Yamato",
-    "aliases": []
-  },
-  "naruto-akamaru": {
-    "name": "Akamaru",
-    "aliases": []
-  },
-  "naruto-kankurou": {
-    "name": "Kankurou",
     "aliases": []
   }
 }

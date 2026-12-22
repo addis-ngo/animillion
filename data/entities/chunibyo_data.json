@@ -1,4 +1,52 @@
 {
+  "chunibyo-aunt-tsuyuri": {
+    "name": "Aunt Tsuyuri",
+    "aliases": []
+  },
+  "chunibyo-cento": {
+    "name": "Cento",
+    "aliases": []
+  },
+  "chunibyo-chihiro": {
+    "name": "Chihiro",
+    "aliases": []
+  },
+  "chunibyo-grandfather-takanashi": {
+    "name": "Grandfather Takanashi",
+    "aliases": []
+  },
+  "chunibyo-grandmother-takanashi": {
+    "name": "Grandmother Takanashi",
+    "aliases": []
+  },
+  "chunibyo-kazari-kannagi": {
+    "name": "Kazari Kannagi",
+    "aliases": []
+  },
+  "chunibyo-kumin-tsuyuri": {
+    "name": "Kumin Tsuyuri",
+    "aliases": []
+  },
+  "chunibyo-kuzuha-togashi": {
+    "name": "Kuzuha Togashi",
+    "aliases": []
+  },
+  "chunibyo-makoto-isshiki": {
+    "name": "Makoto Isshiki",
+    "aliases": []
+  },
+  "chunibyo-mika-chan": {
+    "name": "Mika-chan",
+    "aliases": []
+  },
+  "chunibyo-nanase-tsukumo": {
+    "name": "Nanase Tsukumo",
+    "aliases": []
+  },
+  "chunibyo-natsumi-tokugawa": {
+    "name": "Natsumi Tokugawa",
+    "aliases": []
+  },
   "chunibyo-rikka-takanashi": {
     "name": "Rikka Takanashi",
     "aliases": []
@@ -7,84 +55,36 @@
     "name": "Sanae Dekomori",
     "aliases": []
   },
-  "chunibyo-yuuta-togashi": {
-    "name": "Yuuta Togashi",
+  "chunibyo-satone-shichimiya": {
+    "name": "Satone Shichimiya",
+    "aliases": []
+  },
+  "chunibyo-satou": {
+    "name": "Satou",
     "aliases": []
   },
   "chunibyo-shinka-nibutani": {
     "name": "Shinka Nibutani",
     "aliases": []
   },
-  "chunibyo-satone-shichimiya": {
-    "name": "Satone Shichimiya",
-    "aliases": []
-  },
-  "chunibyo-kumin-tsuyuri": {
-    "name": "Kumin Tsuyuri",
-    "aliases": []
-  },
-  "chunibyo-touka-takanashi": {
-    "name": "Touka Takanashi",
-    "aliases": []
-  },
-  "chunibyo-cento": {
-    "name": "Cento",
-    "aliases": []
-  },
-  "chunibyo-makoto-isshiki": {
-    "name": "Makoto Isshiki",
-    "aliases": []
-  },
-  "chunibyo-kuzuha-togashi": {
-    "name": "Kuzuha Togashi",
-    "aliases": []
-  },
-  "chunibyo-yumeha-togashi": {
-    "name": "Yumeha Togashi",
-    "aliases": []
-  },
-  "chunibyo-kazari-kannagi": {
-    "name": "Kazari Kannagi",
-    "aliases": []
-  },
-  "chunibyo-grandmother-takanashi": {
-    "name": "Grandmother Takanashi",
-    "aliases": []
-  },
-  "chunibyo-grandfather-takanashi": {
-    "name": "Grandfather Takanashi",
-    "aliases": []
-  },
-  "chunibyo-nanase-tsukumo": {
-    "name": "Nanase Tsukumo",
-    "aliases": []
-  },
-  "chunibyo-chihiro": {
-    "name": "Chihiro",
-    "aliases": []
-  },
   "chunibyo-sui-nemuri": {
     "name": "Sui Nemuri",
-    "aliases": []
-  },
-  "chunibyo-natsumi-tokugawa": {
-    "name": "Natsumi Tokugawa",
-    "aliases": []
-  },
-  "chunibyo-aunt-tsuyuri": {
-    "name": "Aunt Tsuyuri",
-    "aliases": []
-  },
-  "chunibyo-mika-chan": {
-    "name": "Mika-chan",
     "aliases": []
   },
   "chunibyo-tomo": {
     "name": "Tomo",
     "aliases": []
   },
-  "chunibyo-satou": {
-    "name": "Satou",
+  "chunibyo-touka-takanashi": {
+    "name": "Touka Takanashi",
+    "aliases": []
+  },
+  "chunibyo-yumeha-togashi": {
+    "name": "Yumeha Togashi",
+    "aliases": []
+  },
+  "chunibyo-yuuta-togashi": {
+    "name": "Yuuta Togashi",
     "aliases": []
   }
 }

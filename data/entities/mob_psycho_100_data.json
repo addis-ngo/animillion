@@ -1,97 +1,15 @@
 {
-  "shigeo-kageyama": {
-    "name": "Shigeo Kageyama",
-    "aliases": [
-      "Mob",
-      "Kageyama Shigeo",
-      "Shigeo"
-    ]
+  "mob-psycho-100-akagi": {
+    "name": "Akagi",
+    "aliases": []
   },
   "arataka-reigen": {
     "name": "Arataka Reigen",
     "aliases": [
-      "Reigen Arataka",
       "Arataka",
-      "Reigen"
+      "Reigen",
+      "Reigen Arataka"
     ]
-  },
-  "dimple": {
-    "name": "Dimple",
-    "aliases": [
-      "Ekubo"
-    ]
-  },
-  "ritsu-kageyama": {
-    "name": "Ritsu Kageyama",
-    "aliases": [
-      "Kageyama Ritsu",
-      "Ritsu"
-    ]
-  },
-  "teruki-hanazawa": {
-    "name": "Teruki Hanazawa",
-    "aliases": [
-      "Teru",
-      "Hanazawa Teruki",
-      "Teruki",
-      "Hanazawa"
-    ]
-  },
-  "tome-kurata": {
-    "name": "Tome Kurata",
-    "aliases": [
-      "Kurata Tome",
-      "Tome",
-      "Kurata"
-    ]
-  },
-  "musashi-goda": {
-    "name": "Musashi Goda",
-    "aliases": [
-      "Goda Musashi",
-      "Musashi",
-      "Goda"
-    ]
-  },
-  "katsuya-serizawa": {
-    "name": "Katsuya Serizawa",
-    "aliases": [
-      "Serizawa Katsuya",
-      "Katsuya",
-      "Serizawa"
-    ]
-  },
-  "ichi-mezato": {
-    "name": "Ichi Mezato",
-    "aliases": [
-      "Mezato Ichi",
-      "Ichi",
-      "Mezato"
-    ]
-  },
-  "tenga-onigawara": {
-    "name": "Tenga Onigawara",
-    "aliases": [
-      "Onigawara Tenga",
-      "Tenga",
-      "Onigawara"
-    ]
-  },
-  "mob-psycho-100-ekubo": {
-    "name": "Ekubo",
-    "aliases": []
-  },
-  "mob-psycho-100-musashi-gouda": {
-    "name": "Musashi Gouda",
-    "aliases": []
-  },
-  "mob-psycho-100-miki": {
-    "name": "Miki",
-    "aliases": []
-  },
-  "mob-psycho-100-akagi": {
-    "name": "Akagi",
-    "aliases": []
   },
   "mob-psycho-100-bandai": {
     "name": "Bandai",
@@ -123,6 +41,16 @@
   },
   "mob-psycho-100-dash-granny": {
     "name": "Dash Granny",
+    "aliases": []
+  },
+  "dimple": {
+    "name": "Dimple",
+    "aliases": [
+      "Ekubo"
+    ]
+  },
+  "mob-psycho-100-ekubo": {
+    "name": "Ekubo",
     "aliases": []
   },
   "mob-psycho-100-emi": {
@@ -201,6 +129,14 @@
     "name": "Hosokawa",
     "aliases": []
   },
+  "ichi-mezato": {
+    "name": "Ichi Mezato",
+    "aliases": [
+      "Ichi",
+      "Mezato",
+      "Mezato Ichi"
+    ]
+  },
   "mob-psycho-100-ishiguro": {
     "name": "Ishiguro",
     "aliases": []
@@ -220,6 +156,14 @@
   "mob-psycho-100-kaito-shiratori": {
     "name": "Kaito Shiratori",
     "aliases": []
+  },
+  "katsuya-serizawa": {
+    "name": "Katsuya Serizawa",
+    "aliases": [
+      "Katsuya",
+      "Serizawa",
+      "Serizawa Katsuya"
+    ]
   },
   "mob-psycho-100-keiji-mogami": {
     "name": "Keiji Mogami",
@@ -281,6 +225,10 @@
     "name": "Miguel",
     "aliases": []
   },
+  "mob-psycho-100-miki": {
+    "name": "Miki",
+    "aliases": []
+  },
   "mob-psycho-100-minori-asagiri": {
     "name": "Minori Asagiri",
     "aliases": []
@@ -303,6 +251,18 @@
   },
   "mob-psycho-100-muraki": {
     "name": "Muraki",
+    "aliases": []
+  },
+  "musashi-goda": {
+    "name": "Musashi Goda",
+    "aliases": [
+      "Goda",
+      "Goda Musashi",
+      "Musashi"
+    ]
+  },
+  "mob-psycho-100-musashi-gouda": {
+    "name": "Musashi Gouda",
     "aliases": []
   },
   "mob-psycho-100-mutou": {
@@ -333,6 +293,13 @@
     "name": "Rei Kurosaki",
     "aliases": []
   },
+  "ritsu-kageyama": {
+    "name": "Ritsu Kageyama",
+    "aliases": [
+      "Kageyama Ritsu",
+      "Ritsu"
+    ]
+  },
   "mob-psycho-100-ryou-shimazaki": {
     "name": "Ryou Shimazaki",
     "aliases": []
@@ -352,6 +319,14 @@
   "mob-psycho-100-scent-ghoul": {
     "name": "Scent-Ghoul",
     "aliases": []
+  },
+  "shigeo-kageyama": {
+    "name": "Shigeo Kageyama",
+    "aliases": [
+      "Kageyama Shigeo",
+      "Mob",
+      "Shigeo"
+    ]
   },
   "mob-psycho-100-shinji-kamuro": {
     "name": "Shinji Kamuro",
@@ -409,13 +384,38 @@
     "name": "Tatsuya Mogi",
     "aliases": []
   },
+  "tenga-onigawara": {
+    "name": "Tenga Onigawara",
+    "aliases": [
+      "Onigawara",
+      "Onigawara Tenga",
+      "Tenga"
+    ]
+  },
   "mob-psycho-100-terada": {
     "name": "Terada",
     "aliases": []
   },
+  "teruki-hanazawa": {
+    "name": "Teruki Hanazawa",
+    "aliases": [
+      "Hanazawa",
+      "Hanazawa Teruki",
+      "Teru",
+      "Teruki"
+    ]
+  },
   "mob-psycho-100-the-dragger": {
     "name": "The Dragger",
     "aliases": []
+  },
+  "tome-kurata": {
+    "name": "Tome Kurata",
+    "aliases": [
+      "Kurata",
+      "Kurata Tome",
+      "Tome"
+    ]
   },
   "mob-psycho-100-toshiki-minegishi": {
     "name": "Toshiki Minegishi",

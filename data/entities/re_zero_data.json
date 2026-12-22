@@ -1,129 +1,4 @@
 {
-  "subaru-natsuki": {
-    "name": "Subaru Natsuki",
-    "aliases": [
-      "Natsuki Subaru",
-      "Subaru",
-      "Natsuki"
-    ]
-  },
-  "rem-re-zero": {
-    "name": "Rem",
-    "aliases": []
-  },
-  "emilia": {
-    "name": "Emilia",
-    "aliases": []
-  },
-  "ram": {
-    "name": "Ram",
-    "aliases": []
-  },
-  "beatrice": {
-    "name": "Beatrice",
-    "aliases": []
-  },
-  "echidna": {
-    "name": "Echidna",
-    "aliases": []
-  },
-  "otto-suwen": {
-    "name": "Otto Suwen",
-    "aliases": [
-      "Suwen Otto",
-      "Otto",
-      "Suwen"
-    ]
-  },
-  "felix-argyle": {
-    "name": "Felix Argyle",
-    "aliases": [
-      "Ferris",
-      "Argyle Felix",
-      "Felix",
-      "Argyle"
-    ]
-  },
-  "petra-leyte": {
-    "name": "Petra Leyte",
-    "aliases": [
-      "Leyte Petra",
-      "Petra",
-      "Leyte"
-    ]
-  },
-  "old-man-rom": {
-    "name": "Old Man Rom",
-    "aliases": [
-      "Rom"
-    ]
-  },
-  "puck": {
-    "name": "Puck",
-    "aliases": []
-  },
-  "roswaal-l-mathers": {
-    "name": "Roswaal L Mathers",
-    "aliases": [
-      "Roswaal"
-    ]
-  },
-  "reinhard-van-astrea": {
-    "name": "Reinhard van Astrea",
-    "aliases": [
-      "Reinhard"
-    ]
-  },
-  "rintaro-okabe": {
-    "name": "Rintaro Okabe",
-    "aliases": [
-      "Okarin",
-      "Hououin Kyouma",
-      "Okabe Rintaro",
-      "Rintaro",
-      "Okabe"
-    ]
-  },
-  "re-zero-petelgeuse-roman-e-conti": {
-    "name": "Petelgeuse Romanée-Conti",
-    "aliases": []
-  },
-  "re-zero-pack": {
-    "name": "Pack",
-    "aliases": []
-  },
-  "re-zero-crusch-karsten": {
-    "name": "Crusch Karsten",
-    "aliases": []
-  },
-  "re-zero-wilhelm-van-astrea": {
-    "name": "Wilhelm van Astrea",
-    "aliases": []
-  },
-  "re-zero-lucas": {
-    "name": "Lucas",
-    "aliases": []
-  },
-  "re-zero-satella": {
-    "name": "Satella",
-    "aliases": []
-  },
-  "re-zero-regulus-corneas": {
-    "name": "Regulus Corneas",
-    "aliases": []
-  },
-  "re-zero-garfiel-tinsel": {
-    "name": "Garfiel Tinsel",
-    "aliases": []
-  },
-  "re-zero-elsa-granhiert": {
-    "name": "Elsa Granhiert",
-    "aliases": []
-  },
-  "re-zero-priscilla-barielle": {
-    "name": "Priscilla Barielle",
-    "aliases": []
-  },
   "re-zero-aldebaran": {
     "name": "Aldebaran",
     "aliases": []
@@ -142,6 +17,10 @@
   },
   "re-zero-beastfolk": {
     "name": "Beastfolk",
+    "aliases": []
+  },
+  "beatrice": {
+    "name": "Beatrice",
     "aliases": []
   },
   "re-zero-bordeaux-zellgef": {
@@ -188,6 +67,10 @@
     "name": "Conwood Melahau",
     "aliases": []
   },
+  "re-zero-crusch-karsten": {
+    "name": "Crusch Karsten",
+    "aliases": []
+  },
   "re-zero-dain": {
     "name": "Dain",
     "aliases": []
@@ -207,6 +90,27 @@
   "re-zero-dynas-trussardi": {
     "name": "Dynas Trussardi",
     "aliases": []
+  },
+  "echidna": {
+    "name": "Echidna",
+    "aliases": []
+  },
+  "re-zero-elsa-granhiert": {
+    "name": "Elsa Granhiert",
+    "aliases": []
+  },
+  "emilia": {
+    "name": "Emilia",
+    "aliases": []
+  },
+  "felix-argyle": {
+    "name": "Felix Argyle",
+    "aliases": [
+      "Argyle",
+      "Argyle Felix",
+      "Felix",
+      "Ferris"
+    ]
   },
   "re-zero-felt": {
     "name": "Felt",
@@ -238,6 +142,10 @@
   },
   "re-zero-garek-thompson": {
     "name": "Garek Thompson",
+    "aliases": []
+  },
+  "re-zero-garfiel-tinsel": {
+    "name": "Garfiel Tinsel",
     "aliases": []
   },
   "re-zero-gaston": {
@@ -300,6 +208,10 @@
     "name": "Liliana Masquerade",
     "aliases": []
   },
+  "re-zero-lucas": {
+    "name": "Lucas",
+    "aliases": []
+  },
   "re-zero-lusbel-kallard": {
     "name": "Lusbel Kallard",
     "aliases": []
@@ -356,16 +268,54 @@
     "name": "Naoko Natsuki",
     "aliases": []
   },
+  "old-man-rom": {
+    "name": "Old Man Rom",
+    "aliases": [
+      "Rom"
+    ]
+  },
   "re-zero-oslo-suwen": {
     "name": "Oslo Suwen",
+    "aliases": []
+  },
+  "otto-suwen": {
+    "name": "Otto Suwen",
+    "aliases": [
+      "Otto",
+      "Suwen",
+      "Suwen Otto"
+    ]
+  },
+  "re-zero-pack": {
+    "name": "Pack",
     "aliases": []
   },
   "re-zero-pandora": {
     "name": "Pandora",
     "aliases": []
   },
+  "re-zero-petelgeuse-roman-e-conti": {
+    "name": "Petelgeuse Romanée-Conti",
+    "aliases": []
+  },
+  "petra-leyte": {
+    "name": "Petra Leyte",
+    "aliases": [
+      "Leyte",
+      "Leyte Petra",
+      "Petra"
+    ]
+  },
   "re-zero-plum-risch": {
     "name": "Plum Risch",
+    "aliases": []
+  },
+  "re-zero-priscilla-barielle": {
+    "name": "Priscilla Barielle",
+    "aliases": []
+  },
+  "puck": {
+    "name": "Puck",
     "aliases": []
   },
   "re-zero-quark": {
@@ -384,8 +334,26 @@
     "name": "Raksha Risch",
     "aliases": []
   },
+  "ram": {
+    "name": "Ram",
+    "aliases": []
+  },
   "re-zero-reala-thompson": {
     "name": "Reala Thompson",
+    "aliases": []
+  },
+  "re-zero-regulus-corneas": {
+    "name": "Regulus Corneas",
+    "aliases": []
+  },
+  "reinhard-van-astrea": {
+    "name": "Reinhard van Astrea",
+    "aliases": [
+      "Reinhard"
+    ]
+  },
+  "rem-re-zero": {
+    "name": "Rem",
     "aliases": []
   },
   "re-zero-ricardo-welkin": {
@@ -396,9 +364,25 @@
     "name": "Rickert Hoffman",
     "aliases": []
   },
+  "rintaro-okabe": {
+    "name": "Rintaro Okabe",
+    "aliases": [
+      "Hououin Kyouma",
+      "Okabe",
+      "Okabe Rintaro",
+      "Okarin",
+      "Rintaro"
+    ]
+  },
   "re-zero-rom": {
     "name": "Rom",
     "aliases": []
+  },
+  "roswaal-l-mathers": {
+    "name": "Roswaal L Mathers",
+    "aliases": [
+      "Roswaal"
+    ]
   },
   "re-zero-roy-alphard": {
     "name": "Roy Alphard",
@@ -420,6 +404,10 @@
     "name": "Ryuzu Shima",
     "aliases": []
   },
+  "re-zero-satella": {
+    "name": "Satella",
+    "aliases": []
+  },
   "re-zero-schult": {
     "name": "Schult",
     "aliases": []
@@ -439,6 +427,14 @@
   "re-zero-sirius-roman-e-conti": {
     "name": "Sirius Romanée-Conti",
     "aliases": []
+  },
+  "subaru-natsuki": {
+    "name": "Subaru Natsuki",
+    "aliases": [
+      "Natsuki",
+      "Natsuki Subaru",
+      "Subaru"
+    ]
   },
   "re-zero-subaru-s-gradfather": {
     "name": "Subaru's Gradfather",
@@ -474,6 +470,10 @@
   },
   "re-zero-village-youth": {
     "name": "Village Youth",
+    "aliases": []
+  },
+  "re-zero-wilhelm-van-astrea": {
+    "name": "Wilhelm van Astrea",
     "aliases": []
   },
   "re-zero-wolf": {

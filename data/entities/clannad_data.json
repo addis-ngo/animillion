@@ -1,46 +1,10 @@
 {
-  "clannad-tomoya-okazaki": {
-    "name": "Tomoya Okazaki",
-    "aliases": []
-  },
-  "clannad-nagisa-furukawa": {
-    "name": "Nagisa Furukawa",
-    "aliases": []
-  },
-  "clannad-tomoyo-sakagami": {
-    "name": "Tomoyo Sakagami",
-    "aliases": []
-  },
-  "clannad-kyou-fujibayashi": {
-    "name": "Kyou Fujibayashi",
-    "aliases": []
-  },
-  "clannad-fuuko-ibuki": {
-    "name": "Fuuko Ibuki",
-    "aliases": []
-  },
   "clannad-akio-furukawa": {
     "name": "Akio Furukawa",
     "aliases": []
   },
-  "clannad-ushio-okazaki": {
-    "name": "Ushio Okazaki",
-    "aliases": []
-  },
-  "clannad-kotomi-ichinose": {
-    "name": "Kotomi Ichinose",
-    "aliases": []
-  },
-  "clannad-youhei-sunohara": {
-    "name": "Youhei Sunohara",
-    "aliases": []
-  },
-  "clannad-sanae-furukawa": {
-    "name": "Sanae Furukawa",
-    "aliases": []
-  },
-  "clannad-ryou-fujibayashi": {
-    "name": "Ryou Fujibayashi",
+  "clannad-basketball-club-captain": {
+    "name": "Basketball Club Captain",
     "aliases": []
   },
   "clannad-child-on-train": {
@@ -51,8 +15,16 @@
     "name": "Family Restaurant Manager",
     "aliases": []
   },
+  "clannad-fuuko-ibuki": {
+    "name": "Fuuko Ibuki",
+    "aliases": []
+  },
   "clannad-garbage-doll": {
     "name": "Garbage Doll",
+    "aliases": []
+  },
+  "clannad-gentleman": {
+    "name": "Gentleman",
     "aliases": []
   },
   "clannad-harada": {
@@ -61,10 +33,6 @@
   },
   "clannad-hikarizaka-electric-company-president": {
     "name": "Hikarizaka Electric Company President",
-    "aliases": []
-  },
-  "clannad-kouko-ibuki": {
-    "name": "Kouko Ibuki",
     "aliases": []
   },
   "clannad-igarashi": {
@@ -79,6 +47,14 @@
     "name": "Isogai",
     "aliases": []
   },
+  "clannad-kanako": {
+    "name": "Kanako",
+    "aliases": []
+  },
+  "clannad-katsuki-shima": {
+    "name": "Katsuki Shima",
+    "aliases": []
+  },
   "clannad-kimura": {
     "name": "Kimura",
     "aliases": []
@@ -91,40 +67,76 @@
     "name": "Kinoshita",
     "aliases": []
   },
-  "clannad-toshio-koumura": {
-    "name": "Toshio Koumura",
+  "clannad-kotaro-ichinose": {
+    "name": "Kotaro Ichinose",
     "aliases": []
   },
-  "clannad-yukine-miyazawa": {
-    "name": "Yukine Miyazawa",
+  "clannad-kotomi-ichinose": {
+    "name": "Kotomi Ichinose",
     "aliases": []
   },
-  "clannad-rie-nishina": {
-    "name": "Rie Nishina",
+  "clannad-kouko-ibuki": {
+    "name": "Kouko Ibuki",
     "aliases": []
   },
-  "clannad-shino-okazaki": {
-    "name": "Shino Okazaki",
+  "clannad-kyou-fujibayashi": {
+    "name": "Kyou Fujibayashi",
     "aliases": []
   },
-  "clannad-naoyuki-okazaki": {
-    "name": "Naoyuki Okazaki",
+  "clannad-male-customer": {
+    "name": "Male Customer",
+    "aliases": []
+  },
+  "clannad-mei-sunohara": {
+    "name": "Mei Sunohara",
     "aliases": []
   },
   "clannad-misae-sagara": {
     "name": "Misae Sagara",
     "aliases": []
   },
+  "clannad-mitsui": {
+    "name": "Mitsui",
+    "aliases": []
+  },
+  "clannad-mizue-ichinose": {
+    "name": "Mizue Ichinose",
+    "aliases": []
+  },
+  "clannad-nagisa-furukawa": {
+    "name": "Nagisa Furukawa",
+    "aliases": []
+  },
+  "clannad-naoyuki-okazaki": {
+    "name": "Naoyuki Okazaki",
+    "aliases": []
+  },
+  "clannad-oogami-sensei": {
+    "name": "Oogami-sensei",
+    "aliases": []
+  },
+  "clannad-rie-nishina": {
+    "name": "Rie Nishina",
+    "aliases": []
+  },
+  "clannad-ryou-fujibayashi": {
+    "name": "Ryou Fujibayashi",
+    "aliases": []
+  },
   "clannad-saki": {
     "name": "Saki",
+    "aliases": []
+  },
+  "clannad-sanae-furukawa": {
+    "name": "Sanae Furukawa",
     "aliases": []
   },
   "clannad-sasaki": {
     "name": "Sasaki",
     "aliases": []
   },
-  "clannad-katsuki-shima": {
-    "name": "Katsuki Shima",
+  "clannad-shino-okazaki": {
+    "name": "Shino Okazaki",
     "aliases": []
   },
   "clannad-soccer-club-captain": {
@@ -139,64 +151,8 @@
     "name": "Sugisaka",
     "aliases": []
   },
-  "clannad-mei-sunohara": {
-    "name": "Mei Sunohara",
-    "aliases": []
-  },
   "clannad-tajima": {
     "name": "Tajima",
-    "aliases": []
-  },
-  "clannad-yagi": {
-    "name": "Yagi",
-    "aliases": []
-  },
-  "clannad-yusuke-yoshino": {
-    "name": "Yusuke Yoshino",
-    "aliases": []
-  },
-  "clannad-yuki": {
-    "name": "Yuki",
-    "aliases": []
-  },
-  "clannad-yuu": {
-    "name": "Yuu",
-    "aliases": []
-  },
-  "clannad-yuu-s-sister": {
-    "name": "Yuu's Sister",
-    "aliases": []
-  },
-  "clannad-basketball-club-captain": {
-    "name": "Basketball Club Captain",
-    "aliases": []
-  },
-  "clannad-gentleman": {
-    "name": "Gentleman",
-    "aliases": []
-  },
-  "clannad-kotaro-ichinose": {
-    "name": "Kotaro Ichinose",
-    "aliases": []
-  },
-  "clannad-mizue-ichinose": {
-    "name": "Mizue Ichinose",
-    "aliases": []
-  },
-  "clannad-kanako": {
-    "name": "Kanako",
-    "aliases": []
-  },
-  "clannad-male-customer": {
-    "name": "Male Customer",
-    "aliases": []
-  },
-  "clannad-mitsui": {
-    "name": "Mitsui",
-    "aliases": []
-  },
-  "clannad-oogami-sensei": {
-    "name": "Oogami-sensei",
     "aliases": []
   },
   "clannad-takafumi-sakagami": {
@@ -207,8 +163,52 @@
     "name": "Tennis Club Captain",
     "aliases": []
   },
+  "clannad-tomoya-okazaki": {
+    "name": "Tomoya Okazaki",
+    "aliases": []
+  },
+  "clannad-tomoyo-sakagami": {
+    "name": "Tomoyo Sakagami",
+    "aliases": []
+  },
+  "clannad-toshio-koumura": {
+    "name": "Toshio Koumura",
+    "aliases": []
+  },
+  "clannad-ushio-okazaki": {
+    "name": "Ushio Okazaki",
+    "aliases": []
+  },
+  "clannad-yagi": {
+    "name": "Yagi",
+    "aliases": []
+  },
+  "clannad-youhei-sunohara": {
+    "name": "Youhei Sunohara",
+    "aliases": []
+  },
   "clannad-yuji-suehara": {
     "name": "Yuji Suehara",
+    "aliases": []
+  },
+  "clannad-yuki": {
+    "name": "Yuki",
+    "aliases": []
+  },
+  "clannad-yukine-miyazawa": {
+    "name": "Yukine Miyazawa",
+    "aliases": []
+  },
+  "clannad-yusuke-yoshino": {
+    "name": "Yusuke Yoshino",
+    "aliases": []
+  },
+  "clannad-yuu": {
+    "name": "Yuu",
+    "aliases": []
+  },
+  "clannad-yuu-s-sister": {
+    "name": "Yuu's Sister",
     "aliases": []
   }
 }

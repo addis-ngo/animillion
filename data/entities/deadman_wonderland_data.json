@@ -1,38 +1,14 @@
 {
-  "deadman-wonderland-shiro": {
-    "name": "Shiro",
-    "aliases": []
-  },
-  "deadman-wonderland-kiyomasa-senji": {
-    "name": "Kiyomasa Senji",
-    "aliases": []
-  },
-  "deadman-wonderland-ganta-igarashi": {
-    "name": "Ganta Igarashi",
-    "aliases": []
-  },
-  "deadman-wonderland-toto-sakigami": {
-    "name": "Toto Sakigami",
-    "aliases": []
-  },
-  "deadman-wonderland-minatsuki-takami": {
-    "name": "Minatsuki Takami",
-    "aliases": []
-  },
   "deadman-wonderland-aohi": {
     "name": "Aohi",
     "aliases": []
   },
-  "deadman-wonderland-genkaku-azuma": {
-    "name": "Genkaku Azuma",
+  "deadman-wonderland-bundo-rokuro": {
+    "name": "Bundo Rokuro",
     "aliases": []
   },
   "deadman-wonderland-chan": {
     "name": "Chan",
-    "aliases": []
-  },
-  "deadman-wonderland-hibana-daida": {
-    "name": "Hibana Daida",
     "aliases": []
   },
   "deadman-wonderland-endou": {
@@ -43,32 +19,40 @@
     "name": "Fujiyoshi",
     "aliases": []
   },
-  "deadman-wonderland-rinichirou-hagire": {
-    "name": "Rinichirou Hagire",
+  "deadman-wonderland-ganta-igarashi": {
+    "name": "Ganta Igarashi",
     "aliases": []
   },
-  "deadman-wonderland-kazuya-itadaki": {
-    "name": "Kazuya Itadaki",
+  "deadman-wonderland-genkaku-azuma": {
+    "name": "Genkaku Azuma",
     "aliases": []
   },
-  "deadman-wonderland-kyoko-kasuga": {
-    "name": "Kyoko Kasuga",
+  "deadman-wonderland-hibana-daida": {
+    "name": "Hibana Daida",
     "aliases": []
   },
-  "deadman-wonderland-yamakatsu-katsuya": {
-    "name": "Yamakatsu Katsuya",
+  "deadman-wonderland-karako-koshio": {
+    "name": "Karako Koshio",
     "aliases": []
   },
   "deadman-wonderland-kazu": {
     "name": "Kazu",
     "aliases": []
   },
-  "deadman-wonderland-nagi-kengamine": {
-    "name": "Nagi Kengamine",
+  "deadman-wonderland-kazumasa-kouzuji": {
+    "name": "Kazumasa Kouzuji",
     "aliases": []
   },
-  "deadman-wonderland-karako-koshio": {
-    "name": "Karako Koshio",
+  "deadman-wonderland-kazuya-itadaki": {
+    "name": "Kazuya Itadaki",
+    "aliases": []
+  },
+  "deadman-wonderland-kiwako-makina-fl-gel": {
+    "name": "Kiwako Makina Flügel",
+    "aliases": []
+  },
+  "deadman-wonderland-kiyomasa-senji": {
+    "name": "Kiyomasa Senji",
     "aliases": []
   },
   "deadman-wonderland-kosugi": {
@@ -79,16 +63,16 @@
     "name": "Koumoto",
     "aliases": []
   },
-  "deadman-wonderland-kazumasa-kouzuji": {
-    "name": "Kazumasa Kouzuji",
-    "aliases": []
-  },
-  "deadman-wonderland-kiwako-makina-fl-gel": {
-    "name": "Kiwako Makina Flügel",
+  "deadman-wonderland-kyoko-kasuga": {
+    "name": "Kyoko Kasuga",
     "aliases": []
   },
   "deadman-wonderland-mimi": {
     "name": "Mimi",
+    "aliases": []
+  },
+  "deadman-wonderland-minatsuki-takami": {
+    "name": "Minatsuki Takami",
     "aliases": []
   },
   "deadman-wonderland-miya": {
@@ -99,16 +83,20 @@
     "name": "Miyako",
     "aliases": []
   },
-  "deadman-wonderland-bundo-rokuro": {
-    "name": "Bundo Rokuro",
+  "deadman-wonderland-nagi-kengamine": {
+    "name": "Nagi Kengamine",
     "aliases": []
   },
-  "deadman-wonderland-you-takami": {
-    "name": "You Takami",
+  "deadman-wonderland-rinichirou-hagire": {
+    "name": "Rinichirou Hagire",
     "aliases": []
   },
-  "deadman-wonderland-urara-takashima": {
-    "name": "Urara Takashima",
+  "deadman-wonderland-shiro": {
+    "name": "Shiro",
+    "aliases": []
+  },
+  "deadman-wonderland-toto-sakigami": {
+    "name": "Toto Sakigami",
     "aliases": []
   },
   "deadman-wonderland-tsunenaga-tamaki": {
@@ -119,12 +107,24 @@
     "name": "Ueshima",
     "aliases": []
   },
+  "deadman-wonderland-urara-takashima": {
+    "name": "Urara Takashima",
+    "aliases": []
+  },
   "deadman-wonderland-wakabayashi": {
     "name": "Wakabayashi",
     "aliases": []
   },
+  "deadman-wonderland-yamakatsu-katsuya": {
+    "name": "Yamakatsu Katsuya",
+    "aliases": []
+  },
   "deadman-wonderland-yamazaki": {
     "name": "Yamazaki",
+    "aliases": []
+  },
+  "deadman-wonderland-you-takami": {
+    "name": "You Takami",
     "aliases": []
   }
 }

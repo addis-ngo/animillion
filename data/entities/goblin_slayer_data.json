@@ -1,32 +1,4 @@
 {
-  "goblin-slayer-goblin-slayer": {
-    "name": "Goblin Slayer",
-    "aliases": []
-  },
-  "goblin-slayer-elf": {
-    "name": "Elf",
-    "aliases": []
-  },
-  "goblin-slayer-ushikai-musume": {
-    "name": "Ushikai Musume",
-    "aliases": []
-  },
-  "goblin-slayer-onna-shinkan": {
-    "name": "Onna Shinkan",
-    "aliases": []
-  },
-  "goblin-slayer-uketsuke-jou": {
-    "name": "Uketsuke-jou",
-    "aliases": []
-  },
-  "goblin-slayer-dwarf-shaman": {
-    "name": "Dwarf Shaman",
-    "aliases": []
-  },
-  "goblin-slayer-lizardman": {
-    "name": "Lizardman",
-    "aliases": []
-  },
   "goblin-slayer-bokujoushu": {
     "name": "Bokujoushu",
     "aliases": []
@@ -35,12 +7,48 @@
     "name": "Butouka",
     "aliases": []
   },
+  "goblin-slayer-daijin": {
+    "name": "Daijin",
+    "aliases": []
+  },
+  "goblin-slayer-dwarf-priest": {
+    "name": "Dwarf Priest",
+    "aliases": []
+  },
+  "goblin-slayer-dwarf-shaman": {
+    "name": "Dwarf Shaman",
+    "aliases": []
+  },
+  "goblin-slayer-elf": {
+    "name": "Elf",
+    "aliases": []
+  },
+  "goblin-slayer-female-warrior": {
+    "name": "Female Warrior",
+    "aliases": []
+  },
+  "goblin-slayer-ginpatsu-jijo": {
+    "name": "Ginpatsu Jijo",
+    "aliases": []
+  },
   "goblin-slayer-goblin-lord": {
     "name": "Goblin Lord",
     "aliases": []
   },
+  "goblin-slayer-goblin-paladin": {
+    "name": "Goblin Paladin",
+    "aliases": []
+  },
+  "goblin-slayer-goblin-slayer": {
+    "name": "Goblin Slayer",
+    "aliases": []
+  },
   "goblin-slayer-goblin-slayer-s-older-sister": {
     "name": "Goblin Slayer's Older Sister",
+    "aliases": []
+  },
+  "goblin-slayer-half-elf-sekkou": {
+    "name": "Half-Elf Sekkou",
     "aliases": []
   },
   "goblin-slayer-jashinkan": {
@@ -49,6 +57,14 @@
   },
   "goblin-slayer-juu-senshi": {
     "name": "Juu Senshi",
+    "aliases": []
+  },
+  "goblin-slayer-kagayakeru-kabuto-no-morihito": {
+    "name": "Kagayakeru Kabuto no Morihito",
+    "aliases": []
+  },
+  "goblin-slayer-kakan-no-morihime": {
+    "name": "Kakan no Morihime",
     "aliases": []
   },
   "goblin-slayer-kantoku-kan": {
@@ -71,6 +87,30 @@
     "name": "Kenshi",
     "aliases": []
   },
+  "goblin-slayer-kintoukyuu-boukensha": {
+    "name": "Kintoukyuu Boukensha",
+    "aliases": []
+  },
+  "goblin-slayer-kokuou": {
+    "name": "Kokuou",
+    "aliases": []
+  },
+  "goblin-slayer-konoe-shougun": {
+    "name": "Konoe Shougun",
+    "aliases": []
+  },
+  "goblin-slayer-kyuutei-majutsushi": {
+    "name": "Kyuutei Majutsushi",
+    "aliases": []
+  },
+  "goblin-slayer-lizardman": {
+    "name": "Lizardman",
+    "aliases": []
+  },
+  "goblin-slayer-mage": {
+    "name": "Mage",
+    "aliases": []
+  },
   "goblin-slayer-majo": {
     "name": "Majo",
     "aliases": []
@@ -91,6 +131,10 @@
     "name": "Minstrel",
     "aliases": []
   },
+  "goblin-slayer-myrmidon-souryo": {
+    "name": "Myrmidon Souryo",
+    "aliases": []
+  },
   "goblin-slayer-ogre": {
     "name": "Ogre",
     "aliases": []
@@ -103,8 +147,36 @@
     "name": "Onna Kishi",
     "aliases": []
   },
+  "goblin-slayer-onna-majutsushi": {
+    "name": "Onna Majutsushi",
+    "aliases": []
+  },
+  "goblin-slayer-onna-senshi": {
+    "name": "Onna Senshi",
+    "aliases": []
+  },
+  "goblin-slayer-onna-shinkan": {
+    "name": "Onna Shinkan",
+    "aliases": []
+  },
+  "goblin-slayer-ou-mai": {
+    "name": "Ou-mai",
+    "aliases": []
+  },
+  "goblin-slayer-reijou-kenshi": {
+    "name": "Reijou Kenshi",
+    "aliases": []
+  },
   "goblin-slayer-rhea": {
     "name": "Rhea",
+    "aliases": []
+  },
+  "goblin-slayer-rhea-kenshi": {
+    "name": "Rhea Kenshi",
+    "aliases": []
+  },
+  "goblin-slayer-rhea-scout": {
+    "name": "Rhea Scout",
     "aliases": []
   },
   "goblin-slayer-rhea-sekkou": {
@@ -123,8 +195,20 @@
     "name": "Shoujo Fujutsushi",
     "aliases": []
   },
+  "goblin-slayer-shounen-majutsushi": {
+    "name": "Shounen Majutsushi",
+    "aliases": []
+  },
   "goblin-slayer-shounen-sekkou": {
     "name": "Shounen Sekkou",
+    "aliases": []
+  },
+  "goblin-slayer-suukikyou": {
+    "name": "Suukikyou",
+    "aliases": []
+  },
+  "goblin-slayer-taishou": {
+    "name": "Taishou",
     "aliases": []
   },
   "goblin-slayer-tanya-shokunin": {
@@ -135,104 +219,20 @@
     "name": "Tsurugi no Otome",
     "aliases": []
   },
+  "goblin-slayer-uketsuke-jou": {
+    "name": "Uketsuke-jou",
+    "aliases": []
+  },
+  "goblin-slayer-ushikai-musume": {
+    "name": "Ushikai Musume",
+    "aliases": []
+  },
   "goblin-slayer-yaritsukai": {
     "name": "Yaritsukai",
     "aliases": []
   },
   "goblin-slayer-yuusha": {
     "name": "Yuusha",
-    "aliases": []
-  },
-  "goblin-slayer-dwarf-priest": {
-    "name": "Dwarf Priest",
-    "aliases": []
-  },
-  "goblin-slayer-female-warrior": {
-    "name": "Female Warrior",
-    "aliases": []
-  },
-  "goblin-slayer-goblin-paladin": {
-    "name": "Goblin Paladin",
-    "aliases": []
-  },
-  "goblin-slayer-mage": {
-    "name": "Mage",
-    "aliases": []
-  },
-  "goblin-slayer-reijou-kenshi": {
-    "name": "Reijou Kenshi",
-    "aliases": []
-  },
-  "goblin-slayer-rhea-scout": {
-    "name": "Rhea Scout",
-    "aliases": []
-  },
-  "goblin-slayer-daijin": {
-    "name": "Daijin",
-    "aliases": []
-  },
-  "goblin-slayer-ginpatsu-jijo": {
-    "name": "Ginpatsu Jijo",
-    "aliases": []
-  },
-  "goblin-slayer-half-elf-sekkou": {
-    "name": "Half-Elf Sekkou",
-    "aliases": []
-  },
-  "goblin-slayer-kagayakeru-kabuto-no-morihito": {
-    "name": "Kagayakeru Kabuto no Morihito",
-    "aliases": []
-  },
-  "goblin-slayer-kakan-no-morihime": {
-    "name": "Kakan no Morihime",
-    "aliases": []
-  },
-  "goblin-slayer-kintoukyuu-boukensha": {
-    "name": "Kintoukyuu Boukensha",
-    "aliases": []
-  },
-  "goblin-slayer-kokuou": {
-    "name": "Kokuou",
-    "aliases": []
-  },
-  "goblin-slayer-konoe-shougun": {
-    "name": "Konoe Shougun",
-    "aliases": []
-  },
-  "goblin-slayer-kyuutei-majutsushi": {
-    "name": "Kyuutei Majutsushi",
-    "aliases": []
-  },
-  "goblin-slayer-myrmidon-souryo": {
-    "name": "Myrmidon Souryo",
-    "aliases": []
-  },
-  "goblin-slayer-onna-majutsushi": {
-    "name": "Onna Majutsushi",
-    "aliases": []
-  },
-  "goblin-slayer-onna-senshi": {
-    "name": "Onna Senshi",
-    "aliases": []
-  },
-  "goblin-slayer-ou-mai": {
-    "name": "Ou-mai",
-    "aliases": []
-  },
-  "goblin-slayer-rhea-kenshi": {
-    "name": "Rhea Kenshi",
-    "aliases": []
-  },
-  "goblin-slayer-shounen-majutsushi": {
-    "name": "Shounen Majutsushi",
-    "aliases": []
-  },
-  "goblin-slayer-suukikyou": {
-    "name": "Suukikyou",
-    "aliases": []
-  },
-  "goblin-slayer-taishou": {
-    "name": "Taishou",
     "aliases": []
   }
 }

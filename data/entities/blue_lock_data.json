@@ -1,120 +1,4 @@
 {
-  "yoichi-isagi": {
-    "name": "Yoichi Isagi",
-    "aliases": [
-      "Isagi Yoichi",
-      "Yoichi",
-      "Isagi"
-    ]
-  },
-  "meguru-bachira": {
-    "name": "Meguru Bachira",
-    "aliases": [
-      "Bachira Meguru",
-      "Meguru",
-      "Bachira"
-    ]
-  },
-  "seishiro-nagi": {
-    "name": "Seishiro Nagi",
-    "aliases": [
-      "Nagi Seishiro",
-      "Seishiro",
-      "Nagi"
-    ]
-  },
-  "rin-itoshi": {
-    "name": "Rin Itoshi",
-    "aliases": [
-      "Itoshi Rin",
-      "Rin",
-      "Itoshi"
-    ]
-  },
-  "hyoma-chigiri": {
-    "name": "Hyoma Chigiri",
-    "aliases": [
-      "Chigiri Hyoma",
-      "Hyoma",
-      "Chigiri"
-    ]
-  },
-  "reo-mikage": {
-    "name": "Reo Mikage",
-    "aliases": [
-      "Mikage Reo",
-      "Reo",
-      "Mikage"
-    ]
-  },
-  "gin-gagamaru": {
-    "name": "Gin Gagamaru",
-    "aliases": [
-      "Gagamaru Gin",
-      "Gin",
-      "Gagamaru"
-    ]
-  },
-  "ikki-niko": {
-    "name": "Ikki Niko",
-    "aliases": [
-      "Niko Ikki",
-      "Ikki",
-      "Niko"
-    ]
-  },
-  "jingo-raichi": {
-    "name": "Jingo Raichi",
-    "aliases": [
-      "Raichi Jingo",
-      "Jingo",
-      "Raichi"
-    ]
-  },
-  "yudai-imamura": {
-    "name": "Yudai Imamura",
-    "aliases": [
-      "Imamura Yudai",
-      "Yudai",
-      "Imamura"
-    ]
-  },
-  "blue-lock-seishirou-nagi": {
-    "name": "Seishirou Nagi",
-    "aliases": []
-  },
-  "blue-lock-hyouma-chigiri": {
-    "name": "Hyouma Chigiri",
-    "aliases": []
-  },
-  "blue-lock-shouei-barou": {
-    "name": "Shouei Barou",
-    "aliases": []
-  },
-  "blue-lock-michael-kaiser": {
-    "name": "Michael Kaiser",
-    "aliases": []
-  },
-  "blue-lock-ryuusei-shidou": {
-    "name": "Ryuusei Shidou",
-    "aliases": []
-  },
-  "blue-lock-rensuke-kunigami": {
-    "name": "Rensuke Kunigami",
-    "aliases": []
-  },
-  "blue-lock-sae-itoshi": {
-    "name": "Sae Itoshi",
-    "aliases": []
-  },
-  "blue-lock-jinpachi-ego": {
-    "name": "Jinpachi Ego",
-    "aliases": []
-  },
-  "blue-lock-oliver-aiku": {
-    "name": "Oliver Aiku",
-    "aliases": []
-  },
   "blue-lock-adam-blake": {
     "name": "Adam Blake",
     "aliases": []
@@ -175,6 +59,14 @@
     "name": "Gen Fukaku",
     "aliases": []
   },
+  "gin-gagamaru": {
+    "name": "Gin Gagamaru",
+    "aliases": [
+      "Gagamaru",
+      "Gagamaru Gin",
+      "Gin"
+    ]
+  },
   "blue-lock-giroland-dabadi": {
     "name": "Giroland Dabadi",
     "aliases": []
@@ -219,9 +111,29 @@
     "name": "Hirotoshi Buratsuta",
     "aliases": []
   },
+  "hyoma-chigiri": {
+    "name": "Hyoma Chigiri",
+    "aliases": [
+      "Chigiri",
+      "Chigiri Hyoma",
+      "Hyoma"
+    ]
+  },
+  "blue-lock-hyouma-chigiri": {
+    "name": "Hyouma Chigiri",
+    "aliases": []
+  },
   "blue-lock-hyuuga-koshiba": {
     "name": "Hyuuga Koshiba",
     "aliases": []
+  },
+  "ikki-niko": {
+    "name": "Ikki Niko",
+    "aliases": [
+      "Ikki",
+      "Niko",
+      "Niko Ikki"
+    ]
   },
   "blue-lock-iori-satou": {
     "name": "Iori Satou",
@@ -241,6 +153,18 @@
   },
   "blue-lock-jin-kiyora": {
     "name": "Jin Kiyora",
+    "aliases": []
+  },
+  "jingo-raichi": {
+    "name": "Jingo Raichi",
+    "aliases": [
+      "Jingo",
+      "Raichi",
+      "Raichi Jingo"
+    ]
+  },
+  "blue-lock-jinpachi-ego": {
+    "name": "Jinpachi Ego",
     "aliases": []
   },
   "blue-lock-julian-loki": {
@@ -327,6 +251,18 @@
     "name": "Masumi Atatame",
     "aliases": []
   },
+  "meguru-bachira": {
+    "name": "Meguru Bachira",
+    "aliases": [
+      "Bachira",
+      "Bachira Meguru",
+      "Meguru"
+    ]
+  },
+  "blue-lock-michael-kaiser": {
+    "name": "Michael Kaiser",
+    "aliases": []
+  },
   "blue-lock-miroku-darai": {
     "name": "Miroku Darai",
     "aliases": []
@@ -347,6 +283,10 @@
     "name": "Okuhito Iemon",
     "aliases": []
   },
+  "blue-lock-oliver-aiku": {
+    "name": "Oliver Aiku",
+    "aliases": []
+  },
   "blue-lock-pablo-cavasoz": {
     "name": "Pablo Cavasoz",
     "aliases": []
@@ -363,6 +303,18 @@
     "name": "Reiji Hiiragi",
     "aliases": []
   },
+  "blue-lock-rensuke-kunigami": {
+    "name": "Rensuke Kunigami",
+    "aliases": []
+  },
+  "reo-mikage": {
+    "name": "Reo Mikage",
+    "aliases": [
+      "Mikage",
+      "Mikage Reo",
+      "Reo"
+    ]
+  },
   "blue-lock-retsu-nerima": {
     "name": "Retsu Nerima",
     "aliases": []
@@ -374,6 +326,14 @@
   "blue-lock-rikiya-hohai": {
     "name": "Rikiya Hohai",
     "aliases": []
+  },
+  "rin-itoshi": {
+    "name": "Rin Itoshi",
+    "aliases": [
+      "Itoshi",
+      "Itoshi Rin",
+      "Rin"
+    ]
   },
   "blue-lock-ruto-koura": {
     "name": "Ruto Koura",
@@ -387,6 +347,26 @@
     "name": "Ryousuke Kira",
     "aliases": []
   },
+  "blue-lock-ryuusei-shidou": {
+    "name": "Ryuusei Shidou",
+    "aliases": []
+  },
+  "blue-lock-sae-itoshi": {
+    "name": "Sae Itoshi",
+    "aliases": []
+  },
+  "seishiro-nagi": {
+    "name": "Seishiro Nagi",
+    "aliases": [
+      "Nagi",
+      "Nagi Seishiro",
+      "Seishiro"
+    ]
+  },
+  "blue-lock-seishirou-nagi": {
+    "name": "Seishirou Nagi",
+    "aliases": []
+  },
   "blue-lock-shingen-tanaka": {
     "name": "Shingen Tanaka",
     "aliases": []
@@ -397,6 +377,10 @@
   },
   "blue-lock-shizuka-haiji": {
     "name": "Shizuka Haiji",
+    "aliases": []
+  },
+  "blue-lock-shouei-barou": {
+    "name": "Shouei Barou",
     "aliases": []
   },
   "blue-lock-shuuhei-ebina": {
@@ -467,6 +451,14 @@
     "name": "Yawara Banku",
     "aliases": []
   },
+  "yoichi-isagi": {
+    "name": "Yoichi Isagi",
+    "aliases": [
+      "Isagi",
+      "Isagi Yoichi",
+      "Yoichi"
+    ]
+  },
   "blue-lock-you-hiori": {
     "name": "You Hiori",
     "aliases": []
@@ -474,6 +466,14 @@
   "blue-lock-yu-bachira": {
     "name": "Yu Bachira",
     "aliases": []
+  },
+  "yudai-imamura": {
+    "name": "Yudai Imamura",
+    "aliases": [
+      "Imamura",
+      "Imamura Yudai",
+      "Yudai"
+    ]
   },
   "blue-lock-yukio-ishikari": {
     "name": "Yukio Ishikari",

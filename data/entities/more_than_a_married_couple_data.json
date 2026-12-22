@@ -3,28 +3,16 @@
     "name": "Akari Watanabe",
     "aliases": []
   },
-  "more-than-a-married-couple-shiori-sakurazaka": {
-    "name": "Shiori Sakurazaka",
+  "more-than-a-married-couple-homeroom-teacher": {
+    "name": "Homeroom Teacher",
     "aliases": []
   },
   "more-than-a-married-couple-jirou-yakuin": {
     "name": "Jirou Yakuin",
     "aliases": []
   },
-  "more-than-a-married-couple-mei-hamano": {
-    "name": "Mei Hamano",
-    "aliases": []
-  },
-  "more-than-a-married-couple-marin-hashimoto": {
-    "name": "Marin Hashimoto",
-    "aliases": []
-  },
-  "more-than-a-married-couple-homeroom-teacher": {
-    "name": "Homeroom Teacher",
-    "aliases": []
-  },
-  "more-than-a-married-couple-sadaharu-kamo": {
-    "name": "Sadaharu Kamo",
+  "more-than-a-married-couple-jun-wajiro": {
+    "name": "Jun Wajiro",
     "aliases": []
   },
   "more-than-a-married-couple-kamo-s-older-brother": {
@@ -39,6 +27,18 @@
     "name": "Manami",
     "aliases": []
   },
+  "more-than-a-married-couple-marin-hashimoto": {
+    "name": "Marin Hashimoto",
+    "aliases": []
+  },
+  "more-than-a-married-couple-mei-hamano": {
+    "name": "Mei Hamano",
+    "aliases": []
+  },
+  "more-than-a-married-couple-minami-tenjin": {
+    "name": "Minami Tenjin",
+    "aliases": []
+  },
   "more-than-a-married-couple-natsumi-oohashi": {
     "name": "Natsumi Oohashi",
     "aliases": []
@@ -47,20 +47,20 @@
     "name": "Sachi Takamiya",
     "aliases": []
   },
-  "more-than-a-married-couple-takeshita": {
-    "name": "Takeshita",
+  "more-than-a-married-couple-sadaharu-kamo": {
+    "name": "Sadaharu Kamo",
     "aliases": []
   },
-  "more-than-a-married-couple-minami-tenjin": {
-    "name": "Minami Tenjin",
+  "more-than-a-married-couple-shiori-sakurazaka": {
+    "name": "Shiori Sakurazaka",
     "aliases": []
   },
   "more-than-a-married-couple-shuu-terafune": {
     "name": "Shuu Terafune",
     "aliases": []
   },
-  "more-than-a-married-couple-jun-wajiro": {
-    "name": "Jun Wajiro",
+  "more-than-a-married-couple-takeshita": {
+    "name": "Takeshita",
     "aliases": []
   }
 }

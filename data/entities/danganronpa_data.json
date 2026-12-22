@@ -1,94 +1,46 @@
 {
-  "danganronpa-makoto-naegi": {
-    "name": "Makoto Naegi",
+  "danganronpa-aiko-umesawa": {
+    "name": "Aiko Umesawa",
     "aliases": []
   },
-  "danganronpa-kyoko-kirigiri": {
-    "name": "Kyoko Kirigiri",
-    "aliases": [
-      "Kyouko Kirigiri"
-    ]
-  },
-  "danganronpa-byakuya-togami": {
-    "name": "Byakuya Togami",
+  "danganronpa-akane-owari": {
+    "name": "Akane Owari",
     "aliases": []
   },
   "danganronpa-aoi-asahina": {
     "name": "Aoi Asahina",
     "aliases": []
   },
-  "danganronpa-yasuhiro-hagakure": {
-    "name": "Yasuhiro Hagakure",
+  "danganronpa-asukasei-hino": {
+    "name": "Asukasei Hino",
     "aliases": []
   },
-  "danganronpa-toko-fukawa": {
-    "name": "Toko Fukawa",
-    "aliases": [
-      "Touko Fukawa"
-    ]
-  },
-  "danganronpa-sayaka-maizono": {
-    "name": "Sayaka Maizono",
-    "aliases": []
-  },
-  "danganronpa-leon-kuwata": {
-    "name": "Leon Kuwata",
-    "aliases": []
-  },
-  "danganronpa-chihiro-fujisaki": {
-    "name": "Chihiro Fujisaki",
-    "aliases": []
-  },
-  "danganronpa-mondo-owada": {
-    "name": "Mondo Owada",
-    "aliases": [
-      "Mondo Oowada"
-    ]
-  },
-  "danganronpa-kiyotaka-ishimaru": {
-    "name": "Kiyotaka Ishimaru",
-    "aliases": []
-  },
-  "danganronpa-hifumi-yamada": {
-    "name": "Hifumi Yamada",
+  "danganronpa-byakuya-togami": {
+    "name": "Byakuya Togami",
     "aliases": []
   },
   "danganronpa-celestia-ludenberg": {
     "name": "Celestia Ludenberg",
     "aliases": []
   },
-  "danganronpa-sakura-ogami": {
-    "name": "Sakura Ogami",
-    "aliases": [
-      "Sakura Oogami"
-    ]
-  },
-  "danganronpa-junko-enoshima": {
-    "name": "Junko Enoshima",
-    "aliases": []
-  },
-  "danganronpa-mukuro-ikusaba": {
-    "name": "Mukuro Ikusaba",
-    "aliases": []
-  },
-  "danganronpa-monokuma": {
-    "name": "Monokuma",
-    "aliases": []
-  },
-  "danganronpa-monomi": {
-    "name": "Monomi",
-    "aliases": []
-  },
-  "danganronpa-hajime-hinata": {
-    "name": "Hajime Hinata",
-    "aliases": []
-  },
-  "danganronpa-nagito-komaeda": {
-    "name": "Nagito Komaeda",
-    "aliases": []
-  },
   "danganronpa-chiaki-nanami": {
     "name": "Chiaki Nanami",
+    "aliases": []
+  },
+  "danganronpa-chihiro-fujisaki": {
+    "name": "Chihiro Fujisaki",
+    "aliases": []
+  },
+  "danganronpa-chisa-yukizome": {
+    "name": "Chisa Yukizome",
+    "aliases": []
+  },
+  "danganronpa-daiki-kubo": {
+    "name": "Daiki Kubo",
+    "aliases": []
+  },
+  "danganronpa-daisaku-bandai": {
+    "name": "Daisaku Bandai",
     "aliases": []
   },
   "danganronpa-fuyuhiko-kuzuryu": {
@@ -97,12 +49,8 @@
       "Fuyuhiko Kuzuryuu"
     ]
   },
-  "danganronpa-akane-owari": {
-    "name": "Akane Owari",
-    "aliases": []
-  },
-  "danganronpa-sonia-nevermind": {
-    "name": "Sonia Nevermind",
+  "danganronpa-great-gozu": {
+    "name": "Great Gozu",
     "aliases": []
   },
   "danganronpa-gundham-tanaka": {
@@ -111,44 +59,36 @@
       "Gundam Tanaka"
     ]
   },
-  "danganronpa-kazuichi-soda": {
-    "name": "Kazuichi Soda",
-    "aliases": [
-      "Kazuichi Souda"
-    ]
+  "danganronpa-hajime-hinata": {
+    "name": "Hajime Hinata",
+    "aliases": []
   },
-  "danganronpa-mikan-tsumiki": {
-    "name": "Mikan Tsumiki",
+  "danganronpa-hifumi-yamada": {
+    "name": "Hifumi Yamada",
+    "aliases": []
+  },
+  "danganronpa-hiyoko-saionji": {
+    "name": "Hiyoko Saionji",
     "aliases": []
   },
   "danganronpa-ibuki-mioda": {
     "name": "Ibuki Mioda",
     "aliases": []
   },
-  "danganronpa-peko-pekoyama": {
-    "name": "Peko Pekoyama",
+  "danganronpa-izuru-kamukura": {
+    "name": "Izuru Kamukura",
     "aliases": []
   },
-  "danganronpa-mahiru-koizumi": {
-    "name": "Mahiru Koizumi",
+  "danganronpa-jataro-kemuri": {
+    "name": "Jataro Kemuri",
     "aliases": []
   },
-  "danganronpa-teruteru-hanamura": {
-    "name": "Teruteru Hanamura",
+  "danganronpa-jin-kirigiri": {
+    "name": "Jin Kirigiri",
     "aliases": []
   },
-  "danganronpa-nekomaru-nidai": {
-    "name": "Nekomaru Nidai",
-    "aliases": []
-  },
-  "danganronpa-ryota-mitarai": {
-    "name": "Ryota Mitarai",
-    "aliases": [
-      "Ryouta Mitarai"
-    ]
-  },
-  "danganronpa-chisa-yukizome": {
-    "name": "Chisa Yukizome",
+  "danganronpa-junko-enoshima": {
+    "name": "Junko Enoshima",
     "aliases": []
   },
   "danganronpa-juzo-sakakura": {
@@ -157,31 +97,27 @@
       "Juuzou Sakakura"
     ]
   },
+  "danganronpa-karen-kisaragi": {
+    "name": "Karen Kisaragi",
+    "aliases": []
+  },
+  "danganronpa-kazuichi-soda": {
+    "name": "Kazuichi Soda",
+    "aliases": [
+      "Kazuichi Souda"
+    ]
+  },
   "danganronpa-kazuo-tengan": {
     "name": "Kazuo Tengan",
     "aliases": []
   },
-  "danganronpa-kyosuke-munakata": {
-    "name": "Kyosuke Munakata",
-    "aliases": [
-      "Kyousuke Munakata"
-    ]
-  },
-  "danganronpa-seiko-kimura": {
-    "name": "Seiko Kimura",
+  "danganronpa-kiriko-nishizawa": {
+    "name": "Kiriko Nishizawa",
     "aliases": []
   },
-  "danganronpa-ruruka-ando": {
-    "name": "Ruruka Ando",
-    "aliases": [
-      "Ruruka Andou"
-    ]
-  },
-  "danganronpa-sonosuke-izayoi": {
-    "name": "Sonosuke Izayoi",
-    "aliases": [
-      "Sounosuke Izayoi"
-    ]
+  "danganronpa-kiyotaka-ishimaru": {
+    "name": "Kiyotaka Ishimaru",
+    "aliases": []
   },
   "danganronpa-koichi-kizakura": {
     "name": "Koichi Kizakura",
@@ -189,96 +125,40 @@
       "Kouichi Kizakura"
     ]
   },
-  "danganronpa-izuru-kamukura": {
-    "name": "Izuru Kamukura",
-    "aliases": []
-  },
   "danganronpa-komaru-naegi": {
     "name": "Komaru Naegi",
     "aliases": []
   },
-  "danganronpa-hiyoko-saionji": {
-    "name": "Hiyoko Saionji",
-    "aliases": []
-  },
-  "danganronpa-ultimate-imposter": {
-    "name": "Ultimate Imposter",
-    "aliases": []
-  },
-  "danganronpa-tomohiko-gouryoku": {
-    "name": "Tomohiko Gouryoku",
-    "aliases": []
-  },
-  "danganronpa-asukasei-hino": {
-    "name": "Asukasei Hino",
-    "aliases": []
-  },
-  "danganronpa-sousuke-ichino": {
-    "name": "Sousuke Ichino",
+  "danganronpa-kotoko-utsugi": {
+    "name": "Kotoko Utsugi",
     "aliases": []
   },
   "danganronpa-kotomi-ikuta": {
     "name": "Kotomi Ikuta",
     "aliases": []
   },
-  "danganronpa-tsubasa-kamii": {
-    "name": "Tsubasa Kamii",
+  "danganronpa-kyoko-kirigiri": {
+    "name": "Kyoko Kirigiri",
+    "aliases": [
+      "Kyouko Kirigiri"
+    ]
+  },
+  "danganronpa-kyosuke-munakata": {
+    "name": "Kyosuke Munakata",
+    "aliases": [
+      "Kyousuke Munakata"
+    ]
+  },
+  "danganronpa-leon-kuwata": {
+    "name": "Leon Kuwata",
     "aliases": []
   },
-  "danganronpa-yuuto-kamishiro": {
-    "name": "Yuuto Kamishiro",
+  "danganronpa-mahiru-koizumi": {
+    "name": "Mahiru Koizumi",
     "aliases": []
   },
-  "danganronpa-suzuko-kashiki": {
-    "name": "Suzuko Kashiki",
-    "aliases": []
-  },
-  "danganronpa-jin-kirigiri": {
-    "name": "Jin Kirigiri",
-    "aliases": []
-  },
-  "danganronpa-karen-kisaragi": {
-    "name": "Karen Kisaragi",
-    "aliases": []
-  },
-  "danganronpa-daiki-kubo": {
-    "name": "Daiki Kubo",
-    "aliases": []
-  },
-  "danganronpa-tarou-kurosaki": {
-    "name": "Tarou Kurosaki",
-    "aliases": []
-  },
-  "danganronpa-natsumi-kuzuryuu": {
-    "name": "Natsumi Kuzuryuu",
-    "aliases": []
-  },
-  "danganronpa-yasuke-matsuda": {
-    "name": "Yasuke Matsuda",
-    "aliases": []
-  },
-  "danganronpa-soushun-murasame": {
-    "name": "Soushun Murasame",
-    "aliases": []
-  },
-  "danganronpa-kiriko-nishizawa": {
-    "name": "Kiriko Nishizawa",
-    "aliases": []
-  },
-  "danganronpa-sato": {
-    "name": "Sato",
-    "aliases": []
-  },
-  "danganronpa-ryota-someya": {
-    "name": "Ryota Someya",
-    "aliases": []
-  },
-  "danganronpa-aiko-umesawa": {
-    "name": "Aiko Umesawa",
-    "aliases": []
-  },
-  "danganronpa-daisaku-bandai": {
-    "name": "Daisaku Bandai",
+  "danganronpa-makoto-naegi": {
+    "name": "Makoto Naegi",
     "aliases": []
   },
   "danganronpa-masaru-daimon": {
@@ -289,24 +169,144 @@
     "name": "Miaya Gekkougahara",
     "aliases": []
   },
-  "danganronpa-great-gozu": {
-    "name": "Great Gozu",
-    "aliases": []
-  },
-  "danganronpa-jataro-kemuri": {
-    "name": "Jataro Kemuri",
-    "aliases": []
-  },
-  "danganronpa-nagisa-shingetsu": {
-    "name": "Nagisa Shingetsu",
+  "danganronpa-mikan-tsumiki": {
+    "name": "Mikan Tsumiki",
     "aliases": []
   },
   "danganronpa-monaka-touwa": {
     "name": "Monaka Touwa",
     "aliases": []
   },
-  "danganronpa-kotoko-utsugi": {
-    "name": "Kotoko Utsugi",
+  "danganronpa-mondo-owada": {
+    "name": "Mondo Owada",
+    "aliases": [
+      "Mondo Oowada"
+    ]
+  },
+  "danganronpa-monokuma": {
+    "name": "Monokuma",
+    "aliases": []
+  },
+  "danganronpa-monomi": {
+    "name": "Monomi",
+    "aliases": []
+  },
+  "danganronpa-mukuro-ikusaba": {
+    "name": "Mukuro Ikusaba",
+    "aliases": []
+  },
+  "danganronpa-nagisa-shingetsu": {
+    "name": "Nagisa Shingetsu",
+    "aliases": []
+  },
+  "danganronpa-nagito-komaeda": {
+    "name": "Nagito Komaeda",
+    "aliases": []
+  },
+  "danganronpa-natsumi-kuzuryuu": {
+    "name": "Natsumi Kuzuryuu",
+    "aliases": []
+  },
+  "danganronpa-nekomaru-nidai": {
+    "name": "Nekomaru Nidai",
+    "aliases": []
+  },
+  "danganronpa-peko-pekoyama": {
+    "name": "Peko Pekoyama",
+    "aliases": []
+  },
+  "danganronpa-ruruka-ando": {
+    "name": "Ruruka Ando",
+    "aliases": [
+      "Ruruka Andou"
+    ]
+  },
+  "danganronpa-ryota-mitarai": {
+    "name": "Ryota Mitarai",
+    "aliases": [
+      "Ryouta Mitarai"
+    ]
+  },
+  "danganronpa-ryota-someya": {
+    "name": "Ryota Someya",
+    "aliases": []
+  },
+  "danganronpa-sakura-ogami": {
+    "name": "Sakura Ogami",
+    "aliases": [
+      "Sakura Oogami"
+    ]
+  },
+  "danganronpa-sato": {
+    "name": "Sato",
+    "aliases": []
+  },
+  "danganronpa-sayaka-maizono": {
+    "name": "Sayaka Maizono",
+    "aliases": []
+  },
+  "danganronpa-seiko-kimura": {
+    "name": "Seiko Kimura",
+    "aliases": []
+  },
+  "danganronpa-sonia-nevermind": {
+    "name": "Sonia Nevermind",
+    "aliases": []
+  },
+  "danganronpa-sonosuke-izayoi": {
+    "name": "Sonosuke Izayoi",
+    "aliases": [
+      "Sounosuke Izayoi"
+    ]
+  },
+  "danganronpa-soushun-murasame": {
+    "name": "Soushun Murasame",
+    "aliases": []
+  },
+  "danganronpa-sousuke-ichino": {
+    "name": "Sousuke Ichino",
+    "aliases": []
+  },
+  "danganronpa-suzuko-kashiki": {
+    "name": "Suzuko Kashiki",
+    "aliases": []
+  },
+  "danganronpa-tarou-kurosaki": {
+    "name": "Tarou Kurosaki",
+    "aliases": []
+  },
+  "danganronpa-teruteru-hanamura": {
+    "name": "Teruteru Hanamura",
+    "aliases": []
+  },
+  "danganronpa-toko-fukawa": {
+    "name": "Toko Fukawa",
+    "aliases": [
+      "Touko Fukawa"
+    ]
+  },
+  "danganronpa-tomohiko-gouryoku": {
+    "name": "Tomohiko Gouryoku",
+    "aliases": []
+  },
+  "danganronpa-tsubasa-kamii": {
+    "name": "Tsubasa Kamii",
+    "aliases": []
+  },
+  "danganronpa-ultimate-imposter": {
+    "name": "Ultimate Imposter",
+    "aliases": []
+  },
+  "danganronpa-yasuhiro-hagakure": {
+    "name": "Yasuhiro Hagakure",
+    "aliases": []
+  },
+  "danganronpa-yasuke-matsuda": {
+    "name": "Yasuke Matsuda",
+    "aliases": []
+  },
+  "danganronpa-yuuto-kamishiro": {
+    "name": "Yuuto Kamishiro",
     "aliases": []
   }
 }

@@ -1,102 +1,18 @@
 {
-  "blue-exorcist-rin-okumura": {
-    "name": "Rin Okumura",
-    "aliases": []
-  },
-  "blue-exorcist-yukio-okumura": {
-    "name": "Yukio Okumura",
-    "aliases": []
-  },
-  "blue-exorcist-shiemi-moriyama": {
-    "name": "Shiemi Moriyama",
-    "aliases": []
-  },
-  "blue-exorcist-ryuuji-suguro": {
-    "name": "Ryuuji Suguro",
-    "aliases": []
-  },
-  "blue-exorcist-konekomaru-miwa": {
-    "name": "Konekomaru Miwa",
-    "aliases": []
-  },
-  "blue-exorcist-renzo-shima": {
-    "name": "Renzo Shima",
-    "aliases": []
-  },
-  "blue-exorcist-izumo-kamiki": {
-    "name": "Izumo Kamiki",
-    "aliases": []
-  },
-  "blue-exorcist-shura-kirigakure": {
-    "name": "Shura Kirigakure",
-    "aliases": []
-  },
-  "blue-exorcist-mephisto-pheles": {
-    "name": "Mephisto Pheles",
+  "blue-exorcist-abel-franken": {
+    "name": "Abel Franken",
     "aliases": []
   },
   "blue-exorcist-amaimon": {
     "name": "Amaimon",
     "aliases": []
   },
-  "blue-exorcist-satan": {
-    "name": "Satan",
-    "aliases": []
-  },
-  "blue-exorcist-fujimoto-shirou": {
-    "name": "Fujimoto Shirou",
+  "blue-exorcist-ao-houjou": {
+    "name": "Ao Houjou",
     "aliases": []
   },
   "blue-exorcist-arthur-a-angel": {
     "name": "Arthur A. Angel",
-    "aliases": []
-  },
-  "blue-exorcist-lewin-light": {
-    "name": "Lewin Light",
-    "aliases": []
-  },
-  "blue-exorcist-mamushi-hojo": {
-    "name": "Mamushi Hojo",
-    "aliases": []
-  },
-  "blue-exorcist-juzo-shima": {
-    "name": "Juzo Shima",
-    "aliases": []
-  },
-  "blue-exorcist-kinzo-shima": {
-    "name": "Kinzo Shima",
-    "aliases": []
-  },
-  "blue-exorcist-kuro": {
-    "name": "Kuro",
-    "aliases": []
-  },
-  "blue-exorcist-shirou-fujimoto": {
-    "name": "Shirou Fujimoto",
-    "aliases": []
-  },
-  "blue-exorcist-renzou-shima": {
-    "name": "Renzou Shima",
-    "aliases": []
-  },
-  "blue-exorcist-azazel": {
-    "name": "Azazel",
-    "aliases": []
-  },
-  "blue-exorcist-lucifer": {
-    "name": "Lucifer",
-    "aliases": []
-  },
-  "blue-exorcist-karura": {
-    "name": "Karura",
-    "aliases": []
-  },
-  "blue-exorcist-abel-franken": {
-    "name": "Abel Franken",
-    "aliases": []
-  },
-  "blue-exorcist-ao-houjou": {
-    "name": "Ao Houjou",
     "aliases": []
   },
   "blue-exorcist-arthur-auguste-angel": {
@@ -105,6 +21,10 @@
   },
   "blue-exorcist-astaroth": {
     "name": "Astaroth",
+    "aliases": []
+  },
+  "blue-exorcist-azazel": {
+    "name": "Azazel",
     "aliases": []
   },
   "blue-exorcist-belilal": {
@@ -133,6 +53,10 @@
   },
   "blue-exorcist-fujimoto": {
     "name": "Fujimoto",
+    "aliases": []
+  },
+  "blue-exorcist-fujimoto-shirou": {
+    "name": "Fujimoto Shirou",
     "aliases": []
   },
   "blue-exorcist-ghost": {
@@ -187,6 +111,10 @@
     "name": "Izumi",
     "aliases": []
   },
+  "blue-exorcist-izumo-kamiki": {
+    "name": "Izumo Kamiki",
+    "aliases": []
+  },
   "blue-exorcist-jenny-kal": {
     "name": "Jenny Kal",
     "aliases": []
@@ -199,8 +127,16 @@
     "name": "Juuzou Shima",
     "aliases": []
   },
+  "blue-exorcist-juzo-shima": {
+    "name": "Juzo Shima",
+    "aliases": []
+  },
   "blue-exorcist-kaoru-tsubaki": {
     "name": "Kaoru Tsubaki",
+    "aliases": []
+  },
+  "blue-exorcist-karura": {
+    "name": "Karura",
     "aliases": []
   },
   "blue-exorcist-kashino": {
@@ -211,16 +147,40 @@
     "name": "Kinoshita",
     "aliases": []
   },
+  "blue-exorcist-kinzo-shima": {
+    "name": "Kinzo Shima",
+    "aliases": []
+  },
   "blue-exorcist-kinzou-shima": {
     "name": "Kinzou Shima",
+    "aliases": []
+  },
+  "blue-exorcist-konekomaru-miwa": {
+    "name": "Konekomaru Miwa",
+    "aliases": []
+  },
+  "blue-exorcist-kuro": {
+    "name": "Kuro",
     "aliases": []
   },
   "blue-exorcist-lena": {
     "name": "Lena",
     "aliases": []
   },
+  "blue-exorcist-lewin-light": {
+    "name": "Lewin Light",
+    "aliases": []
+  },
+  "blue-exorcist-lucifer": {
+    "name": "Lucifer",
+    "aliases": []
+  },
   "blue-exorcist-lucy-yang": {
     "name": "Lucy Yang",
+    "aliases": []
+  },
+  "blue-exorcist-mamushi-hojo": {
+    "name": "Mamushi Hojo",
     "aliases": []
   },
   "blue-exorcist-mamushi-houjou": {
@@ -241,6 +201,10 @@
   },
   "blue-exorcist-melchior": {
     "name": "Melchior",
+    "aliases": []
+  },
+  "blue-exorcist-mephisto-pheles": {
+    "name": "Mephisto Pheles",
     "aliases": []
   },
   "blue-exorcist-michael-gedouin": {
@@ -315,16 +279,36 @@
     "name": "Reiji Shiratori",
     "aliases": []
   },
+  "blue-exorcist-renzo-shima": {
+    "name": "Renzo Shima",
+    "aliases": []
+  },
+  "blue-exorcist-renzou-shima": {
+    "name": "Renzou Shima",
+    "aliases": []
+  },
   "blue-exorcist-richard-lincoln": {
     "name": "Richard Lincoln",
+    "aliases": []
+  },
+  "blue-exorcist-rin-okumura": {
+    "name": "Rin Okumura",
     "aliases": []
   },
   "blue-exorcist-rinka": {
     "name": "Rinka",
     "aliases": []
   },
+  "blue-exorcist-ryuuji-suguro": {
+    "name": "Ryuuji Suguro",
+    "aliases": []
+  },
   "blue-exorcist-saburouta-toudou": {
     "name": "Saburouta Toudou",
+    "aliases": []
+  },
+  "blue-exorcist-satan": {
+    "name": "Satan",
     "aliases": []
   },
   "blue-exorcist-satoru": {
@@ -347,6 +331,10 @@
     "name": "Shie Moriyama",
     "aliases": []
   },
+  "blue-exorcist-shiemi-moriyama": {
+    "name": "Shiemi Moriyama",
+    "aliases": []
+  },
   "blue-exorcist-shiemi-s-companion": {
     "name": "Shiemi's Companion",
     "aliases": []
@@ -359,8 +347,16 @@
     "name": "Shinichi Satou",
     "aliases": []
   },
+  "blue-exorcist-shirou-fujimoto": {
+    "name": "Shirou Fujimoto",
+    "aliases": []
+  },
   "blue-exorcist-shiyumi-moriyama": {
     "name": "Shiyumi Moriyama",
+    "aliases": []
+  },
+  "blue-exorcist-shura-kirigakure": {
+    "name": "Shura Kirigakure",
     "aliases": []
   },
   "blue-exorcist-soji-inami": {
@@ -445,6 +441,10 @@
   },
   "blue-exorcist-yui-sakamoto": {
     "name": "Yui Sakamoto",
+    "aliases": []
+  },
+  "blue-exorcist-yukio-okumura": {
+    "name": "Yukio Okumura",
     "aliases": []
   },
   "blue-exorcist-yumi-shima": {

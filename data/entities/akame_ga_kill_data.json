@@ -1,106 +1,10 @@
 {
-  "akame-ga-kill-akame": {
-    "name": "Akame",
-    "aliases": []
-  },
-  "akame-ga-kill-tatsumi": {
-    "name": "Tatsumi",
-    "aliases": []
-  },
-  "akame-ga-kill-mine": {
-    "name": "Mine",
-    "aliases": []
-  },
-  "akame-ga-kill-leone": {
-    "name": "Leone",
-    "aliases": []
-  },
-  "akame-ga-kill-lubbock": {
-    "name": "Lubbock",
-    "aliases": []
-  },
-  "akame-ga-kill-sheele": {
-    "name": "Sheele",
-    "aliases": []
-  },
-  "akame-ga-kill-bulat": {
-    "name": "Bulat",
-    "aliases": []
-  },
-  "akame-ga-kill-najenda": {
-    "name": "Najenda",
-    "aliases": []
-  },
-  "akame-ga-kill-chelsea": {
-    "name": "Chelsea",
-    "aliases": []
-  },
-  "akame-ga-kill-susanoo": {
-    "name": "Susanoo",
-    "aliases": []
-  },
-  "akame-ga-kill-esdeath": {
-    "name": "Esdeath",
-    "aliases": []
-  },
-  "akame-ga-kill-wave": {
-    "name": "Wave",
-    "aliases": []
-  },
-  "akame-ga-kill-kurome": {
-    "name": "Kurome",
-    "aliases": []
-  },
-  "akame-ga-kill-seryu-ubiquitous": {
-    "name": "Seryu Ubiquitous",
-    "aliases": []
-  },
-  "akame-ga-kill-bols": {
-    "name": "Bols",
-    "aliases": []
-  },
-  "akame-ga-kill-run": {
-    "name": "Run",
-    "aliases": []
-  },
-  "akame-ga-kill-dr-stylish": {
-    "name": "Dr. Stylish",
-    "aliases": []
-  },
-  "akame-ga-kill-honest": {
-    "name": "Honest",
-    "aliases": []
-  },
-  "akame-ga-kill-budo": {
-    "name": "Budo",
-    "aliases": []
-  },
-  "akame-ga-kill-sora": {
-    "name": "Sora",
-    "aliases": []
-  },
-  "akame-ga-kill-ieyasu": {
-    "name": "Ieyasu",
-    "aliases": []
-  },
-  "akame-ga-kill-gin": {
-    "name": "Gin",
-    "aliases": []
-  },
-  "akame-ga-kill-hana": {
-    "name": "Hana",
-    "aliases": []
-  },
-  "akame-ga-kill-luna": {
-    "name": "Luna",
-    "aliases": []
-  },
-  "akame-ga-kill-seryuu-ubiquitous": {
-    "name": "Seryuu Ubiquitous",
-    "aliases": []
-  },
   "akame-ga-kill-air": {
     "name": "Air",
+    "aliases": []
+  },
+  "akame-ga-kill-akame": {
+    "name": "Akame",
     "aliases": []
   },
   "akame-ga-kill-aria": {
@@ -111,8 +15,24 @@
     "name": "Bolic",
     "aliases": []
   },
+  "akame-ga-kill-bols": {
+    "name": "Bols",
+    "aliases": []
+  },
+  "akame-ga-kill-budo": {
+    "name": "Budo",
+    "aliases": []
+  },
   "akame-ga-kill-budou": {
     "name": "Budou",
+    "aliases": []
+  },
+  "akame-ga-kill-bulat": {
+    "name": "Bulat",
+    "aliases": []
+  },
+  "akame-ga-kill-chelsea": {
+    "name": "Chelsea",
     "aliases": []
   },
   "akame-ga-kill-chouri": {
@@ -125,6 +45,14 @@
   },
   "akame-ga-kill-dooya": {
     "name": "Dooya",
+    "aliases": []
+  },
+  "akame-ga-kill-dr-stylish": {
+    "name": "Dr. Stylish",
+    "aliases": []
+  },
+  "akame-ga-kill-esdeath": {
+    "name": "Esdeath",
     "aliases": []
   },
   "akame-ga-kill-fal": {
@@ -143,8 +71,20 @@
     "name": "Gebaze",
     "aliases": []
   },
+  "akame-ga-kill-gin": {
+    "name": "Gin",
+    "aliases": []
+  },
   "akame-ga-kill-gozuki": {
     "name": "Gozuki",
+    "aliases": []
+  },
+  "akame-ga-kill-hana": {
+    "name": "Hana",
+    "aliases": []
+  },
+  "akame-ga-kill-honest": {
+    "name": "Honest",
     "aliases": []
   },
   "akame-ga-kill-horimaka": {
@@ -153,6 +93,10 @@
   },
   "akame-ga-kill-ibara": {
     "name": "Ibara",
+    "aliases": []
+  },
+  "akame-ga-kill-ieyasu": {
+    "name": "Ieyasu",
     "aliases": []
   },
   "akame-ga-kill-iokal": {
@@ -171,6 +115,14 @@
     "name": "Koutei",
     "aliases": []
   },
+  "akame-ga-kill-kurome": {
+    "name": "Kurome",
+    "aliases": []
+  },
+  "akame-ga-kill-leone": {
+    "name": "Leone",
+    "aliases": []
+  },
   "akame-ga-kill-liver": {
     "name": "Liver",
     "aliases": []
@@ -179,12 +131,28 @@
     "name": "Logue",
     "aliases": []
   },
+  "akame-ga-kill-lubbock": {
+    "name": "Lubbock",
+    "aliases": []
+  },
+  "akame-ga-kill-luna": {
+    "name": "Luna",
+    "aliases": []
+  },
   "akame-ga-kill-mez": {
     "name": "Mez",
     "aliases": []
   },
   "akame-ga-kill-mimi": {
     "name": "Mimi",
+    "aliases": []
+  },
+  "akame-ga-kill-mine": {
+    "name": "Mine",
+    "aliases": []
+  },
+  "akame-ga-kill-najenda": {
+    "name": "Najenda",
     "aliases": []
   },
   "akame-ga-kill-natala": {
@@ -215,8 +183,24 @@
     "name": "Rokugou",
     "aliases": []
   },
+  "akame-ga-kill-run": {
+    "name": "Run",
+    "aliases": []
+  },
   "akame-ga-kill-sayo": {
     "name": "Sayo",
+    "aliases": []
+  },
+  "akame-ga-kill-seryu-ubiquitous": {
+    "name": "Seryu Ubiquitous",
+    "aliases": []
+  },
+  "akame-ga-kill-seryuu-ubiquitous": {
+    "name": "Seryuu Ubiquitous",
+    "aliases": []
+  },
+  "akame-ga-kill-sheele": {
+    "name": "Sheele",
     "aliases": []
   },
   "akame-ga-kill-shihandai": {
@@ -235,6 +219,10 @@
     "name": "Shura",
     "aliases": []
   },
+  "akame-ga-kill-sora": {
+    "name": "Sora",
+    "aliases": []
+  },
   "akame-ga-kill-spear": {
     "name": "Spear",
     "aliases": []
@@ -243,8 +231,16 @@
     "name": "Sten",
     "aliases": []
   },
+  "akame-ga-kill-susanoo": {
+    "name": "Susanoo",
+    "aliases": []
+  },
   "akame-ga-kill-suzuka": {
     "name": "Suzuka",
+    "aliases": []
+  },
+  "akame-ga-kill-tatsumi": {
+    "name": "Tatsumi",
     "aliases": []
   },
   "akame-ga-kill-toby": {
@@ -253,6 +249,10 @@
   },
   "akame-ga-kill-trooma": {
     "name": "Trooma",
+    "aliases": []
+  },
+  "akame-ga-kill-wave": {
+    "name": "Wave",
     "aliases": []
   },
   "akame-ga-kill-zank": {

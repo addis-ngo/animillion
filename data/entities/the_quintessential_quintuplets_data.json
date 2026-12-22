@@ -1,26 +1,6 @@
 {
-  "the-quintessential-quintuplets-miku-nakano": {
-    "name": "Miku Nakano",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-nino-nakano": {
-    "name": "Nino Nakano",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-itsuki-nakano": {
-    "name": "Itsuki Nakano",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-yotsuba-nakano": {
-    "name": "Yotsuba Nakano",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-ichika-nakano": {
-    "name": "Ichika Nakano",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-fuutarou-uesugi": {
-    "name": "Fuutarou Uesugi",
+  "the-quintessential-quintuplets-aimi": {
+    "name": "Aimi",
     "aliases": []
   },
   "the-quintessential-quintuplets-aoi": {
@@ -35,8 +15,36 @@
     "name": "Ebata",
     "aliases": []
   },
+  "the-quintessential-quintuplets-fuutarou-uesugi": {
+    "name": "Fuutarou Uesugi",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-hamamoto": {
+    "name": "Hamamoto",
+    "aliases": []
+  },
   "the-quintessential-quintuplets-history-teacher": {
     "name": "History Teacher",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-hongou": {
+    "name": "Hongou",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-ichika-nakano": {
+    "name": "Ichika Nakano",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-isanari-uesugi": {
+    "name": "Isanari Uesugi",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-itsuki-nakano": {
+    "name": "Itsuki Nakano",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-jinnosuke-mudou": {
+    "name": "Jinnosuke Mudou",
     "aliases": []
   },
   "the-quintessential-quintuplets-maeda": {
@@ -47,12 +55,36 @@
     "name": "Maruo Nakano",
     "aliases": []
   },
+  "the-quintessential-quintuplets-miku-nakano": {
+    "name": "Miku Nakano",
+    "aliases": []
+  },
   "the-quintessential-quintuplets-nakano-sisters-grandfather": {
     "name": "Nakano Sisters Grandfather",
     "aliases": []
   },
+  "the-quintessential-quintuplets-nino-nakano": {
+    "name": "Nino Nakano",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-otori": {
+    "name": "Otori",
+    "aliases": []
+  },
   "the-quintessential-quintuplets-pe-teacher": {
     "name": "PE Teacher",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-president-oda": {
+    "name": "President Oda",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-raiha-uesugi": {
+    "name": "Raiha Uesugi",
+    "aliases": []
+  },
+  "the-quintessential-quintuplets-rena-nakano": {
+    "name": "Rena Nakano",
     "aliases": []
   },
   "the-quintessential-quintuplets-revival-s-manager": {
@@ -71,52 +103,20 @@
     "name": "Takebayashi",
     "aliases": []
   },
-  "the-quintessential-quintuplets-yuusuke-takeda": {
-    "name": "Yuusuke Takeda",
-    "aliases": []
-  },
   "the-quintessential-quintuplets-tsubaki": {
     "name": "Tsubaki",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-isanari-uesugi": {
-    "name": "Isanari Uesugi",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-raiha-uesugi": {
-    "name": "Raiha Uesugi",
     "aliases": []
   },
   "the-quintessential-quintuplets-yamada": {
     "name": "Yamada",
     "aliases": []
   },
-  "the-quintessential-quintuplets-aimi": {
-    "name": "Aimi",
+  "the-quintessential-quintuplets-yotsuba-nakano": {
+    "name": "Yotsuba Nakano",
     "aliases": []
   },
-  "the-quintessential-quintuplets-hamamoto": {
-    "name": "Hamamoto",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-jinnosuke-mudou": {
-    "name": "Jinnosuke Mudou",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-rena-nakano": {
-    "name": "Rena Nakano",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-otori": {
-    "name": "Otori",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-president-oda": {
-    "name": "President Oda",
-    "aliases": []
-  },
-  "the-quintessential-quintuplets-hongou": {
-    "name": "Hongou",
+  "the-quintessential-quintuplets-yuusuke-takeda": {
+    "name": "Yuusuke Takeda",
     "aliases": []
   }
 }

@@ -1,138 +1,110 @@
 {
-  "gurren-lagann-kamina": {
-    "name": "Kamina",
-    "aliases": []
-  },
-  "gurren-lagann-simon": {
-    "name": "Simon",
-    "aliases": []
-  },
-  "gurren-lagann-yoko-littner": {
-    "name": "Yoko Littner",
-    "aliases": []
-  },
-  "gurren-lagann-nia-teppelin": {
-    "name": "Nia Teppelin",
-    "aliases": []
-  },
-  "gurren-lagann-viral": {
-    "name": "Viral",
-    "aliases": []
-  },
-  "gurren-lagann-kittan-bachika": {
-    "name": "Kittan Bachika",
-    "aliases": []
-  },
-  "gurren-lagann-boota": {
-    "name": "Boota",
-    "aliases": []
-  },
-  "gurren-lagann-lordgenome": {
-    "name": "Lordgenome",
-    "aliases": []
-  },
-  "gurren-lagann-leeron-littner": {
-    "name": "Leeron Littner",
-    "aliases": []
-  },
-  "gurren-lagann-darry-adai": {
-    "name": "Darry Adai",
-    "aliases": []
-  },
-  "gurren-lagann-gimmy-adai": {
-    "name": "Gimmy Adai",
-    "aliases": []
-  },
-  "gurren-lagann-rossiu-adai": {
-    "name": "Rossiu Adai",
-    "aliases": []
-  },
   "gurren-lagann-adiane": {
     "name": "Adiane",
-    "aliases": []
-  },
-  "gurren-lagann-anti-spiral": {
-    "name": "Anti-Spiral",
-    "aliases": []
-  },
-  "gurren-lagann-kinon-bachika": {
-    "name": "Kinon Bachika",
-    "aliases": []
-  },
-  "gurren-lagann-kiyal-bachika": {
-    "name": "Kiyal Bachika",
-    "aliases": []
-  },
-  "gurren-lagann-balinbow-bakusa": {
-    "name": "Balinbow Bakusa",
-    "aliases": []
-  },
-  "gurren-lagann-jorgun-bakusa": {
-    "name": "Jorgun Bakusa",
-    "aliases": []
-  },
-  "gurren-lagann-kid-coega": {
-    "name": "Kid Coega",
-    "aliases": []
-  },
-  "gurren-lagann-iraak-coega": {
-    "name": "Iraak Coega",
-    "aliases": []
-  },
-  "gurren-lagann-attenborough-cortich": {
-    "name": "Attenborough Cortich",
-    "aliases": []
-  },
-  "gurren-lagann-cytomander": {
-    "name": "Cytomander",
-    "aliases": []
-  },
-  "gurren-lagann-gabal-docker": {
-    "name": "Gabal Docker",
-    "aliases": []
-  },
-  "gurren-lagann-guame": {
-    "name": "Guame",
-    "aliases": []
-  },
-  "gurren-lagann-leite-jokin": {
-    "name": "Leite Jokin",
-    "aliases": []
-  },
-  "gurren-lagann-makken-jokin": {
-    "name": "Makken Jokin",
-    "aliases": []
-  },
-  "gurren-lagann-guinble-kaito": {
-    "name": "Guinble Kaito",
-    "aliases": []
-  },
-  "gurren-lagann-zoushi-kanai": {
-    "name": "Zoushi Kanai",
-    "aliases": []
-  },
-  "gurren-lagann-cybela-kuto": {
-    "name": "Cybela Kuto",
     "aliases": []
   },
   "gurren-lagann-anne-littner": {
     "name": "Anne Littner",
     "aliases": []
   },
-  "gurren-lagann-tetsukan-littner": {
-    "name": "Tetsukan Littner",
+  "gurren-lagann-anti-spiral": {
+    "name": "Anti-Spiral",
+    "aliases": []
+  },
+  "gurren-lagann-attenborough-cortich": {
+    "name": "Attenborough Cortich",
+    "aliases": []
+  },
+  "gurren-lagann-balinbow-bakusa": {
+    "name": "Balinbow Bakusa",
+    "aliases": []
+  },
+  "gurren-lagann-boota": {
+    "name": "Boota",
+    "aliases": []
+  },
+  "gurren-lagann-cybela-kuto": {
+    "name": "Cybela Kuto",
+    "aliases": []
+  },
+  "gurren-lagann-cytomander": {
+    "name": "Cytomander",
+    "aliases": []
+  },
+  "gurren-lagann-darry-adai": {
+    "name": "Darry Adai",
     "aliases": []
   },
   "gurren-lagann-dayakka-littner": {
     "name": "Dayakka Littner",
     "aliases": []
   },
+  "gurren-lagann-gabal-docker": {
+    "name": "Gabal Docker",
+    "aliases": []
+  },
+  "gurren-lagann-gimmy-adai": {
+    "name": "Gimmy Adai",
+    "aliases": []
+  },
+  "gurren-lagann-guame": {
+    "name": "Guame",
+    "aliases": []
+  },
+  "gurren-lagann-guinble-kaito": {
+    "name": "Guinble Kaito",
+    "aliases": []
+  },
+  "gurren-lagann-iraak-coega": {
+    "name": "Iraak Coega",
+    "aliases": []
+  },
+  "gurren-lagann-jorgun-bakusa": {
+    "name": "Jorgun Bakusa",
+    "aliases": []
+  },
+  "gurren-lagann-kamina": {
+    "name": "Kamina",
+    "aliases": []
+  },
+  "gurren-lagann-kid-coega": {
+    "name": "Kid Coega",
+    "aliases": []
+  },
+  "gurren-lagann-kinon-bachika": {
+    "name": "Kinon Bachika",
+    "aliases": []
+  },
+  "gurren-lagann-kittan-bachika": {
+    "name": "Kittan Bachika",
+    "aliases": []
+  },
+  "gurren-lagann-kiyal-bachika": {
+    "name": "Kiyal Bachika",
+    "aliases": []
+  },
   "gurren-lagann-kiyoh-littner": {
     "name": "Kiyoh Littner",
     "aliases": []
   },
+  "gurren-lagann-leeron-littner": {
+    "name": "Leeron Littner",
+    "aliases": []
+  },
+  "gurren-lagann-leite-jokin": {
+    "name": "Leite Jokin",
+    "aliases": []
+  },
+  "gurren-lagann-lordgenome": {
+    "name": "Lordgenome",
+    "aliases": []
+  },
   "gurren-lagann-magin": {
     "name": "Magin",
+    "aliases": []
+  },
+  "gurren-lagann-makken-jokin": {
+    "name": "Makken Jokin",
     "aliases": []
   },
   "gurren-lagann-memu": {
@@ -143,8 +115,24 @@
     "name": "Naakim",
     "aliases": []
   },
+  "gurren-lagann-nia-teppelin": {
+    "name": "Nia Teppelin",
+    "aliases": []
+  },
   "gurren-lagann-old-coco": {
     "name": "Old Coco",
+    "aliases": []
+  },
+  "gurren-lagann-rossiu-adai": {
+    "name": "Rossiu Adai",
+    "aliases": []
+  },
+  "gurren-lagann-simon": {
+    "name": "Simon",
+    "aliases": []
+  },
+  "gurren-lagann-tetsukan-littner": {
+    "name": "Tetsukan Littner",
     "aliases": []
   },
   "gurren-lagann-thymilph": {
@@ -153,6 +141,18 @@
   },
   "gurren-lagann-tsuuma": {
     "name": "Tsuuma",
+    "aliases": []
+  },
+  "gurren-lagann-viral": {
+    "name": "Viral",
+    "aliases": []
+  },
+  "gurren-lagann-yoko-littner": {
+    "name": "Yoko Littner",
+    "aliases": []
+  },
+  "gurren-lagann-zoushi-kanai": {
+    "name": "Zoushi Kanai",
     "aliases": []
   }
 }

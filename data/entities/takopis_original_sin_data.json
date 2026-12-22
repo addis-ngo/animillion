@@ -1,12 +1,14 @@
 {
-  "takopis-original-sin-takopi": {
-    "name": "Takopi",
-    "aliases": [
-      "Takopii"
-    ]
+  "takopis-original-sin-chappy": {
+    "name": "Chappy",
+    "aliases": []
   },
-  "takopis-original-sin-shizuka-kuze": {
-    "name": "Shizuka Kuze",
+  "takopis-original-sin-happy-mama": {
+    "name": "Happy Mama",
+    "aliases": []
+  },
+  "takopis-original-sin-junya-azuma": {
+    "name": "Junya Azuma",
     "aliases": []
   },
   "takopis-original-sin-marina-kirarazaka": {
@@ -17,16 +19,14 @@
     "name": "Naoki Azuma",
     "aliases": []
   },
-  "takopis-original-sin-junya-azuma": {
-    "name": "Junya Azuma",
+  "takopis-original-sin-shizuka-kuze": {
+    "name": "Shizuka Kuze",
     "aliases": []
   },
-  "takopis-original-sin-chappy": {
-    "name": "Chappy",
-    "aliases": []
-  },
-  "takopis-original-sin-happy-mama": {
-    "name": "Happy Mama",
-    "aliases": []
+  "takopis-original-sin-takopi": {
+    "name": "Takopi",
+    "aliases": [
+      "Takopii"
+    ]
   }
 }

@@ -1,158 +1,10 @@
 {
-  "mushoku-tensei-rudeus-greyrat": {
-    "name": "Rudeus Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-roxy-migurdia": {
-    "name": "Roxy Migurdia",
-    "aliases": []
-  },
-  "mushoku-tensei-sylphiette": {
-    "name": "Sylphiette",
-    "aliases": []
-  },
-  "mushoku-tensei-eris-boreas-greyrat": {
-    "name": "Eris Boreas Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-paul-greyrat": {
-    "name": "Paul Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-zenith-greyrat": {
-    "name": "Zenith Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-lilia-greyrat": {
-    "name": "Lilia Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-norn-greyrat": {
-    "name": "Norn Greyrat",
+  "mushoku-tensei-ada": {
+    "name": "Ada",
     "aliases": []
   },
   "mushoku-tensei-aisha-greyrat": {
     "name": "Aisha Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-ruijerd-superdia": {
-    "name": "Ruijerd Superdia",
-    "aliases": []
-  },
-  "mushoku-tensei-ghislaine-dedoldia": {
-    "name": "Ghislaine Dedoldia",
-    "aliases": []
-  },
-  "mushoku-tensei-elinalise-dragonroad": {
-    "name": "Elinalise Dragonroad",
-    "aliases": []
-  },
-  "mushoku-tensei-cliff-grimoire": {
-    "name": "Cliff Grimoire",
-    "aliases": []
-  },
-  "mushoku-tensei-zanoba-shirone": {
-    "name": "Zanoba Shirone",
-    "aliases": []
-  },
-  "mushoku-tensei-pax-shirone": {
-    "name": "Pax Shirone",
-    "aliases": []
-  },
-  "mushoku-tensei-ariel-anemoi-asura": {
-    "name": "Ariel Anemoi Asura",
-    "aliases": []
-  },
-  "mushoku-tensei-luke-notos-greyrat": {
-    "name": "Luke Notos Greyrat",
-    "aliases": []
-  },
-  "mushoku-tensei-orsted": {
-    "name": "Orsted",
-    "aliases": []
-  },
-  "mushoku-tensei-nanahoshi-shizuka": {
-    "name": "Nanahoshi Shizuka",
-    "aliases": []
-  },
-  "mushoku-tensei-badigadi": {
-    "name": "Badigadi",
-    "aliases": []
-  },
-  "mushoku-tensei-kishirika-kishirisu": {
-    "name": "Kishirika Kishirisu",
-    "aliases": []
-  },
-  "mushoku-tensei-hitogami": {
-    "name": "Hitogami",
-    "aliases": []
-  },
-  "mushoku-tensei-perugius-dola": {
-    "name": "Perugius Dola",
-    "aliases": []
-  },
-  "mushoku-tensei-arumanfi": {
-    "name": "Arumanfi",
-    "aliases": []
-  },
-  "mushoku-tensei-dohga": {
-    "name": "Dohga",
-    "aliases": []
-  },
-  "mushoku-tensei-talhand": {
-    "name": "Talhand",
-    "aliases": []
-  },
-  "mushoku-tensei-geese-nukadia": {
-    "name": "Geese Nukadia",
-    "aliases": []
-  },
-  "mushoku-tensei-soldat-heckler": {
-    "name": "Soldat Heckler",
-    "aliases": []
-  },
-  "mushoku-tensei-sara": {
-    "name": "Sara",
-    "aliases": []
-  },
-  "mushoku-tensei-suzanne": {
-    "name": "Suzanne",
-    "aliases": []
-  },
-  "mushoku-tensei-timothy": {
-    "name": "Timothy",
-    "aliases": []
-  },
-  "mushoku-tensei-jino-britts": {
-    "name": "Jino Britts",
-    "aliases": []
-  },
-  "mushoku-tensei-linia-dedoldia": {
-    "name": "Linia Dedoldia",
-    "aliases": []
-  },
-  "mushoku-tensei-pursena-adoldia": {
-    "name": "Pursena Adoldia",
-    "aliases": []
-  },
-  "mushoku-tensei-julie": {
-    "name": "Julie",
-    "aliases": []
-  },
-  "mushoku-tensei-kurt": {
-    "name": "Kurt",
-    "aliases": []
-  },
-  "mushoku-tensei-darius-silva-ganius": {
-    "name": "Darius Silva Ganius",
-    "aliases": []
-  },
-  "mushoku-tensei-shizuka-nanahoshi": {
-    "name": "Shizuka Nanahoshi",
-    "aliases": []
-  },
-  "mushoku-tensei-ada": {
-    "name": "Ada",
     "aliases": []
   },
   "mushoku-tensei-almanfi": {
@@ -163,8 +15,20 @@
     "name": "Alphonse",
     "aliases": []
   },
+  "mushoku-tensei-ariel-anemoi-asura": {
+    "name": "Ariel Anemoi Asura",
+    "aliases": []
+  },
+  "mushoku-tensei-arumanfi": {
+    "name": "Arumanfi",
+    "aliases": []
+  },
   "mushoku-tensei-bachirou": {
     "name": "Bachirou",
+    "aliases": []
+  },
+  "mushoku-tensei-badigadi": {
+    "name": "Badigadi",
     "aliases": []
   },
   "mushoku-tensei-blaze": {
@@ -175,6 +39,10 @@
     "name": "Burg Adoldia",
     "aliases": []
   },
+  "mushoku-tensei-cliff-grimoire": {
+    "name": "Cliff Grimoire",
+    "aliases": []
+  },
   "mushoku-tensei-conrad": {
     "name": "Conrad",
     "aliases": []
@@ -183,20 +51,44 @@
     "name": "Dale",
     "aliases": []
   },
+  "mushoku-tensei-darius-silva-ganius": {
+    "name": "Darius Silva Ganius",
+    "aliases": []
+  },
   "mushoku-tensei-derrick-redbat": {
     "name": "Derrick Redbat",
+    "aliases": []
+  },
+  "mushoku-tensei-dohga": {
+    "name": "Dohga",
     "aliases": []
   },
   "mushoku-tensei-edna-leilon": {
     "name": "Edna Leilon",
     "aliases": []
   },
+  "mushoku-tensei-elinalise-dragonroad": {
+    "name": "Elinalise Dragonroad",
+    "aliases": []
+  },
   "mushoku-tensei-elise": {
     "name": "Elise",
     "aliases": []
   },
+  "mushoku-tensei-eris-boreas-greyrat": {
+    "name": "Eris Boreas Greyrat",
+    "aliases": []
+  },
   "mushoku-tensei-gallus-cleaner": {
     "name": "Gallus Cleaner",
+    "aliases": []
+  },
+  "mushoku-tensei-geese-nukadia": {
+    "name": "Geese Nukadia",
+    "aliases": []
+  },
+  "mushoku-tensei-ghislaine-dedoldia": {
+    "name": "Ghislaine Dedoldia",
     "aliases": []
   },
   "mushoku-tensei-ginger-york": {
@@ -227,6 +119,10 @@
     "name": "Hilda Boreas Greyrat",
     "aliases": []
   },
+  "mushoku-tensei-hitogami": {
+    "name": "Hitogami",
+    "aliases": []
+  },
   "mushoku-tensei-jalil": {
     "name": "Jalil",
     "aliases": []
@@ -235,12 +131,40 @@
     "name": "Jinas Halfas",
     "aliases": []
   },
+  "mushoku-tensei-jino-britts": {
+    "name": "Jino Britts",
+    "aliases": []
+  },
+  "mushoku-tensei-julie": {
+    "name": "Julie",
+    "aliases": []
+  },
   "mushoku-tensei-juliette": {
     "name": "Juliette",
     "aliases": []
   },
+  "mushoku-tensei-kishirika-kishirisu": {
+    "name": "Kishirika Kishirisu",
+    "aliases": []
+  },
+  "mushoku-tensei-kurt": {
+    "name": "Kurt",
+    "aliases": []
+  },
   "mushoku-tensei-laws": {
     "name": "Laws",
+    "aliases": []
+  },
+  "mushoku-tensei-lilia-greyrat": {
+    "name": "Lilia Greyrat",
+    "aliases": []
+  },
+  "mushoku-tensei-linia-dedoldia": {
+    "name": "Linia Dedoldia",
+    "aliases": []
+  },
+  "mushoku-tensei-luke-notos-greyrat": {
+    "name": "Luke Notos Greyrat",
     "aliases": []
   },
   "mushoku-tensei-miko": {
@@ -255,6 +179,10 @@
     "name": "Minitona Dedoldia",
     "aliases": []
   },
+  "mushoku-tensei-nanahoshi-shizuka": {
+    "name": "Nanahoshi Shizuka",
+    "aliases": []
+  },
   "mushoku-tensei-nights-eye-crow": {
     "name": "Nights Eye Crow",
     "aliases": []
@@ -267,12 +195,32 @@
     "name": "Nokopara",
     "aliases": []
   },
+  "mushoku-tensei-norn-greyrat": {
+    "name": "Norn Greyrat",
+    "aliases": []
+  },
+  "mushoku-tensei-orsted": {
+    "name": "Orsted",
+    "aliases": []
+  },
   "mushoku-tensei-patrice": {
     "name": "Patrice",
     "aliases": []
   },
+  "mushoku-tensei-paul-greyrat": {
+    "name": "Paul Greyrat",
+    "aliases": []
+  },
+  "mushoku-tensei-pax-shirone": {
+    "name": "Pax Shirone",
+    "aliases": []
+  },
   "mushoku-tensei-peltoco": {
     "name": "Peltoco",
+    "aliases": []
+  },
+  "mushoku-tensei-perugius-dola": {
+    "name": "Perugius Dola",
     "aliases": []
   },
   "mushoku-tensei-philip-boreas-greyrat": {
@@ -281,6 +229,10 @@
   },
   "mushoku-tensei-pilemon-notos-greyrat": {
     "name": "Pilemon Notos Greyrat",
+    "aliases": []
+  },
+  "mushoku-tensei-pursena-adoldia": {
+    "name": "Pursena Adoldia",
     "aliases": []
   },
   "mushoku-tensei-rakrana": {
@@ -311,6 +263,22 @@
     "name": "Rowin Migurdia",
     "aliases": []
   },
+  "mushoku-tensei-roxy-migurdia": {
+    "name": "Roxy Migurdia",
+    "aliases": []
+  },
+  "mushoku-tensei-rudeus-greyrat": {
+    "name": "Rudeus Greyrat",
+    "aliases": []
+  },
+  "mushoku-tensei-ruijerd-superdia": {
+    "name": "Ruijerd Superdia",
+    "aliases": []
+  },
+  "mushoku-tensei-sara": {
+    "name": "Sara",
+    "aliases": []
+  },
   "mushoku-tensei-sauros-boreas-greyrat": {
     "name": "Sauros Boreas Greyrat",
     "aliases": []
@@ -319,8 +287,28 @@
     "name": "Shierra",
     "aliases": []
   },
+  "mushoku-tensei-shizuka-nanahoshi": {
+    "name": "Shizuka Nanahoshi",
+    "aliases": []
+  },
+  "mushoku-tensei-soldat-heckler": {
+    "name": "Soldat Heckler",
+    "aliases": []
+  },
   "mushoku-tensei-somar": {
     "name": "Somar",
+    "aliases": []
+  },
+  "mushoku-tensei-suzanne": {
+    "name": "Suzanne",
+    "aliases": []
+  },
+  "mushoku-tensei-sylphiette": {
+    "name": "Sylphiette",
+    "aliases": []
+  },
+  "mushoku-tensei-talhand": {
+    "name": "Talhand",
     "aliases": []
   },
   "mushoku-tensei-tersena-adoldia": {
@@ -335,12 +323,24 @@
     "name": "Thomas",
     "aliases": []
   },
+  "mushoku-tensei-timothy": {
+    "name": "Timothy",
+    "aliases": []
+  },
   "mushoku-tensei-veskel": {
     "name": "Veskel",
     "aliases": []
   },
   "mushoku-tensei-vierra": {
     "name": "Vierra",
+    "aliases": []
+  },
+  "mushoku-tensei-zanoba-shirone": {
+    "name": "Zanoba Shirone",
+    "aliases": []
+  },
+  "mushoku-tensei-zenith-greyrat": {
+    "name": "Zenith Greyrat",
     "aliases": []
   }
 }

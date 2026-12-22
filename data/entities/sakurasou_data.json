@@ -1,114 +1,114 @@
 {
-  "sakurasou-mashiro-shiina": {
-    "name": "Mashiro Shiina",
-    "aliases": []
-  },
-  "sakurasou-nanami-aoyama": {
-    "name": "Nanami Aoyama",
-    "aliases": []
-  },
-  "sakurasou-sorata-kanda": {
-    "name": "Sorata Kanda",
-    "aliases": []
-  },
-  "sakurasou-ryuunosuke-akasaka": {
-    "name": "Ryuunosuke Akasaka",
-    "aliases": []
-  },
-  "sakurasou-misaki-kamiigusa": {
-    "name": "Misaki Kamiigusa",
-    "aliases": []
-  },
-  "sakurasou-jin-mitaka": {
-    "name": "Jin Mitaka",
-    "aliases": []
-  },
-  "sakurasou-rita-ainsworth": {
-    "name": "Rita Ainsworth",
-    "aliases": []
-  },
-  "sakurasou-kazuki-fujisawa": {
-    "name": "Kazuki Fujisawa",
-    "aliases": []
-  },
-  "sakurasou-shiho-fukaya": {
-    "name": "Shiho Fukaya",
-    "aliases": []
-  },
-  "sakurasou-kanna-hase": {
-    "name": "Kanna Hase",
-    "aliases": []
-  },
-  "sakurasou-iori-himemiya": {
-    "name": "Iori Himemiya",
-    "aliases": []
-  },
-  "sakurasou-saori-himemiya": {
-    "name": "Saori Himemiya",
-    "aliases": []
-  },
-  "sakurasou-yayoi-honjou": {
-    "name": "Yayoi Honjou",
+  "sakurasou-akiko-kanda": {
+    "name": "Akiko Kanda",
     "aliases": []
   },
   "sakurasou-ayano-iida": {
     "name": "Ayano Iida",
     "aliases": []
   },
-  "sakurasou-fuuka-kamiigusa": {
-    "name": "Fuuka Kamiigusa",
-    "aliases": []
-  },
-  "sakurasou-akiko-kanda": {
-    "name": "Akiko Kanda",
-    "aliases": []
-  },
-  "sakurasou-yuuko-kanda": {
-    "name": "Yuuko Kanda",
-    "aliases": []
-  },
-  "sakurasou-maid-chan": {
-    "name": "Maid-chan",
+  "sakurasou-chihiro-sengoku": {
+    "name": "Chihiro Sengoku",
     "aliases": []
   },
   "sakurasou-daichi-miyahara": {
     "name": "Daichi Miyahara",
     "aliases": []
   },
-  "sakurasou-otoha-nakano": {
-    "name": "Otoha Nakano",
+  "sakurasou-fuuka-kamiigusa": {
+    "name": "Fuuka Kamiigusa",
     "aliases": []
   },
-  "sakurasou-shiori-nanba": {
-    "name": "Shiori Nanba",
+  "sakurasou-iori-himemiya": {
+    "name": "Iori Himemiya",
     "aliases": []
   },
-  "sakurasou-noriko": {
-    "name": "Noriko",
+  "sakurasou-jin-mitaka": {
+    "name": "Jin Mitaka",
     "aliases": []
   },
-  "sakurasou-principal": {
-    "name": "Principal",
+  "sakurasou-kanna-hase": {
+    "name": "Kanna Hase",
     "aliases": []
   },
-  "sakurasou-chihiro-sengoku": {
-    "name": "Chihiro Sengoku",
+  "sakurasou-kazuki-fujisawa": {
+    "name": "Kazuki Fujisawa",
     "aliases": []
   },
   "sakurasou-koharu-shiroyama": {
     "name": "Koharu Shiroyama",
     "aliases": []
   },
-  "sakurasou-momoko-souichirou": {
-    "name": "Momoko Souichirou",
+  "sakurasou-maid-chan": {
+    "name": "Maid-chan",
+    "aliases": []
+  },
+  "sakurasou-mashiro-shiina": {
+    "name": "Mashiro Shiina",
     "aliases": []
   },
   "sakurasou-mayu-takasaki": {
     "name": "Mayu Takasaki",
     "aliases": []
   },
+  "sakurasou-misaki-kamiigusa": {
+    "name": "Misaki Kamiigusa",
+    "aliases": []
+  },
+  "sakurasou-momoko-souichirou": {
+    "name": "Momoko Souichirou",
+    "aliases": []
+  },
+  "sakurasou-nanami-aoyama": {
+    "name": "Nanami Aoyama",
+    "aliases": []
+  },
+  "sakurasou-noriko": {
+    "name": "Noriko",
+    "aliases": []
+  },
+  "sakurasou-otoha-nakano": {
+    "name": "Otoha Nakano",
+    "aliases": []
+  },
+  "sakurasou-principal": {
+    "name": "Principal",
+    "aliases": []
+  },
+  "sakurasou-rita-ainsworth": {
+    "name": "Rita Ainsworth",
+    "aliases": []
+  },
+  "sakurasou-ryuunosuke-akasaka": {
+    "name": "Ryuunosuke Akasaka",
+    "aliases": []
+  },
+  "sakurasou-saori-himemiya": {
+    "name": "Saori Himemiya",
+    "aliases": []
+  },
+  "sakurasou-shiho-fukaya": {
+    "name": "Shiho Fukaya",
+    "aliases": []
+  },
+  "sakurasou-shiori-nanba": {
+    "name": "Shiori Nanba",
+    "aliases": []
+  },
+  "sakurasou-sorata-kanda": {
+    "name": "Sorata Kanda",
+    "aliases": []
+  },
   "sakurasou-souichirou-tatebayashi": {
     "name": "Souichirou Tatebayashi",
+    "aliases": []
+  },
+  "sakurasou-yayoi-honjou": {
+    "name": "Yayoi Honjou",
+    "aliases": []
+  },
+  "sakurasou-yuuko-kanda": {
+    "name": "Yuuko Kanda",
     "aliases": []
   }
 }

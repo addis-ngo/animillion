@@ -1,70 +1,22 @@
 {
-  "madoka-magica-homura-akemi": {
-    "name": "Homura Akemi",
+  "madoka-magica-alina-gray": {
+    "name": "Alina Gray",
     "aliases": []
   },
-  "madoka-magica-madoka-kaname": {
-    "name": "Madoka Kaname",
-    "aliases": []
-  },
-  "madoka-magica-kyouko-sakura": {
-    "name": "Kyouko Sakura",
-    "aliases": []
-  },
-  "madoka-magica-sayaka-miki": {
-    "name": "Sayaka Miki",
-    "aliases": []
-  },
-  "madoka-magica-mami-tomoe": {
-    "name": "Mami Tomoe",
-    "aliases": []
-  },
-  "madoka-magica-kyuubey": {
-    "name": "Kyuubey",
+  "madoka-magica-anna-mel": {
+    "name": "Anna Mel",
     "aliases": []
   },
   "madoka-magica-charlotte": {
     "name": "Charlotte",
     "aliases": []
   },
-  "madoka-magica-nagisa-momoe": {
-    "name": "Nagisa Momoe",
-    "aliases": []
-  },
-  "madoka-magica-kyousuke-kamijou": {
-    "name": "Kyousuke Kamijou",
-    "aliases": []
-  },
-  "madoka-magica-tatsuya-kaname": {
-    "name": "Tatsuya Kaname",
-    "aliases": []
-  },
-  "madoka-magica-tomohisa-kaname": {
-    "name": "Tomohisa Kaname",
-    "aliases": []
-  },
-  "madoka-magica-junko-kaname": {
-    "name": "Junko Kaname",
-    "aliases": []
-  },
-  "madoka-magica-nakazawa": {
-    "name": "Nakazawa",
-    "aliases": []
-  },
-  "madoka-magica-oktavia-von-seckendorff": {
-    "name": "Oktavia von Seckendorff",
-    "aliases": []
-  },
-  "madoka-magica-kazuko-saotome": {
-    "name": "Kazuko Saotome",
-    "aliases": []
-  },
-  "madoka-magica-hitomi-shizuki": {
-    "name": "Hitomi Shizuki",
-    "aliases": []
-  },
   "madoka-magica-elsa-maria": {
     "name": "Elsa Maria",
+    "aliases": []
+  },
+  "madoka-magica-felicia-mitsuki": {
+    "name": "Felicia Mitsuki",
     "aliases": []
   },
   "madoka-magica-gertrud": {
@@ -75,100 +27,148 @@
     "name": "H.N. Elly",
     "aliases": []
   },
-  "madoka-magica-walpurgis-night": {
-    "name": "Walpurgis Night",
+  "madoka-magica-hagumu-azumi": {
+    "name": "Hagumu Azumi",
     "aliases": []
   },
-  "madoka-magica-yachiyo-nanami": {
-    "name": "Yachiyo Nanami",
+  "madoka-magica-hitomi-shizuki": {
+    "name": "Hitomi Shizuki",
+    "aliases": []
+  },
+  "madoka-magica-homura-akemi": {
+    "name": "Homura Akemi",
     "aliases": []
   },
   "madoka-magica-iroha-tamaki": {
     "name": "Iroha Tamaki",
     "aliases": []
   },
+  "madoka-magica-junko-kaname": {
+    "name": "Junko Kaname",
+    "aliases": []
+  },
   "madoka-magica-kaede-akino": {
     "name": "Kaede Akino",
-    "aliases": []
-  },
-  "madoka-magica-tsukuyo-amane": {
-    "name": "Tsukuyo Amane",
-    "aliases": []
-  },
-  "madoka-magica-tsukasa-amane": {
-    "name": "Tsukasa Amane",
-    "aliases": []
-  },
-  "madoka-magica-hagumu-azumi": {
-    "name": "Hagumu Azumi",
-    "aliases": []
-  },
-  "madoka-magica-mifuyu-azusa": {
-    "name": "Mifuyu Azusa",
-    "aliases": []
-  },
-  "madoka-magica-sana-futaba": {
-    "name": "Sana Futaba",
-    "aliases": []
-  },
-  "madoka-magica-alina-gray": {
-    "name": "Alina Gray",
-    "aliases": []
-  },
-  "madoka-magica-nemu-hiiragi": {
-    "name": "Nemu Hiiragi",
     "aliases": []
   },
   "madoka-magica-kanagi-izumi": {
     "name": "Kanagi Izumi",
     "aliases": []
   },
+  "madoka-magica-kazuko-saotome": {
+    "name": "Kazuko Saotome",
+    "aliases": []
+  },
   "madoka-magica-kuroe": {
     "name": "Kuroe",
+    "aliases": []
+  },
+  "madoka-magica-kyouko-sakura": {
+    "name": "Kyouko Sakura",
+    "aliases": []
+  },
+  "madoka-magica-kyousuke-kamijou": {
+    "name": "Kyousuke Kamijou",
+    "aliases": []
+  },
+  "madoka-magica-kyuubey": {
+    "name": "Kyuubey",
     "aliases": []
   },
   "madoka-magica-little-kyuubey": {
     "name": "Little Kyuubey",
     "aliases": []
   },
-  "madoka-magica-anna-mel": {
-    "name": "Anna Mel",
+  "madoka-magica-madoka-kaname": {
+    "name": "Madoka Kaname",
     "aliases": []
   },
-  "madoka-magica-ryo-midori": {
-    "name": "Ryo Midori",
+  "madoka-magica-mami-tomoe": {
+    "name": "Mami Tomoe",
     "aliases": []
   },
-  "madoka-magica-rena-minami": {
-    "name": "Rena Minami",
-    "aliases": []
-  },
-  "madoka-magica-felicia-mitsuki": {
-    "name": "Felicia Mitsuki",
-    "aliases": []
-  },
-  "madoka-magica-shigure-miyabi": {
-    "name": "Shigure Miyabi",
-    "aliases": []
-  },
-  "madoka-magica-touka-satomi": {
-    "name": "Touka Satomi",
-    "aliases": []
-  },
-  "madoka-magica-ui-tamaki": {
-    "name": "Ui Tamaki",
-    "aliases": []
-  },
-  "madoka-magica-momoko-togame": {
-    "name": "Momoko Togame",
+  "madoka-magica-mifuyu-azusa": {
+    "name": "Mifuyu Azusa",
     "aliases": []
   },
   "madoka-magica-mitama-yakumo": {
     "name": "Mitama Yakumo",
     "aliases": []
   },
+  "madoka-magica-momoko-togame": {
+    "name": "Momoko Togame",
+    "aliases": []
+  },
+  "madoka-magica-nagisa-momoe": {
+    "name": "Nagisa Momoe",
+    "aliases": []
+  },
+  "madoka-magica-nakazawa": {
+    "name": "Nakazawa",
+    "aliases": []
+  },
+  "madoka-magica-nemu-hiiragi": {
+    "name": "Nemu Hiiragi",
+    "aliases": []
+  },
+  "madoka-magica-oktavia-von-seckendorff": {
+    "name": "Oktavia von Seckendorff",
+    "aliases": []
+  },
+  "madoka-magica-rena-minami": {
+    "name": "Rena Minami",
+    "aliases": []
+  },
+  "madoka-magica-ryo-midori": {
+    "name": "Ryo Midori",
+    "aliases": []
+  },
+  "madoka-magica-sana-futaba": {
+    "name": "Sana Futaba",
+    "aliases": []
+  },
+  "madoka-magica-sayaka-miki": {
+    "name": "Sayaka Miki",
+    "aliases": []
+  },
+  "madoka-magica-shigure-miyabi": {
+    "name": "Shigure Miyabi",
+    "aliases": []
+  },
+  "madoka-magica-tatsuya-kaname": {
+    "name": "Tatsuya Kaname",
+    "aliases": []
+  },
+  "madoka-magica-tomohisa-kaname": {
+    "name": "Tomohisa Kaname",
+    "aliases": []
+  },
+  "madoka-magica-touka-satomi": {
+    "name": "Touka Satomi",
+    "aliases": []
+  },
+  "madoka-magica-tsukasa-amane": {
+    "name": "Tsukasa Amane",
+    "aliases": []
+  },
+  "madoka-magica-tsukuyo-amane": {
+    "name": "Tsukuyo Amane",
+    "aliases": []
+  },
   "madoka-magica-tsuruno-yui": {
     "name": "Tsuruno Yui",
+    "aliases": []
+  },
+  "madoka-magica-ui-tamaki": {
+    "name": "Ui Tamaki",
+    "aliases": []
+  },
+  "madoka-magica-walpurgis-night": {
+    "name": "Walpurgis Night",
+    "aliases": []
+  },
+  "madoka-magica-yachiyo-nanami": {
+    "name": "Yachiyo Nanami",
     "aliases": []
   }
 }

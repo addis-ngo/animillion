@@ -1,243 +1,4 @@
 {
-  "gon-freecss": {
-    "name": "Gon Freecss",
-    "aliases": [
-      "Freecss Gon",
-      "Gon",
-      "Freecss"
-    ]
-  },
-  "killua-zoldyck": {
-    "name": "Killua Zoldyck",
-    "aliases": [
-      "Zoldyck Killua",
-      "Killua"
-    ]
-  },
-  "hisoka-morow": {
-    "name": "Hisoka Morow",
-    "aliases": [
-      "Morow Hisoka",
-      "Hisoka",
-      "Morow"
-    ]
-  },
-  "kurapika": {
-    "name": "Kurapika",
-    "aliases": []
-  },
-  "leorio-paradinight": {
-    "name": "Leorio Paradinight",
-    "aliases": [
-      "Paradinight Leorio",
-      "Leorio",
-      "Paradinight"
-    ]
-  },
-  "chrollo-lucilfer": {
-    "name": "Chrollo Lucilfer",
-    "aliases": [
-      "Lucilfer Chrollo",
-      "Chrollo",
-      "Lucilfer"
-    ]
-  },
-  "biscuit-krueger": {
-    "name": "Biscuit Krueger",
-    "aliases": [
-      "Bisky",
-      "Krueger Biscuit",
-      "Biscuit",
-      "Krueger"
-    ]
-  },
-  "wing": {
-    "name": "Wing",
-    "aliases": []
-  },
-  "zushi": {
-    "name": "Zushi",
-    "aliases": []
-  },
-  "melody": {
-    "name": "Melody",
-    "aliases": [
-      "Senritsu"
-    ]
-  },
-  "feitan-portor": {
-    "name": "Feitan Portor",
-    "aliases": [
-      "Portor Feitan",
-      "Feitan",
-      "Portor"
-    ]
-  },
-  "machi-komacine": {
-    "name": "Machi Komacine",
-    "aliases": [
-      "Komacine Machi",
-      "Machi",
-      "Komacine"
-    ]
-  },
-  "shizuku-murasaki": {
-    "name": "Shizuku Murasaki",
-    "aliases": [
-      "Murasaki Shizuku",
-      "Shizuku",
-      "Murasaki"
-    ]
-  },
-  "uvogin": {
-    "name": "Uvogin",
-    "aliases": []
-  },
-  "nobunaga-hazama": {
-    "name": "Nobunaga Hazama",
-    "aliases": [
-      "Hazama Nobunaga",
-      "Nobunaga",
-      "Hazama"
-    ]
-  },
-  "phinks-magcub": {
-    "name": "Phinks Magcub",
-    "aliases": [
-      "Magcub Phinks",
-      "Phinks",
-      "Magcub"
-    ]
-  },
-  "pakunoda": {
-    "name": "Pakunoda",
-    "aliases": []
-  },
-  "franklin-bordeau": {
-    "name": "Franklin Bordeau",
-    "aliases": [
-      "Bordeau Franklin",
-      "Franklin",
-      "Bordeau"
-    ]
-  },
-  "shalnark": {
-    "name": "Shalnark",
-    "aliases": []
-  },
-  "bonolenov-ndongo": {
-    "name": "Bonolenov Ndongo",
-    "aliases": [
-      "Ndongo Bonolenov",
-      "Bonolenov",
-      "Ndongo"
-    ]
-  },
-  "kortopi": {
-    "name": "Kortopi",
-    "aliases": []
-  },
-  "kalluto-zoldyck": {
-    "name": "Kalluto Zoldyck",
-    "aliases": [
-      "Zoldyck Kalluto",
-      "Kalluto"
-    ]
-  },
-  "meruem": {
-    "name": "Meruem",
-    "aliases": []
-  },
-  "isaac-netero": {
-    "name": "Isaac Netero",
-    "aliases": [
-      "Netero Isaac",
-      "Isaac",
-      "Netero"
-    ]
-  },
-  "neferpitou": {
-    "name": "Neferpitou",
-    "aliases": [
-      "Pitou"
-    ]
-  },
-  "hunter-x-hunter-asta": {
-    "name": "Asta",
-    "aliases": []
-  },
-  "hunter-x-hunter-leorio-paladiknight": {
-    "name": "Leorio Paladiknight",
-    "aliases": []
-  },
-  "hunter-x-hunter-kite": {
-    "name": "Kite",
-    "aliases": []
-  },
-  "hunter-x-hunter-illumi-zoldyck": {
-    "name": "Illumi Zoldyck",
-    "aliases": []
-  },
-  "hunter-x-hunter-alluka-zoldyck": {
-    "name": "Alluka Zoldyck",
-    "aliases": []
-  },
-  "hunter-x-hunter-komugi": {
-    "name": "Komugi",
-    "aliases": []
-  },
-  "hunter-x-hunter-ging-freecss": {
-    "name": "Ging Freecss",
-    "aliases": []
-  },
-  "hunter-x-hunter-knuckle-bine": {
-    "name": "Knuckle Bine",
-    "aliases": []
-  },
-  "hunter-x-hunter-hina": {
-    "name": "Hina",
-    "aliases": []
-  },
-  "hunter-x-hunter-ikalgo": {
-    "name": "Ikalgo",
-    "aliases": []
-  },
-  "hunter-x-hunter-shaiapouf": {
-    "name": "Shaiapouf",
-    "aliases": []
-  },
-  "hunter-x-hunter-pariston-hill": {
-    "name": "Pariston Hill",
-    "aliases": []
-  },
-  "hunter-x-hunter-machi-komachine": {
-    "name": "Machi Komachine",
-    "aliases": []
-  },
-  "hunter-x-hunter-morel-mccarnathy": {
-    "name": "Morel McCarnathy",
-    "aliases": []
-  },
-  "hunter-x-hunter-baka-ki-el-dogra": {
-    "name": "Baka Ki El Dogra",
-    "aliases": []
-  },
-  "hunter-x-hunter-haruna": {
-    "name": "Haruna",
-    "aliases": []
-  },
-  "hunter-x-hunter-zeno-zoldyck": {
-    "name": "Zeno Zoldyck",
-    "aliases": []
-  },
-  "hunter-x-hunter-cherry": {
-    "name": "Cherry",
-    "aliases": []
-  },
-  "hunter-x-hunter-silva-zoldyck": {
-    "name": "Silva Zoldyck",
-    "aliases": []
-  },
   "hunter-x-hunter-abe": {
     "name": "Abe",
     "aliases": []
@@ -252,6 +13,10 @@
   },
   "hunter-x-hunter-alligator": {
     "name": "Alligator",
+    "aliases": []
+  },
+  "hunter-x-hunter-alluka-zoldyck": {
+    "name": "Alluka Zoldyck",
     "aliases": []
   },
   "hunter-x-hunter-amana": {
@@ -270,8 +35,16 @@
     "name": "Anita",
     "aliases": []
   },
+  "hunter-x-hunter-asta": {
+    "name": "Asta",
+    "aliases": []
+  },
   "hunter-x-hunter-baise": {
     "name": "Baise",
+    "aliases": []
+  },
+  "hunter-x-hunter-baka-ki-el-dogra": {
+    "name": "Baka Ki El Dogra",
     "aliases": []
   },
   "hunter-x-hunter-balda": {
@@ -326,6 +99,15 @@
     "name": "Binolt",
     "aliases": []
   },
+  "biscuit-krueger": {
+    "name": "Biscuit Krueger",
+    "aliases": [
+      "Biscuit",
+      "Bisky",
+      "Krueger",
+      "Krueger Biscuit"
+    ]
+  },
   "hunter-x-hunter-bizeff": {
     "name": "Bizeff",
     "aliases": []
@@ -337,6 +119,14 @@
   "hunter-x-hunter-boki": {
     "name": "Boki",
     "aliases": []
+  },
+  "bonolenov-ndongo": {
+    "name": "Bonolenov Ndongo",
+    "aliases": [
+      "Bonolenov",
+      "Ndongo",
+      "Ndongo Bonolenov"
+    ]
   },
   "hunter-x-hunter-bopobo": {
     "name": "Bopobo",
@@ -390,9 +180,21 @@
     "name": "Cheetu",
     "aliases": []
   },
+  "hunter-x-hunter-cherry": {
+    "name": "Cherry",
+    "aliases": []
+  },
   "hunter-x-hunter-chimera-ant-queen": {
     "name": "Chimera Ant Queen",
     "aliases": []
+  },
+  "chrollo-lucilfer": {
+    "name": "Chrollo Lucilfer",
+    "aliases": [
+      "Chrollo",
+      "Lucilfer",
+      "Lucilfer Chrollo"
+    ]
   },
   "hunter-x-hunter-cluck": {
     "name": "Cluck",
@@ -430,9 +232,25 @@
     "name": "Eliza",
     "aliases": []
   },
+  "feitan-portor": {
+    "name": "Feitan Portor",
+    "aliases": [
+      "Feitan",
+      "Portor",
+      "Portor Feitan"
+    ]
+  },
   "hunter-x-hunter-flutter": {
     "name": "Flutter",
     "aliases": []
+  },
+  "franklin-bordeau": {
+    "name": "Franklin Bordeau",
+    "aliases": [
+      "Bordeau",
+      "Bordeau Franklin",
+      "Franklin"
+    ]
   },
   "hunter-x-hunter-franklin-bordeaux": {
     "name": "Franklin Bordeaux",
@@ -470,9 +288,21 @@
     "name": "Gido",
     "aliases": []
   },
+  "hunter-x-hunter-ging-freecss": {
+    "name": "Ging Freecss",
+    "aliases": []
+  },
   "hunter-x-hunter-ginta": {
     "name": "Ginta",
     "aliases": []
+  },
+  "gon-freecss": {
+    "name": "Gon Freecss",
+    "aliases": [
+      "Freecss",
+      "Freecss Gon",
+      "Gon"
+    ]
   },
   "hunter-x-hunter-goreinu": {
     "name": "Goreinu",
@@ -494,6 +324,14 @@
     "name": "Hanzo",
     "aliases": []
   },
+  "hunter-x-hunter-haruna": {
+    "name": "Haruna",
+    "aliases": []
+  },
+  "hunter-x-hunter-hina": {
+    "name": "Hina",
+    "aliases": []
+  },
   "hunter-x-hunter-hiru": {
     "name": "Hiru",
     "aliases": []
@@ -502,9 +340,33 @@
     "name": "Hishita",
     "aliases": []
   },
+  "hisoka-morow": {
+    "name": "Hisoka Morow",
+    "aliases": [
+      "Hisoka",
+      "Morow",
+      "Morow Hisoka"
+    ]
+  },
+  "hunter-x-hunter-ikalgo": {
+    "name": "Ikalgo",
+    "aliases": []
+  },
+  "hunter-x-hunter-illumi-zoldyck": {
+    "name": "Illumi Zoldyck",
+    "aliases": []
+  },
   "hunter-x-hunter-imori": {
     "name": "Imori",
     "aliases": []
+  },
+  "isaac-netero": {
+    "name": "Isaac Netero",
+    "aliases": [
+      "Isaac",
+      "Netero",
+      "Netero Isaac"
+    ]
   },
   "hunter-x-hunter-ivlenkov": {
     "name": "Ivlenkov",
@@ -525,6 +387,13 @@
   "hunter-x-hunter-johness": {
     "name": "Johness",
     "aliases": []
+  },
+  "kalluto-zoldyck": {
+    "name": "Kalluto Zoldyck",
+    "aliases": [
+      "Kalluto",
+      "Zoldyck Kalluto"
+    ]
   },
   "hunter-x-hunter-kanzai": {
     "name": "Kanzai",
@@ -554,12 +423,27 @@
     "name": "Kikyo Zoldyck",
     "aliases": []
   },
+  "killua-zoldyck": {
+    "name": "Killua Zoldyck",
+    "aliases": [
+      "Killua",
+      "Zoldyck Killua"
+    ]
+  },
   "hunter-x-hunter-kiriko": {
     "name": "Kiriko",
     "aliases": []
   },
+  "hunter-x-hunter-kite": {
+    "name": "Kite",
+    "aliases": []
+  },
   "hunter-x-hunter-knov": {
     "name": "Knov",
+    "aliases": []
+  },
+  "hunter-x-hunter-knuckle-bine": {
+    "name": "Knuckle Bine",
     "aliases": []
   },
   "hunter-x-hunter-koala": {
@@ -570,8 +454,20 @@
     "name": "Koltopi Tounofmaill",
     "aliases": []
   },
+  "hunter-x-hunter-komugi": {
+    "name": "Komugi",
+    "aliases": []
+  },
+  "kortopi": {
+    "name": "Kortopi",
+    "aliases": []
+  },
   "hunter-x-hunter-kozufutoro": {
     "name": "Kozufutoro",
+    "aliases": []
+  },
+  "kurapika": {
+    "name": "Kurapika",
     "aliases": []
   },
   "hunter-x-hunter-kurt": {
@@ -589,6 +485,18 @@
   "hunter-x-hunter-leol": {
     "name": "Leol",
     "aliases": []
+  },
+  "hunter-x-hunter-leorio-paladiknight": {
+    "name": "Leorio Paladiknight",
+    "aliases": []
+  },
+  "leorio-paradinight": {
+    "name": "Leorio Paradinight",
+    "aliases": [
+      "Leorio",
+      "Paradinight",
+      "Paradinight Leorio"
+    ]
   },
   "hunter-x-hunter-leroute": {
     "name": "Leroute",
@@ -618,6 +526,18 @@
     "name": "Loupe Highland",
     "aliases": []
   },
+  "hunter-x-hunter-machi-komachine": {
+    "name": "Machi Komachine",
+    "aliases": []
+  },
+  "machi-komacine": {
+    "name": "Machi Komacine",
+    "aliases": [
+      "Komacine",
+      "Komacine Machi",
+      "Machi"
+    ]
+  },
   "hunter-x-hunter-maha-zoldyck": {
     "name": "Maha Zoldyck",
     "aliases": []
@@ -638,12 +558,22 @@
     "name": "Meleoron",
     "aliases": []
   },
+  "melody": {
+    "name": "Melody",
+    "aliases": [
+      "Senritsu"
+    ]
+  },
   "hunter-x-hunter-menchi": {
     "name": "Menchi",
     "aliases": []
   },
   "hunter-x-hunter-menthuthuyoupi": {
     "name": "Menthuthuyoupi",
+    "aliases": []
+  },
+  "meruem": {
+    "name": "Meruem",
     "aliases": []
   },
   "hunter-x-hunter-milluki-zoldyck": {
@@ -670,6 +600,10 @@
     "name": "Monta Yuras",
     "aliases": []
   },
+  "hunter-x-hunter-morel-mccarnathy": {
+    "name": "Morel McCarnathy",
+    "aliases": []
+  },
   "hunter-x-hunter-mosquito": {
     "name": "Mosquito",
     "aliases": []
@@ -677,6 +611,12 @@
   "hunter-x-hunter-nanika": {
     "name": "Nanika",
     "aliases": []
+  },
+  "neferpitou": {
+    "name": "Neferpitou",
+    "aliases": [
+      "Pitou"
+    ]
   },
   "hunter-x-hunter-neon-nostrade": {
     "name": "Neon Nostrade",
@@ -690,17 +630,41 @@
     "name": "Nicolas",
     "aliases": []
   },
+  "nobunaga-hazama": {
+    "name": "Nobunaga Hazama",
+    "aliases": [
+      "Hazama",
+      "Hazama Nobunaga",
+      "Nobunaga"
+    ]
+  },
   "hunter-x-hunter-omokage": {
     "name": "Omokage",
+    "aliases": []
+  },
+  "pakunoda": {
+    "name": "Pakunoda",
     "aliases": []
   },
   "hunter-x-hunter-palm-siberia": {
     "name": "Palm Siberia",
     "aliases": []
   },
+  "hunter-x-hunter-pariston-hill": {
+    "name": "Pariston Hill",
+    "aliases": []
+  },
   "hunter-x-hunter-peggy": {
     "name": "Peggy",
     "aliases": []
+  },
+  "phinks-magcub": {
+    "name": "Phinks Magcub",
+    "aliases": [
+      "Magcub",
+      "Magcub Phinks",
+      "Phinks"
+    ]
   },
   "hunter-x-hunter-phinks-magkav": {
     "name": "Phinks Magkav",
@@ -818,9 +782,25 @@
     "name": "Shachmono Tocino",
     "aliases": []
   },
+  "hunter-x-hunter-shaiapouf": {
+    "name": "Shaiapouf",
+    "aliases": []
+  },
+  "shalnark": {
+    "name": "Shalnark",
+    "aliases": []
+  },
   "hunter-x-hunter-shalnark-ryuseih": {
     "name": "Shalnark Ryuseih",
     "aliases": []
+  },
+  "shizuku-murasaki": {
+    "name": "Shizuku Murasaki",
+    "aliases": [
+      "Murasaki",
+      "Murasaki Shizuku",
+      "Shizuku"
+    ]
   },
   "hunter-x-hunter-shoot-mcmahon": {
     "name": "Shoot McMahon",
@@ -828,6 +808,10 @@
   },
   "hunter-x-hunter-shura": {
     "name": "Shura",
+    "aliases": []
+  },
+  "hunter-x-hunter-silva-zoldyck": {
+    "name": "Silva Zoldyck",
     "aliases": []
   },
   "hunter-x-hunter-sister-ortho": {
@@ -898,12 +882,20 @@
     "name": "Umori",
     "aliases": []
   },
+  "uvogin": {
+    "name": "Uvogin",
+    "aliases": []
+  },
   "hunter-x-hunter-wdwune": {
     "name": "Wdwune",
     "aliases": []
   },
   "hunter-x-hunter-welfin": {
     "name": "Welfin",
+    "aliases": []
+  },
+  "wing": {
+    "name": "Wing",
     "aliases": []
   },
   "hunter-x-hunter-yabibi": {
@@ -934,8 +926,16 @@
     "name": "Zenji",
     "aliases": []
   },
+  "hunter-x-hunter-zeno-zoldyck": {
+    "name": "Zeno Zoldyck",
+    "aliases": []
+  },
   "hunter-x-hunter-zepile": {
     "name": "Zepile",
+    "aliases": []
+  },
+  "zushi": {
+    "name": "Zushi",
     "aliases": []
   }
 }

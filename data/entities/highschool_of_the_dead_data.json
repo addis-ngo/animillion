@@ -1,28 +1,4 @@
 {
-  "highschool-of-the-dead-saeko-busujima": {
-    "name": "Saeko Busujima",
-    "aliases": []
-  },
-  "highschool-of-the-dead-takashi-komuro": {
-    "name": "Takashi Komuro",
-    "aliases": []
-  },
-  "highschool-of-the-dead-kouta-hirano": {
-    "name": "Kouta Hirano",
-    "aliases": []
-  },
-  "highschool-of-the-dead-rei-miyamoto": {
-    "name": "Rei Miyamoto",
-    "aliases": []
-  },
-  "highschool-of-the-dead-saya-takagi": {
-    "name": "Saya Takagi",
-    "aliases": []
-  },
-  "highschool-of-the-dead-shizuka-marikawa": {
-    "name": "Shizuka Marikawa",
-    "aliases": []
-  },
   "highschool-of-the-dead-alice-maresato": {
     "name": "Alice Maresato",
     "aliases": []
@@ -35,36 +11,40 @@
     "name": "Chairman",
     "aliases": []
   },
-  "highschool-of-the-dead-tetsutaro-doi": {
-    "name": "Tetsutaro Doi",
-    "aliases": []
-  },
-  "highschool-of-the-dead-kyoko-hayashi": {
-    "name": "Kyoko Hayashi",
-    "aliases": []
-  },
   "highschool-of-the-dead-hide": {
     "name": "Hide",
-    "aliases": []
-  },
-  "highschool-of-the-dead-misuzu-ichijou": {
-    "name": "Misuzu Ichijou",
     "aliases": []
   },
   "highschool-of-the-dead-hisashi-igou": {
     "name": "Hisashi Igou",
     "aliases": []
   },
-  "highschool-of-the-dead-kazu-ishi": {
-    "name": "Kazu Ishi",
+  "highschool-of-the-dead-ichirou-shidou": {
+    "name": "Ichirou Shidou",
     "aliases": []
   },
   "highschool-of-the-dead-kawamoto": {
     "name": "Kawamoto",
     "aliases": []
   },
+  "highschool-of-the-dead-kazu-ishi": {
+    "name": "Kazu Ishi",
+    "aliases": []
+  },
+  "highschool-of-the-dead-koichi-shidou": {
+    "name": "Koichi Shidou",
+    "aliases": []
+  },
+  "highschool-of-the-dead-kouta-hirano": {
+    "name": "Kouta Hirano",
+    "aliases": []
+  },
   "highschool-of-the-dead-kurokami": {
     "name": "Kurokami",
+    "aliases": []
+  },
+  "highschool-of-the-dead-kyoko-hayashi": {
+    "name": "Kyoko Hayashi",
     "aliases": []
   },
   "highschool-of-the-dead-matsudo": {
@@ -75,8 +55,12 @@
     "name": "Matsushima",
     "aliases": []
   },
-  "highschool-of-the-dead-rika-minami": {
-    "name": "Rika Minami",
+  "highschool-of-the-dead-miku-yuuki": {
+    "name": "Miku Yuuki",
+    "aliases": []
+  },
+  "highschool-of-the-dead-misuzu-ichijou": {
+    "name": "Misuzu Ichijou",
     "aliases": []
   },
   "highschool-of-the-dead-miura": {
@@ -87,10 +71,6 @@
     "name": "Naomi",
     "aliases": []
   },
-  "highschool-of-the-dead-toshimi-niki": {
-    "name": "Toshimi Niki",
-    "aliases": []
-  },
   "highschool-of-the-dead-okada": {
     "name": "Okada",
     "aliases": []
@@ -99,24 +79,36 @@
     "name": "Pilot",
     "aliases": []
   },
-  "highschool-of-the-dead-ichirou-shidou": {
-    "name": "Ichirou Shidou",
+  "highschool-of-the-dead-rei-miyamoto": {
+    "name": "Rei Miyamoto",
     "aliases": []
   },
-  "highschool-of-the-dead-koichi-shidou": {
-    "name": "Koichi Shidou",
+  "highschool-of-the-dead-rika-minami": {
+    "name": "Rika Minami",
+    "aliases": []
+  },
+  "highschool-of-the-dead-saeko-busujima": {
+    "name": "Saeko Busujima",
+    "aliases": []
+  },
+  "highschool-of-the-dead-saya-takagi": {
+    "name": "Saya Takagi",
+    "aliases": []
+  },
+  "highschool-of-the-dead-shizuka-marikawa": {
+    "name": "Shizuka Marikawa",
+    "aliases": []
+  },
+  "highschool-of-the-dead-souichiro-takagi": {
+    "name": "Souichiro Takagi",
     "aliases": []
   },
   "highschool-of-the-dead-tajima": {
     "name": "Tajima",
     "aliases": []
   },
-  "highschool-of-the-dead-yuriko-takagi": {
-    "name": "Yuriko Takagi",
-    "aliases": []
-  },
-  "highschool-of-the-dead-souichiro-takagi": {
-    "name": "Souichiro Takagi",
+  "highschool-of-the-dead-takashi-komuro": {
+    "name": "Takashi Komuro",
     "aliases": []
   },
   "highschool-of-the-dead-takayama": {
@@ -135,6 +127,14 @@
     "name": "Tejima",
     "aliases": []
   },
+  "highschool-of-the-dead-tetsutaro-doi": {
+    "name": "Tetsutaro Doi",
+    "aliases": []
+  },
+  "highschool-of-the-dead-toshimi-niki": {
+    "name": "Toshimi Niki",
+    "aliases": []
+  },
   "highschool-of-the-dead-tsunoda": {
     "name": "Tsunoda",
     "aliases": []
@@ -151,8 +151,8 @@
     "name": "Yoshioka",
     "aliases": []
   },
-  "highschool-of-the-dead-miku-yuuki": {
-    "name": "Miku Yuuki",
+  "highschool-of-the-dead-yuriko-takagi": {
+    "name": "Yuriko Takagi",
     "aliases": []
   },
   "highschool-of-the-dead-zeke": {

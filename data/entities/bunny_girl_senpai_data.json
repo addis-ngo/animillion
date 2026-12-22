@@ -1,62 +1,14 @@
 {
-  "bunny-girl-senpai-sakuta-azusagawa": {
-    "name": "Sakuta Azusagawa",
-    "aliases": []
-  },
-  "bunny-girl-senpai-mai-sakurajima": {
-    "name": "Mai Sakurajima",
-    "aliases": []
-  },
-  "bunny-girl-senpai-kaede-azusagawa": {
-    "name": "Kaede Azusagawa",
-    "aliases": []
-  },
-  "bunny-girl-senpai-tomoe-koga": {
-    "name": "Tomoe Koga",
-    "aliases": []
-  },
-  "bunny-girl-senpai-rio-futaba": {
-    "name": "Rio Futaba",
-    "aliases": []
-  },
-  "bunny-girl-senpai-nodoka-toyohama": {
-    "name": "Nodoka Toyohama",
-    "aliases": []
-  },
-  "bunny-girl-senpai-shoko-makinohara": {
-    "name": "Shoko Makinohara",
-    "aliases": []
-  },
-  "bunny-girl-senpai-yuma-kunimi": {
-    "name": "Yuma Kunimi",
-    "aliases": []
-  },
-  "bunny-girl-senpai-saki-kamisato": {
-    "name": "Saki Kamisato",
-    "aliases": []
-  },
-  "bunny-girl-senpai-fumika-nanjou": {
-    "name": "Fumika Nanjou",
-    "aliases": []
-  },
-  "bunny-girl-senpai-uzuki-hirokawa": {
-    "name": "Uzuki Hirokawa",
-    "aliases": []
-  },
-  "bunny-girl-senpai-ikumi-akagi": {
-    "name": "Ikumi Akagi",
-    "aliases": []
-  },
-  "bunny-girl-senpai-shouko-makinohara": {
-    "name": "Shouko Makinohara",
-    "aliases": []
-  },
   "bunny-girl-senpai-aya": {
     "name": "Aya",
     "aliases": []
   },
   "bunny-girl-senpai-director": {
     "name": "Director",
+    "aliases": []
+  },
+  "bunny-girl-senpai-fumika-nanjou": {
+    "name": "Fumika Nanjou",
     "aliases": []
   },
   "bunny-girl-senpai-hinako": {
@@ -67,12 +19,24 @@
     "name": "Hotaru Okazaki",
     "aliases": []
   },
+  "bunny-girl-senpai-ikumi-akagi": {
+    "name": "Ikumi Akagi",
+    "aliases": []
+  },
+  "bunny-girl-senpai-kaede-azusagawa": {
+    "name": "Kaede Azusagawa",
+    "aliases": []
+  },
   "bunny-girl-senpai-kento-yamada": {
     "name": "Kento Yamada",
     "aliases": []
   },
   "bunny-girl-senpai-kotomi-kano": {
     "name": "Kotomi Kano",
+    "aliases": []
+  },
+  "bunny-girl-senpai-mai-sakurajima": {
+    "name": "Mai Sakurajima",
     "aliases": []
   },
   "bunny-girl-senpai-miniskirt-santa": {
@@ -91,6 +55,10 @@
     "name": "Nana Yoneyama",
     "aliases": []
   },
+  "bunny-girl-senpai-nodoka-toyohama": {
+    "name": "Nodoka Toyohama",
+    "aliases": []
+  },
   "bunny-girl-senpai-ranko-nakago": {
     "name": "Ranko Nakago",
     "aliases": []
@@ -99,12 +67,32 @@
     "name": "Rena Kashiba",
     "aliases": []
   },
+  "bunny-girl-senpai-rio-futaba": {
+    "name": "Rio Futaba",
+    "aliases": []
+  },
   "bunny-girl-senpai-ryouko-hanawa": {
     "name": "Ryouko Hanawa",
     "aliases": []
   },
+  "bunny-girl-senpai-saki-kamisato": {
+    "name": "Saki Kamisato",
+    "aliases": []
+  },
+  "bunny-girl-senpai-sakuta-azusagawa": {
+    "name": "Sakuta Azusagawa",
+    "aliases": []
+  },
   "bunny-girl-senpai-sara-himeji": {
     "name": "Sara Himeji",
+    "aliases": []
+  },
+  "bunny-girl-senpai-shoko-makinohara": {
+    "name": "Shoko Makinohara",
+    "aliases": []
+  },
+  "bunny-girl-senpai-shouko-makinohara": {
+    "name": "Shouko Makinohara",
     "aliases": []
   },
   "bunny-girl-senpai-store-manager": {
@@ -113,6 +101,14 @@
   },
   "bunny-girl-senpai-takumi-fukuyama": {
     "name": "Takumi Fukuyama",
+    "aliases": []
+  },
+  "bunny-girl-senpai-tomoe-koga": {
+    "name": "Tomoe Koga",
+    "aliases": []
+  },
+  "bunny-girl-senpai-uzuki-hirokawa": {
+    "name": "Uzuki Hirokawa",
     "aliases": []
   },
   "bunny-girl-senpai-yae-anou": {
@@ -125,6 +121,10 @@
   },
   "bunny-girl-senpai-yousuke-maesawa": {
     "name": "Yousuke Maesawa",
+    "aliases": []
+  },
+  "bunny-girl-senpai-yuma-kunimi": {
+    "name": "Yuma Kunimi",
     "aliases": []
   },
   "bunny-girl-senpai-yuuma-kunimi": {

@@ -1,164 +1,49 @@
 {
-  "oshi-no-ko-mem-cho": {
-    "name": "Mem-cho",
-    "aliases": []
-  },
-  "oshi-no-ko-ichigo-saito": {
-    "name": "Ichigo Saito",
-    "aliases": []
-  },
-  "oshi-no-ko-taiki-himekawa": {
-    "name": "Taiki Himekawa",
-    "aliases": []
-  },
-  "oshi-no-ko-hikaru-kamiki": {
-    "name": "Hikaru Kamiki",
-    "aliases": []
-  },
-  "oshi-no-ko-gotanda-taishi": {
-    "name": "Gotanda Taishi",
-    "aliases": []
-  },
-  "oshi-no-ko-yoriko-kichijoji": {
-    "name": "Yoriko Kichijoji",
-    "aliases": []
-  },
   "oshi-no-ko-abiko-samejima": {
     "name": "Abiko Samejima",
-    "aliases": []
-  },
-  "oshi-no-ko-melt-narushima": {
-    "name": "Melt Narushima",
-    "aliases": []
-  },
-  "oshi-no-ko-sakuya-kamoshida": {
-    "name": "Sakuya Kamoshida",
-    "aliases": []
-  },
-  "oshi-no-ko-yuki-sumi": {
-    "name": "Yuki Sumi",
-    "aliases": []
-  },
-  "oshi-no-ko-nobu-yuki": {
-    "name": "Nobu Yuki",
-    "aliases": []
-  },
-  "oshi-no-ko-kengo-morimoto": {
-    "name": "Kengo Morimoto",
-    "aliases": []
-  },
-  "oshi-no-ko-pieyon": {
-    "name": "Pieyon",
-    "aliases": []
-  },
-  "oshi-no-ko-marina-tendouji": {
-    "name": "Marina Tendouji",
-    "aliases": []
-  },
-  "oshi-no-ko-ryosuke-sugano": {
-    "name": "Ryosuke Sugano",
-    "aliases": []
-  },
-  "oshi-no-ko-shun-yoshizumi": {
-    "name": "Shun Yoshizumi",
-    "aliases": []
-  },
-  "oshi-no-ko-meiya": {
-    "name": "Meiya",
-    "aliases": []
-  },
-  "oshi-no-ko-anemone-monemone": {
-    "name": "Anemone Monemone",
-    "aliases": []
-  },
-  "ai-hoshino": {
-    "name": "Ai Hoshino",
-    "aliases": [
-      "Hoshino Ai",
-      "Ai"
-    ]
-  },
-  "aqua-hoshino": {
-    "name": "Aqua Hoshino",
-    "aliases": [
-      "Aquamarine Hoshino",
-      "Hoshino Aqua",
-      "Aqua"
-    ]
-  },
-  "ruby-hoshino": {
-    "name": "Ruby Hoshino",
-    "aliases": [
-      "Hoshino Ruby",
-      "Ruby"
-    ]
-  },
-  "kana-arima": {
-    "name": "Kana Arima",
-    "aliases": [
-      "Arima Kana",
-      "Kana",
-      "Arima"
-    ]
-  },
-  "akane-kurokawa": {
-    "name": "Akane Kurokawa",
-    "aliases": [
-      "Kurokawa Akane",
-      "Akane",
-      "Kurokawa"
-    ]
-  },
-  "mem-cho": {
-    "name": "Mem-Cho",
-    "aliases": []
-  },
-  "miyako-saito": {
-    "name": "Miyako Saito",
-    "aliases": [
-      "Saito Miyako",
-      "Miyako",
-      "Saito"
-    ]
-  },
-  "taishi-gotanda": {
-    "name": "Taishi Gotanda",
-    "aliases": [
-      "Gotanda Taishi",
-      "Taishi",
-      "Gotanda"
-    ]
-  },
-  "frill-shiranui": {
-    "name": "Frill Shiranui",
-    "aliases": [
-      "Shiranui Frill",
-      "Frill",
-      "Shiranui"
-    ]
-  },
-  "minami-kotobuki": {
-    "name": "Minami Kotobuki",
-    "aliases": [
-      "Kotobuki Minami",
-      "Minami",
-      "Kotobuki"
-    ]
-  },
-  "oshi-no-ko-miyako-saitou": {
-    "name": "Miyako Saitou",
     "aliases": []
   },
   "oshi-no-ko-agency-president": {
     "name": "Agency President",
     "aliases": []
   },
+  "ai-hoshino": {
+    "name": "Ai Hoshino",
+    "aliases": [
+      "Ai",
+      "Hoshino Ai"
+    ]
+  },
   "oshi-no-ko-airi-himekawa": {
     "name": "Airi Himekawa",
     "aliases": []
   },
+  "akane-kurokawa": {
+    "name": "Akane Kurokawa",
+    "aliases": [
+      "Akane",
+      "Kurokawa",
+      "Kurokawa Akane"
+    ]
+  },
   "oshi-no-ko-akane-s-manager": {
     "name": "Akane's Manager",
+    "aliases": []
+  },
+  "oshi-no-ko-anemone-monemone": {
+    "name": "Anemone Monemone",
+    "aliases": []
+  },
+  "aqua-hoshino": {
+    "name": "Aqua Hoshino",
+    "aliases": [
+      "Aqua",
+      "Aquamarine Hoshino",
+      "Hoshino Aqua"
+    ]
+  },
+  "oshi-no-ko-aquamarine-hoshino": {
+    "name": "Aquamarine Hoshino",
     "aliases": []
   },
   "oshi-no-ko-bartender": {
@@ -177,12 +62,28 @@
     "name": "Editor",
     "aliases": []
   },
+  "frill-shiranui": {
+    "name": "Frill Shiranui",
+    "aliases": [
+      "Frill",
+      "Shiranui",
+      "Shiranui Frill"
+    ]
+  },
   "oshi-no-ko-goa": {
     "name": "GOA",
     "aliases": []
   },
   "oshi-no-ko-gorou-amamiya": {
     "name": "Gorou Amamiya",
+    "aliases": []
+  },
+  "oshi-no-ko-gotanda-taishi": {
+    "name": "Gotanda Taishi",
+    "aliases": []
+  },
+  "oshi-no-ko-hikaru-kamiki": {
+    "name": "Hikaru Kamiki",
     "aliases": []
   },
   "oshi-no-ko-hikaru-kanzaki": {
@@ -201,9 +102,21 @@
     "name": "Hostess",
     "aliases": []
   },
+  "oshi-no-ko-ichigo-saito": {
+    "name": "Ichigo Saito",
+    "aliases": []
+  },
   "oshi-no-ko-ichigo-saitou": {
     "name": "Ichigo Saitou",
     "aliases": []
+  },
+  "kana-arima": {
+    "name": "Kana Arima",
+    "aliases": [
+      "Arima",
+      "Arima Kana",
+      "Kana"
+    ]
   },
   "oshi-no-ko-kana-s-child-actor-agency-manager": {
     "name": "Kana's Child Actor Agency Manager",
@@ -211,6 +124,10 @@
   },
   "oshi-no-ko-kana-s-music-producer": {
     "name": "Kana's Music Producer",
+    "aliases": []
+  },
+  "oshi-no-ko-kengo-morimoto": {
+    "name": "Kengo Morimoto",
     "aliases": []
   },
   "oshi-no-ko-kiiro-hayashibara": {
@@ -237,6 +154,10 @@
     "name": "Mana Suzushiro",
     "aliases": []
   },
+  "oshi-no-ko-marina-tendouji": {
+    "name": "Marina Tendouji",
+    "aliases": []
+  },
   "oshi-no-ko-masaya-kaburagi": {
     "name": "Masaya Kaburagi",
     "aliases": []
@@ -245,8 +166,48 @@
     "name": "Mei Adashino",
     "aliases": []
   },
+  "oshi-no-ko-meiya": {
+    "name": "Meiya",
+    "aliases": []
+  },
+  "oshi-no-ko-melt-narushima": {
+    "name": "Melt Narushima",
+    "aliases": []
+  },
+  "mem-cho": {
+    "name": "Mem-Cho",
+    "aliases": []
+  },
+  "oshi-no-ko-mem-cho": {
+    "name": "Mem-cho",
+    "aliases": []
+  },
+  "minami-kotobuki": {
+    "name": "Minami Kotobuki",
+    "aliases": [
+      "Kotobuki",
+      "Kotobuki Minami",
+      "Minami"
+    ]
+  },
+  "miyako-saito": {
+    "name": "Miyako Saito",
+    "aliases": [
+      "Miyako",
+      "Saito",
+      "Saito Miyako"
+    ]
+  },
+  "oshi-no-ko-miyako-saitou": {
+    "name": "Miyako Saitou",
+    "aliases": []
+  },
   "oshi-no-ko-monemone-anemone": {
     "name": "Monemone Anemone",
+    "aliases": []
+  },
+  "oshi-no-ko-nobu-yuki": {
+    "name": "Nobu Yuki",
     "aliases": []
   },
   "oshi-no-ko-nobuyuki-kumano": {
@@ -261,12 +222,27 @@
     "name": "Otaku Fan",
     "aliases": []
   },
+  "oshi-no-ko-pieyon": {
+    "name": "Pieyon",
+    "aliases": []
+  },
   "oshi-no-ko-rights-manager": {
     "name": "Rights Manager",
     "aliases": []
   },
+  "ruby-hoshino": {
+    "name": "Ruby Hoshino",
+    "aliases": [
+      "Hoshino Ruby",
+      "Ruby"
+    ]
+  },
   "oshi-no-ko-runa": {
     "name": "Runa",
+    "aliases": []
+  },
+  "oshi-no-ko-ryosuke-sugano": {
+    "name": "Ryosuke Sugano",
     "aliases": []
   },
   "oshi-no-ko-ryouma-funato": {
@@ -277,13 +253,33 @@
     "name": "Ryousuke Sugano",
     "aliases": []
   },
+  "oshi-no-ko-sakuya-kamoshida": {
+    "name": "Sakuya Kamoshida",
+    "aliases": []
+  },
   "oshi-no-ko-sarina-tendouji": {
     "name": "Sarina Tendouji",
+    "aliases": []
+  },
+  "oshi-no-ko-shun-yoshizumi": {
+    "name": "Shun Yoshizumi",
     "aliases": []
   },
   "oshi-no-ko-sumiaki-raida": {
     "name": "Sumiaki Raida",
     "aliases": []
+  },
+  "oshi-no-ko-taiki-himekawa": {
+    "name": "Taiki Himekawa",
+    "aliases": []
+  },
+  "taishi-gotanda": {
+    "name": "Taishi Gotanda",
+    "aliases": [
+      "Gotanda",
+      "Gotanda Taishi",
+      "Taishi"
+    ]
   },
   "oshi-no-ko-toshirou-kindaichi": {
     "name": "Toshirou Kindaichi",
@@ -297,16 +293,20 @@
     "name": "Yamanaka",
     "aliases": []
   },
+  "oshi-no-ko-yoriko-kichijoji": {
+    "name": "Yoriko Kichijoji",
+    "aliases": []
+  },
   "oshi-no-ko-yoriko-kichijouji": {
     "name": "Yoriko Kichijouji",
     "aliases": []
   },
-  "oshi-no-ko-yura-katayose": {
-    "name": "Yura Katayose",
+  "oshi-no-ko-yuki-sumi": {
+    "name": "Yuki Sumi",
     "aliases": []
   },
-  "oshi-no-ko-aquamarine-hoshino": {
-    "name": "Aquamarine Hoshino",
+  "oshi-no-ko-yura-katayose": {
+    "name": "Yura Katayose",
     "aliases": []
   }
 }

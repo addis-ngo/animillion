@@ -1,98 +1,6 @@
 {
-  "senku-ishigami": {
-    "name": "Senku Ishigami",
-    "aliases": [
-      "Ishigami Senku",
-      "Senku",
-      "Ishigami"
-    ]
-  },
-  "gen-asagiri": {
-    "name": "Gen Asagiri",
-    "aliases": [
-      "Asagiri Gen",
-      "Gen",
-      "Asagiri"
-    ]
-  },
-  "taiju-oki": {
-    "name": "Taiju Oki",
-    "aliases": [
-      "Oki Taiju",
-      "Taiju",
-      "Oki"
-    ]
-  },
-  "kohaku": {
-    "name": "Kohaku",
-    "aliases": []
-  },
-  "chrome": {
-    "name": "Chrome",
-    "aliases": []
-  },
-  "tsukasa-shishio": {
-    "name": "Tsukasa Shishio",
-    "aliases": [
-      "Shishio Tsukasa",
-      "Tsukasa",
-      "Shishio"
-    ]
-  },
-  "suika": {
-    "name": "Suika",
-    "aliases": []
-  },
-  "kaseki": {
-    "name": "Kaseki",
-    "aliases": []
-  },
-  "kinro": {
-    "name": "Kinro",
-    "aliases": []
-  },
-  "ginro": {
-    "name": "Ginro",
-    "aliases": []
-  },
-  "dr-stone-senkuu-ishigami": {
-    "name": "Senkuu Ishigami",
-    "aliases": []
-  },
   "dr-stone-akashi": {
     "name": "Akashi",
-    "aliases": []
-  },
-  "dr-stone-sango": {
-    "name": "Sango",
-    "aliases": []
-  },
-  "dr-stone-ryuusui-nanami": {
-    "name": "Ryuusui Nanami",
-    "aliases": []
-  },
-  "dr-stone-tsukasa-shishiou": {
-    "name": "Tsukasa Shishiou",
-    "aliases": []
-  },
-  "dr-stone-ukyou-saionji": {
-    "name": "Ukyou Saionji",
-    "aliases": []
-  },
-  "dr-stone-taiju-ooki": {
-    "name": "Taiju Ooki",
-    "aliases": []
-  },
-  "dr-stone-ren": {
-    "name": "Ren",
-    "aliases": []
-  },
-  "dr-stone-yuki": {
-    "name": "Yuki",
-    "aliases": []
-  },
-  "dr-stone-ruby": {
-    "name": "Ruby",
     "aliases": []
   },
   "dr-stone-alabaster": {
@@ -151,6 +59,10 @@
     "name": "Chitan",
     "aliases": []
   },
+  "chrome": {
+    "name": "Chrome",
+    "aliases": []
+  },
   "dr-stone-connie-lee": {
     "name": "Connie Lee",
     "aliases": []
@@ -179,8 +91,20 @@
     "name": "Garnet",
     "aliases": []
   },
+  "gen-asagiri": {
+    "name": "Gen Asagiri",
+    "aliases": [
+      "Asagiri",
+      "Asagiri Gen",
+      "Gen"
+    ]
+  },
   "dr-stone-genbu": {
     "name": "Genbu",
+    "aliases": []
+  },
+  "ginro": {
+    "name": "Ginro",
     "aliases": []
   },
   "dr-stone-ginrou": {
@@ -211,12 +135,24 @@
     "name": "Jasper",
     "aliases": []
   },
+  "kaseki": {
+    "name": "Kaseki",
+    "aliases": []
+  },
+  "kinro": {
+    "name": "Kinro",
+    "aliases": []
+  },
   "dr-stone-kinrou": {
     "name": "Kinrou",
     "aliases": []
   },
   "dr-stone-kirisame": {
     "name": "Kirisame",
+    "aliases": []
+  },
+  "kohaku": {
+    "name": "Kohaku",
     "aliases": []
   },
   "dr-stone-kokuyou": {
@@ -291,8 +227,20 @@
     "name": "Ooarashi",
     "aliases": []
   },
+  "dr-stone-ren": {
+    "name": "Ren",
+    "aliases": []
+  },
+  "dr-stone-ruby": {
+    "name": "Ruby",
+    "aliases": []
+  },
   "dr-stone-ruri": {
     "name": "Ruri",
+    "aliases": []
+  },
+  "dr-stone-ryuusui-nanami": {
+    "name": "Ryuusui Nanami",
     "aliases": []
   },
   "dr-stone-ryuusui-s-uncle": {
@@ -303,8 +251,24 @@
     "name": "Sagan",
     "aliases": []
   },
+  "dr-stone-sango": {
+    "name": "Sango",
+    "aliases": []
+  },
   "dr-stone-sapphire": {
     "name": "Sapphire",
+    "aliases": []
+  },
+  "senku-ishigami": {
+    "name": "Senku Ishigami",
+    "aliases": [
+      "Ishigami",
+      "Ishigami Senku",
+      "Senku"
+    ]
+  },
+  "dr-stone-senkuu-ishigami": {
+    "name": "Senkuu Ishigami",
     "aliases": []
   },
   "dr-stone-shamil-volkov": {
@@ -331,12 +295,28 @@
     "name": "Stanley Snyder",
     "aliases": []
   },
+  "suika": {
+    "name": "Suika",
+    "aliases": []
+  },
   "dr-stone-sulfurina-ryuu-san": {
     "name": "Sulfurina Ryuu-san",
     "aliases": []
   },
   "dr-stone-suzu": {
     "name": "Suzu",
+    "aliases": []
+  },
+  "taiju-oki": {
+    "name": "Taiju Oki",
+    "aliases": [
+      "Oki",
+      "Oki Taiju",
+      "Taiju"
+    ]
+  },
+  "dr-stone-taiju-ooki": {
+    "name": "Taiju Ooki",
     "aliases": []
   },
   "dr-stone-tetsuken": {
@@ -347,8 +327,24 @@
     "name": "Tetsuya Kinomoto",
     "aliases": []
   },
+  "tsukasa-shishio": {
+    "name": "Tsukasa Shishio",
+    "aliases": [
+      "Shishio",
+      "Shishio Tsukasa",
+      "Tsukasa"
+    ]
+  },
+  "dr-stone-tsukasa-shishiou": {
+    "name": "Tsukasa Shishiou",
+    "aliases": []
+  },
   "dr-stone-turquoise": {
     "name": "Turquoise",
+    "aliases": []
+  },
+  "dr-stone-ukyou-saionji": {
+    "name": "Ukyou Saionji",
     "aliases": []
   },
   "dr-stone-unmo": {
@@ -365,6 +361,10 @@
   },
   "dr-stone-you-uei": {
     "name": "You Uei",
+    "aliases": []
+  },
+  "dr-stone-yuki": {
+    "name": "Yuki",
     "aliases": []
   },
   "dr-stone-yuzuriha-ogawa": {

@@ -1,97 +1,4 @@
 {
-  "lelouch-lamperouge": {
-    "name": "Lelouch Lamperouge",
-    "aliases": [
-      "Lelouch vi Britannia",
-      "Zero",
-      "Lamperouge Lelouch",
-      "Lelouch"
-    ]
-  },
-  "c-c": {
-    "name": "C.C.",
-    "aliases": []
-  },
-  "suzaku-kururugi": {
-    "name": "Suzaku Kururugi",
-    "aliases": [
-      "Kururugi Suzaku",
-      "Suzaku",
-      "Kururugi"
-    ]
-  },
-  "kallen-stadtfeld": {
-    "name": "Kallen Stadtfeld",
-    "aliases": [
-      "Kallen Kozuki",
-      "Stadtfeld Kallen",
-      "Kallen",
-      "Stadtfeld"
-    ]
-  },
-  "nunnally-lamperouge": {
-    "name": "Nunnally Lamperouge",
-    "aliases": [
-      "Lamperouge Nunnally",
-      "Nunnally"
-    ]
-  },
-  "euphemia-li-britannia": {
-    "name": "Euphemia li Britannia",
-    "aliases": []
-  },
-  "jeremiah-gottwald": {
-    "name": "Jeremiah Gottwald",
-    "aliases": [
-      "Gottwald Jeremiah",
-      "Jeremiah",
-      "Gottwald"
-    ]
-  },
-  "cornelia-li-britannia": {
-    "name": "Cornelia li Britannia",
-    "aliases": []
-  },
-  "shirley-fenette": {
-    "name": "Shirley Fenette",
-    "aliases": [
-      "Fenette Shirley",
-      "Shirley",
-      "Fenette"
-    ]
-  },
-  "milly-ashford": {
-    "name": "Milly Ashford",
-    "aliases": [
-      "Ashford Milly",
-      "Milly",
-      "Ashford"
-    ]
-  },
-  "code-geass-lloyd-asplund": {
-    "name": "Lloyd Asplund",
-    "aliases": []
-  },
-  "code-geass-mao": {
-    "name": "Mao",
-    "aliases": []
-  },
-  "code-geass-rolo-lamperouge": {
-    "name": "Rolo Lamperouge",
-    "aliases": []
-  },
-  "code-geass-sister": {
-    "name": "Sister",
-    "aliases": []
-  },
-  "code-geass-schneizel-el-britannia": {
-    "name": "Schneizel el Britannia",
-    "aliases": []
-  },
-  "code-geass-anya-alstreim": {
-    "name": "Anya Alstreim",
-    "aliases": []
-  },
   "code-geass-akito-hyuuga": {
     "name": "Akito Hyuuga",
     "aliases": []
@@ -122,6 +29,10 @@
   },
   "code-geass-anna-cl-ment": {
     "name": "Anna Clément",
+    "aliases": []
+  },
+  "code-geass-anya-alstreim": {
+    "name": "Anya Alstreim",
     "aliases": []
   },
   "code-geass-arthur": {
@@ -172,6 +83,10 @@
     "name": "Bradow von Breisgau",
     "aliases": []
   },
+  "c-c": {
+    "name": "C.C.",
+    "aliases": []
+  },
   "code-geass-carales": {
     "name": "Carales",
     "aliases": []
@@ -208,6 +123,10 @@
     "name": "Clovis la Britannia",
     "aliases": []
   },
+  "cornelia-li-britannia": {
+    "name": "Cornelia li Britannia",
+    "aliases": []
+  },
   "code-geass-c-cile-croomy": {
     "name": "Cécile Croomy",
     "aliases": []
@@ -234,6 +153,10 @@
   },
   "code-geass-edgar-n-darlton": {
     "name": "Edgar N. Darlton",
+    "aliases": []
+  },
+  "euphemia-li-britannia": {
+    "name": "Euphemia li Britannia",
     "aliases": []
   },
   "code-geass-ferilli-baltrow": {
@@ -296,6 +219,14 @@
     "name": "Jean Rowe",
     "aliases": []
   },
+  "jeremiah-gottwald": {
+    "name": "Jeremiah Gottwald",
+    "aliases": [
+      "Gottwald",
+      "Gottwald Jeremiah",
+      "Jeremiah"
+    ]
+  },
   "code-geass-joe-wise": {
     "name": "Joe Wise",
     "aliases": []
@@ -315,6 +246,15 @@
   "code-geass-kaguya-sumeragi": {
     "name": "Kaguya Sumeragi",
     "aliases": []
+  },
+  "kallen-stadtfeld": {
+    "name": "Kallen Stadtfeld",
+    "aliases": [
+      "Kallen",
+      "Kallen Kozuki",
+      "Stadtfeld",
+      "Stadtfeld Kallen"
+    ]
   },
   "code-geass-kallen-s-stepmother": {
     "name": "Kallen's Stepmother",
@@ -364,6 +304,15 @@
     "name": "Leila Malcal",
     "aliases": []
   },
+  "lelouch-lamperouge": {
+    "name": "Lelouch Lamperouge",
+    "aliases": [
+      "Lamperouge Lelouch",
+      "Lelouch",
+      "Lelouch vi Britannia",
+      "Zero"
+    ]
+  },
   "code-geass-lihua-jiang": {
     "name": "Lihua Jiang",
     "aliases": []
@@ -372,8 +321,16 @@
     "name": "Liliana Vergamon",
     "aliases": []
   },
+  "code-geass-lloyd-asplund": {
+    "name": "Lloyd Asplund",
+    "aliases": []
+  },
   "code-geass-luciano-bradley": {
     "name": "Luciano Bradley",
+    "aliases": []
+  },
+  "code-geass-mao": {
+    "name": "Mao",
     "aliases": []
   },
   "code-geass-maria-shaing": {
@@ -395,6 +352,14 @@
   "code-geass-michele-manfredi": {
     "name": "Michele Manfredi",
     "aliases": []
+  },
+  "milly-ashford": {
+    "name": "Milly Ashford",
+    "aliases": [
+      "Ashford",
+      "Ashford Milly",
+      "Milly"
+    ]
   },
   "code-geass-miya-i-hillmick": {
     "name": "Miya I. Hillmick",
@@ -432,6 +397,13 @@
     "name": "Nonette Enneagram",
     "aliases": []
   },
+  "nunnally-lamperouge": {
+    "name": "Nunnally Lamperouge",
+    "aliases": [
+      "Lamperouge Nunnally",
+      "Nunnally"
+    ]
+  },
   "code-geass-odysseus-eu-britannia": {
     "name": "Odysseus eu Britannia",
     "aliases": []
@@ -464,6 +436,10 @@
     "name": "Rivalz Cardemonde",
     "aliases": []
   },
+  "code-geass-rolo-lamperouge": {
+    "name": "Rolo Lamperouge",
+    "aliases": []
+  },
   "code-geass-ryou-sayama": {
     "name": "Ryou Sayama",
     "aliases": []
@@ -478,6 +454,10 @@
   },
   "code-geass-sayoko-shinozaki": {
     "name": "Sayoko Shinozaki",
+    "aliases": []
+  },
+  "code-geass-schneizel-el-britannia": {
+    "name": "Schneizel el Britannia",
     "aliases": []
   },
   "code-geass-shalio": {
@@ -504,12 +484,24 @@
     "name": "Shinichirou Tamaki",
     "aliases": []
   },
+  "shirley-fenette": {
+    "name": "Shirley Fenette",
+    "aliases": [
+      "Fenette",
+      "Fenette Shirley",
+      "Shirley"
+    ]
+  },
   "code-geass-shougo-asahina": {
     "name": "Shougo Asahina",
     "aliases": []
   },
   "code-geass-simon-mericourt": {
     "name": "Simon Mericourt",
+    "aliases": []
+  },
+  "code-geass-sister": {
+    "name": "Sister",
     "aliases": []
   },
   "code-geass-sophie-randle": {
@@ -523,6 +515,14 @@
   "code-geass-st-phane-malcal": {
     "name": "Stéphane Malcal",
     "aliases": []
+  },
+  "suzaku-kururugi": {
+    "name": "Suzaku Kururugi",
+    "aliases": [
+      "Kururugi",
+      "Kururugi Suzaku",
+      "Suzaku"
+    ]
   },
   "code-geass-swaile-qujappat": {
     "name": "Swaile Qujappat",

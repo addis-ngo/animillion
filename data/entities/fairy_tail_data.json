@@ -1,186 +1,14 @@
 {
-  "natsu-dragneel": {
-    "name": "Natsu Dragneel",
-    "aliases": [
-      "Dragneel Natsu",
-      "Natsu",
-      "Dragneel"
-    ]
-  },
-  "lucy-heartfilia": {
-    "name": "Lucy Heartfilia",
-    "aliases": [
-      "Heartfilia Lucy",
-      "Lucy",
-      "Heartfilia"
-    ]
-  },
-  "erza-scarlet": {
-    "name": "Erza Scarlet",
-    "aliases": [
-      "Scarlet Erza",
-      "Erza",
-      "Scarlet"
-    ]
-  },
-  "gray-fullbuster": {
-    "name": "Gray Fullbuster",
-    "aliases": [
-      "Fullbuster Gray",
-      "Gray",
-      "Fullbuster"
-    ]
-  },
-  "happy": {
-    "name": "Happy",
-    "aliases": []
-  },
-  "wendy-marvell": {
-    "name": "Wendy Marvell",
-    "aliases": [
-      "Marvell Wendy",
-      "Wendy",
-      "Marvell"
-    ]
-  },
-  "gajeel-redfox": {
-    "name": "Gajeel Redfox",
-    "aliases": [
-      "Redfox Gajeel",
-      "Gajeel",
-      "Redfox"
-    ]
-  },
-  "juvia-lockser": {
-    "name": "Juvia Lockser",
-    "aliases": [
-      "Lockser Juvia",
-      "Juvia",
-      "Lockser"
-    ]
-  },
-  "max-alors": {
-    "name": "Max Alors",
-    "aliases": [
-      "Alors Max",
-      "Max",
-      "Alors"
-    ]
-  },
-  "warren-rocko": {
-    "name": "Warren Rocko",
-    "aliases": [
-      "Rocko Warren",
-      "Warren",
-      "Rocko"
-    ]
-  },
-  "fairy-tail-simon": {
-    "name": "Simon",
-    "aliases": []
-  },
-  "fairy-tail-jellal-fernandes": {
-    "name": "Jellal Fernandes",
-    "aliases": []
-  },
-  "fairy-tail-laxus-dreyar": {
-    "name": "Laxus Dreyar",
-    "aliases": []
-  },
-  "fairy-tail-zeref": {
-    "name": "Zeref",
-    "aliases": []
-  },
-  "fairy-tail-mirajane-strauss": {
-    "name": "Mirajane Strauss",
-    "aliases": []
-  },
-  "fairy-tail-mavis-vermillion": {
-    "name": "Mavis Vermillion",
-    "aliases": []
-  },
-  "fairy-tail-gildarts-clive": {
-    "name": "Gildarts Clive",
-    "aliases": []
-  },
-  "fairy-tail-levy-mcgarden": {
-    "name": "Levy McGarden",
-    "aliases": []
-  },
-  "fairy-tail-mystogan": {
-    "name": "Mystogan",
-    "aliases": []
-  },
-  "fairy-tail-narrator": {
-    "name": "Narrator",
-    "aliases": []
-  },
-  "fairy-tail-loki": {
-    "name": "Loki",
-    "aliases": []
-  },
-  "fairy-tail-sting-eucliffe": {
-    "name": "Sting Eucliffe",
-    "aliases": []
-  },
-  "fairy-tail-coco": {
-    "name": "Coco",
-    "aliases": []
-  },
-  "fairy-tail-frosch": {
-    "name": "Frosch",
-    "aliases": []
-  },
-  "fairy-tail-ultear-milkovich": {
-    "name": "Ultear Milkovich",
-    "aliases": []
-  },
-  "fairy-tail-rogue-cheney": {
-    "name": "Rogue Cheney",
-    "aliases": []
-  },
-  "fairy-tail-cana-alberona": {
-    "name": "Cana Alberona",
-    "aliases": []
-  },
-  "fairy-tail-cobra": {
-    "name": "Cobra",
-    "aliases": []
-  },
-  "fairy-tail-plue": {
-    "name": "Plue",
-    "aliases": []
-  },
-  "fairy-tail-rita": {
-    "name": "Rita",
-    "aliases": []
-  },
-  "fairy-tail-erza-knightwalker": {
-    "name": "Erza Knightwalker",
-    "aliases": []
-  },
-  "fairy-tail-acnologia": {
-    "name": "Acnologia",
-    "aliases": []
-  },
-  "fairy-tail-touka": {
-    "name": "Touka",
-    "aliases": []
-  },
-  "fairy-tail-freed-justine": {
-    "name": "Freed Justine",
-    "aliases": []
-  },
-  "fairy-tail-makarov-dreyar": {
-    "name": "Makarov Dreyar",
-    "aliases": []
-  },
   "fairy-tail-abel": {
     "name": "Abel",
     "aliases": []
   },
   "fairy-tail-aceto-balsamico": {
     "name": "Aceto Balsamico",
+    "aliases": []
+  },
+  "fairy-tail-acnologia": {
+    "name": "Acnologia",
     "aliases": []
   },
   "fairy-tail-ajeel-ramal": {
@@ -351,6 +179,10 @@
     "name": "Cana (Edolas)",
     "aliases": []
   },
+  "fairy-tail-cana-alberona": {
+    "name": "Cana Alberona",
+    "aliases": []
+  },
   "fairy-tail-cancer": {
     "name": "Cancer",
     "aliases": []
@@ -393,6 +225,14 @@
   },
   "fairy-tail-clap": {
     "name": "Clap",
+    "aliases": []
+  },
+  "fairy-tail-cobra": {
+    "name": "Cobra",
+    "aliases": []
+  },
+  "fairy-tail-coco": {
+    "name": "Coco",
     "aliases": []
   },
   "fairy-tail-coco-earth-land": {
@@ -511,6 +351,18 @@
     "name": "Erigor",
     "aliases": []
   },
+  "fairy-tail-erza-knightwalker": {
+    "name": "Erza Knightwalker",
+    "aliases": []
+  },
+  "erza-scarlet": {
+    "name": "Erza Scarlet",
+    "aliases": [
+      "Erza",
+      "Scarlet",
+      "Scarlet Erza"
+    ]
+  },
   "fairy-tail-eve-tilm": {
     "name": "Eve Tilm",
     "aliases": []
@@ -539,6 +391,14 @@
     "name": "Franmalth",
     "aliases": []
   },
+  "fairy-tail-freed-justine": {
+    "name": "Freed Justine",
+    "aliases": []
+  },
+  "fairy-tail-frosch": {
+    "name": "Frosch",
+    "aliases": []
+  },
   "fairy-tail-fukurou": {
     "name": "Fukurou",
     "aliases": []
@@ -550,6 +410,14 @@
   "fairy-tail-gajeel-edolas": {
     "name": "Gajeel (Edolas)",
     "aliases": []
+  },
+  "gajeel-redfox": {
+    "name": "Gajeel Redfox",
+    "aliases": [
+      "Gajeel",
+      "Redfox",
+      "Redfox Gajeel"
+    ]
   },
   "fairy-tail-gapri": {
     "name": "Gapri",
@@ -573,6 +441,10 @@
   },
   "fairy-tail-geoffrey": {
     "name": "Geoffrey",
+    "aliases": []
+  },
+  "fairy-tail-gildarts-clive": {
+    "name": "Gildarts Clive",
     "aliases": []
   },
   "fairy-tail-god-serena": {
@@ -603,6 +475,14 @@
     "name": "Grandeeney",
     "aliases": []
   },
+  "gray-fullbuster": {
+    "name": "Gray Fullbuster",
+    "aliases": [
+      "Fullbuster",
+      "Fullbuster Gray",
+      "Gray"
+    ]
+  },
   "fairy-tail-gray-surge": {
     "name": "Gray Surge",
     "aliases": []
@@ -617,6 +497,14 @@
   },
   "fairy-tail-hakune": {
     "name": "Hakune",
+    "aliases": []
+  },
+  "happy": {
+    "name": "Happy",
+    "aliases": []
+  },
+  "fairy-tail-haru-glory": {
+    "name": "Haru Glory",
     "aliases": []
   },
   "fairy-tail-heine-lunasea": {
@@ -695,6 +583,10 @@
     "name": "Jason",
     "aliases": []
   },
+  "fairy-tail-jellal-fernandes": {
+    "name": "Jellal Fernandes",
+    "aliases": []
+  },
   "fairy-tail-jenny-realight": {
     "name": "Jenny Realight",
     "aliases": []
@@ -746,6 +638,14 @@
   "fairy-tail-juvia-edolas": {
     "name": "Juvia (Edolas)",
     "aliases": []
+  },
+  "juvia-lockser": {
+    "name": "Juvia Lockser",
+    "aliases": [
+      "Juvia",
+      "Lockser",
+      "Lockser Juvia"
+    ]
   },
   "fairy-tail-kaby-melon": {
     "name": "Kaby Melon",
@@ -855,6 +755,10 @@
     "name": "Larcade Dragneel",
     "aliases": []
   },
+  "fairy-tail-laxus-dreyar": {
+    "name": "Laxus Dreyar",
+    "aliases": []
+  },
   "fairy-tail-layla-heartfilia": {
     "name": "Layla Heartfilia",
     "aliases": []
@@ -875,12 +779,20 @@
     "name": "Levy (Edolas)",
     "aliases": []
   },
+  "fairy-tail-levy-mcgarden": {
+    "name": "Levy McGarden",
+    "aliases": []
+  },
   "fairy-tail-libra": {
     "name": "Libra",
     "aliases": []
   },
   "fairy-tail-lisanna-strauss": {
     "name": "Lisanna Strauss",
+    "aliases": []
+  },
+  "fairy-tail-loki": {
+    "name": "Loki",
     "aliases": []
   },
   "fairy-tail-lucky": {
@@ -890,6 +802,14 @@
   "fairy-tail-lucy-ashley": {
     "name": "Lucy Ashley",
     "aliases": []
+  },
+  "lucy-heartfilia": {
+    "name": "Lucy Heartfilia",
+    "aliases": [
+      "Heartfilia",
+      "Heartfilia Lucy",
+      "Lucy"
+    ]
   },
   "fairy-tail-lullaby": {
     "name": "Lullaby",
@@ -921,6 +841,10 @@
   },
   "fairy-tail-magnolia-baker": {
     "name": "Magnolia Baker",
+    "aliases": []
+  },
+  "fairy-tail-makarov-dreyar": {
+    "name": "Makarov Dreyar",
     "aliases": []
   },
   "fairy-tail-mako": {
@@ -959,9 +883,21 @@
     "name": "Mato",
     "aliases": []
   },
+  "fairy-tail-mavis-vermillion": {
+    "name": "Mavis Vermillion",
+    "aliases": []
+  },
   "fairy-tail-max-edolas": {
     "name": "Max (Edolas)",
     "aliases": []
+  },
+  "max-alors": {
+    "name": "Max Alors",
+    "aliases": [
+      "Alors",
+      "Alors Max",
+      "Max"
+    ]
   },
   "fairy-tail-mejeer": {
     "name": "Mejeer",
@@ -1019,6 +955,10 @@
     "name": "Mirajane (Edolas)",
     "aliases": []
   },
+  "fairy-tail-mirajane-strauss": {
+    "name": "Mirajane Strauss",
+    "aliases": []
+  },
   "fairy-tail-moka": {
     "name": "Moka",
     "aliases": []
@@ -1037,6 +977,10 @@
   },
   "fairy-tail-mysdroy": {
     "name": "Mysdroy",
+    "aliases": []
+  },
+  "fairy-tail-mystogan": {
+    "name": "Mystogan",
     "aliases": []
   },
   "fairy-tail-nab-edolas": {
@@ -1059,6 +1003,10 @@
     "name": "Nalpudding",
     "aliases": []
   },
+  "fairy-tail-narrator": {
+    "name": "Narrator",
+    "aliases": []
+  },
   "fairy-tail-nasha": {
     "name": "Nasha",
     "aliases": []
@@ -1066,6 +1014,14 @@
   "fairy-tail-natsu-dragion": {
     "name": "Natsu Dragion",
     "aliases": []
+  },
+  "natsu-dragneel": {
+    "name": "Natsu Dragneel",
+    "aliases": [
+      "Dragneel",
+      "Dragneel Natsu",
+      "Natsu"
+    ]
   },
   "fairy-tail-nebaru": {
     "name": "Nebaru",
@@ -1117,6 +1073,10 @@
   },
   "fairy-tail-pantherlily": {
     "name": "Pantherlily",
+    "aliases": []
+  },
+  "fairy-tail-plue": {
+    "name": "Plue",
     "aliases": []
   },
   "fairy-tail-porlyusica": {
@@ -1171,12 +1131,20 @@
     "name": "Risley Law",
     "aliases": []
   },
+  "fairy-tail-rita": {
+    "name": "Rita",
+    "aliases": []
+  },
   "fairy-tail-rob": {
     "name": "Rob",
     "aliases": []
   },
   "fairy-tail-rocker": {
     "name": "Rocker",
+    "aliases": []
+  },
+  "fairy-tail-rogue-cheney": {
+    "name": "Rogue Cheney",
     "aliases": []
   },
   "fairy-tail-romeo-conbolt": {
@@ -1247,6 +1215,10 @@
     "name": "Silver",
     "aliases": []
   },
+  "fairy-tail-simon": {
+    "name": "Simon",
+    "aliases": []
+  },
   "fairy-tail-skiadrum": {
     "name": "Skiadrum",
     "aliases": []
@@ -1273,6 +1245,10 @@
   },
   "fairy-tail-spetto": {
     "name": "Spetto",
+    "aliases": []
+  },
+  "fairy-tail-sting-eucliffe": {
+    "name": "Sting Eucliffe",
     "aliases": []
   },
   "fairy-tail-sue": {
@@ -1317,6 +1293,14 @@
   },
   "fairy-tail-totomaru": {
     "name": "Totomaru",
+    "aliases": []
+  },
+  "fairy-tail-touka": {
+    "name": "Touka",
+    "aliases": []
+  },
+  "fairy-tail-ultear-milkovich": {
+    "name": "Ultear Milkovich",
     "aliases": []
   },
   "fairy-tail-uosuke": {
@@ -1371,6 +1355,14 @@
     "name": "Warren (Edolas)",
     "aliases": []
   },
+  "warren-rocko": {
+    "name": "Warren Rocko",
+    "aliases": [
+      "Rocko",
+      "Rocko Warren",
+      "Warren"
+    ]
+  },
   "fairy-tail-warrod-sequen": {
     "name": "Warrod Sequen",
     "aliases": []
@@ -1382,6 +1374,14 @@
   "fairy-tail-wendy-edolas": {
     "name": "Wendy (Edolas)",
     "aliases": []
+  },
+  "wendy-marvell": {
+    "name": "Wendy Marvell",
+    "aliases": [
+      "Marvell",
+      "Marvell Wendy",
+      "Wendy"
+    ]
   },
   "fairy-tail-wolfheim": {
     "name": "Wolfheim",
@@ -1459,6 +1459,10 @@
     "name": "Zera",
     "aliases": []
   },
+  "fairy-tail-zeref": {
+    "name": "Zeref",
+    "aliases": []
+  },
   "fairy-tail-zirconis": {
     "name": "Zirconis",
     "aliases": []
@@ -1469,10 +1473,6 @@
   },
   "fairy-tail-clair": {
     "name": "Éclair",
-    "aliases": []
-  },
-  "fairy-tail-haru-glory": {
-    "name": "Haru Glory",
     "aliases": []
   }
 }

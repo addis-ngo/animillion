@@ -1,104 +1,4 @@
 {
-  "food-wars-soma-yukihira": {
-    "name": "Soma Yukihira",
-    "aliases": []
-  },
-  "food-wars-erina-nakiri": {
-    "name": "Erina Nakiri",
-    "aliases": []
-  },
-  "food-wars-megumi-tadokoro": {
-    "name": "Megumi Tadokoro",
-    "aliases": []
-  },
-  "food-wars-takumi-aldini": {
-    "name": "Takumi Aldini",
-    "aliases": []
-  },
-  "food-wars-isami-aldini": {
-    "name": "Isami Aldini",
-    "aliases": []
-  },
-  "food-wars-joichiro-yukihira": {
-    "name": "Joichiro Yukihira",
-    "aliases": []
-  },
-  "food-wars-ikumi-mito": {
-    "name": "Ikumi Mito",
-    "aliases": []
-  },
-  "food-wars-alice-nakiri": {
-    "name": "Alice Nakiri",
-    "aliases": []
-  },
-  "food-wars-ryo-kurokiba": {
-    "name": "Ryo Kurokiba",
-    "aliases": []
-  },
-  "food-wars-akira-hayama": {
-    "name": "Akira Hayama",
-    "aliases": []
-  },
-  "food-wars-hisako-arato": {
-    "name": "Hisako Arato",
-    "aliases": []
-  },
-  "food-wars-satoshi-isshiki": {
-    "name": "Satoshi Isshiki",
-    "aliases": []
-  },
-  "food-wars-eishi-tsukasa": {
-    "name": "Eishi Tsukasa",
-    "aliases": []
-  },
-  "food-wars-rindo-kobayashi": {
-    "name": "Rindo Kobayashi",
-    "aliases": []
-  },
-  "food-wars-azami-nakiri": {
-    "name": "Azami Nakiri",
-    "aliases": []
-  },
-  "food-wars-shinomiya-kojiro": {
-    "name": "Shinomiya Kojiro",
-    "aliases": []
-  },
-  "food-wars-subaru-mimasaka": {
-    "name": "Subaru Mimasaka",
-    "aliases": []
-  },
-  "food-wars-nene-kinokuni": {
-    "name": "Nene Kinokuni",
-    "aliases": []
-  },
-  "food-wars-terunori-kuga": {
-    "name": "Terunori Kuga",
-    "aliases": []
-  },
-  "food-wars-etsuya-eizan": {
-    "name": "Etsuya Eizan",
-    "aliases": []
-  },
-  "food-wars-souma-yukihira": {
-    "name": "Souma Yukihira",
-    "aliases": []
-  },
-  "food-wars-rindou-kobayashi": {
-    "name": "Rindou Kobayashi",
-    "aliases": []
-  },
-  "food-wars-ryou-kurokiba": {
-    "name": "Ryou Kurokiba",
-    "aliases": []
-  },
-  "food-wars-jouichirou-yukihira": {
-    "name": "Jouichirou Yukihira",
-    "aliases": []
-  },
-  "food-wars-kojirou-shinomiya": {
-    "name": "Kojirou Shinomiya",
-    "aliases": []
-  },
   "food-wars-abel-blondin": {
     "name": "Abel Blondin",
     "aliases": []
@@ -107,12 +7,24 @@
     "name": "Aki Koganei",
     "aliases": []
   },
+  "food-wars-akira-hayama": {
+    "name": "Akira Hayama",
+    "aliases": []
+  },
+  "food-wars-alice-nakiri": {
+    "name": "Alice Nakiri",
+    "aliases": []
+  },
   "food-wars-anne": {
     "name": "Anne",
     "aliases": []
   },
   "food-wars-asahi-saiba": {
     "name": "Asahi Saiba",
+    "aliases": []
+  },
+  "food-wars-azami-nakiri": {
+    "name": "Azami Nakiri",
     "aliases": []
   },
   "food-wars-bald-judge": {
@@ -159,12 +71,24 @@
     "name": "Donato Gotouda",
     "aliases": []
   },
+  "food-wars-eishi-tsukasa": {
+    "name": "Eishi Tsukasa",
+    "aliases": []
+  },
   "food-wars-endou": {
     "name": "Endou",
     "aliases": []
   },
+  "food-wars-erina-nakiri": {
+    "name": "Erina Nakiri",
+    "aliases": []
+  },
   "food-wars-essor": {
     "name": "Essor",
+    "aliases": []
+  },
+  "food-wars-etsuya-eizan": {
+    "name": "Etsuya Eizan",
     "aliases": []
   },
   "food-wars-fisherman": {
@@ -215,6 +139,10 @@
     "name": "Hiromi Sena",
     "aliases": []
   },
+  "food-wars-hisako-arato": {
+    "name": "Hisako Arato",
+    "aliases": []
+  },
   "food-wars-hisanao-kageura": {
     "name": "Hisanao Kageura",
     "aliases": []
@@ -227,8 +155,24 @@
     "name": "Hitoshi Sekimori",
     "aliases": []
   },
+  "food-wars-ikumi-mito": {
+    "name": "Ikumi Mito",
+    "aliases": []
+  },
+  "food-wars-isami-aldini": {
+    "name": "Isami Aldini",
+    "aliases": []
+  },
   "food-wars-itamae": {
     "name": "Itamae",
+    "aliases": []
+  },
+  "food-wars-joichiro-yukihira": {
+    "name": "Joichiro Yukihira",
+    "aliases": []
+  },
+  "food-wars-jouichirou-yukihira": {
+    "name": "Jouichirou Yukihira",
     "aliases": []
   },
   "food-wars-judge-with-glasses": {
@@ -277,6 +221,10 @@
   },
   "food-wars-kiyoshi-goudabayashi": {
     "name": "Kiyoshi Goudabayashi",
+    "aliases": []
+  },
+  "food-wars-kojirou-shinomiya": {
+    "name": "Kojirou Shinomiya",
     "aliases": []
   },
   "food-wars-kou": {
@@ -343,6 +291,10 @@
     "name": "Mea Yanai",
     "aliases": []
   },
+  "food-wars-megumi-tadokoro": {
+    "name": "Megumi Tadokoro",
+    "aliases": []
+  },
   "food-wars-mitsuru-soutsuda": {
     "name": "Mitsuru Soutsuda",
     "aliases": []
@@ -367,6 +319,10 @@
     "name": "Natsume Sendawara",
     "aliases": []
   },
+  "food-wars-nene-kinokuni": {
+    "name": "Nene Kinokuni",
+    "aliases": []
+  },
   "food-wars-orie-sendawara": {
     "name": "Orie Sendawara",
     "aliases": []
@@ -383,12 +339,28 @@
     "name": "Reyansh Kumar",
     "aliases": []
   },
+  "food-wars-rindo-kobayashi": {
+    "name": "Rindo Kobayashi",
+    "aliases": []
+  },
+  "food-wars-rindou-kobayashi": {
+    "name": "Rindou Kobayashi",
+    "aliases": []
+  },
   "food-wars-roland-chapelle": {
     "name": "Roland Chapelle",
     "aliases": []
   },
   "food-wars-rui-kofuru": {
     "name": "Rui Kofuru",
+    "aliases": []
+  },
+  "food-wars-ryo-kurokiba": {
+    "name": "Ryo Kurokiba",
+    "aliases": []
+  },
+  "food-wars-ryou-kurokiba": {
+    "name": "Ryou Kurokiba",
     "aliases": []
   },
   "food-wars-ryouko-sakaki": {
@@ -401,6 +373,10 @@
   },
   "food-wars-sarge": {
     "name": "Sarge",
+    "aliases": []
+  },
+  "food-wars-satoshi-isshiki": {
+    "name": "Satoshi Isshiki",
     "aliases": []
   },
   "food-wars-sawatsubashi": {
@@ -439,6 +415,10 @@
     "name": "Shingo Andou",
     "aliases": []
   },
+  "food-wars-shinomiya-kojiro": {
+    "name": "Shinomiya Kojiro",
+    "aliases": []
+  },
   "food-wars-shouji-satou": {
     "name": "Shouji Satou",
     "aliases": []
@@ -451,6 +431,10 @@
     "name": "Shun Ibusaki",
     "aliases": []
   },
+  "food-wars-soma-yukihira": {
+    "name": "Soma Yukihira",
+    "aliases": []
+  },
   "food-wars-sonoka-kikuchi": {
     "name": "Sonoka Kikuchi",
     "aliases": []
@@ -459,8 +443,16 @@
     "name": "Soue Nakiri",
     "aliases": []
   },
+  "food-wars-souma-yukihira": {
+    "name": "Souma Yukihira",
+    "aliases": []
+  },
   "food-wars-soumei-saitou": {
     "name": "Soumei Saitou",
+    "aliases": []
+  },
+  "food-wars-subaru-mimasaka": {
+    "name": "Subaru Mimasaka",
     "aliases": []
   },
   "food-wars-takao-miyazato": {
@@ -471,12 +463,20 @@
     "name": "Taki Tsunozaki",
     "aliases": []
   },
+  "food-wars-takumi-aldini": {
+    "name": "Takumi Aldini",
+    "aliases": []
+  },
   "food-wars-takumi-ishiwatari": {
     "name": "Takumi Ishiwatari",
     "aliases": []
   },
   "food-wars-tamako-yukihira": {
     "name": "Tamako Yukihira",
+    "aliases": []
+  },
+  "food-wars-terunori-kuga": {
+    "name": "Terunori Kuga",
     "aliases": []
   },
   "food-wars-tetsuji-kabutoyama": {

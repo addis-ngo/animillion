@@ -1,66 +1,46 @@
 {
-  "maid-sama-takumi-usui": {
-    "name": "Takumi Usui",
+  "maid-sama-aoi-hyoudou": {
+    "name": "Aoi Hyoudou",
     "aliases": []
   },
-  "maid-sama-misaki-ayuzawa": {
-    "name": "Misaki Ayuzawa",
+  "maid-sama-bunta-kosugi": {
+    "name": "Bunta Kosugi",
     "aliases": []
   },
   "maid-sama-chinatsu-aramaki": {
     "name": "Chinatsu Aramaki",
     "aliases": []
   },
-  "maid-sama-gouki-aratake": {
-    "name": "Gouki Aratake",
+  "maid-sama-eita-yoshino": {
+    "name": "Eita Yoshino",
     "aliases": []
   },
-  "maid-sama-minako-ayuzawa": {
-    "name": "Minako Ayuzawa",
-    "aliases": []
-  },
-  "maid-sama-suzuna-ayuzawa": {
-    "name": "Suzuna Ayuzawa",
+  "maid-sama-erika-ono": {
+    "name": "Erika Ono",
     "aliases": []
   },
   "maid-sama-gon-chan": {
     "name": "Gon-chan",
     "aliases": []
   },
-  "maid-sama-masaru-gouda": {
-    "name": "Masaru Gouda",
+  "maid-sama-gouki-aratake": {
+    "name": "Gouki Aratake",
     "aliases": []
   },
-  "maid-sama-takashi-hagimoto": {
-    "name": "Takashi Hagimoto",
-    "aliases": []
-  },
-  "maid-sama-sakura-hanazono": {
-    "name": "Sakura Hanazono",
-    "aliases": []
-  },
-  "maid-sama-nijita-hayase": {
-    "name": "Nijita Hayase",
+  "maid-sama-hinata-shintani": {
+    "name": "Hinata Shintani",
     "aliases": []
   },
   "maid-sama-hinata-s-grandfather": {
     "name": "Hinata's Grandfather",
     "aliases": []
   },
-  "maid-sama-aoi-hyoudou": {
-    "name": "Aoi Hyoudou",
+  "maid-sama-hirofumi-koganei": {
+    "name": "Hirofumi Koganei",
     "aliases": []
   },
-  "maid-sama-nagisa-hyoudou": {
-    "name": "Nagisa Hyoudou",
-    "aliases": []
-  },
-  "maid-sama-satsuki-hyoudou": {
-    "name": "Satsuki Hyoudou",
-    "aliases": []
-  },
-  "maid-sama-tora-igarashi": {
-    "name": "Tora Igarashi",
+  "maid-sama-ikuto-sarashina": {
+    "name": "Ikuto Sarashina",
     "aliases": []
   },
   "maid-sama-ishida": {
@@ -71,88 +51,120 @@
     "name": "Iwakura",
     "aliases": []
   },
-  "maid-sama-shizuko-kaga": {
-    "name": "Shizuko Kaga",
-    "aliases": []
-  },
   "maid-sama-kamakari": {
     "name": "Kamakari",
-    "aliases": []
-  },
-  "maid-sama-soutarou-kanou": {
-    "name": "Soutarou Kanou",
-    "aliases": []
-  },
-  "maid-sama-kiyomasa-katada": {
-    "name": "Kiyomasa Katada",
-    "aliases": []
-  },
-  "maid-sama-sonoko-kinoshita": {
-    "name": "Sonoko Kinoshita",
-    "aliases": []
-  },
-  "maid-sama-hirofumi-koganei": {
-    "name": "Hirofumi Koganei",
-    "aliases": []
-  },
-  "maid-sama-bunta-kosugi": {
-    "name": "Bunta Kosugi",
-    "aliases": []
-  },
-  "maid-sama-kou": {
-    "name": "Kou",
-    "aliases": []
-  },
-  "maid-sama-ryuunosuke-kurosaki": {
-    "name": "Ryuunosuke Kurosaki",
     "aliases": []
   },
   "maid-sama-kanade-maki": {
     "name": "Kanade Maki",
     "aliases": []
   },
-  "maid-sama-erika-ono": {
-    "name": "Erika Ono",
+  "maid-sama-kenji-sawa": {
+    "name": "Kenji Sawa",
+    "aliases": []
+  },
+  "maid-sama-kiyomasa-katada": {
+    "name": "Kiyomasa Katada",
+    "aliases": []
+  },
+  "maid-sama-kou": {
+    "name": "Kou",
     "aliases": []
   },
   "maid-sama-kuuga-sakurai": {
     "name": "Kuuga Sakurai",
     "aliases": []
   },
-  "maid-sama-subaru-saotome": {
-    "name": "Subaru Saotome",
+  "maid-sama-masaru-gouda": {
+    "name": "Masaru Gouda",
     "aliases": []
   },
-  "maid-sama-ikuto-sarashina": {
-    "name": "Ikuto Sarashina",
+  "maid-sama-minako-ayuzawa": {
+    "name": "Minako Ayuzawa",
     "aliases": []
   },
-  "maid-sama-kenji-sawa": {
-    "name": "Kenji Sawa",
+  "maid-sama-misaki-ayuzawa": {
+    "name": "Misaki Ayuzawa",
     "aliases": []
   },
-  "maid-sama-sayu": {
-    "name": "Sayu",
-    "aliases": []
-  },
-  "maid-sama-hinata-shintani": {
-    "name": "Hinata Shintani",
+  "maid-sama-nagisa-hyoudou": {
+    "name": "Nagisa Hyoudou",
     "aliases": []
   },
   "maid-sama-naoya-shirokawa": {
     "name": "Naoya Shirokawa",
     "aliases": []
   },
+  "maid-sama-nijita-hayase": {
+    "name": "Nijita Hayase",
+    "aliases": []
+  },
+  "maid-sama-ruri-yukimura": {
+    "name": "Ruri Yukimura",
+    "aliases": []
+  },
+  "maid-sama-ryuunosuke-kurosaki": {
+    "name": "Ryuunosuke Kurosaki",
+    "aliases": []
+  },
+  "maid-sama-sakura-hanazono": {
+    "name": "Sakura Hanazono",
+    "aliases": []
+  },
+  "maid-sama-satsuki-hyoudou": {
+    "name": "Satsuki Hyoudou",
+    "aliases": []
+  },
+  "maid-sama-sayu": {
+    "name": "Sayu",
+    "aliases": []
+  },
+  "maid-sama-shizuko-kaga": {
+    "name": "Shizuko Kaga",
+    "aliases": []
+  },
   "maid-sama-shou": {
     "name": "Shou",
+    "aliases": []
+  },
+  "maid-sama-shouichirou-yukimura": {
+    "name": "Shouichirou Yukimura",
+    "aliases": []
+  },
+  "maid-sama-sonoko-kinoshita": {
+    "name": "Sonoko Kinoshita",
+    "aliases": []
+  },
+  "maid-sama-soutarou-kanou": {
+    "name": "Soutarou Kanou",
+    "aliases": []
+  },
+  "maid-sama-subaru-saotome": {
+    "name": "Subaru Saotome",
+    "aliases": []
+  },
+  "maid-sama-suzuna-ayuzawa": {
+    "name": "Suzuna Ayuzawa",
     "aliases": []
   },
   "maid-sama-takamizawa": {
     "name": "Takamizawa",
     "aliases": []
   },
+  "maid-sama-takashi-hagimoto": {
+    "name": "Takashi Hagimoto",
+    "aliases": []
+  },
   "maid-sama-takezawa": {
     "name": "Takezawa",
+    "aliases": []
+  },
+  "maid-sama-takumi-usui": {
+    "name": "Takumi Usui",
+    "aliases": []
+  },
+  "maid-sama-tora-igarashi": {
+    "name": "Tora Igarashi",
     "aliases": []
   },
   "maid-sama-yuudai-utsumi": {
@@ -161,18 +173,6 @@
   },
   "maid-sama-yuuji-william-adam": {
     "name": "Yuuji William Adam",
-    "aliases": []
-  },
-  "maid-sama-eita-yoshino": {
-    "name": "Eita Yoshino",
-    "aliases": []
-  },
-  "maid-sama-shouichirou-yukimura": {
-    "name": "Shouichirou Yukimura",
-    "aliases": []
-  },
-  "maid-sama-ruri-yukimura": {
-    "name": "Ruri Yukimura",
     "aliases": []
   }
 }

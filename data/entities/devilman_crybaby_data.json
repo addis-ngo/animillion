@@ -1,26 +1,14 @@
 {
-  "devilman-crybaby-ryou-asuka": {
-    "name": "Ryou Asuka",
+  "devilman-crybaby-agwell": {
+    "name": "Agwell",
+    "aliases": []
+  },
+  "devilman-crybaby-akiko-makimura": {
+    "name": "Akiko Makimura",
     "aliases": []
   },
   "devilman-crybaby-akira-fudou": {
     "name": "Akira Fudou",
-    "aliases": []
-  },
-  "devilman-crybaby-devilman": {
-    "name": "Devilman",
-    "aliases": []
-  },
-  "devilman-crybaby-satan": {
-    "name": "Satan",
-    "aliases": []
-  },
-  "devilman-crybaby-miki-makimura": {
-    "name": "Miki Makimura",
-    "aliases": []
-  },
-  "devilman-crybaby-agwell": {
-    "name": "Agwell",
     "aliases": []
   },
   "devilman-crybaby-amon": {
@@ -31,16 +19,12 @@
     "name": "Babo",
     "aliases": []
   },
+  "devilman-crybaby-devilman": {
+    "name": "Devilman",
+    "aliases": []
+  },
   "devilman-crybaby-fikira": {
     "name": "Fikira",
-    "aliases": []
-  },
-  "devilman-crybaby-kaori-fudou": {
-    "name": "Kaori Fudou",
-    "aliases": []
-  },
-  "devilman-crybaby-reijirou-fudou": {
-    "name": "Reijirou Fudou",
     "aliases": []
   },
   "devilman-crybaby-gabi": {
@@ -63,12 +47,16 @@
     "name": "Kaim",
     "aliases": []
   },
-  "devilman-crybaby-mikiko-kawamoto": {
-    "name": "Mikiko Kawamoto",
+  "devilman-crybaby-kaori-fudou": {
+    "name": "Kaori Fudou",
     "aliases": []
   },
-  "devilman-crybaby-moyuru-koda": {
-    "name": "Moyuru Koda",
+  "devilman-crybaby-koji-nagasaki": {
+    "name": "Koji Nagasaki",
+    "aliases": []
+  },
+  "devilman-crybaby-kouzou-rainuma": {
+    "name": "Kouzou Rainuma",
     "aliases": []
   },
   "devilman-crybaby-kukun": {
@@ -79,32 +67,40 @@
     "name": "Miki Kuroda",
     "aliases": []
   },
-  "devilman-crybaby-tare-makimura": {
-    "name": "Tare Makimura",
+  "devilman-crybaby-miki-makimura": {
+    "name": "Miki Makimura",
+    "aliases": []
+  },
+  "devilman-crybaby-mikiko-kawamoto": {
+    "name": "Mikiko Kawamoto",
+    "aliases": []
+  },
+  "devilman-crybaby-moyuru-koda": {
+    "name": "Moyuru Koda",
     "aliases": []
   },
   "devilman-crybaby-noel-makimura": {
     "name": "Noel Makimura",
     "aliases": []
   },
-  "devilman-crybaby-akiko-makimura": {
-    "name": "Akiko Makimura",
-    "aliases": []
-  },
-  "devilman-crybaby-koji-nagasaki": {
-    "name": "Koji Nagasaki",
-    "aliases": []
-  },
   "devilman-crybaby-psychogenie": {
     "name": "Psychogenie",
     "aliases": []
   },
-  "devilman-crybaby-kouzou-rainuma": {
-    "name": "Kouzou Rainuma",
+  "devilman-crybaby-reijirou-fudou": {
+    "name": "Reijirou Fudou",
+    "aliases": []
+  },
+  "devilman-crybaby-ryou-asuka": {
+    "name": "Ryou Asuka",
     "aliases": []
   },
   "devilman-crybaby-sachiko": {
     "name": "Sachiko",
+    "aliases": []
+  },
+  "devilman-crybaby-satan": {
+    "name": "Satan",
     "aliases": []
   },
   "devilman-crybaby-silene": {
@@ -117,6 +113,10 @@
   },
   "devilman-crybaby-tako": {
     "name": "Tako",
+    "aliases": []
+  },
+  "devilman-crybaby-tare-makimura": {
+    "name": "Tare Makimura",
     "aliases": []
   },
   "devilman-crybaby-track-coach": {

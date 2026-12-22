@@ -1,82 +1,26 @@
 {
-  "denji": {
-    "name": "Denji",
-    "aliases": []
-  },
-  "power": {
-    "name": "Power",
-    "aliases": []
-  },
-  "makima": {
-    "name": "Makima",
+  "chainsaw-man-akane-sawatari": {
+    "name": "Akane Sawatari",
     "aliases": []
   },
   "aki-hayakawa": {
     "name": "Aki Hayakawa",
     "aliases": [
-      "Hayakawa Aki",
       "Aki",
-      "Hayakawa"
+      "Hayakawa",
+      "Hayakawa Aki"
     ]
-  },
-  "pochita": {
-    "name": "Pochita",
-    "aliases": []
-  },
-  "himeno": {
-    "name": "Himeno",
-    "aliases": []
-  },
-  "kobeni-higashiyama": {
-    "name": "Kobeni Higashiyama",
-    "aliases": [
-      "Higashiyama Kobeni",
-      "Kobeni",
-      "Higashiyama"
-    ]
-  },
-  "kishibe": {
-    "name": "Kishibe",
-    "aliases": []
-  },
-  "hirokazu-arai": {
-    "name": "Hirokazu Arai",
-    "aliases": [
-      "Arai Hirokazu",
-      "Hirokazu",
-      "Arai"
-    ]
-  },
-  "madoka": {
-    "name": "Madoka",
-    "aliases": []
-  },
-  "chainsaw-man-reze": {
-    "name": "Reze",
-    "aliases": []
-  },
-  "chainsaw-man-fushi": {
-    "name": "Fushi",
-    "aliases": []
   },
   "chainsaw-man-angel-devil": {
     "name": "Angel Devil",
     "aliases": []
   },
-  "chainsaw-man-beam": {
-    "name": "Beam",
-    "aliases": []
-  },
-  "chainsaw-man-shiina": {
-    "name": "Shiina",
-    "aliases": []
-  },
-  "chainsaw-man-akane-sawatari": {
-    "name": "Akane Sawatari",
-    "aliases": []
-  },
   "chainsaw-man-bat-devil": {
     "name": "Bat Devil",
+    "aliases": []
+  },
+  "chainsaw-man-beam": {
+    "name": "Beam",
     "aliases": []
   },
   "chainsaw-man-black-haired-division-member": {
@@ -91,6 +35,10 @@
     "name": "Curse Devil",
     "aliases": []
   },
+  "denji": {
+    "name": "Denji",
+    "aliases": []
+  },
   "chainsaw-man-eternity-devil": {
     "name": "Eternity Devil",
     "aliases": []
@@ -101,6 +49,10 @@
   },
   "chainsaw-man-furuno": {
     "name": "Furuno",
+    "aliases": []
+  },
+  "chainsaw-man-fushi": {
+    "name": "Fushi",
     "aliases": []
   },
   "chainsaw-man-future-devil": {
@@ -119,16 +71,48 @@
     "name": "Henchman",
     "aliases": []
   },
+  "himeno": {
+    "name": "Himeno",
+    "aliases": []
+  },
   "chainsaw-man-himeno-s-younger-sister": {
     "name": "Himeno's Younger Sister",
     "aliases": []
+  },
+  "hirokazu-arai": {
+    "name": "Hirokazu Arai",
+    "aliases": [
+      "Arai",
+      "Arai Hirokazu",
+      "Hirokazu"
+    ]
   },
   "chainsaw-man-kenzou": {
     "name": "Kenzou",
     "aliases": []
   },
+  "kishibe": {
+    "name": "Kishibe",
+    "aliases": []
+  },
+  "kobeni-higashiyama": {
+    "name": "Kobeni Higashiyama",
+    "aliases": [
+      "Higashiyama",
+      "Higashiyama Kobeni",
+      "Kobeni"
+    ]
+  },
   "chainsaw-man-leech-devil": {
     "name": "Leech Devil",
+    "aliases": []
+  },
+  "madoka": {
+    "name": "Madoka",
+    "aliases": []
+  },
+  "makima": {
+    "name": "Makima",
     "aliases": []
   },
   "chainsaw-man-michiko-tendou": {
@@ -139,12 +123,28 @@
     "name": "Nyako",
     "aliases": []
   },
+  "pochita": {
+    "name": "Pochita",
+    "aliases": []
+  },
+  "power": {
+    "name": "Power",
+    "aliases": []
+  },
   "chainsaw-man-prinz": {
     "name": "Prinz",
     "aliases": []
   },
+  "chainsaw-man-reze": {
+    "name": "Reze",
+    "aliases": []
+  },
   "chainsaw-man-samurai-sword": {
     "name": "Samurai Sword",
+    "aliases": []
+  },
+  "chainsaw-man-shiina": {
+    "name": "Shiina",
     "aliases": []
   },
   "chainsaw-man-shuzou-mishima": {

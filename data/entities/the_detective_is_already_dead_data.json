@@ -1,18 +1,6 @@
 {
-  "the-detective-is-already-dead-kimihiko-kimizuka": {
-    "name": "Kimihiko Kimizuka",
-    "aliases": []
-  },
-  "the-detective-is-already-dead-siesta": {
-    "name": "Siesta",
-    "aliases": []
-  },
-  "the-detective-is-already-dead-nagisa-natsunagi": {
-    "name": "Nagisa Natsunagi",
-    "aliases": []
-  },
-  "the-detective-is-already-dead-yui-saikawa": {
-    "name": "Yui Saikawa",
+  "the-detective-is-already-dead-bat": {
+    "name": "Bat",
     "aliases": []
   },
   "the-detective-is-already-dead-charlotte-arisaka-anderson": {
@@ -23,8 +11,20 @@
     "name": "Hel",
     "aliases": []
   },
-  "the-detective-is-already-dead-bat": {
-    "name": "Bat",
+  "the-detective-is-already-dead-kimihiko-kimizuka": {
+    "name": "Kimihiko Kimizuka",
+    "aliases": []
+  },
+  "the-detective-is-already-dead-nagisa-natsunagi": {
+    "name": "Nagisa Natsunagi",
+    "aliases": []
+  },
+  "the-detective-is-already-dead-siesta": {
+    "name": "Siesta",
+    "aliases": []
+  },
+  "the-detective-is-already-dead-yui-saikawa": {
+    "name": "Yui Saikawa",
     "aliases": []
   }
 }

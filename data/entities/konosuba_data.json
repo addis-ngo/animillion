@@ -1,106 +1,14 @@
 {
-  "konosuba-kazuma-satou": {
-    "name": "Kazuma Satou",
-    "aliases": []
-  },
-  "konosuba-aqua": {
-    "name": "Aqua",
-    "aliases": []
-  },
-  "konosuba-megumin": {
-    "name": "Megumin",
-    "aliases": []
-  },
-  "konosuba-darkness": {
-    "name": "Darkness",
-    "aliases": []
-  },
-  "konosuba-wiz": {
-    "name": "Wiz",
-    "aliases": []
-  },
-  "konosuba-yunyun": {
-    "name": "Yunyun",
-    "aliases": []
-  },
-  "konosuba-chris": {
-    "name": "Chris",
-    "aliases": []
-  },
-  "konosuba-eris": {
-    "name": "Eris",
-    "aliases": []
-  },
-  "konosuba-vanir": {
-    "name": "Vanir",
-    "aliases": []
-  },
-  "konosuba-mitsurugi-kyouya": {
-    "name": "Mitsurugi Kyouya",
-    "aliases": []
-  },
-  "konosuba-luna": {
-    "name": "Luna",
-    "aliases": []
-  },
-  "konosuba-dust": {
-    "name": "Dust",
-    "aliases": []
-  },
-  "konosuba-iris": {
-    "name": "Iris",
-    "aliases": []
-  },
-  "konosuba-cecily": {
-    "name": "Cecily",
-    "aliases": []
-  },
-  "konosuba-arue": {
-    "name": "Arue",
-    "aliases": []
-  },
-  "konosuba-bukkororii": {
-    "name": "Bukkororii",
-    "aliases": []
-  },
-  "konosuba-sylvia": {
-    "name": "Sylvia",
-    "aliases": []
-  },
-  "konosuba-hans": {
-    "name": "Hans",
-    "aliases": []
-  },
-  "konosuba-beldia": {
-    "name": "Beldia",
-    "aliases": []
-  },
-  "konosuba-lalatina-ford-dustiness": {
-    "name": "Lalatina Ford Dustiness",
-    "aliases": []
-  },
-  "konosuba-king": {
-    "name": "King",
-    "aliases": []
-  },
-  "konosuba-rin": {
-    "name": "Rin",
-    "aliases": []
-  },
-  "konosuba-chomusuke": {
-    "name": "Chomusuke",
-    "aliases": []
-  },
-  "konosuba-ran": {
-    "name": "Ran",
-    "aliases": []
-  },
   "konosuba-acure": {
     "name": "Acure",
     "aliases": []
   },
   "konosuba-alderp-barnes-alexei": {
     "name": "Alderp Barnes Alexei",
+    "aliases": []
+  },
+  "konosuba-aqua": {
+    "name": "Aqua",
     "aliases": []
   },
   "konosuba-arakuremono": {
@@ -111,6 +19,14 @@
     "name": "Arnes",
     "aliases": []
   },
+  "konosuba-arue": {
+    "name": "Arue",
+    "aliases": []
+  },
+  "konosuba-beldia": {
+    "name": "Beldia",
+    "aliases": []
+  },
   "konosuba-bishoujo-golem": {
     "name": "Bishoujo Golem",
     "aliases": []
@@ -119,8 +35,24 @@
     "name": "Blacksmith",
     "aliases": []
   },
+  "konosuba-bukkororii": {
+    "name": "Bukkororii",
+    "aliases": []
+  },
+  "konosuba-cecily": {
+    "name": "Cecily",
+    "aliases": []
+  },
   "konosuba-cedre": {
     "name": "Cedre",
+    "aliases": []
+  },
+  "konosuba-chomusuke": {
+    "name": "Chomusuke",
+    "aliases": []
+  },
+  "konosuba-chris": {
+    "name": "Chris",
     "aliases": []
   },
   "konosuba-claire": {
@@ -131,8 +63,16 @@
     "name": "Clemea",
     "aliases": []
   },
+  "konosuba-darkness": {
+    "name": "Darkness",
+    "aliases": []
+  },
   "konosuba-dodonko": {
     "name": "Dodonko",
+    "aliases": []
+  },
+  "konosuba-dust": {
+    "name": "Dust",
     "aliases": []
   },
   "konosuba-dustiness-family-maid-a": {
@@ -141,6 +81,10 @@
   },
   "konosuba-dustiness-family-maid-b": {
     "name": "Dustiness Family Maid B",
+    "aliases": []
+  },
+  "konosuba-eris": {
+    "name": "Eris",
     "aliases": []
   },
   "konosuba-female-knight": {
@@ -161,6 +105,10 @@
   },
   "konosuba-great-spirit-of-storms": {
     "name": "Great Spirit of Storms",
+    "aliases": []
+  },
+  "konosuba-hans": {
+    "name": "Hans",
     "aliases": []
   },
   "konosuba-head-researcher": {
@@ -191,6 +139,10 @@
     "name": "Ignis Ford Dustiness",
     "aliases": []
   },
+  "konosuba-iris": {
+    "name": "Iris",
+    "aliases": []
+  },
   "konosuba-iris-stylish-sword-belzerg": {
     "name": "Iris Stylish-Sword Belzerg",
     "aliases": []
@@ -203,12 +155,20 @@
     "name": "Kaikai",
     "aliases": []
   },
+  "konosuba-kazuma-satou": {
+    "name": "Kazuma Satou",
+    "aliases": []
+  },
   "konosuba-keele": {
     "name": "Keele",
     "aliases": []
   },
   "konosuba-keith": {
     "name": "Keith",
+    "aliases": []
+  },
+  "konosuba-king": {
+    "name": "King",
     "aliases": []
   },
   "konosuba-komekko": {
@@ -221,6 +181,14 @@
   },
   "konosuba-laina": {
     "name": "Laina",
+    "aliases": []
+  },
+  "konosuba-lalatina-ford-dustiness": {
+    "name": "Lalatina Ford Dustiness",
+    "aliases": []
+  },
+  "konosuba-luna": {
+    "name": "Luna",
     "aliases": []
   },
   "konosuba-makaromi": {
@@ -237,6 +205,14 @@
   },
   "konosuba-megumi": {
     "name": "Megumi",
+    "aliases": []
+  },
+  "konosuba-megumin": {
+    "name": "Megumin",
+    "aliases": []
+  },
+  "konosuba-mitsurugi-kyouya": {
+    "name": "Mitsurugi Kyouya",
     "aliases": []
   },
   "konosuba-morgan": {
@@ -275,12 +251,20 @@
     "name": "Rakless",
     "aliases": []
   },
+  "konosuba-ran": {
+    "name": "Ran",
+    "aliases": []
+  },
   "konosuba-receptionist-succubus": {
     "name": "Receptionist Succubus",
     "aliases": []
   },
   "konosuba-rhode": {
     "name": "Rhode",
+    "aliases": []
+  },
+  "konosuba-rin": {
+    "name": "Rin",
     "aliases": []
   },
   "konosuba-royal-capital-guild-staff": {
@@ -315,6 +299,10 @@
     "name": "Sophie",
     "aliases": []
   },
+  "konosuba-sylvia": {
+    "name": "Sylvia",
+    "aliases": []
+  },
   "konosuba-taylor": {
     "name": "Taylor",
     "aliases": []
@@ -335,8 +323,16 @@
     "name": "Tristan",
     "aliases": []
   },
+  "konosuba-vanir": {
+    "name": "Vanir",
+    "aliases": []
+  },
   "konosuba-walther-alex-barnes": {
     "name": "Walther Alex Barnes",
+    "aliases": []
+  },
+  "konosuba-wiz": {
+    "name": "Wiz",
     "aliases": []
   },
   "konosuba-wolbach": {
@@ -345,6 +341,10 @@
   },
   "konosuba-yuiyui": {
     "name": "Yuiyui",
+    "aliases": []
+  },
+  "konosuba-yunyun": {
+    "name": "Yunyun",
     "aliases": []
   },
   "konosuba-zesta": {

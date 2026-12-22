@@ -1,140 +1,16 @@
 {
-  "manjiro-sano": {
-    "name": "Manjiro Sano",
-    "aliases": [
-      "Mikey",
-      "Sano Manjiro",
-      "Manjiro",
-      "Sano"
-    ]
-  },
-  "takemichi-hanagaki": {
-    "name": "Takemichi Hanagaki",
-    "aliases": [
-      "Hanagaki Takemichi",
-      "Takemichi",
-      "Hanagaki"
-    ]
-  },
-  "ken-ryuguji": {
-    "name": "Ken Ryuguji",
-    "aliases": [
-      "Draken",
-      "Ryuguji Ken",
-      "Ken",
-      "Ryuguji"
-    ]
-  },
-  "chifuyu-matsuno": {
-    "name": "Chifuyu Matsuno",
-    "aliases": [
-      "Matsuno Chifuyu",
-      "Chifuyu",
-      "Matsuno"
-    ]
-  },
-  "keisuke-baji": {
-    "name": "Keisuke Baji",
-    "aliases": [
-      "Baji Keisuke",
-      "Keisuke",
-      "Baji"
-    ]
-  },
-  "takashi-mitsuya": {
-    "name": "Takashi Mitsuya",
-    "aliases": [
-      "Mitsuya Takashi",
-      "Takashi",
-      "Mitsuya"
-    ]
-  },
-  "hinata-tachibana": {
-    "name": "Hinata Tachibana",
-    "aliases": [
-      "Tachibana Hinata",
-      "Hinata"
-    ]
-  },
-  "naoto-tachibana": {
-    "name": "Naoto Tachibana",
-    "aliases": [
-      "Tachibana Naoto",
-      "Naoto"
-    ]
+  "tokyo-revengers-akane-inui": {
+    "name": "Akane Inui",
+    "aliases": []
   },
   "atsushi-sendo": {
     "name": "Atsushi Sendo",
     "aliases": [
       "Akkun",
-      "Sendo Atsushi",
       "Atsushi",
-      "Sendo"
+      "Sendo",
+      "Sendo Atsushi"
     ]
-  },
-  "takuya-yamamoto": {
-    "name": "Takuya Yamamoto",
-    "aliases": [
-      "Yamamoto Takuya",
-      "Takuya",
-      "Yamamoto"
-    ]
-  },
-  "tokyo-revengers-manjirou-sano": {
-    "name": "Manjirou Sano",
-    "aliases": []
-  },
-  "tokyo-revengers-ken-ryuuguuji": {
-    "name": "Ken Ryuuguuji",
-    "aliases": []
-  },
-  "tokyo-revengers-kazutora-hanemiya": {
-    "name": "Kazutora Hanemiya",
-    "aliases": []
-  },
-  "tokyo-revengers-izana-kurokawa": {
-    "name": "Izana Kurokawa",
-    "aliases": []
-  },
-  "tokyo-revengers-shuuji-hanma": {
-    "name": "Shuuji Hanma",
-    "aliases": []
-  },
-  "tokyo-revengers-nahoya-kawata": {
-    "name": "Nahoya Kawata",
-    "aliases": []
-  },
-  "tokyo-revengers-haruchiyo-sanzu": {
-    "name": "Haruchiyo Sanzu",
-    "aliases": []
-  },
-  "tokyo-revengers-seishuu-inui": {
-    "name": "Seishuu Inui",
-    "aliases": []
-  },
-  "tokyo-revengers-hajime-kokonoi": {
-    "name": "Hajime Kokonoi",
-    "aliases": []
-  },
-  "tokyo-revengers-souya-kawata": {
-    "name": "Souya Kawata",
-    "aliases": []
-  },
-  "tokyo-revengers-ran-haitani": {
-    "name": "Ran Haitani",
-    "aliases": []
-  },
-  "tokyo-revengers-rindou-haitani": {
-    "name": "Rindou Haitani",
-    "aliases": []
-  },
-  "tokyo-revengers-tetta-kisaki": {
-    "name": "Tetta Kisaki",
-    "aliases": []
-  },
-  "tokyo-revengers-akane-inui": {
-    "name": "Akane Inui",
-    "aliases": []
   },
   "tokyo-revengers-atsushi-sendou": {
     "name": "Atsushi Sendou",
@@ -143,6 +19,14 @@
   "tokyo-revengers-boyfriend": {
     "name": "Boyfriend",
     "aliases": []
+  },
+  "chifuyu-matsuno": {
+    "name": "Chifuyu Matsuno",
+    "aliases": [
+      "Chifuyu",
+      "Matsuno",
+      "Matsuno Chifuyu"
+    ]
   },
   "tokyo-revengers-chome": {
     "name": "Chome",
@@ -164,12 +48,20 @@
     "name": "Girlfriend",
     "aliases": []
   },
+  "tokyo-revengers-hajime-kokonoi": {
+    "name": "Hajime Kokonoi",
+    "aliases": []
+  },
   "tokyo-revengers-hakkai-shiba": {
     "name": "Hakkai Shiba",
     "aliases": []
   },
   "tokyo-revengers-hansen": {
     "name": "Hansen",
+    "aliases": []
+  },
+  "tokyo-revengers-haruchiyo-sanzu": {
+    "name": "Haruchiyo Sanzu",
     "aliases": []
   },
   "tokyo-revengers-haruki-hayashida": {
@@ -180,8 +72,19 @@
     "name": "Hasegawa",
     "aliases": []
   },
+  "hinata-tachibana": {
+    "name": "Hinata Tachibana",
+    "aliases": [
+      "Hinata",
+      "Tachibana Hinata"
+    ]
+  },
   "tokyo-revengers-hostess-club-employee": {
     "name": "Hostess Club Employee",
+    "aliases": []
+  },
+  "tokyo-revengers-izana-kurokawa": {
+    "name": "Izana Kurokawa",
     "aliases": []
   },
   "tokyo-revengers-jin-akashi": {
@@ -202,6 +105,31 @@
   },
   "tokyo-revengers-kazushi-yamagishi": {
     "name": "Kazushi Yamagishi",
+    "aliases": []
+  },
+  "tokyo-revengers-kazutora-hanemiya": {
+    "name": "Kazutora Hanemiya",
+    "aliases": []
+  },
+  "keisuke-baji": {
+    "name": "Keisuke Baji",
+    "aliases": [
+      "Baji",
+      "Baji Keisuke",
+      "Keisuke"
+    ]
+  },
+  "ken-ryuguji": {
+    "name": "Ken Ryuguji",
+    "aliases": [
+      "Draken",
+      "Ken",
+      "Ryuguji",
+      "Ryuguji Ken"
+    ]
+  },
+  "tokyo-revengers-ken-ryuuguuji": {
+    "name": "Ken Ryuuguuji",
     "aliases": []
   },
   "tokyo-revengers-kojima": {
@@ -232,6 +160,19 @@
     "name": "Mandala Leader",
     "aliases": []
   },
+  "manjiro-sano": {
+    "name": "Manjiro Sano",
+    "aliases": [
+      "Manjiro",
+      "Mikey",
+      "Sano",
+      "Sano Manjiro"
+    ]
+  },
+  "tokyo-revengers-manjirou-sano": {
+    "name": "Manjirou Sano",
+    "aliases": []
+  },
   "tokyo-revengers-mansaku-sano": {
     "name": "Mansaku Sano",
     "aliases": []
@@ -248,12 +189,31 @@
     "name": "Masato Tachibana",
     "aliases": []
   },
+  "tokyo-revengers-nahoya-kawata": {
+    "name": "Nahoya Kawata",
+    "aliases": []
+  },
+  "naoto-tachibana": {
+    "name": "Naoto Tachibana",
+    "aliases": [
+      "Naoto",
+      "Tachibana Naoto"
+    ]
+  },
   "tokyo-revengers-nobutaka-osanai": {
     "name": "Nobutaka Osanai",
     "aliases": []
   },
+  "tokyo-revengers-ran-haitani": {
+    "name": "Ran Haitani",
+    "aliases": []
+  },
   "tokyo-revengers-remi": {
     "name": "Remi",
+    "aliases": []
+  },
+  "tokyo-revengers-rindou-haitani": {
+    "name": "Rindou Haitani",
     "aliases": []
   },
   "tokyo-revengers-ryouhei-hayashi": {
@@ -268,12 +228,28 @@
     "name": "Sameyama",
     "aliases": []
   },
+  "tokyo-revengers-seishuu-inui": {
+    "name": "Seishuu Inui",
+    "aliases": []
+  },
+  "tokyo-revengers-senju-kawaragi": {
+    "name": "Senju Kawaragi",
+    "aliases": []
+  },
   "tokyo-revengers-shinichirou-sano": {
     "name": "Shinichirou Sano",
     "aliases": []
   },
   "tokyo-revengers-shion-madarame": {
     "name": "Shion Madarame",
+    "aliases": []
+  },
+  "tokyo-revengers-shuuji-hanma": {
+    "name": "Shuuji Hanma",
+    "aliases": []
+  },
+  "tokyo-revengers-souya-kawata": {
+    "name": "Souya Kawata",
     "aliases": []
   },
   "tokyo-revengers-tadaomi-hamada": {
@@ -284,8 +260,36 @@
     "name": "Taiju Shiba",
     "aliases": []
   },
+  "takashi-mitsuya": {
+    "name": "Takashi Mitsuya",
+    "aliases": [
+      "Mitsuya",
+      "Mitsuya Takashi",
+      "Takashi"
+    ]
+  },
+  "takemichi-hanagaki": {
+    "name": "Takemichi Hanagaki",
+    "aliases": [
+      "Hanagaki",
+      "Hanagaki Takemichi",
+      "Takemichi"
+    ]
+  },
   "tokyo-revengers-takeomi-akashi": {
     "name": "Takeomi Akashi",
+    "aliases": []
+  },
+  "takuya-yamamoto": {
+    "name": "Takuya Yamamoto",
+    "aliases": [
+      "Takuya",
+      "Yamamoto",
+      "Yamamoto Takuya"
+    ]
+  },
+  "tokyo-revengers-tetta-kisaki": {
+    "name": "Tetta Kisaki",
     "aliases": []
   },
   "tokyo-revengers-yasuda": {
@@ -298,10 +302,6 @@
   },
   "tokyo-revengers-yuzuha-shiba": {
     "name": "Yuzuha Shiba",
-    "aliases": []
-  },
-  "tokyo-revengers-senju-kawaragi": {
-    "name": "Senju Kawaragi",
     "aliases": []
   }
 }

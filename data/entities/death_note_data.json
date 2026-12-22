@@ -1,114 +1,4 @@
 {
-  "light-yagami": {
-    "name": "Light Yagami",
-    "aliases": [
-      "Kira",
-      "Yagami Light",
-      "Light"
-    ]
-  },
-  "l": {
-    "name": "L",
-    "aliases": [
-      "L Lawliet",
-      "Ryuzaki"
-    ]
-  },
-  "ryuk": {
-    "name": "Ryuk",
-    "aliases": []
-  },
-  "misa-amane": {
-    "name": "Misa Amane",
-    "aliases": [
-      "Amane Misa",
-      "Misa",
-      "Amane"
-    ]
-  },
-  "near": {
-    "name": "Near",
-    "aliases": [
-      "Nate River"
-    ]
-  },
-  "mello": {
-    "name": "Mello",
-    "aliases": [
-      "Mihael Keehl"
-    ]
-  },
-  "touta-matsuda": {
-    "name": "Touta Matsuda",
-    "aliases": [
-      "Matsuda Touta",
-      "Touta",
-      "Matsuda"
-    ]
-  },
-  "teru-mikami": {
-    "name": "Teru Mikami",
-    "aliases": [
-      "Mikami Teru",
-      "Teru",
-      "Mikami"
-    ]
-  },
-  "shuichi-aizawa": {
-    "name": "Shuichi Aizawa",
-    "aliases": [
-      "Aizawa Shuichi",
-      "Shuichi",
-      "Aizawa"
-    ]
-  },
-  "kanzo-mogi": {
-    "name": "Kanzo Mogi",
-    "aliases": [
-      "Mogi Kanzo",
-      "Kanzo",
-      "Mogi"
-    ]
-  },
-  "rem-death-note": {
-    "name": "Rem",
-    "aliases": []
-  },
-  "soichiro-yagami": {
-    "name": "Soichiro Yagami",
-    "aliases": [
-      "Yagami Soichiro",
-      "Soichiro"
-    ]
-  },
-  "naomi-misora": {
-    "name": "Naomi Misora",
-    "aliases": [
-      "Misora Naomi",
-      "Naomi",
-      "Misora"
-    ]
-  },
-  "death-note-l-lawliet": {
-    "name": "L Lawliet",
-    "aliases": []
-  },
-  "death-note-nate-river": {
-    "name": "Nate River",
-    "aliases": []
-  },
-  "death-note-mihael-keehl": {
-    "name": "Mihael Keehl",
-    "aliases": []
-  },
-  "death-note-mail-jeevas": {
-    "name": "Mail Jeevas",
-    "aliases": []
-  },
-  "death-note-yoshi": {
-    "name": "Yoshi",
-    "aliases": []
-  },
   "death-note-anthony-carter": {
     "name": "Anthony Carter",
     "aliases": []
@@ -197,6 +87,14 @@
     "name": "Kanichi Takimura",
     "aliases": []
   },
+  "kanzo-mogi": {
+    "name": "Kanzo Mogi",
+    "aliases": [
+      "Kanzo",
+      "Mogi",
+      "Mogi Kanzo"
+    ]
+  },
   "death-note-kanzou-mogi": {
     "name": "Kanzou Mogi",
     "aliases": []
@@ -229,12 +127,35 @@
     "name": "Kyousuke Higuchi",
     "aliases": []
   },
+  "l": {
+    "name": "L",
+    "aliases": [
+      "L Lawliet",
+      "Ryuzaki"
+    ]
+  },
+  "death-note-l-lawliet": {
+    "name": "L Lawliet",
+    "aliases": []
+  },
   "death-note-larry-conners": {
     "name": "Larry Conners",
     "aliases": []
   },
+  "light-yagami": {
+    "name": "Light Yagami",
+    "aliases": [
+      "Kira",
+      "Light",
+      "Yagami Light"
+    ]
+  },
   "death-note-lind-l-tailor": {
     "name": "Lind L. Tailor",
+    "aliases": []
+  },
+  "death-note-mail-jeevas": {
+    "name": "Mail Jeevas",
     "aliases": []
   },
   "death-note-mary-kenwood": {
@@ -245,9 +166,45 @@
     "name": "Masahiko Kida",
     "aliases": []
   },
+  "mello": {
+    "name": "Mello",
+    "aliases": [
+      "Mihael Keehl"
+    ]
+  },
+  "death-note-mihael-keehl": {
+    "name": "Mihael Keehl",
+    "aliases": []
+  },
   "death-note-miller": {
     "name": "Miller",
     "aliases": []
+  },
+  "misa-amane": {
+    "name": "Misa Amane",
+    "aliases": [
+      "Amane",
+      "Amane Misa",
+      "Misa"
+    ]
+  },
+  "naomi-misora": {
+    "name": "Naomi Misora",
+    "aliases": [
+      "Misora",
+      "Misora Naomi",
+      "Naomi"
+    ]
+  },
+  "death-note-nate-river": {
+    "name": "Nate River",
+    "aliases": []
+  },
+  "near": {
+    "name": "Near",
+    "aliases": [
+      "Nate River"
+    ]
   },
   "death-note-noriko": {
     "name": "Noriko",
@@ -269,8 +226,16 @@
     "name": "Reiji Namikawa",
     "aliases": []
   },
+  "rem-death-note": {
+    "name": "Rem",
+    "aliases": []
+  },
   "death-note-roger-ruvie": {
     "name": "Roger Ruvie",
+    "aliases": []
+  },
+  "ryuk": {
+    "name": "Ryuk",
     "aliases": []
   },
   "death-note-sachiko-yagami": {
@@ -293,9 +258,24 @@
     "name": "Shingo Midou",
     "aliases": []
   },
+  "shuichi-aizawa": {
+    "name": "Shuichi Aizawa",
+    "aliases": [
+      "Aizawa",
+      "Aizawa Shuichi",
+      "Shuichi"
+    ]
+  },
   "death-note-shuuichi-aizawa": {
     "name": "Shuuichi Aizawa",
     "aliases": []
+  },
+  "soichiro-yagami": {
+    "name": "Soichiro Yagami",
+    "aliases": [
+      "Soichiro",
+      "Yagami Soichiro"
+    ]
   },
   "death-note-souichirou-yagami": {
     "name": "Souichirou Yagami",
@@ -325,9 +305,25 @@
     "name": "Takuo Shibuimaru",
     "aliases": []
   },
+  "teru-mikami": {
+    "name": "Teru Mikami",
+    "aliases": [
+      "Mikami",
+      "Mikami Teru",
+      "Teru"
+    ]
+  },
   "death-note-tierry-morello": {
     "name": "Tierry Morello",
     "aliases": []
+  },
+  "touta-matsuda": {
+    "name": "Touta Matsuda",
+    "aliases": [
+      "Matsuda",
+      "Matsuda Touta",
+      "Touta"
+    ]
   },
   "death-note-unnamed-shinigami": {
     "name": "Unnamed Shinigami",
@@ -339,6 +335,10 @@
   },
   "death-note-yonegoro-nusumi": {
     "name": "Yonegoro Nusumi",
+    "aliases": []
+  },
+  "death-note-yoshi": {
+    "name": "Yoshi",
     "aliases": []
   },
   "death-note-yumi-aizawa": {

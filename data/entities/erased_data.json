@@ -1,46 +1,6 @@
 {
-  "erased-satoru-fujinuma": {
-    "name": "Satoru Fujinuma",
-    "aliases": []
-  },
-  "erased-kayo-hinazuki": {
-    "name": "Kayo Hinazuki",
-    "aliases": []
-  },
   "erased-airi-katagiri": {
     "name": "Airi Katagiri",
-    "aliases": []
-  },
-  "erased-sachiko-fujinuma": {
-    "name": "Sachiko Fujinuma",
-    "aliases": []
-  },
-  "erased-gaku-yashiro": {
-    "name": "Gaku Yashiro",
-    "aliases": []
-  },
-  "erased-kenya-kobayashi": {
-    "name": "Kenya Kobayashi",
-    "aliases": []
-  },
-  "erased-hiromi-sugita": {
-    "name": "Hiromi Sugita",
-    "aliases": []
-  },
-  "erased-osamu": {
-    "name": "Osamu",
-    "aliases": []
-  },
-  "erased-kazu": {
-    "name": "Kazu",
-    "aliases": []
-  },
-  "erased-jun-shiratori": {
-    "name": "Jun Shiratori",
-    "aliases": []
-  },
-  "erased-misato-yanagihara": {
-    "name": "Misato Yanagihara",
     "aliases": []
   },
   "erased-akemi-hinazuki": {
@@ -67,8 +27,32 @@
     "name": "CPS male member",
     "aliases": []
   },
+  "erased-gaku-yashiro": {
+    "name": "Gaku Yashiro",
+    "aliases": []
+  },
   "erased-grandmother-hinazuki": {
     "name": "Grandmother Hinazuki",
+    "aliases": []
+  },
+  "erased-hiromi-sugita": {
+    "name": "Hiromi Sugita",
+    "aliases": []
+  },
+  "erased-jun-shiratori": {
+    "name": "Jun Shiratori",
+    "aliases": []
+  },
+  "erased-kayo-hinazuki": {
+    "name": "Kayo Hinazuki",
+    "aliases": []
+  },
+  "erased-kazu": {
+    "name": "Kazu",
+    "aliases": []
+  },
+  "erased-kenya-kobayashi": {
+    "name": "Kenya Kobayashi",
     "aliases": []
   },
   "erased-kitamura": {
@@ -81,6 +65,22 @@
   },
   "erased-kumi-kitamaru": {
     "name": "Kumi Kitamaru",
+    "aliases": []
+  },
+  "erased-misato-yanagihara": {
+    "name": "Misato Yanagihara",
+    "aliases": []
+  },
+  "erased-osamu": {
+    "name": "Osamu",
+    "aliases": []
+  },
+  "erased-sachiko-fujinuma": {
+    "name": "Sachiko Fujinuma",
+    "aliases": []
+  },
+  "erased-satoru-fujinuma": {
+    "name": "Satoru Fujinuma",
     "aliases": []
   },
   "erased-sawada": {

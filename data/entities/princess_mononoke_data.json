@@ -1,26 +1,14 @@
 {
-  "princess-mononoke-san": {
-    "name": "San",
-    "aliases": []
-  },
   "princess-mononoke-ashitaka": {
     "name": "Ashitaka",
     "aliases": []
   },
+  "princess-mononoke-bou-jiko": {
+    "name": "Bou Jiko",
+    "aliases": []
+  },
   "princess-mononoke-eboshi-gozen": {
     "name": "Eboshi Gozen",
-    "aliases": []
-  },
-  "princess-mononoke-kodama": {
-    "name": "Kodama",
-    "aliases": []
-  },
-  "princess-mononoke-yakul": {
-    "name": "Yakul",
-    "aliases": []
-  },
-  "princess-mononoke-moro": {
-    "name": "Moro",
     "aliases": []
   },
   "princess-mononoke-gonza": {
@@ -31,10 +19,6 @@
     "name": "Hii",
     "aliases": []
   },
-  "princess-mononoke-bou-jiko": {
-    "name": "Bou Jiko",
-    "aliases": []
-  },
   "princess-mononoke-kaya": {
     "name": "Kaya",
     "aliases": []
@@ -43,8 +27,16 @@
     "name": "Kiyo",
     "aliases": []
   },
+  "princess-mononoke-kodama": {
+    "name": "Kodama",
+    "aliases": []
+  },
   "princess-mononoke-kohroku": {
     "name": "Kohroku",
+    "aliases": []
+  },
+  "princess-mononoke-moro": {
+    "name": "Moro",
     "aliases": []
   },
   "princess-mononoke-nago": {
@@ -55,12 +47,20 @@
     "name": "Okkoto",
     "aliases": []
   },
+  "princess-mononoke-san": {
+    "name": "San",
+    "aliases": []
+  },
   "princess-mononoke-the-forest-spirit": {
     "name": "The Forest Spirit",
     "aliases": []
   },
   "princess-mononoke-toki": {
     "name": "Toki",
+    "aliases": []
+  },
+  "princess-mononoke-yakul": {
+    "name": "Yakul",
     "aliases": []
   }
 }

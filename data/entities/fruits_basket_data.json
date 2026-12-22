@@ -1,144 +1,4 @@
 {
-  "tohru-honda": {
-    "name": "Tohru Honda",
-    "aliases": [
-      "Honda Tohru",
-      "Tohru",
-      "Honda"
-    ]
-  },
-  "kyo-sohma": {
-    "name": "Kyo Sohma",
-    "aliases": [
-      "Sohma Kyo",
-      "Kyo"
-    ]
-  },
-  "yuki-sohma": {
-    "name": "Yuki Sohma",
-    "aliases": [
-      "Sohma Yuki",
-      "Yuki"
-    ]
-  },
-  "shigure-sohma": {
-    "name": "Shigure Sohma",
-    "aliases": [
-      "Sohma Shigure",
-      "Shigure"
-    ]
-  },
-  "akito-sohma": {
-    "name": "Akito Sohma",
-    "aliases": [
-      "Sohma Akito",
-      "Akito"
-    ]
-  },
-  "momiji-sohma": {
-    "name": "Momiji Sohma",
-    "aliases": [
-      "Sohma Momiji",
-      "Momiji"
-    ]
-  },
-  "hatsuharu-sohma": {
-    "name": "Hatsuharu Sohma",
-    "aliases": [
-      "Haru",
-      "Sohma Hatsuharu",
-      "Hatsuharu"
-    ]
-  },
-  "hatori-sohma": {
-    "name": "Hatori Sohma",
-    "aliases": [
-      "Sohma Hatori",
-      "Hatori"
-    ]
-  },
-  "kisa-sohma": {
-    "name": "Kisa Sohma",
-    "aliases": [
-      "Sohma Kisa",
-      "Kisa"
-    ]
-  },
-  "ritsu-sohma": {
-    "name": "Ritsu Sohma",
-    "aliases": [
-      "Sohma Ritsu",
-      "Ritsu"
-    ]
-  },
-  "fruits-basket-kyou-souma": {
-    "name": "Kyou Souma",
-    "aliases": []
-  },
-  "fruits-basket-tooru-honda": {
-    "name": "Tooru Honda",
-    "aliases": []
-  },
-  "fruits-basket-yuki-souma": {
-    "name": "Yuki Souma",
-    "aliases": []
-  },
-  "fruits-basket-hatsuharu-souma": {
-    "name": "Hatsuharu Souma",
-    "aliases": []
-  },
-  "fruits-basket-momiji-souma": {
-    "name": "Momiji Souma",
-    "aliases": []
-  },
-  "fruits-basket-shigure-souma": {
-    "name": "Shigure Souma",
-    "aliases": []
-  },
-  "fruits-basket-ayame-souma": {
-    "name": "Ayame Souma",
-    "aliases": []
-  },
-  "fruits-basket-hatori-souma": {
-    "name": "Hatori Souma",
-    "aliases": []
-  },
-  "fruits-basket-saki-hanajima": {
-    "name": "Saki Hanajima",
-    "aliases": []
-  },
-  "fruits-basket-isuzu-souma": {
-    "name": "Isuzu Souma",
-    "aliases": []
-  },
-  "fruits-basket-god": {
-    "name": "God",
-    "aliases": []
-  },
-  "fruits-basket-akito-souma": {
-    "name": "Akito Souma",
-    "aliases": []
-  },
-  "fruits-basket-kisa-souma": {
-    "name": "Kisa Souma",
-    "aliases": []
-  },
-  "fruits-basket-kyouko-honda": {
-    "name": "Kyouko Honda",
-    "aliases": []
-  },
-  "fruits-basket-arisa-uotani": {
-    "name": "Arisa Uotani",
-    "aliases": []
-  },
-  "fruits-basket-machi-kuragi": {
-    "name": "Machi Kuragi",
-    "aliases": []
-  },
-  "fruits-basket-mitsuru": {
-    "name": "Mitsuru",
-    "aliases": []
-  },
   "fruits-basket-akimoto": {
     "name": "Akimoto",
     "aliases": []
@@ -147,8 +7,27 @@
     "name": "Akira Souma",
     "aliases": []
   },
+  "akito-sohma": {
+    "name": "Akito Sohma",
+    "aliases": [
+      "Akito",
+      "Sohma Akito"
+    ]
+  },
+  "fruits-basket-akito-souma": {
+    "name": "Akito Souma",
+    "aliases": []
+  },
+  "fruits-basket-arisa-uotani": {
+    "name": "Arisa Uotani",
+    "aliases": []
+  },
   "fruits-basket-aritamis-donpanina-taios": {
     "name": "Aritamis Donpanina Taios",
+    "aliases": []
+  },
+  "fruits-basket-ayame-souma": {
+    "name": "Ayame Souma",
     "aliases": []
   },
   "fruits-basket-chie": {
@@ -163,6 +42,33 @@
     "name": "Demon King",
     "aliases": []
   },
+  "fruits-basket-god": {
+    "name": "God",
+    "aliases": []
+  },
+  "hatori-sohma": {
+    "name": "Hatori Sohma",
+    "aliases": [
+      "Hatori",
+      "Sohma Hatori"
+    ]
+  },
+  "fruits-basket-hatori-souma": {
+    "name": "Hatori Souma",
+    "aliases": []
+  },
+  "hatsuharu-sohma": {
+    "name": "Hatsuharu Sohma",
+    "aliases": [
+      "Haru",
+      "Hatsuharu",
+      "Sohma Hatsuharu"
+    ]
+  },
+  "fruits-basket-hatsuharu-souma": {
+    "name": "Hatsuharu Souma",
+    "aliases": []
+  },
   "fruits-basket-hiro-souma": {
     "name": "Hiro Souma",
     "aliases": []
@@ -173,6 +79,10 @@
   },
   "fruits-basket-ishihara": {
     "name": "Ishihara",
+    "aliases": []
+  },
+  "fruits-basket-isuzu-souma": {
+    "name": "Isuzu Souma",
     "aliases": []
   },
   "fruits-basket-ito": {
@@ -215,6 +125,17 @@
     "name": "Kimi Toudou",
     "aliases": []
   },
+  "kisa-sohma": {
+    "name": "Kisa Sohma",
+    "aliases": [
+      "Kisa",
+      "Sohma Kisa"
+    ]
+  },
+  "fruits-basket-kisa-souma": {
+    "name": "Kisa Souma",
+    "aliases": []
+  },
   "fruits-basket-kunimitsu-tomoda": {
     "name": "Kunimitsu Tomoda",
     "aliases": []
@@ -223,8 +144,27 @@
     "name": "Kureno Souma",
     "aliases": []
   },
+  "kyo-sohma": {
+    "name": "Kyo Sohma",
+    "aliases": [
+      "Kyo",
+      "Sohma Kyo"
+    ]
+  },
+  "fruits-basket-kyou-souma": {
+    "name": "Kyou Souma",
+    "aliases": []
+  },
+  "fruits-basket-kyouko-honda": {
+    "name": "Kyouko Honda",
+    "aliases": []
+  },
   "fruits-basket-librarian": {
     "name": "Librarian",
+    "aliases": []
+  },
+  "fruits-basket-machi-kuragi": {
+    "name": "Machi Kuragi",
     "aliases": []
   },
   "fruits-basket-mai-gotou": {
@@ -267,8 +207,23 @@
     "name": "Mio Yamagishi",
     "aliases": []
   },
+  "fruits-basket-mitsuru": {
+    "name": "Mitsuru",
+    "aliases": []
+  },
   "fruits-basket-mogeta": {
     "name": "Mogeta",
+    "aliases": []
+  },
+  "momiji-sohma": {
+    "name": "Momiji Sohma",
+    "aliases": [
+      "Momiji",
+      "Sohma Momiji"
+    ]
+  },
+  "fruits-basket-momiji-souma": {
+    "name": "Momiji Souma",
     "aliases": []
   },
   "fruits-basket-momo-souma": {
@@ -303,8 +258,19 @@
     "name": "Rina Sonomiya",
     "aliases": []
   },
+  "ritsu-sohma": {
+    "name": "Ritsu Sohma",
+    "aliases": [
+      "Ritsu",
+      "Sohma Ritsu"
+    ]
+  },
   "fruits-basket-ritsu-souma": {
     "name": "Ritsu Souma",
+    "aliases": []
+  },
+  "fruits-basket-saki-hanajima": {
+    "name": "Saki Hanajima",
     "aliases": []
   },
   "fruits-basket-saki-s-grandmother": {
@@ -317,6 +283,17 @@
   },
   "fruits-basket-satsuki-souma": {
     "name": "Satsuki Souma",
+    "aliases": []
+  },
+  "shigure-sohma": {
+    "name": "Shigure Sohma",
+    "aliases": [
+      "Shigure",
+      "Sohma Shigure"
+    ]
+  },
+  "fruits-basket-shigure-souma": {
+    "name": "Shigure Souma",
     "aliases": []
   },
   "fruits-basket-soba-clerk": {
@@ -335,6 +312,18 @@
     "name": "Takemura",
     "aliases": []
   },
+  "tohru-honda": {
+    "name": "Tohru Honda",
+    "aliases": [
+      "Honda",
+      "Honda Tohru",
+      "Tohru"
+    ]
+  },
+  "fruits-basket-tooru-honda": {
+    "name": "Tooru Honda",
+    "aliases": []
+  },
   "fruits-basket-tooru-s-aunt": {
     "name": "Tooru's Aunt",
     "aliases": []
@@ -349,6 +338,17 @@
   },
   "fruits-basket-tooru-s-male-cousin": {
     "name": "Tooru's Male Cousin",
+    "aliases": []
+  },
+  "yuki-sohma": {
+    "name": "Yuki Sohma",
+    "aliases": [
+      "Sohma Yuki",
+      "Yuki"
+    ]
+  },
+  "fruits-basket-yuki-souma": {
+    "name": "Yuki Souma",
     "aliases": []
   },
   "fruits-basket-yuusuke": {

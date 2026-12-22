@@ -1,86 +1,18 @@
 {
-  "angel-beats-yuzuru-otonashi": {
-    "name": "Yuzuru Otonashi",
-    "aliases": []
-  },
-  "angel-beats-yuri-nakamura": {
-    "name": "Yuri Nakamura",
-    "aliases": []
-  },
-  "angel-beats-kanade-tachibana": {
-    "name": "Kanade Tachibana",
-    "aliases": []
-  },
-  "angel-beats-hideki-hinata": {
-    "name": "Hideki Hinata",
-    "aliases": []
-  },
-  "angel-beats-yui": {
-    "name": "Yui",
-    "aliases": []
-  },
-  "angel-beats-naoi-ayato": {
-    "name": "Naoi Ayato",
-    "aliases": []
-  },
-  "angel-beats-takamatsu": {
-    "name": "Takamatsu",
-    "aliases": []
-  },
-  "angel-beats-noda": {
-    "name": "Noda",
-    "aliases": []
-  },
-  "angel-beats-shiina": {
-    "name": "Shiina",
-    "aliases": []
-  },
-  "angel-beats-tk": {
-    "name": "TK",
-    "aliases": []
-  },
-  "angel-beats-matsushita": {
-    "name": "Matsushita",
-    "aliases": []
-  },
-  "angel-beats-fujimaki": {
-    "name": "Fujimaki",
-    "aliases": []
-  },
-  "angel-beats-ooyama": {
-    "name": "Ooyama",
-    "aliases": []
-  },
-  "angel-beats-iwasawa": {
-    "name": "Iwasawa",
-    "aliases": []
-  },
-  "angel-beats-hisako": {
-    "name": "Hisako",
-    "aliases": []
-  },
-  "angel-beats-irie": {
-    "name": "Irie",
-    "aliases": []
-  },
-  "angel-beats-sekine": {
-    "name": "Sekine",
+  "angel-beats-ayato-naoi": {
+    "name": "Ayato Naoi",
     "aliases": []
   },
   "angel-beats-chaa": {
     "name": "Chaa",
     "aliases": []
   },
-  "angel-beats-masami-iwasawa": {
-    "name": "Masami Iwasawa",
-    "aliases": []
-  },
-  "angel-beats-ayato-naoi": {
-    "name": "Ayato Naoi",
-    "aliases": []
-  },
   "angel-beats-danshi-a": {
     "name": "Danshi A",
+    "aliases": []
+  },
+  "angel-beats-fujimaki": {
+    "name": "Fujimaki",
     "aliases": []
   },
   "angel-beats-godan-matsushita": {
@@ -91,6 +23,14 @@
     "name": "Hatsune Otonashi",
     "aliases": []
   },
+  "angel-beats-hideki-hinata": {
+    "name": "Hideki Hinata",
+    "aliases": []
+  },
+  "angel-beats-hisako": {
+    "name": "Hisako",
+    "aliases": []
+  },
   "angel-beats-hitomi": {
     "name": "Hitomi",
     "aliases": []
@@ -99,28 +39,88 @@
     "name": "Igarashi",
     "aliases": []
   },
+  "angel-beats-irie": {
+    "name": "Irie",
+    "aliases": []
+  },
+  "angel-beats-iwasawa": {
+    "name": "Iwasawa",
+    "aliases": []
+  },
+  "angel-beats-kanade-tachibana": {
+    "name": "Kanade Tachibana",
+    "aliases": []
+  },
+  "angel-beats-masami-iwasawa": {
+    "name": "Masami Iwasawa",
+    "aliases": []
+  },
+  "angel-beats-matsushita": {
+    "name": "Matsushita",
+    "aliases": []
+  },
   "angel-beats-miyuki-irie": {
     "name": "Miyuki Irie",
+    "aliases": []
+  },
+  "angel-beats-naoi-ayato": {
+    "name": "Naoi Ayato",
+    "aliases": []
+  },
+  "angel-beats-noda": {
+    "name": "Noda",
+    "aliases": []
+  },
+  "angel-beats-ooyama": {
+    "name": "Ooyama",
     "aliases": []
   },
   "angel-beats-saitou": {
     "name": "Saitou",
     "aliases": []
   },
+  "angel-beats-sekine": {
+    "name": "Sekine",
+    "aliases": []
+  },
+  "angel-beats-shiina": {
+    "name": "Shiina",
+    "aliases": []
+  },
   "angel-beats-shiori-sekine": {
     "name": "Shiori Sekine",
+    "aliases": []
+  },
+  "angel-beats-takamatsu": {
+    "name": "Takamatsu",
     "aliases": []
   },
   "angel-beats-takeyama": {
     "name": "Takeyama",
     "aliases": []
   },
+  "angel-beats-tk": {
+    "name": "TK",
+    "aliases": []
+  },
   "angel-beats-vice-principal": {
     "name": "Vice Principal",
     "aliases": []
   },
+  "angel-beats-yui": {
+    "name": "Yui",
+    "aliases": []
+  },
+  "angel-beats-yuri-nakamura": {
+    "name": "Yuri Nakamura",
+    "aliases": []
+  },
   "angel-beats-yusa": {
     "name": "Yusa",
+    "aliases": []
+  },
+  "angel-beats-yuzuru-otonashi": {
+    "name": "Yuzuru Otonashi",
     "aliases": []
   }
 }

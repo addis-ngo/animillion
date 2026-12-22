@@ -1,86 +1,10 @@
 {
-  "noragami-yato": {
-    "name": "Yato",
-    "aliases": []
-  },
-  "noragami-hiyori-iki": {
-    "name": "Hiyori Iki",
-    "aliases": []
-  },
-  "noragami-yukine": {
-    "name": "Yukine",
-    "aliases": []
-  },
-  "noragami-bishamon": {
-    "name": "Bishamon",
-    "aliases": []
-  },
-  "noragami-kazuma": {
-    "name": "Kazuma",
-    "aliases": []
-  },
-  "noragami-kofuku": {
-    "name": "Kofuku",
-    "aliases": []
-  },
-  "noragami-daikoku": {
-    "name": "Daikoku",
-    "aliases": []
-  },
-  "noragami-tenjin": {
-    "name": "Tenjin",
-    "aliases": []
-  },
-  "noragami-mayu": {
-    "name": "Mayu",
-    "aliases": []
-  },
-  "noragami-nora": {
-    "name": "Nora",
-    "aliases": []
-  },
-  "noragami-ebisu": {
-    "name": "Ebisu",
-    "aliases": []
-  },
-  "noragami-takemikazuchi": {
-    "name": "Takemikazuchi",
-    "aliases": []
-  },
-  "noragami-kiun": {
-    "name": "Kiun",
-    "aliases": []
-  },
-  "noragami-fujisaki": {
-    "name": "Fujisaki",
-    "aliases": []
-  },
-  "noragami-father": {
-    "name": "Father",
+  "noragami-abe": {
+    "name": "Abe",
     "aliases": []
   },
   "noragami-aiha": {
     "name": "Aiha",
-    "aliases": []
-  },
-  "noragami-kuraha": {
-    "name": "Kuraha",
-    "aliases": []
-  },
-  "noragami-nana": {
-    "name": "Nana",
-    "aliases": []
-  },
-  "noragami-tatsumi": {
-    "name": "Tatsumi",
-    "aliases": []
-  },
-  "noragami-touma": {
-    "name": "Touma",
-    "aliases": []
-  },
-  "noragami-abe": {
-    "name": "Abe",
     "aliases": []
   },
   "noragami-akiha": {
@@ -103,6 +27,26 @@
     "name": "Benzaiten",
     "aliases": []
   },
+  "noragami-bishamon": {
+    "name": "Bishamon",
+    "aliases": []
+  },
+  "noragami-daikoku": {
+    "name": "Daikoku",
+    "aliases": []
+  },
+  "noragami-ebisu": {
+    "name": "Ebisu",
+    "aliases": []
+  },
+  "noragami-father": {
+    "name": "Father",
+    "aliases": []
+  },
+  "noragami-fujisaki": {
+    "name": "Fujisaki",
+    "aliases": []
+  },
   "noragami-fukurokuju": {
     "name": "Fukurokuju",
     "aliases": []
@@ -117,6 +61,10 @@
   },
   "noragami-hinaha": {
     "name": "Hinaha",
+    "aliases": []
+  },
+  "noragami-hiyori-iki": {
+    "name": "Hiyori Iki",
     "aliases": []
   },
   "noragami-hotei": {
@@ -143,12 +91,24 @@
     "name": "Kazuha",
     "aliases": []
   },
+  "noragami-kazuma": {
+    "name": "Kazuma",
+    "aliases": []
+  },
   "noragami-keiichi-ono": {
     "name": "Keiichi Ono",
     "aliases": []
   },
   "noragami-kinuha": {
     "name": "Kinuha",
+    "aliases": []
+  },
+  "noragami-kiun": {
+    "name": "Kiun",
+    "aliases": []
+  },
+  "noragami-kofuku": {
+    "name": "Kofuku",
     "aliases": []
   },
   "noragami-kouto-fujisaki": {
@@ -163,8 +123,16 @@
     "name": "Kunimi",
     "aliases": []
   },
+  "noragami-kuraha": {
+    "name": "Kuraha",
+    "aliases": []
+  },
   "noragami-manabu-ogiwara": {
     "name": "Manabu Ogiwara",
+    "aliases": []
+  },
+  "noragami-mayu": {
+    "name": "Mayu",
     "aliases": []
   },
   "noragami-michitsukasa": {
@@ -187,8 +155,16 @@
     "name": "Mutsumi",
     "aliases": []
   },
+  "noragami-nana": {
+    "name": "Nana",
+    "aliases": []
+  },
   "noragami-nayu": {
     "name": "Nayu",
+    "aliases": []
+  },
+  "noragami-nora": {
+    "name": "Nora",
     "aliases": []
   },
   "noragami-ookuninushi": {
@@ -227,12 +203,28 @@
     "name": "Takamasa Iki",
     "aliases": []
   },
+  "noragami-takemikazuchi": {
+    "name": "Takemikazuchi",
+    "aliases": []
+  },
+  "noragami-tatsumi": {
+    "name": "Tatsumi",
+    "aliases": []
+  },
+  "noragami-tenjin": {
+    "name": "Tenjin",
+    "aliases": []
+  },
   "noragami-tomoko": {
     "name": "Tomoko",
     "aliases": []
   },
   "noragami-tomone": {
     "name": "Tomone",
+    "aliases": []
+  },
+  "noragami-touma": {
+    "name": "Touma",
     "aliases": []
   },
   "noragami-touno": {
@@ -251,8 +243,16 @@
     "name": "Utami",
     "aliases": []
   },
+  "noragami-yato": {
+    "name": "Yato",
+    "aliases": []
+  },
   "noragami-yugiha": {
     "name": "Yugiha",
+    "aliases": []
+  },
+  "noragami-yukine": {
+    "name": "Yukine",
     "aliases": []
   },
   "noragami-yuusuke-urasawa": {

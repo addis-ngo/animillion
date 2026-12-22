@@ -1,134 +1,66 @@
 {
-  "bungo-stray-dogs-osamu-dazai": {
-    "name": "Osamu Dazai",
+  "bungo-stray-dogs-ace": {
+    "name": "Ace",
     "aliases": []
   },
-  "bungo-stray-dogs-chuuya-nakahara": {
-    "name": "Chuuya Nakahara",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ranpo-edogawa": {
-    "name": "Ranpo Edogawa",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ryuunosuke-akutagawa": {
-    "name": "Ryuunosuke Akutagawa",
-    "aliases": []
-  },
-  "bungo-stray-dogs-atsushi-nakajima": {
-    "name": "Atsushi Nakajima",
-    "aliases": []
-  },
-  "bungo-stray-dogs-fyodor-dostoyevsky": {
-    "name": "Fyodor Dostoyevsky",
-    "aliases": []
-  },
-  "bungo-stray-dogs-sakunosuke-oda": {
-    "name": "Sakunosuke Oda",
+  "bungo-stray-dogs-agatha-christie": {
+    "name": "Agatha Christie",
     "aliases": []
   },
   "bungo-stray-dogs-akiko-yosano": {
     "name": "Akiko Yosano",
     "aliases": []
   },
-  "bungo-stray-dogs-doppo-kunikida": {
-    "name": "Doppo Kunikida",
+  "bungo-stray-dogs-alexander-pushkin": {
+    "name": "Alexander Pushkin",
     "aliases": []
   },
-  "bungo-stray-dogs-kyouka-izumi": {
-    "name": "Kyouka Izumi",
-    "aliases": []
-  },
-  "bungo-stray-dogs-nikolai-gogol": {
-    "name": "Nikolai Gogol",
-    "aliases": []
-  },
-  "bungo-stray-dogs-sigma": {
-    "name": "Sigma",
-    "aliases": []
-  },
-  "bungo-stray-dogs-edgar-allan-poe": {
-    "name": "Edgar Allan Poe",
-    "aliases": []
-  },
-  "bungo-stray-dogs-kenji-miyazawa": {
-    "name": "Kenji Miyazawa",
-    "aliases": []
-  },
-  "bungo-stray-dogs-lucy-maud-montgomery": {
-    "name": "Lucy Maud Montgomery",
-    "aliases": []
-  },
-  "bungo-stray-dogs-yukichi-fukuzawa": {
-    "name": "Yukichi Fukuzawa",
-    "aliases": []
-  },
-  "bungo-stray-dogs-gin": {
-    "name": "Gin",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ougai-mori": {
-    "name": "Ougai Mori",
-    "aliases": []
-  },
-  "bungo-stray-dogs-tetchou-suehiro": {
-    "name": "Tetchou Suehiro",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ouchi-fukuchi": {
-    "name": "Ouchi Fukuchi",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ichiyou-higuchi": {
-    "name": "Ichiyou Higuchi",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ryuurou-hirotsu": {
-    "name": "Ryuurou Hirotsu",
-    "aliases": []
-  },
-  "bungo-stray-dogs-saigiku-jouno": {
-    "name": "Saigiku Jouno",
-    "aliases": []
-  },
-  "bungo-stray-dogs-aya-kouda": {
-    "name": "Aya Kouda",
-    "aliases": []
-  },
-  "bungo-stray-dogs-minoura": {
-    "name": "Minoura",
-    "aliases": []
-  },
-  "bungo-stray-dogs-teruko-okura": {
-    "name": "Teruko Okura",
+  "bungo-stray-dogs-andr-gide": {
+    "name": "André Gide",
     "aliases": []
   },
   "bungo-stray-dogs-ango-sakaguchi": {
     "name": "Ango Sakaguchi",
     "aliases": []
   },
+  "bungo-stray-dogs-arthur-rimbaud": {
+    "name": "Arthur Rimbaud",
+    "aliases": []
+  },
+  "bungo-stray-dogs-atsushi-nakajima": {
+    "name": "Atsushi Nakajima",
+    "aliases": []
+  },
+  "bungo-stray-dogs-aya-kouda": {
+    "name": "Aya Kouda",
+    "aliases": []
+  },
+  "bungo-stray-dogs-azure-king": {
+    "name": "Azure King",
+    "aliases": []
+  },
   "bungo-stray-dogs-bram-stoker": {
     "name": "Bram Stoker",
     "aliases": []
   },
-  "bungo-stray-dogs-michizou-tachihara": {
-    "name": "Michizou Tachihara",
+  "bungo-stray-dogs-cafe-manager": {
+    "name": "Cafe Manager",
     "aliases": []
   },
-  "bungo-stray-dogs-junichirou-tanizaki": {
-    "name": "Junichirou Tanizaki",
+  "bungo-stray-dogs-chuuya-nakahara": {
+    "name": "Chuuya Nakahara",
     "aliases": []
   },
-  "bungo-stray-dogs-katai-tayama": {
-    "name": "Katai Tayama",
-    "aliases": []
-  },
-  "bungo-stray-dogs-takuichi-aoki": {
-    "name": "Takuichi Aoki",
+  "bungo-stray-dogs-doppo-kunikida": {
+    "name": "Doppo Kunikida",
     "aliases": []
   },
   "bungo-stray-dogs-driver": {
     "name": "Driver",
+    "aliases": []
+  },
+  "bungo-stray-dogs-edgar-allan-poe": {
+    "name": "Edgar Allan Poe",
     "aliases": []
   },
   "bungo-stray-dogs-egawa": {
@@ -143,12 +75,104 @@
     "name": "Francis Scott Key Fitzgerald",
     "aliases": []
   },
-  "bungo-stray-dogs-nathaniel-hawthorne": {
-    "name": "Nathaniel Hawthorne",
+  "bungo-stray-dogs-fyodor-dostoyevsky": {
+    "name": "Fyodor Dostoyevsky",
+    "aliases": []
+  },
+  "bungo-stray-dogs-gin": {
+    "name": "Gin",
+    "aliases": []
+  },
+  "bungo-stray-dogs-herman-melville": {
+    "name": "Herman Melville",
+    "aliases": []
+  },
+  "bungo-stray-dogs-howard-phillips-lovecraft": {
+    "name": "Howard Phillips Lovecraft",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ichiyou-higuchi": {
+    "name": "Ichiyou Higuchi",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ivan-goncharov": {
+    "name": "Ivan Goncharov",
+    "aliases": []
+  },
+  "bungo-stray-dogs-james-l": {
+    "name": "James L",
+    "aliases": []
+  },
+  "bungo-stray-dogs-john-steinbeck": {
+    "name": "John Steinbeck",
+    "aliases": []
+  },
+  "bungo-stray-dogs-junichirou-tanizaki": {
+    "name": "Junichirou Tanizaki",
+    "aliases": []
+  },
+  "bungo-stray-dogs-karma": {
+    "name": "Karma",
+    "aliases": []
+  },
+  "bungo-stray-dogs-katai-tayama": {
+    "name": "Katai Tayama",
+    "aliases": []
+  },
+  "bungo-stray-dogs-katsumi": {
+    "name": "Katsumi",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kenji-miyazawa": {
+    "name": "Kenji Miyazawa",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kirako-haruno": {
+    "name": "Kirako Haruno",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kousuke": {
+    "name": "Kousuke",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kouyou-ozaki": {
+    "name": "Kouyou Ozaki",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kurosaki": {
+    "name": "Kurosaki",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kyouka-izumi": {
+    "name": "Kyouka Izumi",
+    "aliases": []
+  },
+  "bungo-stray-dogs-kyuusaku-yumeno": {
+    "name": "Kyuusaku Yumeno",
     "aliases": []
   },
   "bungo-stray-dogs-louisa-may-alcott": {
     "name": "Louisa May Alcott",
+    "aliases": []
+  },
+  "bungo-stray-dogs-lucy-maud-montgomery": {
+    "name": "Lucy Maud Montgomery",
+    "aliases": []
+  },
+  "bungo-stray-dogs-margaret-mitchell": {
+    "name": "Margaret Mitchell",
+    "aliases": []
+  },
+  "bungo-stray-dogs-mark-twain": {
+    "name": "Mark Twain",
+    "aliases": []
+  },
+  "bungo-stray-dogs-michizou-tachihara": {
+    "name": "Michizou Tachihara",
+    "aliases": []
+  },
+  "bungo-stray-dogs-minoura": {
+    "name": "Minoura",
     "aliases": []
   },
   "bungo-stray-dogs-minoura-s-assistant": {
@@ -159,220 +183,196 @@
     "name": "Mitamura",
     "aliases": []
   },
-  "bungo-stray-dogs-tokio-murakami": {
-    "name": "Tokio Murakami",
-    "aliases": []
-  },
-  "bungo-stray-dogs-yachiyo-murakoso": {
-    "name": "Yachiyo Murakoso",
-    "aliases": []
-  },
-  "bungo-stray-dogs-mushitarou-oguri": {
-    "name": "Mushitarou Oguri",
-    "aliases": []
-  },
-  "bungo-stray-dogs-secretary": {
-    "name": "Secretary",
-    "aliases": []
-  },
-  "bungo-stray-dogs-natsume-souseki": {
-    "name": "Natsume Souseki",
-    "aliases": []
-  },
-  "bungo-stray-dogs-shunzen-tachihara": {
-    "name": "Shunzen Tachihara",
-    "aliases": []
-  },
-  "bungo-stray-dogs-santouka-taneda": {
-    "name": "Santouka Taneda",
-    "aliases": []
-  },
-  "bungo-stray-dogs-tanzou-tonan": {
-    "name": "Tanzou Tonan",
-    "aliases": []
-  },
-  "bungo-stray-dogs-yokomizo": {
-    "name": "Yokomizo",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ace": {
-    "name": "Ace",
-    "aliases": []
-  },
-  "bungo-stray-dogs-tom-buchanan": {
-    "name": "Tom Buchanan",
-    "aliases": []
-  },
-  "bungo-stray-dogs-cafe-manager": {
-    "name": "Cafe Manager",
-    "aliases": []
-  },
-  "bungo-stray-dogs-t-j-eckleburg": {
-    "name": "T. J. Eckleburg",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ivan-goncharov": {
-    "name": "Ivan Goncharov",
-    "aliases": []
-  },
-  "bungo-stray-dogs-kirako-haruno": {
-    "name": "Kirako Haruno",
+  "bungo-stray-dogs-mizuki-tsujimura": {
+    "name": "Mizuki Tsujimura",
     "aliases": []
   },
   "bungo-stray-dogs-motojirou-kajii": {
     "name": "Motojirou Kajii",
     "aliases": []
   },
-  "bungo-stray-dogs-karma": {
-    "name": "Karma",
-    "aliases": []
-  },
-  "bungo-stray-dogs-shousaku-katsura": {
-    "name": "Shousaku Katsura",
-    "aliases": []
-  },
-  "bungo-stray-dogs-orphanage-headmaster": {
-    "name": "Orphanage Headmaster",
-    "aliases": []
-  },
-  "bungo-stray-dogs-kouyou-ozaki": {
-    "name": "Kouyou Ozaki",
-    "aliases": []
-  },
-  "bungo-stray-dogs-previous-port-mafia-leader": {
-    "name": "Previous Port Mafia Leader",
-    "aliases": []
-  },
-  "bungo-stray-dogs-alexander-pushkin": {
-    "name": "Alexander Pushkin",
-    "aliases": []
-  },
-  "bungo-stray-dogs-arthur-rimbaud": {
-    "name": "Arthur Rimbaud",
-    "aliases": []
-  },
-  "bungo-stray-dogs-shirase": {
-    "name": "Shirase",
+  "bungo-stray-dogs-mushitarou-oguri": {
+    "name": "Mushitarou Oguri",
     "aliases": []
   },
   "bungo-stray-dogs-naomi-tanizaki": {
     "name": "Naomi Tanizaki",
     "aliases": []
   },
-  "bungo-stray-dogs-thumbnail": {
-    "name": "Thumbnail",
+  "bungo-stray-dogs-nathaniel-hawthorne": {
+    "name": "Nathaniel Hawthorne",
     "aliases": []
   },
-  "bungo-stray-dogs-yuan": {
-    "name": "Yuan",
+  "bungo-stray-dogs-natsume-souseki": {
+    "name": "Natsume Souseki",
     "aliases": []
   },
-  "bungo-stray-dogs-kyuusaku-yumeno": {
-    "name": "Kyuusaku Yumeno",
-    "aliases": []
-  },
-  "bungo-stray-dogs-zelda-fitzgerald": {
-    "name": "Zelda Fitzgerald",
-    "aliases": []
-  },
-  "bungo-stray-dogs-andr-gide": {
-    "name": "André Gide",
-    "aliases": []
-  },
-  "bungo-stray-dogs-katsumi": {
-    "name": "Katsumi",
-    "aliases": []
-  },
-  "bungo-stray-dogs-kousuke": {
-    "name": "Kousuke",
-    "aliases": []
-  },
-  "bungo-stray-dogs-kurosaki": {
-    "name": "Kurosaki",
-    "aliases": []
-  },
-  "bungo-stray-dogs-howard-phillips-lovecraft": {
-    "name": "Howard Phillips Lovecraft",
-    "aliases": []
-  },
-  "bungo-stray-dogs-herman-melville": {
-    "name": "Herman Melville",
-    "aliases": []
-  },
-  "bungo-stray-dogs-margaret-mitchell": {
-    "name": "Margaret Mitchell",
-    "aliases": []
-  },
-  "bungo-stray-dogs-reida": {
-    "name": "Reida",
-    "aliases": []
-  },
-  "bungo-stray-dogs-sakura": {
-    "name": "Sakura",
-    "aliases": []
-  },
-  "bungo-stray-dogs-shinji": {
-    "name": "Shinji",
-    "aliases": []
-  },
-  "bungo-stray-dogs-john-steinbeck": {
-    "name": "John Steinbeck",
-    "aliases": []
-  },
-  "bungo-stray-dogs-mark-twain": {
-    "name": "Mark Twain",
-    "aliases": []
-  },
-  "bungo-stray-dogs-ukai": {
-    "name": "Ukai",
-    "aliases": []
-  },
-  "bungo-stray-dogs-yuu": {
-    "name": "Yuu",
-    "aliases": []
-  },
-  "bungo-stray-dogs-agatha-christie": {
-    "name": "Agatha Christie",
-    "aliases": []
-  },
-  "bungo-stray-dogs-tatsuhiko-shibusawa": {
-    "name": "Tatsuhiko Shibusawa",
-    "aliases": []
-  },
-  "bungo-stray-dogs-mizuki-tsujimura": {
-    "name": "Mizuki Tsujimura",
-    "aliases": []
-  },
-  "bungo-stray-dogs-azure-king": {
-    "name": "Azure King",
-    "aliases": []
-  },
-  "bungo-stray-dogs-james-l": {
-    "name": "James L",
+  "bungo-stray-dogs-nikolai-gogol": {
+    "name": "Nikolai Gogol",
     "aliases": []
   },
   "bungo-stray-dogs-nobuko-sasaki": {
     "name": "Nobuko Sasaki",
     "aliases": []
   },
-  "bungo-stray-dogs-sugimoto": {
-    "name": "Sugimoto",
+  "bungo-stray-dogs-orphanage-headmaster": {
+    "name": "Orphanage Headmaster",
+    "aliases": []
+  },
+  "bungo-stray-dogs-osamu-dazai": {
+    "name": "Osamu Dazai",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ouchi-fukuchi": {
+    "name": "Ouchi Fukuchi",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ougai-mori": {
+    "name": "Ougai Mori",
+    "aliases": []
+  },
+  "bungo-stray-dogs-previous-port-mafia-leader": {
+    "name": "Previous Port Mafia Leader",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ranpo-edogawa": {
+    "name": "Ranpo Edogawa",
+    "aliases": []
+  },
+  "bungo-stray-dogs-reida": {
+    "name": "Reida",
     "aliases": []
   },
   "bungo-stray-dogs-rokuzou-taguchi": {
     "name": "Rokuzou Taguchi",
     "aliases": []
   },
+  "bungo-stray-dogs-ryuunosuke-akutagawa": {
+    "name": "Ryuunosuke Akutagawa",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ryuurou-hirotsu": {
+    "name": "Ryuurou Hirotsu",
+    "aliases": []
+  },
+  "bungo-stray-dogs-saigiku-jouno": {
+    "name": "Saigiku Jouno",
+    "aliases": []
+  },
+  "bungo-stray-dogs-sakunosuke-oda": {
+    "name": "Sakunosuke Oda",
+    "aliases": []
+  },
+  "bungo-stray-dogs-sakura": {
+    "name": "Sakura",
+    "aliases": []
+  },
+  "bungo-stray-dogs-santouka-taneda": {
+    "name": "Santouka Taneda",
+    "aliases": []
+  },
+  "bungo-stray-dogs-secretary": {
+    "name": "Secretary",
+    "aliases": []
+  },
+  "bungo-stray-dogs-shinji": {
+    "name": "Shinji",
+    "aliases": []
+  },
+  "bungo-stray-dogs-shirase": {
+    "name": "Shirase",
+    "aliases": []
+  },
+  "bungo-stray-dogs-shousaku-katsura": {
+    "name": "Shousaku Katsura",
+    "aliases": []
+  },
+  "bungo-stray-dogs-shunzen-tachihara": {
+    "name": "Shunzen Tachihara",
+    "aliases": []
+  },
+  "bungo-stray-dogs-sigma": {
+    "name": "Sigma",
+    "aliases": []
+  },
+  "bungo-stray-dogs-sugimoto": {
+    "name": "Sugimoto",
+    "aliases": []
+  },
+  "bungo-stray-dogs-t-j-eckleburg": {
+    "name": "T. J. Eckleburg",
+    "aliases": []
+  },
+  "bungo-stray-dogs-takuichi-aoki": {
+    "name": "Takuichi Aoki",
+    "aliases": []
+  },
+  "bungo-stray-dogs-tanzou-tonan": {
+    "name": "Tanzou Tonan",
+    "aliases": []
+  },
+  "bungo-stray-dogs-tatsuhiko-shibusawa": {
+    "name": "Tatsuhiko Shibusawa",
+    "aliases": []
+  },
   "bungo-stray-dogs-taxi-driver": {
     "name": "Taxi Driver",
+    "aliases": []
+  },
+  "bungo-stray-dogs-teruko-okura": {
+    "name": "Teruko Okura",
+    "aliases": []
+  },
+  "bungo-stray-dogs-tetchou-suehiro": {
+    "name": "Tetchou Suehiro",
+    "aliases": []
+  },
+  "bungo-stray-dogs-thumbnail": {
+    "name": "Thumbnail",
+    "aliases": []
+  },
+  "bungo-stray-dogs-tokio-murakami": {
+    "name": "Tokio Murakami",
+    "aliases": []
+  },
+  "bungo-stray-dogs-tom-buchanan": {
+    "name": "Tom Buchanan",
+    "aliases": []
+  },
+  "bungo-stray-dogs-ukai": {
+    "name": "Ukai",
     "aliases": []
   },
   "bungo-stray-dogs-waitress": {
     "name": "Waitress",
     "aliases": []
   },
+  "bungo-stray-dogs-yachiyo-murakoso": {
+    "name": "Yachiyo Murakoso",
+    "aliases": []
+  },
   "bungo-stray-dogs-yamagiwa": {
     "name": "Yamagiwa",
+    "aliases": []
+  },
+  "bungo-stray-dogs-yokomizo": {
+    "name": "Yokomizo",
+    "aliases": []
+  },
+  "bungo-stray-dogs-yuan": {
+    "name": "Yuan",
+    "aliases": []
+  },
+  "bungo-stray-dogs-yukichi-fukuzawa": {
+    "name": "Yukichi Fukuzawa",
+    "aliases": []
+  },
+  "bungo-stray-dogs-yuu": {
+    "name": "Yuu",
+    "aliases": []
+  },
+  "bungo-stray-dogs-zelda-fitzgerald": {
+    "name": "Zelda Fitzgerald",
     "aliases": []
   }
 }

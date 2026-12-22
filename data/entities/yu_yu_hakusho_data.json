@@ -1,94 +1,10 @@
 {
-  "yusuke-urameshi": {
-    "name": "Yusuke Urameshi",
-    "aliases": [
-      "Urameshi Yusuke",
-      "Yusuke",
-      "Urameshi"
-    ]
-  },
-  "hiei": {
-    "name": "Hiei",
-    "aliases": []
-  },
-  "kurama": {
-    "name": "Kurama",
-    "aliases": []
-  },
-  "kazuma-kuwabara": {
-    "name": "Kazuma Kuwabara",
-    "aliases": [
-      "Kuwabara Kazuma",
-      "Kazuma",
-      "Kuwabara"
-    ]
-  },
-  "botan": {
-    "name": "Botan",
-    "aliases": []
-  },
-  "genkai": {
-    "name": "Genkai",
-    "aliases": []
-  },
-  "koenma": {
-    "name": "Koenma",
-    "aliases": []
-  },
-  "yukina": {
-    "name": "Yukina",
-    "aliases": []
-  },
-  "jin": {
-    "name": "Jin",
-    "aliases": []
-  },
-  "chu": {
-    "name": "Chu",
-    "aliases": []
-  },
-  "yu-yu-hakusho-yuusuke-urameshi": {
-    "name": "Yuusuke Urameshi",
-    "aliases": []
-  },
-  "yu-yu-hakusho-sakamoto": {
-    "name": "Sakamoto",
+  "yu-yu-hakusho-akarenja": {
+    "name": "Akarenja",
     "aliases": []
   },
   "yu-yu-hakusho-akashi": {
     "name": "Akashi",
-    "aliases": []
-  },
-  "yu-yu-hakusho-hina": {
-    "name": "Hina",
-    "aliases": []
-  },
-  "yu-yu-hakusho-younger-toguro": {
-    "name": "Younger Toguro",
-    "aliases": []
-  },
-  "yu-yu-hakusho-koto": {
-    "name": "Koto",
-    "aliases": []
-  },
-  "yu-yu-hakusho-shinobu-sensui": {
-    "name": "Shinobu Sensui",
-    "aliases": []
-  },
-  "yu-yu-hakusho-musashi": {
-    "name": "Musashi",
-    "aliases": []
-  },
-  "yu-yu-hakusho-rui": {
-    "name": "Rui",
-    "aliases": []
-  },
-  "yu-yu-hakusho-natsume": {
-    "name": "Natsume",
-    "aliases": []
-  },
-  "yu-yu-hakusho-akarenja": {
-    "name": "Akarenja",
     "aliases": []
   },
   "yu-yu-hakusho-aorenja": {
@@ -115,6 +31,10 @@
     "name": "Baldok",
     "aliases": []
   },
+  "botan": {
+    "name": "Botan",
+    "aliases": []
+  },
   "yu-yu-hakusho-bui": {
     "name": "Bui",
     "aliases": []
@@ -129,6 +49,10 @@
   },
   "yu-yu-hakusho-captain": {
     "name": "Captain",
+    "aliases": []
+  },
+  "chu": {
+    "name": "Chu",
     "aliases": []
   },
   "yu-yu-hakusho-chuu": {
@@ -163,6 +87,10 @@
     "name": "Genbu",
     "aliases": []
   },
+  "genkai": {
+    "name": "Genkai",
+    "aliases": []
+  },
   "yu-yu-hakusho-gokumonki": {
     "name": "Gokumonki",
     "aliases": []
@@ -173,6 +101,14 @@
   },
   "yu-yu-hakusho-gouki": {
     "name": "Gouki",
+    "aliases": []
+  },
+  "hiei": {
+    "name": "Hiei",
+    "aliases": []
+  },
+  "yu-yu-hakusho-hina": {
+    "name": "Hina",
     "aliases": []
   },
   "yu-yu-hakusho-hinageshi": {
@@ -197,6 +133,10 @@
   },
   "yu-yu-hakusho-iwamoto": {
     "name": "Iwamoto",
+    "aliases": []
+  },
+  "jin": {
+    "name": "Jin",
     "aliases": []
   },
   "yu-yu-hakusho-jorge-saotome": {
@@ -227,6 +167,14 @@
     "name": "Kazemaru",
     "aliases": []
   },
+  "kazuma-kuwabara": {
+    "name": "Kazuma Kuwabara",
+    "aliases": [
+      "Kazuma",
+      "Kuwabara",
+      "Kuwabara Kazuma"
+    ]
+  },
   "yu-yu-hakusho-keiko-yukimura": {
     "name": "Keiko Yukimura",
     "aliases": []
@@ -251,12 +199,24 @@
     "name": "Kiyoshi Mitarai",
     "aliases": []
   },
+  "koenma": {
+    "name": "Koenma",
+    "aliases": []
+  },
   "yu-yu-hakusho-kokou": {
     "name": "Kokou",
     "aliases": []
   },
+  "yu-yu-hakusho-koto": {
+    "name": "Koto",
+    "aliases": []
+  },
   "yu-yu-hakusho-kujou": {
     "name": "Kujou",
+    "aliases": []
+  },
+  "kurama": {
+    "name": "Kurama",
     "aliases": []
   },
   "yu-yu-hakusho-kuroda": {
@@ -315,8 +275,16 @@
     "name": "Murugu",
     "aliases": []
   },
+  "yu-yu-hakusho-musashi": {
+    "name": "Musashi",
+    "aliases": []
+  },
   "yu-yu-hakusho-nankai": {
     "name": "Nankai",
+    "aliases": []
+  },
+  "yu-yu-hakusho-natsume": {
+    "name": "Natsume",
     "aliases": []
   },
   "yu-yu-hakusho-okubo": {
@@ -351,12 +319,20 @@
     "name": "Roto",
     "aliases": []
   },
+  "yu-yu-hakusho-rui": {
+    "name": "Rui",
+    "aliases": []
+  },
   "yu-yu-hakusho-ruka": {
     "name": "Ruka",
     "aliases": []
   },
   "yu-yu-hakusho-sadao-makihara": {
     "name": "Sadao Makihara",
+    "aliases": []
+  },
+  "yu-yu-hakusho-sakamoto": {
+    "name": "Sakamoto",
     "aliases": []
   },
   "yu-yu-hakusho-sakashita": {
@@ -397,6 +373,10 @@
   },
   "yu-yu-hakusho-shigure": {
     "name": "Shigure",
+    "aliases": []
+  },
+  "yu-yu-hakusho-shinobu-sensui": {
+    "name": "Shinobu Sensui",
     "aliases": []
   },
   "yu-yu-hakusho-shiori-minamino": {
@@ -479,8 +459,28 @@
     "name": "Yomi",
     "aliases": []
   },
+  "yu-yu-hakusho-younger-toguro": {
+    "name": "Younger Toguro",
+    "aliases": []
+  },
+  "yukina": {
+    "name": "Yukina",
+    "aliases": []
+  },
+  "yusuke-urameshi": {
+    "name": "Yusuke Urameshi",
+    "aliases": [
+      "Urameshi",
+      "Urameshi Yusuke",
+      "Yusuke"
+    ]
+  },
   "yu-yu-hakusho-yuu-kaitou": {
     "name": "Yuu Kaitou",
+    "aliases": []
+  },
+  "yu-yu-hakusho-yuusuke-urameshi": {
+    "name": "Yuusuke Urameshi",
     "aliases": []
   },
   "yu-yu-hakusho-zeru": {

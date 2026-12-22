@@ -1,104 +1,4 @@
 {
-  "koro-sensei": {
-    "name": "Koro-sensei",
-    "aliases": []
-  },
-  "nagisa-shiota": {
-    "name": "Nagisa Shiota",
-    "aliases": [
-      "Shiota Nagisa",
-      "Nagisa",
-      "Shiota"
-    ]
-  },
-  "karma-akabane": {
-    "name": "Karma Akabane",
-    "aliases": [
-      "Akabane Karma",
-      "Karma",
-      "Akabane"
-    ]
-  },
-  "kaede-kayano": {
-    "name": "Kaede Kayano",
-    "aliases": [
-      "Kayano Kaede",
-      "Kaede",
-      "Kayano"
-    ]
-  },
-  "tadaomi-karasuma": {
-    "name": "Tadaomi Karasuma",
-    "aliases": [
-      "Karasuma Tadaomi",
-      "Tadaomi",
-      "Karasuma"
-    ]
-  },
-  "irina-jelavic": {
-    "name": "Irina Jelavic",
-    "aliases": [
-      "Jelavic Irina",
-      "Irina",
-      "Jelavic"
-    ]
-  },
-  "ritsu": {
-    "name": "Ritsu",
-    "aliases": []
-  },
-  "ryunosuke-chiba": {
-    "name": "Ryunosuke Chiba",
-    "aliases": [
-      "Chiba Ryunosuke",
-      "Ryunosuke",
-      "Chiba"
-    ]
-  },
-  "manami-okuda": {
-    "name": "Manami Okuda",
-    "aliases": [
-      "Okuda Manami",
-      "Manami",
-      "Okuda"
-    ]
-  },
-  "hiroto-maehara": {
-    "name": "Hiroto Maehara",
-    "aliases": [
-      "Maehara Hiroto",
-      "Hiroto",
-      "Maehara"
-    ]
-  },
-  "assassination-classroom-shiro": {
-    "name": "Shiro",
-    "aliases": []
-  },
-  "assassination-classroom-shinigami": {
-    "name": "Shinigami",
-    "aliases": []
-  },
-  "assassination-classroom-irina-jelavi": {
-    "name": "Irina Jelavić",
-    "aliases": []
-  },
-  "assassination-classroom-gakushuu-asano": {
-    "name": "Gakushuu Asano",
-    "aliases": []
-  },
-  "assassination-classroom-rio-nakamura": {
-    "name": "Rio Nakamura",
-    "aliases": []
-  },
-  "assassination-classroom-itona-horibe": {
-    "name": "Itona Horibe",
-    "aliases": []
-  },
-  "assassination-classroom-ritsu-hayasaka": {
-    "name": "Ritsu Hayasaka",
-    "aliases": []
-  },
   "assassination-classroom-aguri-yukimura": {
     "name": "Aguri Yukimura",
     "aliases": []
@@ -123,6 +23,10 @@
     "name": "Gakuhou Asano",
     "aliases": []
   },
+  "assassination-classroom-gakushuu-asano": {
+    "name": "Gakushuu Asano",
+    "aliases": []
+  },
   "assassination-classroom-gastro": {
     "name": "Gastro",
     "aliases": []
@@ -143,9 +47,49 @@
     "name": "Hiromi Shiota",
     "aliases": []
   },
+  "hiroto-maehara": {
+    "name": "Hiroto Maehara",
+    "aliases": [
+      "Hiroto",
+      "Maehara",
+      "Maehara Hiroto"
+    ]
+  },
   "assassination-classroom-ikeda": {
     "name": "Ikeda",
     "aliases": []
+  },
+  "irina-jelavic": {
+    "name": "Irina Jelavic",
+    "aliases": [
+      "Irina",
+      "Jelavic",
+      "Jelavic Irina"
+    ]
+  },
+  "assassination-classroom-irina-jelavi": {
+    "name": "Irina Jelavić",
+    "aliases": []
+  },
+  "assassination-classroom-itona-horibe": {
+    "name": "Itona Horibe",
+    "aliases": []
+  },
+  "kaede-kayano": {
+    "name": "Kaede Kayano",
+    "aliases": [
+      "Kaede",
+      "Kayano",
+      "Kayano Kaede"
+    ]
+  },
+  "karma-akabane": {
+    "name": "Karma Akabane",
+    "aliases": [
+      "Akabane",
+      "Akabane Karma",
+      "Karma"
+    ]
   },
   "assassination-classroom-kazutaka-shindou": {
     "name": "Kazutaka Shindou",
@@ -157,6 +101,10 @@
   },
   "assassination-classroom-kiyoshi-terai": {
     "name": "Kiyoshi Terai",
+    "aliases": []
+  },
+  "koro-sensei": {
+    "name": "Koro-sensei",
     "aliases": []
   },
   "assassination-classroom-kouki-mimura": {
@@ -179,6 +127,14 @@
     "name": "Lovro",
     "aliases": []
   },
+  "manami-okuda": {
+    "name": "Manami Okuda",
+    "aliases": [
+      "Manami",
+      "Okuda",
+      "Okuda Manami"
+    ]
+  },
   "assassination-classroom-masayoshi-kimura": {
     "name": "Masayoshi Kimura",
     "aliases": []
@@ -194,6 +150,14 @@
   "assassination-classroom-nagai": {
     "name": "Nagai",
     "aliases": []
+  },
+  "nagisa-shiota": {
+    "name": "Nagisa Shiota",
+    "aliases": [
+      "Nagisa",
+      "Shiota",
+      "Shiota Nagisa"
+    ]
   },
   "assassination-classroom-natsuhiko-koyama": {
     "name": "Natsuhiko Koyama",
@@ -223,9 +187,29 @@
     "name": "Rinka Hayami",
     "aliases": []
   },
+  "assassination-classroom-rio-nakamura": {
+    "name": "Rio Nakamura",
+    "aliases": []
+  },
+  "ritsu": {
+    "name": "Ritsu",
+    "aliases": []
+  },
+  "assassination-classroom-ritsu-hayasaka": {
+    "name": "Ritsu Hayasaka",
+    "aliases": []
+  },
   "assassination-classroom-ryouma-terasaka": {
     "name": "Ryouma Terasaka",
     "aliases": []
+  },
+  "ryunosuke-chiba": {
+    "name": "Ryunosuke Chiba",
+    "aliases": [
+      "Chiba",
+      "Chiba Ryunosuke",
+      "Ryunosuke"
+    ]
   },
   "assassination-classroom-ryuuki": {
     "name": "Ryuuki",
@@ -239,6 +223,14 @@
     "name": "Sakura Kiyashiki",
     "aliases": []
   },
+  "assassination-classroom-shinigami": {
+    "name": "Shinigami",
+    "aliases": []
+  },
+  "assassination-classroom-shiro": {
+    "name": "Shiro",
+    "aliases": []
+  },
   "assassination-classroom-smog": {
     "name": "Smog",
     "aliases": []
@@ -250,6 +242,14 @@
   "assassination-classroom-sumire-hara": {
     "name": "Sumire Hara",
     "aliases": []
+  },
+  "tadaomi-karasuma": {
+    "name": "Tadaomi Karasuma",
+    "aliases": [
+      "Karasuma",
+      "Karasuma Tadaomi",
+      "Tadaomi"
+    ]
   },
   "assassination-classroom-taiga-okajima": {
     "name": "Taiga Okajima",

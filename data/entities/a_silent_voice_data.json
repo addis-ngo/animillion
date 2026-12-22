@@ -1,38 +1,6 @@
 {
-  "a-silent-voice-shoya-ishida": {
-    "name": "Shoya Ishida",
-    "aliases": []
-  },
-  "a-silent-voice-shoko-nishimiya": {
-    "name": "Shoko Nishimiya",
-    "aliases": []
-  },
-  "a-silent-voice-yuzuru-nishimiya": {
-    "name": "Yuzuru Nishimiya",
-    "aliases": []
-  },
-  "a-silent-voice-naoka-ueno": {
-    "name": "Naoka Ueno",
-    "aliases": []
-  },
-  "a-silent-voice-miki-kawai": {
-    "name": "Miki Kawai",
-    "aliases": []
-  },
-  "a-silent-voice-tomohiro-nagatsuka": {
-    "name": "Tomohiro Nagatsuka",
-    "aliases": []
-  },
-  "a-silent-voice-miyoko-sahara": {
-    "name": "Miyoko Sahara",
-    "aliases": []
-  },
-  "a-silent-voice-satoshi-mashiba": {
-    "name": "Satoshi Mashiba",
-    "aliases": []
-  },
-  "a-silent-voice-yaeko-nishimiya": {
-    "name": "Yaeko Nishimiya",
+  "a-silent-voice-headteacher": {
+    "name": "Headteacher",
     "aliases": []
   },
   "a-silent-voice-ito-nishimiya": {
@@ -47,6 +15,38 @@
     "name": "Keisuke Hirose",
     "aliases": []
   },
+  "a-silent-voice-maria-ishida": {
+    "name": "Maria Ishida",
+    "aliases": []
+  },
+  "a-silent-voice-miki-kawai": {
+    "name": "Miki Kawai",
+    "aliases": []
+  },
+  "a-silent-voice-miyako-ishida": {
+    "name": "Miyako Ishida",
+    "aliases": []
+  },
+  "a-silent-voice-miyoko-sahara": {
+    "name": "Miyoko Sahara",
+    "aliases": []
+  },
+  "a-silent-voice-naoka-ueno": {
+    "name": "Naoka Ueno",
+    "aliases": []
+  },
+  "a-silent-voice-pedro": {
+    "name": "Pedro",
+    "aliases": []
+  },
+  "a-silent-voice-satoshi-mashiba": {
+    "name": "Satoshi Mashiba",
+    "aliases": []
+  },
+  "a-silent-voice-shoko-nishimiya": {
+    "name": "Shoko Nishimiya",
+    "aliases": []
+  },
   "a-silent-voice-shouko-nishimiya": {
     "name": "Shouko Nishimiya",
     "aliases": []
@@ -55,20 +55,8 @@
     "name": "Shouya Ishida",
     "aliases": []
   },
-  "a-silent-voice-maria-ishida": {
-    "name": "Maria Ishida",
-    "aliases": []
-  },
-  "a-silent-voice-headteacher": {
-    "name": "Headteacher",
-    "aliases": []
-  },
-  "a-silent-voice-miyako-ishida": {
-    "name": "Miyako Ishida",
-    "aliases": []
-  },
-  "a-silent-voice-pedro": {
-    "name": "Pedro",
+  "a-silent-voice-shoya-ishida": {
+    "name": "Shoya Ishida",
     "aliases": []
   },
   "a-silent-voice-sister-ishida": {
@@ -77,6 +65,18 @@
   },
   "a-silent-voice-takeuchi": {
     "name": "Takeuchi",
+    "aliases": []
+  },
+  "a-silent-voice-tomohiro-nagatsuka": {
+    "name": "Tomohiro Nagatsuka",
+    "aliases": []
+  },
+  "a-silent-voice-yaeko-nishimiya": {
+    "name": "Yaeko Nishimiya",
+    "aliases": []
+  },
+  "a-silent-voice-yuzuru-nishimiya": {
+    "name": "Yuzuru Nishimiya",
     "aliases": []
   }
 }

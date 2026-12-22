@@ -1,142 +1,118 @@
 {
-  "black-butler-sebastian-michaelis": {
-    "name": "Sebastian Michaelis",
-    "aliases": []
-  },
-  "black-butler-ciel-phantomhive": {
-    "name": "Ciel Phantomhive",
-    "aliases": []
-  },
-  "black-butler-grell-sutcliff": {
-    "name": "Grell Sutcliff",
-    "aliases": []
-  },
-  "black-butler-undertaker": {
-    "name": "Undertaker",
-    "aliases": []
-  },
-  "black-butler-alois-trancy": {
-    "name": "Alois Trancy",
-    "aliases": []
-  },
-  "black-butler-mey-rin": {
-    "name": "Mey-Rin",
-    "aliases": []
-  },
-  "black-butler-finnian": {
-    "name": "Finnian",
-    "aliases": []
-  },
-  "black-butler-elizabeth-midford": {
-    "name": "Elizabeth Midford",
-    "aliases": []
-  },
-  "black-butler-snake": {
-    "name": "Snake",
-    "aliases": []
-  },
-  "black-butler-claude-faustus": {
-    "name": "Claude Faustus",
-    "aliases": []
-  },
-  "black-butler-joker": {
-    "name": "Joker",
-    "aliases": []
-  },
-  "black-butler-william-t-spears": {
-    "name": "William T. Spears",
-    "aliases": []
-  },
-  "black-butler-drocell-cainz": {
-    "name": "Drocell Cainz",
-    "aliases": []
-  },
-  "black-butler-ronald-knox": {
-    "name": "Ronald Knox",
-    "aliases": []
-  },
-  "black-butler-soma-asman-kadar": {
-    "name": "Soma Asman Kadar",
-    "aliases": []
-  },
-  "black-butler-baldroy": {
-    "name": "Baldroy",
+  "black-butler-agni": {
+    "name": "Agni",
     "aliases": []
   },
   "black-butler-aleister-chamber": {
     "name": "Aleister Chamber",
     "aliases": []
   },
-  "black-butler-margaret-connor": {
-    "name": "Margaret Connor",
+  "black-butler-alexis-leon-midford": {
+    "name": "Alexis Leon Midford",
+    "aliases": []
+  },
+  "black-butler-alois-trancy": {
+    "name": "Alois Trancy",
+    "aliases": []
+  },
+  "black-butler-angela-blanc": {
+    "name": "Angela Blanc",
     "aliases": []
   },
   "black-butler-angelina-durless": {
     "name": "Angelina Durless",
     "aliases": []
   },
-  "black-butler-charles-grey": {
-    "name": "Charles Grey",
+  "black-butler-anne-drewanz": {
+    "name": "Anne Drewanz",
     "aliases": []
   },
-  "black-butler-lau": {
-    "name": "Lau",
+  "black-butler-arnold-trancy": {
+    "name": "Arnold Trancy",
     "aliases": []
   },
-  "black-butler-edward-midford": {
-    "name": "Edward Midford",
+  "black-butler-arthur": {
+    "name": "Arthur",
     "aliases": []
   },
-  "black-butler-frances-midford": {
-    "name": "Frances Midford",
+  "black-butler-arthur-randall": {
+    "name": "Arthur Randall",
     "aliases": []
   },
-  "black-butler-alexis-leon-midford": {
-    "name": "Alexis Leon Midford",
-    "aliases": []
-  },
-  "black-butler-paula": {
-    "name": "Paula",
-    "aliases": []
-  },
-  "black-butler-charles-phipps": {
-    "name": "Charles Phipps",
-    "aliases": []
-  },
-  "black-butler-queen-victoria": {
-    "name": "Queen Victoria",
-    "aliases": []
-  },
-  "black-butler-ryan-stoker": {
-    "name": "Ryan Stoker",
-    "aliases": []
-  },
-  "black-butler-tanaka": {
-    "name": "Tanaka",
-    "aliases": []
-  },
-  "black-butler-agni": {
-    "name": "Agni",
+  "black-butler-ash-landers": {
+    "name": "Ash Landers",
     "aliases": []
   },
   "black-butler-augusta": {
     "name": "Augusta",
     "aliases": []
   },
+  "black-butler-azzurro-vanel": {
+    "name": "Azzurro Vanel",
+    "aliases": []
+  },
+  "black-butler-baldroy": {
+    "name": "Baldroy",
+    "aliases": []
+  },
+  "black-butler-beast": {
+    "name": "Beast",
+    "aliases": []
+  },
+  "black-butler-bluewer-sister": {
+    "name": "Bluewer Sister",
+    "aliases": []
+  },
   "black-butler-briegel": {
     "name": "Briegel",
     "aliases": []
   },
-  "black-butler-john-brown": {
-    "name": "John Brown",
+  "black-butler-canterbury": {
+    "name": "Canterbury",
+    "aliases": []
+  },
+  "black-butler-carl-woodley": {
+    "name": "Carl Woodley",
+    "aliases": []
+  },
+  "black-butler-charles-grey": {
+    "name": "Charles Grey",
+    "aliases": []
+  },
+  "black-butler-charles-phipps": {
+    "name": "Charles Phipps",
+    "aliases": []
+  },
+  "black-butler-cheslock": {
+    "name": "Cheslock",
     "aliases": []
   },
   "black-butler-chlaus": {
     "name": "Chlaus",
     "aliases": []
   },
-  "black-butler-hilde-dickhaut": {
-    "name": "Hilde Dickhaut",
+  "black-butler-ciel-phantomhive": {
+    "name": "Ciel Phantomhive",
+    "aliases": []
+  },
+  "black-butler-claude-faustus": {
+    "name": "Claude Faustus",
+    "aliases": []
+  },
+  "black-butler-clayton": {
+    "name": "Clayton",
+    "aliases": []
+  },
+  "black-butler-dagger": {
+    "name": "Dagger",
+    "aliases": []
+  },
+  "black-butler-damian": {
+    "name": "Damian",
+    "aliases": []
+  },
+  "black-butler-derrick-arden": {
+    "name": "Derrick Arden",
     "aliases": []
   },
   "black-butler-diedrich": {
@@ -147,68 +123,112 @@
     "name": "Doll",
     "aliases": []
   },
-  "black-butler-anne-drewanz": {
-    "name": "Anne Drewanz",
+  "black-butler-drocell-cainz": {
+    "name": "Drocell Cainz",
     "aliases": []
   },
-  "black-butler-wolfram-gelzer": {
-    "name": "Wolfram Gelzer",
+  "black-butler-edgar-redmond": {
+    "name": "Edgar Redmond",
     "aliases": []
   },
-  "black-butler-heinrich": {
-    "name": "Heinrich",
+  "black-butler-edward-aberline": {
+    "name": "Edward Aberline",
     "aliases": []
   },
-  "black-butler-grete-hilbard": {
-    "name": "Grete Hilbard",
+  "black-butler-edward-midford": {
+    "name": "Edward Midford",
     "aliases": []
   },
-  "black-butler-nina-hopkins": {
-    "name": "Nina Hopkins",
+  "black-butler-edward-v-plantagenet": {
+    "name": "Edward V Plantagenet",
     "aliases": []
   },
-  "black-butler-ludger": {
-    "name": "Ludger",
+  "black-butler-elizabeth-midford": {
+    "name": "Elizabeth Midford",
     "aliases": []
   },
-  "black-butler-meg": {
-    "name": "Meg",
+  "black-butler-finnian": {
+    "name": "Finnian",
     "aliases": []
   },
-  "black-butler-rachel-phantomhive": {
-    "name": "Rachel Phantomhive",
-    "aliases": []
-  },
-  "black-butler-vincent-phantomhive": {
-    "name": "Vincent Phantomhive",
-    "aliases": []
-  },
-  "black-butler-reinald": {
-    "name": "Reinald",
-    "aliases": []
-  },
-  "black-butler-sascha": {
-    "name": "Sascha",
-    "aliases": []
-  },
-  "black-butler-sieglinde-sullivan": {
-    "name": "Sieglinde Sullivan",
-    "aliases": []
-  },
-  "black-butler-village-crone": {
-    "name": "Village Crone",
+  "black-butler-frances-midford": {
+    "name": "Frances Midford",
     "aliases": []
   },
   "black-butler-fred-abberline": {
     "name": "Fred Abberline",
     "aliases": []
   },
-  "black-butler-beast": {
-    "name": "Beast",
+  "black-butler-georg-von-siemens": {
+    "name": "Georg von Siemens",
     "aliases": []
   },
-  "black-butler-dagger": {
-    "name": "Dagger",
+  "black-butler-gregory-violet": {
+    "name": "Gregory Violet",
+    "aliases": []
+  },
+  "black-butler-grell-sutcliff": {
+    "name": "Grell Sutcliff",
+    "aliases": []
+  },
+  "black-butler-grete-hilbard": {
+    "name": "Grete Hilbard",
+    "aliases": []
+  },
+  "black-butler-grimsby-keane": {
+    "name": "Grimsby Keane",
+    "aliases": []
+  },
+  "black-butler-hannah-anafeloz": {
+    "name": "Hannah Anafeloz",
+    "aliases": []
+  },
+  "black-butler-harold-west": {
+    "name": "Harold West",
+    "aliases": []
+  },
+  "black-butler-heinrich": {
+    "name": "Heinrich",
+    "aliases": []
+  },
+  "black-butler-henry-barrymore": {
+    "name": "Henry Barrymore",
+    "aliases": []
+  },
+  "black-butler-herman-greenhill": {
+    "name": "Herman Greenhill",
+    "aliases": []
+  },
+  "black-butler-hilde-dickhaut": {
+    "name": "Hilde Dickhaut",
+    "aliases": []
+  },
+  "black-butler-irene-diaz": {
+    "name": "Irene Diaz",
+    "aliases": []
+  },
+  "black-butler-james": {
+    "name": "James",
+    "aliases": []
+  },
+  "black-butler-joanne-harcourt": {
+    "name": "Joanne Harcourt",
+    "aliases": []
+  },
+  "black-butler-johann-agares": {
+    "name": "Johann Agares",
+    "aliases": []
+  },
+  "black-butler-john-brown": {
+    "name": "John Brown",
+    "aliases": []
+  },
+  "black-butler-joker": {
+    "name": "Joker",
+    "aliases": []
+  },
+  "black-butler-julius-pittman": {
+    "name": "Julius Pittman",
     "aliases": []
   },
   "black-butler-jumbo": {
@@ -219,176 +239,140 @@
     "name": "Kelvin",
     "aliases": []
   },
-  "black-butler-peter": {
-    "name": "Peter",
+  "black-butler-koward": {
+    "name": "Koward",
     "aliases": []
   },
-  "black-butler-ran-mao": {
-    "name": "Ran-Mao",
-    "aliases": []
-  },
-  "black-butler-wendy": {
-    "name": "Wendy",
-    "aliases": []
-  },
-  "black-butler-arthur": {
-    "name": "Arthur",
-    "aliases": []
-  },
-  "black-butler-irene-diaz": {
-    "name": "Irene Diaz",
-    "aliases": []
-  },
-  "black-butler-grimsby-keane": {
-    "name": "Grimsby Keane",
-    "aliases": []
-  },
-  "black-butler-patrick-phelps": {
-    "name": "Patrick Phelps",
-    "aliases": []
-  },
-  "black-butler-georg-von-siemens": {
-    "name": "Georg von Siemens",
-    "aliases": []
-  },
-  "black-butler-carl-woodley": {
-    "name": "Carl Woodley",
-    "aliases": []
-  },
-  "black-butler-johann-agares": {
-    "name": "Johann Agares",
-    "aliases": []
-  },
-  "black-butler-derrick-arden": {
-    "name": "Derrick Arden",
+  "black-butler-lau": {
+    "name": "Lau",
     "aliases": []
   },
   "black-butler-lawrence-bluewer": {
     "name": "Lawrence Bluewer",
     "aliases": []
   },
-  "black-butler-bluewer-sister": {
-    "name": "Bluewer Sister",
+  "black-butler-ludger": {
+    "name": "Ludger",
     "aliases": []
   },
-  "black-butler-cheslock": {
-    "name": "Cheslock",
+  "black-butler-luka-macken": {
+    "name": "Luka Macken",
     "aliases": []
   },
-  "black-butler-clayton": {
-    "name": "Clayton",
-    "aliases": []
-  },
-  "black-butler-maurice-cole": {
-    "name": "Maurice Cole",
-    "aliases": []
-  },
-  "black-butler-herman-greenhill": {
-    "name": "Herman Greenhill",
-    "aliases": []
-  },
-  "black-butler-joanne-harcourt": {
-    "name": "Joanne Harcourt",
-    "aliases": []
-  },
-  "black-butler-koward": {
-    "name": "Koward",
-    "aliases": []
-  },
-  "black-butler-mcmillan": {
-    "name": "McMillan",
-    "aliases": []
-  },
-  "black-butler-julius-pittman": {
-    "name": "Julius Pittman",
-    "aliases": []
-  },
-  "black-butler-edgar-redmond": {
-    "name": "Edgar Redmond",
-    "aliases": []
-  },
-  "black-butler-gregory-violet": {
-    "name": "Gregory Violet",
-    "aliases": []
-  },
-  "black-butler-henry-barrymore": {
-    "name": "Henry Barrymore",
-    "aliases": []
-  },
-  "black-butler-angela-blanc": {
-    "name": "Angela Blanc",
-    "aliases": []
-  },
-  "black-butler-damian": {
-    "name": "Damian",
-    "aliases": []
-  },
-  "black-butler-james": {
-    "name": "James",
-    "aliases": []
-  },
-  "black-butler-mary-jane-kelly": {
-    "name": "Mary Jane Kelly",
-    "aliases": []
-  },
-  "black-butler-ash-landers": {
-    "name": "Ash Landers",
+  "black-butler-margaret-connor": {
+    "name": "Margaret Connor",
     "aliases": []
   },
   "black-butler-maria": {
     "name": "Maria",
     "aliases": []
   },
-  "black-butler-meena": {
-    "name": "Meena",
-    "aliases": []
-  },
-  "black-butler-o-farrell": {
-    "name": "O'Farrell",
-    "aliases": []
-  },
-  "black-butler-edward-v-plantagenet": {
-    "name": "Edward V Plantagenet",
-    "aliases": []
-  },
-  "black-butler-pluto": {
-    "name": "Pluto",
-    "aliases": []
-  },
-  "black-butler-arthur-randall": {
-    "name": "Arthur Randall",
-    "aliases": []
-  },
-  "black-butler-richard": {
-    "name": "Richard",
+  "black-butler-mary-jane-kelly": {
+    "name": "Mary Jane Kelly",
     "aliases": []
   },
   "black-butler-mathilda-simmons": {
     "name": "Mathilda Simmons",
     "aliases": []
   },
-  "black-butler-azzurro-vanel": {
-    "name": "Azzurro Vanel",
+  "black-butler-maurice-cole": {
+    "name": "Maurice Cole",
     "aliases": []
   },
-  "black-butler-harold-west": {
-    "name": "Harold West",
+  "black-butler-mcmillan": {
+    "name": "McMillan",
     "aliases": []
   },
-  "black-butler-edward-aberline": {
-    "name": "Edward Aberline",
+  "black-butler-meena": {
+    "name": "Meena",
     "aliases": []
   },
-  "black-butler-hannah-anafeloz": {
-    "name": "Hannah Anafeloz",
+  "black-butler-meg": {
+    "name": "Meg",
     "aliases": []
   },
-  "black-butler-canterbury": {
-    "name": "Canterbury",
+  "black-butler-mey-rin": {
+    "name": "Mey-Rin",
     "aliases": []
   },
-  "black-butler-luka-macken": {
-    "name": "Luka Macken",
+  "black-butler-nina-hopkins": {
+    "name": "Nina Hopkins",
+    "aliases": []
+  },
+  "black-butler-o-farrell": {
+    "name": "O'Farrell",
+    "aliases": []
+  },
+  "black-butler-patrick-phelps": {
+    "name": "Patrick Phelps",
+    "aliases": []
+  },
+  "black-butler-paula": {
+    "name": "Paula",
+    "aliases": []
+  },
+  "black-butler-peter": {
+    "name": "Peter",
+    "aliases": []
+  },
+  "black-butler-pluto": {
+    "name": "Pluto",
+    "aliases": []
+  },
+  "black-butler-queen-victoria": {
+    "name": "Queen Victoria",
+    "aliases": []
+  },
+  "black-butler-rachel-phantomhive": {
+    "name": "Rachel Phantomhive",
+    "aliases": []
+  },
+  "black-butler-ran-mao": {
+    "name": "Ran-Mao",
+    "aliases": []
+  },
+  "black-butler-reinald": {
+    "name": "Reinald",
+    "aliases": []
+  },
+  "black-butler-richard": {
+    "name": "Richard",
+    "aliases": []
+  },
+  "black-butler-ronald-knox": {
+    "name": "Ronald Knox",
+    "aliases": []
+  },
+  "black-butler-ryan-stoker": {
+    "name": "Ryan Stoker",
+    "aliases": []
+  },
+  "black-butler-sascha": {
+    "name": "Sascha",
+    "aliases": []
+  },
+  "black-butler-sebastian-michaelis": {
+    "name": "Sebastian Michaelis",
+    "aliases": []
+  },
+  "black-butler-sieglinde-sullivan": {
+    "name": "Sieglinde Sullivan",
+    "aliases": []
+  },
+  "black-butler-snake": {
+    "name": "Snake",
+    "aliases": []
+  },
+  "black-butler-soma-asman-kadar": {
+    "name": "Soma Asman Kadar",
+    "aliases": []
+  },
+  "black-butler-tanaka": {
+    "name": "Tanaka",
+    "aliases": []
+  },
+  "black-butler-thomas-wallis": {
+    "name": "Thomas Wallis",
     "aliases": []
   },
   "black-butler-thompson": {
@@ -399,12 +383,28 @@
     "name": "Timber",
     "aliases": []
   },
-  "black-butler-thomas-wallis": {
-    "name": "Thomas Wallis",
+  "black-butler-undertaker": {
+    "name": "Undertaker",
     "aliases": []
   },
-  "black-butler-arnold-trancy": {
-    "name": "Arnold Trancy",
+  "black-butler-village-crone": {
+    "name": "Village Crone",
+    "aliases": []
+  },
+  "black-butler-vincent-phantomhive": {
+    "name": "Vincent Phantomhive",
+    "aliases": []
+  },
+  "black-butler-wendy": {
+    "name": "Wendy",
+    "aliases": []
+  },
+  "black-butler-william-t-spears": {
+    "name": "William T. Spears",
+    "aliases": []
+  },
+  "black-butler-wolfram-gelzer": {
+    "name": "Wolfram Gelzer",
     "aliases": []
   }
 }

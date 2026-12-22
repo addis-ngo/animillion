@@ -1,82 +1,4 @@
 {
-  "saitama": {
-    "name": "Saitama",
-    "aliases": []
-  },
-  "genos": {
-    "name": "Genos",
-    "aliases": []
-  },
-  "garou": {
-    "name": "Garou",
-    "aliases": [
-      "Garo"
-    ]
-  },
-  "tatsumaki": {
-    "name": "Tatsumaki",
-    "aliases": [
-      "Terrible Tornado"
-    ]
-  },
-  "king": {
-    "name": "King",
-    "aliases": []
-  },
-  "fubuki": {
-    "name": "Fubuki",
-    "aliases": [
-      "Hellish Blizzard"
-    ]
-  },
-  "mumen-rider": {
-    "name": "Mumen Rider",
-    "aliases": [
-      "Rider Mumen",
-      "Mumen",
-      "Rider"
-    ]
-  },
-  "speed-o-sound-sonic": {
-    "name": "Speed-o'-Sound Sonic",
-    "aliases": [
-      "Sonic",
-      "Sonic Speed-o'-Sound",
-      "Speed-o'-Sound"
-    ]
-  },
-  "stinger": {
-    "name": "Stinger",
-    "aliases": []
-  },
-  "lightning-max": {
-    "name": "Lightning Max",
-    "aliases": [
-      "Max Lightning",
-      "Lightning",
-      "Max"
-    ]
-  },
-  "one-punch-man-metal-bat": {
-    "name": "Metal Bat",
-    "aliases": []
-  },
-  "one-punch-man-puri-puri-prisoner": {
-    "name": "Puri-Puri Prisoner",
-    "aliases": []
-  },
-  "one-punch-man-bang": {
-    "name": "Bang",
-    "aliases": []
-  },
-  "one-punch-man-zombieman": {
-    "name": "Zombieman",
-    "aliases": []
-  },
-  "one-punch-man-boros": {
-    "name": "Boros",
-    "aliases": []
-  },
   "one-punch-man-amahare": {
     "name": "Amahare",
     "aliases": []
@@ -99,6 +21,10 @@
   },
   "one-punch-man-bakuzan": {
     "name": "Bakuzan",
+    "aliases": []
+  },
+  "one-punch-man-bang": {
+    "name": "Bang",
     "aliases": []
   },
   "one-punch-man-bearded-worker": {
@@ -127,6 +53,10 @@
   },
   "one-punch-man-bomb": {
     "name": "Bomb",
+    "aliases": []
+  },
+  "one-punch-man-boros": {
+    "name": "Boros",
     "aliases": []
   },
   "one-punch-man-butterfly-dx": {
@@ -209,12 +139,28 @@
     "name": "Frank",
     "aliases": []
   },
+  "fubuki": {
+    "name": "Fubuki",
+    "aliases": [
+      "Hellish Blizzard"
+    ]
+  },
   "one-punch-man-gale-wind": {
     "name": "Gale Wind",
     "aliases": []
   },
+  "garou": {
+    "name": "Garou",
+    "aliases": [
+      "Garo"
+    ]
+  },
   "one-punch-man-gatlin": {
     "name": "Gatlin",
+    "aliases": []
+  },
+  "genos": {
+    "name": "Genos",
     "aliases": []
   },
   "one-punch-man-geryuganshoop": {
@@ -301,6 +247,10 @@
     "name": "Kamakyuri",
     "aliases": []
   },
+  "king": {
+    "name": "King",
+    "aliases": []
+  },
   "one-punch-man-kombu-infinity": {
     "name": "Kombu Infinity",
     "aliases": []
@@ -316,6 +266,14 @@
   "one-punch-man-lightning-genji": {
     "name": "Lightning Genji",
     "aliases": []
+  },
+  "lightning-max": {
+    "name": "Lightning Max",
+    "aliases": [
+      "Lightning",
+      "Max",
+      "Max Lightning"
+    ]
   },
   "one-punch-man-lily": {
     "name": "Lily",
@@ -345,6 +303,10 @@
     "name": "Mentai",
     "aliases": []
   },
+  "one-punch-man-metal-bat": {
+    "name": "Metal Bat",
+    "aliases": []
+  },
   "one-punch-man-mohican": {
     "name": "Mohican",
     "aliases": []
@@ -356,6 +318,14 @@
   "one-punch-man-mountain-ape": {
     "name": "Mountain Ape",
     "aliases": []
+  },
+  "mumen-rider": {
+    "name": "Mumen Rider",
+    "aliases": [
+      "Mumen",
+      "Rider",
+      "Rider Mumen"
+    ]
   },
   "one-punch-man-narinki": {
     "name": "Narinki",
@@ -381,12 +351,20 @@
     "name": "Pineapple",
     "aliases": []
   },
+  "one-punch-man-puri-puri-prisoner": {
+    "name": "Puri-Puri Prisoner",
+    "aliases": []
+  },
   "one-punch-man-rhino-wrestler": {
     "name": "Rhino Wrestler",
     "aliases": []
   },
   "one-punch-man-rosie": {
     "name": "Rosie",
+    "aliases": []
+  },
+  "saitama": {
+    "name": "Saitama",
     "aliases": []
   },
   "one-punch-man-sekingar": {
@@ -429,12 +407,24 @@
     "name": "Sour Face",
     "aliases": []
   },
+  "speed-o-sound-sonic": {
+    "name": "Speed-o'-Sound Sonic",
+    "aliases": [
+      "Sonic",
+      "Sonic Speed-o'-Sound",
+      "Speed-o'-Sound"
+    ]
+  },
   "one-punch-man-split-chinned-kid": {
     "name": "Split-Chinned Kid",
     "aliases": []
   },
   "one-punch-man-spring-mustachio": {
     "name": "Spring Mustachio",
+    "aliases": []
+  },
+  "stinger": {
+    "name": "Stinger",
     "aliases": []
   },
   "one-punch-man-subterranean-king": {
@@ -489,6 +479,12 @@
     "name": "Tareo",
     "aliases": []
   },
+  "tatsumaki": {
+    "name": "Tatsumaki",
+    "aliases": [
+      "Terrible Tornado"
+    ]
+  },
   "one-punch-man-tongue-stretcher": {
     "name": "Tongue Stretcher",
     "aliases": []
@@ -527,6 +523,10 @@
   },
   "one-punch-man-zenko": {
     "name": "Zenko",
+    "aliases": []
+  },
+  "one-punch-man-zombieman": {
+    "name": "Zombieman",
     "aliases": []
   }
 }

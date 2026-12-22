@@ -1,116 +1,4 @@
 {
-  "inuyasha-character": {
-    "name": "Inuyasha",
-    "aliases": []
-  },
-  "kagome-higurashi": {
-    "name": "Kagome Higurashi",
-    "aliases": [
-      "Higurashi Kagome",
-      "Kagome",
-      "Higurashi"
-    ]
-  },
-  "sesshomaru": {
-    "name": "Sesshomaru",
-    "aliases": []
-  },
-  "kikyo": {
-    "name": "Kikyo",
-    "aliases": []
-  },
-  "sango": {
-    "name": "Sango",
-    "aliases": []
-  },
-  "miroku": {
-    "name": "Miroku",
-    "aliases": []
-  },
-  "shippo": {
-    "name": "Shippo",
-    "aliases": []
-  },
-  "naraku": {
-    "name": "Naraku",
-    "aliases": []
-  },
-  "jaken": {
-    "name": "Jaken",
-    "aliases": []
-  },
-  "myoga": {
-    "name": "Myoga",
-    "aliases": []
-  },
-  "inuyasha-kagura": {
-    "name": "Kagura",
-    "aliases": []
-  },
-  "inuyasha-sesshoumaru": {
-    "name": "Sesshoumaru",
-    "aliases": []
-  },
-  "inuyasha-shion": {
-    "name": "Shion",
-    "aliases": []
-  },
-  "inuyasha-mizuki": {
-    "name": "Mizuki",
-    "aliases": []
-  },
-  "inuyasha-hana": {
-    "name": "Hana",
-    "aliases": []
-  },
-  "inuyasha-kikyou": {
-    "name": "Kikyou",
-    "aliases": []
-  },
-  "inuyasha-kohaku": {
-    "name": "Kohaku",
-    "aliases": []
-  },
-  "inuyasha-botan": {
-    "name": "Botan",
-    "aliases": []
-  },
-  "inuyasha-rin": {
-    "name": "Rin",
-    "aliases": []
-  },
-  "inuyasha-saya": {
-    "name": "Saya",
-    "aliases": []
-  },
-  "inuyasha-chiyo": {
-    "name": "Chiyo",
-    "aliases": []
-  },
-  "inuyasha-eri": {
-    "name": "Eri",
-    "aliases": []
-  },
-  "inuyasha-kouga": {
-    "name": "Kouga",
-    "aliases": []
-  },
-  "inuyasha-shippou": {
-    "name": "Shippou",
-    "aliases": []
-  },
-  "inuyasha-kirara": {
-    "name": "Kirara",
-    "aliases": []
-  },
-  "inuyasha-yuki": {
-    "name": "Yuki",
-    "aliases": []
-  },
-  "inuyasha-kanade": {
-    "name": "Kanade",
-    "aliases": []
-  },
   "inuyasha-abi": {
     "name": "Abi",
     "aliases": []
@@ -147,6 +35,10 @@
     "name": "Bone Demon",
     "aliases": []
   },
+  "inuyasha-botan": {
+    "name": "Botan",
+    "aliases": []
+  },
   "inuyasha-buddhist-priest-mushin": {
     "name": "Buddhist Priest Mushin",
     "aliases": []
@@ -175,6 +67,10 @@
     "name": "Chief of Hajiri Village",
     "aliases": []
   },
+  "inuyasha-chiyo": {
+    "name": "Chiyo",
+    "aliases": []
+  },
   "inuyasha-chokyukai": {
     "name": "Chokyukai",
     "aliases": []
@@ -193,6 +89,10 @@
   },
   "inuyasha-entei": {
     "name": "Entei",
+    "aliases": []
+  },
+  "inuyasha-eri": {
+    "name": "Eri",
     "aliases": []
   },
   "inuyasha-gakusanjin": {
@@ -287,6 +187,10 @@
     "name": "Hakushin",
     "aliases": []
   },
+  "inuyasha-hana": {
+    "name": "Hana",
+    "aliases": []
+  },
   "inuyasha-hari": {
     "name": "Hari",
     "aliases": []
@@ -343,6 +247,10 @@
     "name": "Inu no Taishou",
     "aliases": []
   },
+  "inuyasha-character": {
+    "name": "Inuyasha",
+    "aliases": []
+  },
   "inuyasha-ipoh": {
     "name": "Ipoh",
     "aliases": []
@@ -353,6 +261,10 @@
   },
   "inuyasha-izumo": {
     "name": "Izumo",
+    "aliases": []
+  },
+  "jaken": {
+    "name": "Jaken",
     "aliases": []
   },
   "inuyasha-jakotsu": {
@@ -387,6 +299,18 @@
     "name": "Kagewaki Hitomi",
     "aliases": []
   },
+  "kagome-higurashi": {
+    "name": "Kagome Higurashi",
+    "aliases": [
+      "Higurashi",
+      "Higurashi Kagome",
+      "Kagome"
+    ]
+  },
+  "inuyasha-kagura": {
+    "name": "Kagura",
+    "aliases": []
+  },
   "inuyasha-kaguya": {
     "name": "Kaguya",
     "aliases": []
@@ -397,6 +321,10 @@
   },
   "inuyasha-kaijinbo": {
     "name": "Kaijinbo",
+    "aliases": []
+  },
+  "inuyasha-kanade": {
+    "name": "Kanade",
     "aliases": []
   },
   "inuyasha-kanna": {
@@ -427,8 +355,20 @@
     "name": "Ken",
     "aliases": []
   },
+  "kikyo": {
+    "name": "Kikyo",
+    "aliases": []
+  },
+  "inuyasha-kikyou": {
+    "name": "Kikyou",
+    "aliases": []
+  },
   "inuyasha-kinka": {
     "name": "Kinka",
+    "aliases": []
+  },
+  "inuyasha-kirara": {
+    "name": "Kirara",
     "aliases": []
   },
   "inuyasha-kisuke": {
@@ -439,12 +379,20 @@
     "name": "Kochou",
     "aliases": []
   },
+  "inuyasha-kohaku": {
+    "name": "Kohaku",
+    "aliases": []
+  },
   "inuyasha-koharu": {
     "name": "Koharu",
     "aliases": []
   },
   "inuyasha-kokichi": {
     "name": "Kokichi",
+    "aliases": []
+  },
+  "inuyasha-kouga": {
+    "name": "Kouga",
     "aliases": []
   },
   "inuyasha-koume": {
@@ -535,8 +483,16 @@
     "name": "Mimisenri",
     "aliases": []
   },
+  "miroku": {
+    "name": "Miroku",
+    "aliases": []
+  },
   "inuyasha-mistress-centipede": {
     "name": "Mistress Centipede",
+    "aliases": []
+  },
+  "inuyasha-mizuki": {
+    "name": "Mizuki",
     "aliases": []
   },
   "inuyasha-moegi": {
@@ -575,12 +531,20 @@
     "name": "Musou",
     "aliases": []
   },
+  "myoga": {
+    "name": "Myoga",
+    "aliases": []
+  },
   "inuyasha-myouga": {
     "name": "Myouga",
     "aliases": []
   },
   "inuyasha-nagasaki-hitomi": {
     "name": "Nagasaki Hitomi",
+    "aliases": []
+  },
+  "naraku": {
+    "name": "Naraku",
     "aliases": []
   },
   "inuyasha-nazuna": {
@@ -647,6 +611,10 @@
     "name": "Rikichi",
     "aliases": []
   },
+  "inuyasha-rin": {
+    "name": "Rin",
+    "aliases": []
+  },
   "inuyasha-roku": {
     "name": "Roku",
     "aliases": []
@@ -683,6 +651,10 @@
     "name": "Salamander",
     "aliases": []
   },
+  "sango": {
+    "name": "Sango",
+    "aliases": []
+  },
   "inuyasha-sanpou": {
     "name": "Sanpou",
     "aliases": []
@@ -701,6 +673,10 @@
   },
   "inuyasha-satsuki": {
     "name": "Satsuki",
+    "aliases": []
+  },
+  "inuyasha-saya": {
+    "name": "Saya",
     "aliases": []
   },
   "inuyasha-sayo": {
@@ -735,6 +711,14 @@
     "name": "Serina",
     "aliases": []
   },
+  "sesshomaru": {
+    "name": "Sesshomaru",
+    "aliases": []
+  },
+  "inuyasha-sesshoumaru": {
+    "name": "Sesshoumaru",
+    "aliases": []
+  },
   "inuyasha-seukichi": {
     "name": "Seukichi",
     "aliases": []
@@ -763,8 +747,20 @@
     "name": "Shintarou",
     "aliases": []
   },
+  "inuyasha-shion": {
+    "name": "Shion",
+    "aliases": []
+  },
   "inuyasha-shiori": {
     "name": "Shiori",
+    "aliases": []
+  },
+  "shippo": {
+    "name": "Shippo",
+    "aliases": []
+  },
+  "inuyasha-shippou": {
+    "name": "Shippou",
     "aliases": []
   },
   "inuyasha-shishinki": {
@@ -929,6 +925,10 @@
   },
   "inuyasha-yuka": {
     "name": "Yuka",
+    "aliases": []
+  },
+  "inuyasha-yuki": {
+    "name": "Yuki",
     "aliases": []
   },
   "inuyasha-yuki-onna": {

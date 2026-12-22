@@ -1,70 +1,6 @@
 {
-  "maomao": {
-    "name": "Maomao",
-    "aliases": []
-  },
-  "jinshi": {
-    "name": "Jinshi",
-    "aliases": []
-  },
-  "gaoshun": {
-    "name": "Gaoshun",
-    "aliases": []
-  },
-  "gyokuyou": {
-    "name": "Gyokuyou",
-    "aliases": []
-  },
-  "lihua": {
-    "name": "Lihua",
-    "aliases": []
-  },
-  "xiaolan": {
-    "name": "Xiaolan",
-    "aliases": []
-  },
-  "lakan": {
-    "name": "Lakan",
-    "aliases": []
-  },
-  "luomen": {
-    "name": "Luomen",
-    "aliases": []
-  },
   "ah-duo": {
     "name": "Ah-Duo",
-    "aliases": []
-  },
-  "yinghua": {
-    "name": "Yinghua",
-    "aliases": []
-  },
-  "the-apothecary-diaries-jin": {
-    "name": "Jin",
-    "aliases": []
-  },
-  "the-apothecary-diaries-shin": {
-    "name": "Shin",
-    "aliases": []
-  },
-  "the-apothecary-diaries-ukyou": {
-    "name": "Ukyou",
-    "aliases": []
-  },
-  "the-apothecary-diaries-loulan": {
-    "name": "Loulan",
-    "aliases": []
-  },
-  "the-apothecary-diaries-meimei": {
-    "name": "Meimei",
-    "aliases": []
-  },
-  "the-apothecary-diaries-shisui": {
-    "name": "Shisui",
-    "aliases": []
-  },
-  "the-apothecary-diaries-koku-u": {
-    "name": "Koku-u",
     "aliases": []
   },
   "the-apothecary-diaries-ailan": {
@@ -115,12 +51,20 @@
     "name": "Fuyou",
     "aliases": []
   },
+  "gaoshun": {
+    "name": "Gaoshun",
+    "aliases": []
+  },
   "the-apothecary-diaries-guen": {
     "name": "Guen",
     "aliases": []
   },
   "the-apothecary-diaries-guiyuan": {
     "name": "Guiyuan",
+    "aliases": []
+  },
+  "gyokuyou": {
+    "name": "Gyokuyou",
     "aliases": []
   },
   "the-apothecary-diaries-haku-u": {
@@ -131,12 +75,24 @@
     "name": "Hongniang",
     "aliases": []
   },
+  "the-apothecary-diaries-jin": {
+    "name": "Jin",
+    "aliases": []
+  },
+  "jinshi": {
+    "name": "Jinshi",
+    "aliases": []
+  },
   "the-apothecary-diaries-joka": {
     "name": "Joka",
     "aliases": []
   },
   "the-apothecary-diaries-kanan": {
     "name": "Kanan",
+    "aliases": []
+  },
+  "the-apothecary-diaries-koku-u": {
+    "name": "Koku-u",
     "aliases": []
   },
   "the-apothecary-diaries-kounen": {
@@ -151,12 +107,20 @@
     "name": "Lahan Kan",
     "aliases": []
   },
+  "lakan": {
+    "name": "Lakan",
+    "aliases": []
+  },
   "the-apothecary-diaries-lakan-kan": {
     "name": "Lakan Kan",
     "aliases": []
   },
   "the-apothecary-diaries-lihaku": {
     "name": "Lihaku",
+    "aliases": []
+  },
+  "lihua": {
+    "name": "Lihua",
     "aliases": []
   },
   "the-apothecary-diaries-lingli": {
@@ -171,8 +135,24 @@
     "name": "Loen",
     "aliases": []
   },
+  "the-apothecary-diaries-loulan": {
+    "name": "Loulan",
+    "aliases": []
+  },
+  "luomen": {
+    "name": "Luomen",
+    "aliases": []
+  },
   "the-apothecary-diaries-madam": {
     "name": "Madam",
+    "aliases": []
+  },
+  "maomao": {
+    "name": "Maomao",
+    "aliases": []
+  },
+  "the-apothecary-diaries-meimei": {
+    "name": "Meimei",
     "aliases": []
   },
   "the-apothecary-diaries-old-eunuch": {
@@ -207,8 +187,16 @@
     "name": "Shenmei",
     "aliases": []
   },
+  "the-apothecary-diaries-shin": {
+    "name": "Shin",
+    "aliases": []
+  },
   "the-apothecary-diaries-shishou": {
     "name": "Shishou",
+    "aliases": []
+  },
+  "the-apothecary-diaries-shisui": {
+    "name": "Shisui",
     "aliases": []
   },
   "the-apothecary-diaries-son": {
@@ -233,6 +221,18 @@
   },
   "the-apothecary-diaries-tzu": {
     "name": "Tzu",
+    "aliases": []
+  },
+  "the-apothecary-diaries-ukyou": {
+    "name": "Ukyou",
+    "aliases": []
+  },
+  "xiaolan": {
+    "name": "Xiaolan",
+    "aliases": []
+  },
+  "yinghua": {
+    "name": "Yinghua",
     "aliases": []
   },
   "the-apothecary-diaries-you": {

@@ -1,120 +1,4 @@
 {
-  "seven-deadly-sins-meliodas": {
-    "name": "Meliodas",
-    "aliases": []
-  },
-  "seven-deadly-sins-elizabeth-liones": {
-    "name": "Elizabeth Liones",
-    "aliases": []
-  },
-  "seven-deadly-sins-hawk": {
-    "name": "Hawk",
-    "aliases": []
-  },
-  "seven-deadly-sins-diane": {
-    "name": "Diane",
-    "aliases": []
-  },
-  "seven-deadly-sins-ban": {
-    "name": "Ban",
-    "aliases": []
-  },
-  "seven-deadly-sins-king": {
-    "name": "King",
-    "aliases": []
-  },
-  "seven-deadly-sins-gowther": {
-    "name": "Gowther",
-    "aliases": []
-  },
-  "seven-deadly-sins-merlin": {
-    "name": "Merlin",
-    "aliases": []
-  },
-  "seven-deadly-sins-escanor": {
-    "name": "Escanor",
-    "aliases": []
-  },
-  "seven-deadly-sins-elaine": {
-    "name": "Elaine",
-    "aliases": []
-  },
-  "seven-deadly-sins-gilthunder": {
-    "name": "Gilthunder",
-    "aliases": []
-  },
-  "seven-deadly-sins-howzer": {
-    "name": "Howzer",
-    "aliases": []
-  },
-  "seven-deadly-sins-guila": {
-    "name": "Guila",
-    "aliases": []
-  },
-  "seven-deadly-sins-jericho": {
-    "name": "Jericho",
-    "aliases": []
-  },
-  "seven-deadly-sins-hendrickson": {
-    "name": "Hendrickson",
-    "aliases": []
-  },
-  "seven-deadly-sins-dreyfus": {
-    "name": "Dreyfus",
-    "aliases": []
-  },
-  "seven-deadly-sins-arthur-pendragon": {
-    "name": "Arthur Pendragon",
-    "aliases": []
-  },
-  "seven-deadly-sins-zeldris": {
-    "name": "Zeldris",
-    "aliases": []
-  },
-  "seven-deadly-sins-estarossa": {
-    "name": "Estarossa",
-    "aliases": []
-  },
-  "seven-deadly-sins-mael": {
-    "name": "Mael",
-    "aliases": []
-  },
-  "seven-deadly-sins-gloxinia": {
-    "name": "Gloxinia",
-    "aliases": []
-  },
-  "seven-deadly-sins-drole": {
-    "name": "Drole",
-    "aliases": []
-  },
-  "seven-deadly-sins-fraudrin": {
-    "name": "Fraudrin",
-    "aliases": []
-  },
-  "seven-deadly-sins-monspeet": {
-    "name": "Monspeet",
-    "aliases": []
-  },
-  "seven-deadly-sins-derieri": {
-    "name": "Derieri",
-    "aliases": []
-  },
-  "seven-deadly-sins-galans": {
-    "name": "Galans",
-    "aliases": []
-  },
-  "seven-deadly-sins-grayroad": {
-    "name": "Grayroad",
-    "aliases": []
-  },
-  "seven-deadly-sins-simon": {
-    "name": "Simon",
-    "aliases": []
-  },
-  "seven-deadly-sins-nanashi": {
-    "name": "Nanashi",
-    "aliases": []
-  },
   "seven-deadly-sins-alioni": {
     "name": "Alioni",
     "aliases": []
@@ -135,8 +19,16 @@
     "name": "Arden",
     "aliases": []
   },
+  "seven-deadly-sins-arthur-pendragon": {
+    "name": "Arthur Pendragon",
+    "aliases": []
+  },
   "seven-deadly-sins-aterra": {
     "name": "Aterra",
+    "aliases": []
+  },
+  "seven-deadly-sins-ban": {
+    "name": "Ban",
     "aliases": []
   },
   "seven-deadly-sins-bandit": {
@@ -235,8 +127,16 @@
     "name": "Denzel Liones",
     "aliases": []
   },
+  "seven-deadly-sins-derieri": {
+    "name": "Derieri",
+    "aliases": []
+  },
   "seven-deadly-sins-derocchio": {
     "name": "Derocchio",
+    "aliases": []
+  },
+  "seven-deadly-sins-diane": {
+    "name": "Diane",
     "aliases": []
   },
   "seven-deadly-sins-diodra": {
@@ -259,6 +159,14 @@
     "name": "Doronach",
     "aliases": []
   },
+  "seven-deadly-sins-dreyfus": {
+    "name": "Dreyfus",
+    "aliases": []
+  },
+  "seven-deadly-sins-drole": {
+    "name": "Drole",
+    "aliases": []
+  },
   "seven-deadly-sins-dumbelbas": {
     "name": "Dumbelbas",
     "aliases": []
@@ -267,12 +175,20 @@
     "name": "Edlin",
     "aliases": []
   },
+  "seven-deadly-sins-elaine": {
+    "name": "Elaine",
+    "aliases": []
+  },
   "seven-deadly-sins-elder-gowther": {
     "name": "Elder Gowther",
     "aliases": []
   },
   "seven-deadly-sins-elgin": {
     "name": "Elgin",
+    "aliases": []
+  },
+  "seven-deadly-sins-elizabeth-liones": {
+    "name": "Elizabeth Liones",
     "aliases": []
   },
   "seven-deadly-sins-ellatte": {
@@ -291,12 +207,24 @@
     "name": "Ende",
     "aliases": []
   },
+  "seven-deadly-sins-escanor": {
+    "name": "Escanor",
+    "aliases": []
+  },
   "seven-deadly-sins-estaro": {
     "name": "Estaro",
     "aliases": []
   },
+  "seven-deadly-sins-estarossa": {
+    "name": "Estarossa",
+    "aliases": []
+  },
   "seven-deadly-sins-fiddich": {
     "name": "Fiddich",
+    "aliases": []
+  },
+  "seven-deadly-sins-fraudrin": {
+    "name": "Fraudrin",
     "aliases": []
   },
   "seven-deadly-sins-friesia": {
@@ -309,6 +237,10 @@
   },
   "seven-deadly-sins-galand": {
     "name": "Galand",
+    "aliases": []
+  },
+  "seven-deadly-sins-galans": {
+    "name": "Galans",
     "aliases": []
   },
   "seven-deadly-sins-ganon": {
@@ -331,8 +263,16 @@
     "name": "Gilfrost",
     "aliases": []
   },
+  "seven-deadly-sins-gilthunder": {
+    "name": "Gilthunder",
+    "aliases": []
+  },
   "seven-deadly-sins-glenesk": {
     "name": "Glenesk",
+    "aliases": []
+  },
+  "seven-deadly-sins-gloxinia": {
+    "name": "Gloxinia",
     "aliases": []
   },
   "seven-deadly-sins-goddess-clan-member": {
@@ -343,8 +283,20 @@
     "name": "Golgius",
     "aliases": []
   },
+  "seven-deadly-sins-gowther": {
+    "name": "Gowther",
+    "aliases": []
+  },
+  "seven-deadly-sins-grayroad": {
+    "name": "Grayroad",
+    "aliases": []
+  },
   "seven-deadly-sins-griamore": {
     "name": "Griamore",
+    "aliases": []
+  },
+  "seven-deadly-sins-guila": {
+    "name": "Guila",
     "aliases": []
   },
   "seven-deadly-sins-guinevere": {
@@ -355,12 +307,24 @@
     "name": "Gustaf",
     "aliases": []
   },
+  "seven-deadly-sins-hawk": {
+    "name": "Hawk",
+    "aliases": []
+  },
   "seven-deadly-sins-hawk-mama": {
     "name": "Hawk Mama",
     "aliases": []
   },
   "seven-deadly-sins-helbram": {
     "name": "Helbram",
+    "aliases": []
+  },
+  "seven-deadly-sins-hendrickson": {
+    "name": "Hendrickson",
+    "aliases": []
+  },
+  "seven-deadly-sins-howzer": {
+    "name": "Howzer",
     "aliases": []
   },
   "seven-deadly-sins-hugo": {
@@ -391,6 +355,10 @@
     "name": "Jenna",
     "aliases": []
   },
+  "seven-deadly-sins-jericho": {
+    "name": "Jericho",
+    "aliases": []
+  },
   "seven-deadly-sins-jigumo": {
     "name": "Jigumo",
     "aliases": []
@@ -409,6 +377,10 @@
   },
   "seven-deadly-sins-kilbeggan": {
     "name": "Kilbeggan",
+    "aliases": []
+  },
+  "seven-deadly-sins-king": {
+    "name": "King",
     "aliases": []
   },
   "seven-deadly-sins-lancelot": {
@@ -431,6 +403,10 @@
     "name": "Macduff",
     "aliases": []
   },
+  "seven-deadly-sins-mael": {
+    "name": "Mael",
+    "aliases": []
+  },
   "seven-deadly-sins-margaret-liones": {
     "name": "Margaret Liones",
     "aliases": []
@@ -451,8 +427,24 @@
     "name": "Melascula",
     "aliases": []
   },
+  "seven-deadly-sins-meliodas": {
+    "name": "Meliodas",
+    "aliases": []
+  },
+  "seven-deadly-sins-merlin": {
+    "name": "Merlin",
+    "aliases": []
+  },
+  "seven-deadly-sins-monspeet": {
+    "name": "Monspeet",
+    "aliases": []
+  },
   "seven-deadly-sins-mortlach": {
     "name": "Mortlach",
+    "aliases": []
+  },
+  "seven-deadly-sins-nanashi": {
+    "name": "Nanashi",
     "aliases": []
   },
   "seven-deadly-sins-nasiens": {
@@ -513,6 +505,10 @@
   },
   "seven-deadly-sins-sennett": {
     "name": "Sennett",
+    "aliases": []
+  },
+  "seven-deadly-sins-simon": {
+    "name": "Simon",
     "aliases": []
   },
   "seven-deadly-sins-sin": {
@@ -617,6 +613,10 @@
   },
   "seven-deadly-sins-zeal": {
     "name": "Zeal",
+    "aliases": []
+  },
+  "seven-deadly-sins-zeldris": {
+    "name": "Zeldris",
     "aliases": []
   },
   "seven-deadly-sins-zhivago": {

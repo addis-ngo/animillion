@@ -1,38 +1,10 @@
 {
-  "terror-in-resonance-twelve": {
-    "name": "Twelve",
-    "aliases": []
-  },
-  "terror-in-resonance-nine": {
-    "name": "Nine",
-    "aliases": []
-  },
-  "terror-in-resonance-kenjirou-shibazaki": {
-    "name": "Kenjirou Shibazaki",
-    "aliases": []
-  },
-  "terror-in-resonance-lisa-mishima": {
-    "name": "Lisa Mishima",
-    "aliases": []
-  },
-  "terror-in-resonance-souta-aoki": {
-    "name": "Souta Aoki",
-    "aliases": []
-  },
   "terror-in-resonance-clarence": {
     "name": "Clarence",
     "aliases": []
   },
-  "terror-in-resonance-yoshiharu-ebisuno": {
-    "name": "Yoshiharu Ebisuno",
-    "aliases": []
-  },
   "terror-in-resonance-five": {
     "name": "Five",
-    "aliases": []
-  },
-  "terror-in-resonance-ichirou-fujikawa": {
-    "name": "Ichirou Fujikawa",
     "aliases": []
   },
   "terror-in-resonance-fukuda": {
@@ -47,12 +19,24 @@
     "name": "Hamura",
     "aliases": []
   },
+  "terror-in-resonance-haruka-shibazaki": {
+    "name": "Haruka Shibazaki",
+    "aliases": []
+  },
+  "terror-in-resonance-ichirou-fujikawa": {
+    "name": "Ichirou Fujikawa",
+    "aliases": []
+  },
   "terror-in-resonance-katou": {
     "name": "Katou",
     "aliases": []
   },
   "terror-in-resonance-kawai": {
     "name": "Kawai",
+    "aliases": []
+  },
+  "terror-in-resonance-kenjirou-shibazaki": {
+    "name": "Kenjirou Shibazaki",
     "aliases": []
   },
   "terror-in-resonance-kinoshita": {
@@ -63,8 +47,8 @@
     "name": "Kurahashi",
     "aliases": []
   },
-  "terror-in-resonance-shunzou-mamiya": {
-    "name": "Shunzou Mamiya",
+  "terror-in-resonance-lisa-mishima": {
+    "name": "Lisa Mishima",
     "aliases": []
   },
   "terror-in-resonance-mob-ko": {
@@ -75,20 +59,28 @@
     "name": "Mukasa",
     "aliases": []
   },
+  "terror-in-resonance-nine": {
+    "name": "Nine",
+    "aliases": []
+  },
   "terror-in-resonance-okano": {
     "name": "Okano",
     "aliases": []
   },
-  "terror-in-resonance-haruka-shibazaki": {
-    "name": "Haruka Shibazaki",
-    "aliases": []
-  },
-  "terror-in-resonance-wife-shibazaki": {
-    "name": "Wife Shibazaki",
-    "aliases": []
-  },
   "terror-in-resonance-shimada": {
     "name": "Shimada",
+    "aliases": []
+  },
+  "terror-in-resonance-shunzou-mamiya": {
+    "name": "Shunzou Mamiya",
+    "aliases": []
+  },
+  "terror-in-resonance-souta-aoki": {
+    "name": "Souta Aoki",
+    "aliases": []
+  },
+  "terror-in-resonance-twelve": {
+    "name": "Twelve",
     "aliases": []
   },
   "terror-in-resonance-wada": {
@@ -101,6 +93,14 @@
   },
   "terror-in-resonance-wakamoto": {
     "name": "Wakamoto",
+    "aliases": []
+  },
+  "terror-in-resonance-wife-shibazaki": {
+    "name": "Wife Shibazaki",
+    "aliases": []
+  },
+  "terror-in-resonance-yoshiharu-ebisuno": {
+    "name": "Yoshiharu Ebisuno",
     "aliases": []
   }
 }

@@ -1,62 +1,62 @@
 {
-  "fire-type": {
-    "name": "Fire",
-    "aliases": []
-  },
-  "water-type": {
-    "name": "Water",
-    "aliases": []
-  },
-  "grass-type": {
-    "name": "Grass",
-    "aliases": []
-  },
-  "electric-type": {
-    "name": "Electric",
-    "aliases": []
-  },
-  "psychic-type": {
-    "name": "Psychic",
+  "bug-type": {
+    "name": "Bug",
     "aliases": []
   },
   "dragon-type": {
     "name": "Dragon",
     "aliases": []
   },
-  "normal-type": {
-    "name": "Normal",
-    "aliases": []
-  },
-  "flying-type": {
-    "name": "Flying",
-    "aliases": []
-  },
-  "ice-type": {
-    "name": "Ice",
-    "aliases": []
-  },
-  "ground-type": {
-    "name": "Ground",
-    "aliases": []
-  },
-  "rock-type": {
-    "name": "Rock",
+  "electric-type": {
+    "name": "Electric",
     "aliases": []
   },
   "fighting-type": {
     "name": "Fighting",
     "aliases": []
   },
+  "fire-type": {
+    "name": "Fire",
+    "aliases": []
+  },
+  "flying-type": {
+    "name": "Flying",
+    "aliases": []
+  },
   "ghost-type": {
     "name": "Ghost",
+    "aliases": []
+  },
+  "grass-type": {
+    "name": "Grass",
+    "aliases": []
+  },
+  "ground-type": {
+    "name": "Ground",
+    "aliases": []
+  },
+  "ice-type": {
+    "name": "Ice",
+    "aliases": []
+  },
+  "normal-type": {
+    "name": "Normal",
     "aliases": []
   },
   "poison-type": {
     "name": "Poison",
     "aliases": []
   },
-  "bug-type": {
-    "name": "Bug",
+  "psychic-type": {
+    "name": "Psychic",
+    "aliases": []
+  },
+  "rock-type": {
+    "name": "Rock",
+    "aliases": []
+  },
+  "water-type": {
+    "name": "Water",
     "aliases": []
   }
 }

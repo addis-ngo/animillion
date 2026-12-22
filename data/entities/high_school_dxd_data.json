@@ -1,222 +1,94 @@
 {
-  "high-school-dxd-rias-gremory": {
-    "name": "Rias Gremory",
-    "aliases": []
-  },
-  "high-school-dxd-akeno-himejima": {
-    "name": "Akeno Himejima",
-    "aliases": []
-  },
-  "high-school-dxd-issei-hyoudou": {
-    "name": "Issei Hyoudou",
-    "aliases": []
-  },
-  "high-school-dxd-koneko-toujou": {
-    "name": "Koneko Toujou",
-    "aliases": []
-  },
-  "high-school-dxd-xenovia-quarta": {
-    "name": "Xenovia Quarta",
-    "aliases": []
-  },
-  "high-school-dxd-asia-argento": {
-    "name": "Asia Argento",
-    "aliases": []
-  },
-  "high-school-dxd-irina-shidou": {
-    "name": "Irina Shidou",
-    "aliases": []
-  },
-  "high-school-dxd-rossweisse": {
-    "name": "Rossweisse",
-    "aliases": []
-  },
-  "high-school-dxd-azazel": {
-    "name": "Azazel",
-    "aliases": []
-  },
-  "high-school-dxd-yuuto-kiba": {
-    "name": "Yuuto Kiba",
-    "aliases": []
-  },
-  "high-school-dxd-ravel-phenex": {
-    "name": "Ravel Phenex",
-    "aliases": []
-  },
-  "high-school-dxd-kuroka": {
-    "name": "Kuroka",
-    "aliases": []
-  },
-  "high-school-dxd-ddraig": {
-    "name": "Ddraig",
-    "aliases": []
-  },
-  "high-school-dxd-gasper-vladi": {
-    "name": "Gasper Vladi",
-    "aliases": []
-  },
-  "high-school-dxd-albion": {
-    "name": "Albion",
-    "aliases": []
-  },
-  "high-school-dxd-bikou": {
-    "name": "Bikou",
-    "aliases": []
-  },
-  "high-school-dxd-zeoticus-gremory": {
-    "name": "Zeoticus Gremory",
-    "aliases": []
-  },
-  "high-school-dxd-momo-hanakai": {
-    "name": "Momo Hanakai",
-    "aliases": []
-  },
-  "high-school-dxd-gorou-hyoudou": {
-    "name": "Gorou Hyoudou",
-    "aliases": []
-  },
-  "high-school-dxd-miki-hyoudou": {
-    "name": "Miki Hyoudou",
-    "aliases": []
-  },
-  "high-school-dxd-katase": {
-    "name": "Katase",
-    "aliases": []
-  },
   "high-school-dxd-aika-kiryuu": {
     "name": "Aika Kiryuu",
-    "aliases": []
-  },
-  "high-school-dxd-kokabiel": {
-    "name": "Kokabiel",
-    "aliases": []
-  },
-  "high-school-dxd-serafall-leviathan": {
-    "name": "Serafall Leviathan",
-    "aliases": []
-  },
-  "high-school-dxd-katerea-leviathan": {
-    "name": "Katerea Leviathan",
-    "aliases": []
-  },
-  "high-school-dxd-vali-lucifer": {
-    "name": "Vali Lucifer",
-    "aliases": []
-  },
-  "high-school-dxd-sirzechs-lucifer": {
-    "name": "Sirzechs Lucifer",
-    "aliases": []
-  },
-  "high-school-dxd-grayfia-lucifuge": {
-    "name": "Grayfia Lucifuge",
-    "aliases": []
-  },
-  "high-school-dxd-matsuda": {
-    "name": "Matsuda",
-    "aliases": []
-  },
-  "high-school-dxd-michael": {
-    "name": "Michael",
-    "aliases": []
-  },
-  "high-school-dxd-motohama": {
-    "name": "Motohama",
-    "aliases": []
-  },
-  "high-school-dxd-murayama": {
-    "name": "Murayama",
-    "aliases": []
-  },
-  "high-school-dxd-ophis": {
-    "name": "Ophis",
-    "aliases": []
-  },
-  "high-school-dxd-genshirou-saji": {
-    "name": "Genshirou Saji",
-    "aliases": []
-  },
-  "high-school-dxd-freed-sellzen": {
-    "name": "Freed Sellzen",
-    "aliases": []
-  },
-  "high-school-dxd-tsubaki-shinra": {
-    "name": "Tsubaki Shinra",
-    "aliases": []
-  },
-  "high-school-dxd-souna-shitori": {
-    "name": "Souna Shitori",
-    "aliases": []
-  },
-  "high-school-dxd-riser-phenex": {
-    "name": "Riser Phenex",
-    "aliases": []
-  },
-  "high-school-dxd-tannin": {
-    "name": "Tannin",
-    "aliases": []
-  },
-  "high-school-dxd-seekvaira-agares": {
-    "name": "Seekvaira Agares",
-    "aliases": []
-  },
-  "high-school-dxd-creuserey-asmodeus": {
-    "name": "Creuserey Asmodeus",
-    "aliases": []
-  },
-  "high-school-dxd-diodora-astaroth": {
-    "name": "Diodora Astaroth",
-    "aliases": []
-  },
-  "high-school-dxd-sairaorg-bael": {
-    "name": "Sairaorg Bael",
-    "aliases": []
-  },
-  "high-school-dxd-barachiel": {
-    "name": "Barachiel",
     "aliases": []
   },
   "high-school-dxd-ajuka-beelzebub": {
     "name": "Ajuka Beelzebub",
     "aliases": []
   },
-  "high-school-dxd-shalba-beelzebub": {
-    "name": "Shalba Beelzebub",
+  "high-school-dxd-akeno-himejima": {
+    "name": "Akeno Himejima",
     "aliases": []
   },
-  "high-school-dxd-zephyrdor-glasya-labolas": {
-    "name": "Zephyrdor Glasya-Labolas",
-    "aliases": []
-  },
-  "high-school-dxd-millicas-gremory": {
-    "name": "Millicas Gremory",
-    "aliases": []
-  },
-  "high-school-dxd-venelana-gremory": {
-    "name": "Venelana Gremory",
-    "aliases": []
-  },
-  "high-school-dxd-loki": {
-    "name": "Loki",
-    "aliases": []
-  },
-  "high-school-dxd-odin": {
-    "name": "Odin",
+  "high-school-dxd-albion": {
+    "name": "Albion",
     "aliases": []
   },
   "high-school-dxd-arthur-pendragon": {
     "name": "Arthur Pendragon",
     "aliases": []
   },
-  "high-school-dxd-raynare": {
-    "name": "Raynare",
+  "high-school-dxd-asia-argento": {
+    "name": "Asia Argento",
+    "aliases": []
+  },
+  "high-school-dxd-azazel": {
+    "name": "Azazel",
+    "aliases": []
+  },
+  "high-school-dxd-barachiel": {
+    "name": "Barachiel",
+    "aliases": []
+  },
+  "high-school-dxd-bikou": {
+    "name": "Bikou",
     "aliases": []
   },
   "high-school-dxd-b-rent": {
     "name": "Bürent",
     "aliases": []
   },
+  "high-school-dxd-cao-cao": {
+    "name": "Cao Cao",
+    "aliases": []
+  },
+  "high-school-dxd-coriana-andrealphus": {
+    "name": "Coriana Andrealphus",
+    "aliases": []
+  },
+  "high-school-dxd-creuserey-asmodeus": {
+    "name": "Creuserey Asmodeus",
+    "aliases": []
+  },
+  "high-school-dxd-ddraig": {
+    "name": "Ddraig",
+    "aliases": []
+  },
+  "high-school-dxd-diodora-astaroth": {
+    "name": "Diodora Astaroth",
+    "aliases": []
+  },
   "high-school-dxd-dohnaseek": {
     "name": "Dohnaseek",
+    "aliases": []
+  },
+  "high-school-dxd-elsha": {
+    "name": "Elsha",
+    "aliases": []
+  },
+  "high-school-dxd-freed-sellzen": {
+    "name": "Freed Sellzen",
+    "aliases": []
+  },
+  "high-school-dxd-gasper-vladi": {
+    "name": "Gasper Vladi",
+    "aliases": []
+  },
+  "high-school-dxd-genshirou-saji": {
+    "name": "Genshirou Saji",
+    "aliases": []
+  },
+  "high-school-dxd-georg": {
+    "name": "Georg",
+    "aliases": []
+  },
+  "high-school-dxd-gorou-hyoudou": {
+    "name": "Gorou Hyoudou",
+    "aliases": []
+  },
+  "high-school-dxd-grayfia-lucifuge": {
+    "name": "Grayfia Lucifuge",
     "aliases": []
   },
   "high-school-dxd-horii": {
@@ -227,8 +99,16 @@
     "name": "Ile",
     "aliases": []
   },
+  "high-school-dxd-irina-shidou": {
+    "name": "Irina Shidou",
+    "aliases": []
+  },
   "high-school-dxd-isabela": {
     "name": "Isabela",
+    "aliases": []
+  },
+  "high-school-dxd-issei-hyoudou": {
+    "name": "Issei Hyoudou",
     "aliases": []
   },
   "high-school-dxd-kalawarner": {
@@ -239,104 +119,224 @@
     "name": "Karlamine",
     "aliases": []
   },
-  "high-school-dxd-marion": {
-    "name": "Marion",
+  "high-school-dxd-katase": {
+    "name": "Katase",
     "aliases": []
   },
-  "high-school-dxd-mihae": {
-    "name": "Mihae",
+  "high-school-dxd-katerea-leviathan": {
+    "name": "Katerea Leviathan",
     "aliases": []
   },
-  "high-school-dxd-mil-tan": {
-    "name": "Mil-tan",
+  "high-school-dxd-kokabiel": {
+    "name": "Kokabiel",
     "aliases": []
   },
-  "high-school-dxd-mira": {
-    "name": "Mira",
-    "aliases": []
-  },
-  "high-school-dxd-mittelt": {
-    "name": "Mittelt",
-    "aliases": []
-  },
-  "high-school-dxd-morizawa": {
-    "name": "Morizawa",
-    "aliases": []
-  },
-  "high-school-dxd-nel": {
-    "name": "Nel",
-    "aliases": []
-  },
-  "high-school-dxd-shuriya": {
-    "name": "Shuriya",
-    "aliases": []
-  },
-  "high-school-dxd-siris": {
-    "name": "Siris",
-    "aliases": []
-  },
-  "high-school-dxd-susan": {
-    "name": "Susan",
-    "aliases": []
-  },
-  "high-school-dxd-viser": {
-    "name": "Viser",
-    "aliases": []
-  },
-  "high-school-dxd-xuelan": {
-    "name": "Xuelan",
-    "aliases": []
-  },
-  "high-school-dxd-yubelluna": {
-    "name": "Yubelluna",
+  "high-school-dxd-koneko-toujou": {
+    "name": "Koneko Toujou",
     "aliases": []
   },
   "high-school-dxd-kuisha-abaddon": {
     "name": "Kuisha Abaddon",
     "aliases": []
   },
-  "high-school-dxd-coriana-andrealphus": {
-    "name": "Coriana Andrealphus",
-    "aliases": []
-  },
-  "high-school-dxd-cao-cao": {
-    "name": "Cao Cao",
-    "aliases": []
-  },
-  "high-school-dxd-elsha": {
-    "name": "Elsha",
-    "aliases": []
-  },
-  "high-school-dxd-georg": {
-    "name": "Georg",
-    "aliases": []
-  },
   "high-school-dxd-kunou": {
     "name": "Kunou",
     "aliases": []
   },
-  "high-school-dxd-leonardo": {
-    "name": "Leonardo",
+  "high-school-dxd-kuroka": {
+    "name": "Kuroka",
     "aliases": []
   },
   "high-school-dxd-le-fay-pendragon": {
     "name": "Le Fay Pendragon",
     "aliases": []
   },
+  "high-school-dxd-leonardo": {
+    "name": "Leonardo",
+    "aliases": []
+  },
+  "high-school-dxd-loki": {
+    "name": "Loki",
+    "aliases": []
+  },
+  "high-school-dxd-marion": {
+    "name": "Marion",
+    "aliases": []
+  },
+  "high-school-dxd-matsuda": {
+    "name": "Matsuda",
+    "aliases": []
+  },
+  "high-school-dxd-michael": {
+    "name": "Michael",
+    "aliases": []
+  },
+  "high-school-dxd-mihae": {
+    "name": "Mihae",
+    "aliases": []
+  },
+  "high-school-dxd-miki-hyoudou": {
+    "name": "Miki Hyoudou",
+    "aliases": []
+  },
+  "high-school-dxd-mil-tan": {
+    "name": "Mil-tan",
+    "aliases": []
+  },
+  "high-school-dxd-millicas-gremory": {
+    "name": "Millicas Gremory",
+    "aliases": []
+  },
+  "high-school-dxd-mira": {
+    "name": "Mira",
+    "aliases": []
+  },
   "high-school-dxd-misteeta-sabnock": {
     "name": "Misteeta Sabnock",
+    "aliases": []
+  },
+  "high-school-dxd-mittelt": {
+    "name": "Mittelt",
+    "aliases": []
+  },
+  "high-school-dxd-momo-hanakai": {
+    "name": "Momo Hanakai",
+    "aliases": []
+  },
+  "high-school-dxd-morizawa": {
+    "name": "Morizawa",
+    "aliases": []
+  },
+  "high-school-dxd-motohama": {
+    "name": "Motohama",
+    "aliases": []
+  },
+  "high-school-dxd-murayama": {
+    "name": "Murayama",
+    "aliases": []
+  },
+  "high-school-dxd-nel": {
+    "name": "Nel",
+    "aliases": []
+  },
+  "high-school-dxd-odin": {
+    "name": "Odin",
+    "aliases": []
+  },
+  "high-school-dxd-ophis": {
+    "name": "Ophis",
+    "aliases": []
+  },
+  "high-school-dxd-ravel-phenex": {
+    "name": "Ravel Phenex",
+    "aliases": []
+  },
+  "high-school-dxd-raynare": {
+    "name": "Raynare",
+    "aliases": []
+  },
+  "high-school-dxd-rias-gremory": {
+    "name": "Rias Gremory",
+    "aliases": []
+  },
+  "high-school-dxd-riser-phenex": {
+    "name": "Riser Phenex",
+    "aliases": []
+  },
+  "high-school-dxd-rossweisse": {
+    "name": "Rossweisse",
+    "aliases": []
+  },
+  "high-school-dxd-sairaorg-bael": {
+    "name": "Sairaorg Bael",
+    "aliases": []
+  },
+  "high-school-dxd-seekvaira-agares": {
+    "name": "Seekvaira Agares",
+    "aliases": []
+  },
+  "high-school-dxd-serafall-leviathan": {
+    "name": "Serafall Leviathan",
+    "aliases": []
+  },
+  "high-school-dxd-shalba-beelzebub": {
+    "name": "Shalba Beelzebub",
+    "aliases": []
+  },
+  "high-school-dxd-shuriya": {
+    "name": "Shuriya",
     "aliases": []
   },
   "high-school-dxd-siegfried": {
     "name": "Siegfried",
     "aliases": []
   },
+  "high-school-dxd-siris": {
+    "name": "Siris",
+    "aliases": []
+  },
+  "high-school-dxd-sirzechs-lucifer": {
+    "name": "Sirzechs Lucifer",
+    "aliases": []
+  },
+  "high-school-dxd-souna-shitori": {
+    "name": "Souna Shitori",
+    "aliases": []
+  },
+  "high-school-dxd-susan": {
+    "name": "Susan",
+    "aliases": []
+  },
+  "high-school-dxd-tannin": {
+    "name": "Tannin",
+    "aliases": []
+  },
+  "high-school-dxd-tsubaki-shinra": {
+    "name": "Tsubaki Shinra",
+    "aliases": []
+  },
+  "high-school-dxd-vali-lucifer": {
+    "name": "Vali Lucifer",
+    "aliases": []
+  },
+  "high-school-dxd-venelana-gremory": {
+    "name": "Venelana Gremory",
+    "aliases": []
+  },
+  "high-school-dxd-viser": {
+    "name": "Viser",
+    "aliases": []
+  },
   "high-school-dxd-wukong-sun": {
     "name": "Wukong Sun",
     "aliases": []
   },
+  "high-school-dxd-xenovia-quarta": {
+    "name": "Xenovia Quarta",
+    "aliases": []
+  },
+  "high-school-dxd-xuelan": {
+    "name": "Xuelan",
+    "aliases": []
+  },
   "high-school-dxd-yasaka": {
     "name": "Yasaka",
+    "aliases": []
+  },
+  "high-school-dxd-yubelluna": {
+    "name": "Yubelluna",
+    "aliases": []
+  },
+  "high-school-dxd-yuuto-kiba": {
+    "name": "Yuuto Kiba",
+    "aliases": []
+  },
+  "high-school-dxd-zeoticus-gremory": {
+    "name": "Zeoticus Gremory",
+    "aliases": []
+  },
+  "high-school-dxd-zephyrdor-glasya-labolas": {
+    "name": "Zephyrdor Glasya-Labolas",
     "aliases": []
   }
 }

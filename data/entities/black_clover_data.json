@@ -1,128 +1,4 @@
 {
-  "asta": {
-    "name": "Asta",
-    "aliases": []
-  },
-  "yuno": {
-    "name": "Yuno",
-    "aliases": []
-  },
-  "yami-sukehiro": {
-    "name": "Yami Sukehiro",
-    "aliases": [
-      "Sukehiro Yami",
-      "Yami",
-      "Sukehiro"
-    ]
-  },
-  "noelle-silva": {
-    "name": "Noelle Silva",
-    "aliases": [
-      "Silva Noelle",
-      "Noelle",
-      "Silva"
-    ]
-  },
-  "mimosa-vermillion": {
-    "name": "Mimosa Vermillion",
-    "aliases": [
-      "Vermillion Mimosa",
-      "Mimosa",
-      "Vermillion"
-    ]
-  },
-  "julius-novachrono": {
-    "name": "Julius Novachrono",
-    "aliases": [
-      "Novachrono Julius",
-      "Julius",
-      "Novachrono"
-    ]
-  },
-  "finral-roulacase": {
-    "name": "Finral Roulacase",
-    "aliases": [
-      "Roulacase Finral",
-      "Finral",
-      "Roulacase"
-    ]
-  },
-  "gordon-agrippa": {
-    "name": "Gordon Agrippa",
-    "aliases": [
-      "Agrippa Gordon",
-      "Gordon",
-      "Agrippa"
-    ]
-  },
-  "sekke-bronzazza": {
-    "name": "Sekke Bronzazza",
-    "aliases": [
-      "Bronzazza Sekke",
-      "Sekke",
-      "Bronzazza"
-    ]
-  },
-  "magna-swing": {
-    "name": "Magna Swing",
-    "aliases": [
-      "Swing Magna",
-      "Magna",
-      "Swing"
-    ]
-  },
-  "black-clover-holo": {
-    "name": "Holo",
-    "aliases": []
-  },
-  "black-clover-mereoleona-vermillion": {
-    "name": "Mereoleona Vermillion",
-    "aliases": []
-  },
-  "black-clover-luck-voltia": {
-    "name": "Luck Voltia",
-    "aliases": []
-  },
-  "black-clover-nero": {
-    "name": "Nero",
-    "aliases": []
-  },
-  "black-clover-charmy-pappitson": {
-    "name": "Charmy Pappitson",
-    "aliases": []
-  },
-  "black-clover-zora-ideale": {
-    "name": "Zora Ideale",
-    "aliases": []
-  },
-  "black-clover-jack-the-ripper": {
-    "name": "Jack the Ripper",
-    "aliases": []
-  },
-  "black-clover-nacht-faust": {
-    "name": "Nacht Faust",
-    "aliases": []
-  },
-  "black-clover-marco": {
-    "name": "Marco",
-    "aliases": []
-  },
-  "black-clover-liebe": {
-    "name": "Liebe",
-    "aliases": []
-  },
-  "black-clover-vanessa-enoteca": {
-    "name": "Vanessa Enoteca",
-    "aliases": []
-  },
-  "black-clover-sally": {
-    "name": "Sally",
-    "aliases": []
-  },
-  "black-clover-fuegoleon-vermillion": {
-    "name": "Fuegoleon Vermillion",
-    "aliases": []
-  },
   "black-clover-abari": {
     "name": "Abari",
     "aliases": []
@@ -137,6 +13,10 @@
   },
   "black-clover-aruru": {
     "name": "Aruru",
+    "aliases": []
+  },
+  "asta": {
+    "name": "Asta",
     "aliases": []
   },
   "black-clover-augustus-kira-clover-xiii": {
@@ -169,6 +49,10 @@
   },
   "black-clover-charlotte-roselei": {
     "name": "Charlotte Roselei",
+    "aliases": []
+  },
+  "black-clover-charmy-pappitson": {
+    "name": "Charmy Pappitson",
     "aliases": []
   },
   "black-clover-cob-portaport": {
@@ -255,6 +139,14 @@
     "name": "Finesse Calmreich",
     "aliases": []
   },
+  "finral-roulacase": {
+    "name": "Finral Roulacase",
+    "aliases": [
+      "Finral",
+      "Roulacase",
+      "Roulacase Finral"
+    ]
+  },
   "black-clover-floga": {
     "name": "Floga",
     "aliases": []
@@ -269,6 +161,10 @@
   },
   "black-clover-fragil-tormenta": {
     "name": "Fragil Tormenta",
+    "aliases": []
+  },
+  "black-clover-fuegoleon-vermillion": {
+    "name": "Fuegoleon Vermillion",
     "aliases": []
   },
   "black-clover-gaderois-godroc": {
@@ -303,6 +199,14 @@
     "name": "Goht",
     "aliases": []
   },
+  "gordon-agrippa": {
+    "name": "Gordon Agrippa",
+    "aliases": [
+      "Agrippa",
+      "Agrippa Gordon",
+      "Gordon"
+    ]
+  },
   "black-clover-grey": {
     "name": "Grey",
     "aliases": []
@@ -331,6 +235,14 @@
     "name": "Henry Legolant",
     "aliases": []
   },
+  "black-clover-holo": {
+    "name": "Holo",
+    "aliases": []
+  },
+  "black-clover-jack-the-ripper": {
+    "name": "Jack the Ripper",
+    "aliases": []
+  },
   "black-clover-jamo": {
     "name": "Jamo",
     "aliases": []
@@ -342,6 +254,14 @@
   "black-clover-jonna-agrippa": {
     "name": "Jonna Agrippa",
     "aliases": []
+  },
+  "julius-novachrono": {
+    "name": "Julius Novachrono",
+    "aliases": [
+      "Julius",
+      "Novachrono",
+      "Novachrono Julius"
+    ]
   },
   "black-clover-kabwe-carillon": {
     "name": "Kabwe Carillon",
@@ -403,6 +323,10 @@
     "name": "Licita",
     "aliases": []
   },
+  "black-clover-liebe": {
+    "name": "Liebe",
+    "aliases": []
+  },
   "black-clover-lily-aquaria": {
     "name": "Lily Aquaria",
     "aliases": []
@@ -423,8 +347,24 @@
     "name": "Lucifero",
     "aliases": []
   },
+  "black-clover-luck-voltia": {
+    "name": "Luck Voltia",
+    "aliases": []
+  },
+  "magna-swing": {
+    "name": "Magna Swing",
+    "aliases": [
+      "Magna",
+      "Swing",
+      "Swing Magna"
+    ]
+  },
   "black-clover-makusa-north": {
     "name": "Makusa North",
+    "aliases": []
+  },
+  "black-clover-marco": {
+    "name": "Marco",
     "aliases": []
   },
   "black-clover-marie-adlai": {
@@ -447,6 +387,10 @@
     "name": "Megicula",
     "aliases": []
   },
+  "black-clover-mereoleona-vermillion": {
+    "name": "Mereoleona Vermillion",
+    "aliases": []
+  },
   "black-clover-meshu": {
     "name": "Meshu",
     "aliases": []
@@ -455,8 +399,20 @@
     "name": "Millie Maxwell",
     "aliases": []
   },
+  "mimosa-vermillion": {
+    "name": "Mimosa Vermillion",
+    "aliases": [
+      "Mimosa",
+      "Vermillion",
+      "Vermillion Mimosa"
+    ]
+  },
   "black-clover-mohl": {
     "name": "Mohl",
+    "aliases": []
+  },
+  "black-clover-nacht-faust": {
+    "name": "Nacht Faust",
     "aliases": []
   },
   "black-clover-nash": {
@@ -475,6 +431,10 @@
     "name": "Neige",
     "aliases": []
   },
+  "black-clover-nero": {
+    "name": "Nero",
+    "aliases": []
+  },
   "black-clover-nilenia-agrippa": {
     "name": "Nilenia Agrippa",
     "aliases": []
@@ -482,6 +442,14 @@
   "black-clover-nils-ragus": {
     "name": "Nils Ragus",
     "aliases": []
+  },
+  "noelle-silva": {
+    "name": "Noelle Silva",
+    "aliases": [
+      "Noelle",
+      "Silva",
+      "Silva Noelle"
+    ]
   },
   "black-clover-nozel-silva": {
     "name": "Nozel Silva",
@@ -571,9 +539,21 @@
     "name": "Salim Hapshass",
     "aliases": []
   },
+  "black-clover-sally": {
+    "name": "Sally",
+    "aliases": []
+  },
   "black-clover-samantha-kravitz": {
     "name": "Samantha Kravitz",
     "aliases": []
+  },
+  "sekke-bronzazza": {
+    "name": "Sekke Bronzazza",
+    "aliases": [
+      "Bronzazza",
+      "Bronzazza Sekke",
+      "Sekke"
+    ]
   },
   "black-clover-seyhe": {
     "name": "Seyhe",
@@ -615,6 +595,10 @@
     "name": "Valtos",
     "aliases": []
   },
+  "black-clover-vanessa-enoteca": {
+    "name": "Vanessa Enoteca",
+    "aliases": []
+  },
   "black-clover-vanica-zogratis": {
     "name": "Vanica Zogratis",
     "aliases": []
@@ -647,6 +631,18 @@
     "name": "Yagos",
     "aliases": []
   },
+  "yami-sukehiro": {
+    "name": "Yami Sukehiro",
+    "aliases": [
+      "Sukehiro",
+      "Sukehiro Yami",
+      "Yami"
+    ]
+  },
+  "yuno": {
+    "name": "Yuno",
+    "aliases": []
+  },
   "black-clover-zagred": {
     "name": "Zagred",
     "aliases": []
@@ -657,6 +653,10 @@
   },
   "black-clover-zenon-zogratis": {
     "name": "Zenon Zogratis",
+    "aliases": []
+  },
+  "black-clover-zora-ideale": {
+    "name": "Zora Ideale",
     "aliases": []
   }
 }

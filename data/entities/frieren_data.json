@@ -1,60 +1,4 @@
 {
-  "frieren": {
-    "name": "Frieren",
-    "aliases": []
-  },
-  "fern": {
-    "name": "Fern",
-    "aliases": []
-  },
-  "stark": {
-    "name": "Stark",
-    "aliases": []
-  },
-  "himmel": {
-    "name": "Himmel",
-    "aliases": []
-  },
-  "eisen": {
-    "name": "Eisen",
-    "aliases": []
-  },
-  "heiter": {
-    "name": "Heiter",
-    "aliases": []
-  },
-  "sein": {
-    "name": "Sein",
-    "aliases": []
-  },
-  "serie": {
-    "name": "Serie",
-    "aliases": []
-  },
-  "richter": {
-    "name": "Richter",
-    "aliases": []
-  },
-  "kanne": {
-    "name": "Kanne",
-    "aliases": []
-  },
-  "ubel": {
-    "name": "Ubel",
-    "aliases": []
-  },
-  "denken": {
-    "name": "Denken",
-    "aliases": []
-  },
-  "flamme": {
-    "name": "Flamme",
-    "aliases": []
-  },
-  "frieren-bel": {
-    "name": "Übel",
-    "aliases": []
-  },
   "frieren-aura": {
     "name": "Aura",
     "aliases": []
@@ -83,6 +27,10 @@
     "name": "Demon Child",
     "aliases": []
   },
+  "denken": {
+    "name": "Denken",
+    "aliases": []
+  },
   "frieren-draht": {
     "name": "Draht",
     "aliases": []
@@ -99,6 +47,10 @@
     "name": "Ehre",
     "aliases": []
   },
+  "eisen": {
+    "name": "Eisen",
+    "aliases": []
+  },
   "frieren-elder": {
     "name": "Elder",
     "aliases": []
@@ -109,6 +61,18 @@
   },
   "frieren-falsch": {
     "name": "Falsch",
+    "aliases": []
+  },
+  "fern": {
+    "name": "Fern",
+    "aliases": []
+  },
+  "flamme": {
+    "name": "Flamme",
+    "aliases": []
+  },
+  "frieren": {
+    "name": "Frieren",
     "aliases": []
   },
   "frieren-gabel": {
@@ -127,8 +91,20 @@
     "name": "Granny",
     "aliases": []
   },
+  "heiter": {
+    "name": "Heiter",
+    "aliases": []
+  },
   "frieren-herbalist": {
     "name": "Herbalist",
+    "aliases": []
+  },
+  "himmel": {
+    "name": "Himmel",
+    "aliases": []
+  },
+  "kanne": {
+    "name": "Kanne",
     "aliases": []
   },
   "frieren-kraft": {
@@ -187,8 +163,16 @@
     "name": "Qual",
     "aliases": []
   },
+  "richter": {
+    "name": "Richter",
+    "aliases": []
+  },
   "frieren-scharf": {
     "name": "Scharf",
+    "aliases": []
+  },
+  "sein": {
+    "name": "Sein",
     "aliases": []
   },
   "frieren-sein-s-older-brother": {
@@ -197,6 +181,14 @@
   },
   "frieren-sense": {
     "name": "Sense",
+    "aliases": []
+  },
+  "serie": {
+    "name": "Serie",
+    "aliases": []
+  },
+  "stark": {
+    "name": "Stark",
     "aliases": []
   },
   "frieren-stoltz": {
@@ -209,6 +201,10 @@
   },
   "frieren-ton": {
     "name": "Ton",
+    "aliases": []
+  },
+  "ubel": {
+    "name": "Ubel",
     "aliases": []
   },
   "frieren-voll": {
@@ -225,6 +221,10 @@
   },
   "frieren-wirt": {
     "name": "Wirt",
+    "aliases": []
+  },
+  "frieren-bel": {
+    "name": "Übel",
     "aliases": []
   }
 }

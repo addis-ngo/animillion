@@ -1,87 +1,4 @@
 {
-  "anya-forger": {
-    "name": "Anya Forger",
-    "aliases": [
-      "Forger Anya",
-      "Anya"
-    ]
-  },
-  "loid-forger": {
-    "name": "Loid Forger",
-    "aliases": [
-      "Twilight",
-      "Forger Loid",
-      "Loid"
-    ]
-  },
-  "yor-forger": {
-    "name": "Yor Forger",
-    "aliases": [
-      "Thorn Princess",
-      "Forger Yor",
-      "Yor"
-    ]
-  },
-  "bond-forger": {
-    "name": "Bond Forger",
-    "aliases": [
-      "Forger Bond",
-      "Bond"
-    ]
-  },
-  "damian-desmond": {
-    "name": "Damian Desmond",
-    "aliases": [
-      "Desmond Damian",
-      "Damian",
-      "Desmond"
-    ]
-  },
-  "becky-blackbell": {
-    "name": "Becky Blackbell",
-    "aliases": [
-      "Blackbell Becky",
-      "Becky",
-      "Blackbell"
-    ]
-  },
-  "franky-franklin": {
-    "name": "Franky Franklin",
-    "aliases": [
-      "Franklin Franky",
-      "Franky",
-      "Franklin"
-    ]
-  },
-  "fiona-frost": {
-    "name": "Fiona Frost",
-    "aliases": [
-      "Nightfall",
-      "Frost Fiona",
-      "Fiona",
-      "Frost"
-    ]
-  },
-  "henry-henderson": {
-    "name": "Henry Henderson",
-    "aliases": [
-      "Henderson Henry",
-      "Henry",
-      "Henderson"
-    ]
-  },
-  "sylvia-sherwood": {
-    "name": "Sylvia Sherwood",
-    "aliases": [
-      "Sherwood Sylvia",
-      "Sylvia",
-      "Sherwood"
-    ]
-  },
-  "spy-x-family-yuri-briar": {
-    "name": "Yuri Briar",
-    "aliases": []
-  },
   "spy-x-family-agent-m": {
     "name": "Agent M",
     "aliases": []
@@ -98,6 +15,13 @@
     "name": "André",
     "aliases": []
   },
+  "anya-forger": {
+    "name": "Anya Forger",
+    "aliases": [
+      "Anya",
+      "Forger Anya"
+    ]
+  },
   "spy-x-family-aquarist": {
     "name": "Aquarist",
     "aliases": []
@@ -110,6 +34,14 @@
     "name": "Barnes",
     "aliases": []
   },
+  "becky-blackbell": {
+    "name": "Becky Blackbell",
+    "aliases": [
+      "Becky",
+      "Blackbell",
+      "Blackbell Becky"
+    ]
+  },
   "spy-x-family-benedict-ivan-goodfellow": {
     "name": "Benedict Ivan Goodfellow",
     "aliases": []
@@ -121,6 +53,13 @@
   "spy-x-family-bobble": {
     "name": "Bobble",
     "aliases": []
+  },
+  "bond-forger": {
+    "name": "Bond Forger",
+    "aliases": [
+      "Bond",
+      "Forger Bond"
+    ]
   },
   "spy-x-family-bondman": {
     "name": "Bondman",
@@ -165,6 +104,14 @@
   "spy-x-family-conrad": {
     "name": "Conrad",
     "aliases": []
+  },
+  "damian-desmond": {
+    "name": "Damian Desmond",
+    "aliases": [
+      "Damian",
+      "Desmond",
+      "Desmond Damian"
+    ]
   },
   "spy-x-family-daybreak": {
     "name": "Daybreak",
@@ -218,9 +165,26 @@
     "name": "Ewen Egeburg",
     "aliases": []
   },
+  "fiona-frost": {
+    "name": "Fiona Frost",
+    "aliases": [
+      "Fiona",
+      "Frost",
+      "Frost Fiona",
+      "Nightfall"
+    ]
+  },
   "spy-x-family-franklin-perkin": {
     "name": "Franklin Perkin",
     "aliases": []
+  },
+  "franky-franklin": {
+    "name": "Franky Franklin",
+    "aliases": [
+      "Franklin",
+      "Franklin Franky",
+      "Franky"
+    ]
   },
   "spy-x-family-george-glooman": {
     "name": "George Glooman",
@@ -241,6 +205,14 @@
   "spy-x-family-harry-tuyler": {
     "name": "Harry Tuyler",
     "aliases": []
+  },
+  "henry-henderson": {
+    "name": "Henry Henderson",
+    "aliases": [
+      "Henderson",
+      "Henderson Henry",
+      "Henry"
+    ]
   },
   "spy-x-family-heymann": {
     "name": "Heymann",
@@ -285,6 +257,14 @@
   "spy-x-family-kurt": {
     "name": "Kurt",
     "aliases": []
+  },
+  "loid-forger": {
+    "name": "Loid Forger",
+    "aliases": [
+      "Forger Loid",
+      "Loid",
+      "Twilight"
+    ]
   },
   "spy-x-family-luka": {
     "name": "Luka",
@@ -410,6 +390,14 @@
     "name": "Swordman",
     "aliases": []
   },
+  "sylvia-sherwood": {
+    "name": "Sylvia Sherwood",
+    "aliases": [
+      "Sherwood",
+      "Sherwood Sylvia",
+      "Sylvia"
+    ]
+  },
   "spy-x-family-tailor-shop-clerk": {
     "name": "Tailor Shop Clerk",
     "aliases": []
@@ -492,6 +480,18 @@
   },
   "spy-x-family-wise-secretary": {
     "name": "WISE Secretary",
+    "aliases": []
+  },
+  "yor-forger": {
+    "name": "Yor Forger",
+    "aliases": [
+      "Forger Yor",
+      "Thorn Princess",
+      "Yor"
+    ]
+  },
+  "spy-x-family-yuri-briar": {
+    "name": "Yuri Briar",
     "aliases": []
   },
   "spy-x-family-zachry-feiss": {

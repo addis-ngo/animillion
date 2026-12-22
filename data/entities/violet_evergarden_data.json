@@ -1,88 +1,4 @@
 {
-  "violet-evergarden-violet-evergarden": {
-    "name": "Violet Evergarden",
-    "aliases": []
-  },
-  "violet-evergarden-gilbert-bougainvillea": {
-    "name": "Gilbert Bougainvillea",
-    "aliases": []
-  },
-  "violet-evergarden-claudia-hodgins": {
-    "name": "Claudia Hodgins",
-    "aliases": []
-  },
-  "violet-evergarden-cattleya-baudelaire": {
-    "name": "Cattleya Baudelaire",
-    "aliases": []
-  },
-  "violet-evergarden-benedict-blue": {
-    "name": "Benedict Blue",
-    "aliases": []
-  },
-  "violet-evergarden-erica-brown": {
-    "name": "Erica Brown",
-    "aliases": []
-  },
-  "violet-evergarden-iris-cannary": {
-    "name": "Iris Cannary",
-    "aliases": []
-  },
-  "violet-evergarden-dietfried-bougainvillea": {
-    "name": "Dietfried Bougainvillea",
-    "aliases": []
-  },
-  "violet-evergarden-luculia-marlborough": {
-    "name": "Luculia Marlborough",
-    "aliases": []
-  },
-  "violet-evergarden-leon-stephanotis": {
-    "name": "Leon Stephanotis",
-    "aliases": []
-  },
-  "violet-evergarden-anne-magnolia": {
-    "name": "Anne Magnolia",
-    "aliases": []
-  },
-  "violet-evergarden-clara-magnolia": {
-    "name": "Clara Magnolia",
-    "aliases": []
-  },
-  "violet-evergarden-oscar-webster": {
-    "name": "Oscar Webster",
-    "aliases": []
-  },
-  "violet-evergarden-olivia-webster": {
-    "name": "Olivia Webster",
-    "aliases": []
-  },
-  "violet-evergarden-charlotte-abelfreyja-drossel": {
-    "name": "Charlotte Abelfreyja Drossel",
-    "aliases": []
-  },
-  "violet-evergarden-isabella-york": {
-    "name": "Isabella York",
-    "aliases": []
-  },
-  "violet-evergarden-amy-bartlett": {
-    "name": "Amy Bartlett",
-    "aliases": []
-  },
-  "violet-evergarden-taylor-bartlett": {
-    "name": "Taylor Bartlett",
-    "aliases": []
-  },
-  "violet-evergarden-lucas": {
-    "name": "Lucas",
-    "aliases": []
-  },
-  "violet-evergarden-eris": {
-    "name": "Eris",
-    "aliases": []
-  },
-  "violet-evergarden-maria": {
-    "name": "Maria",
-    "aliases": []
-  },
   "violet-evergarden-aiden-field": {
     "name": "Aiden Field",
     "aliases": []
@@ -95,12 +11,24 @@
     "name": "Aldo Morini",
     "aliases": []
   },
+  "violet-evergarden-amy-bartlett": {
+    "name": "Amy Bartlett",
+    "aliases": []
+  },
   "violet-evergarden-ann-magnolia": {
     "name": "Ann Magnolia",
     "aliases": []
   },
+  "violet-evergarden-anne-magnolia": {
+    "name": "Anne Magnolia",
+    "aliases": []
+  },
   "violet-evergarden-aunt-cannary": {
     "name": "Aunt Cannary",
+    "aliases": []
+  },
+  "violet-evergarden-benedict-blue": {
+    "name": "Benedict Blue",
     "aliases": []
   },
   "violet-evergarden-bluebell-unoa": {
@@ -115,6 +43,22 @@
     "name": "Brigadier General Merkulov",
     "aliases": []
   },
+  "violet-evergarden-cattleya-baudelaire": {
+    "name": "Cattleya Baudelaire",
+    "aliases": []
+  },
+  "violet-evergarden-charlotte-abelfreyja-drossel": {
+    "name": "Charlotte Abelfreyja Drossel",
+    "aliases": []
+  },
+  "violet-evergarden-clara-magnolia": {
+    "name": "Clara Magnolia",
+    "aliases": []
+  },
+  "violet-evergarden-claudia-hodgins": {
+    "name": "Claudia Hodgins",
+    "aliases": []
+  },
   "violet-evergarden-daisy-magnolia": {
     "name": "Daisy Magnolia",
     "aliases": []
@@ -123,12 +67,28 @@
     "name": "Damian Baldur Flugel",
     "aliases": []
   },
+  "violet-evergarden-dietfried-bougainvillea": {
+    "name": "Dietfried Bougainvillea",
+    "aliases": []
+  },
   "violet-evergarden-eckhart-munter": {
     "name": "Eckhart Munter",
     "aliases": []
   },
   "violet-evergarden-emonn-snow": {
     "name": "Emonn Snow",
+    "aliases": []
+  },
+  "violet-evergarden-erica-brown": {
+    "name": "Erica Brown",
+    "aliases": []
+  },
+  "violet-evergarden-eris": {
+    "name": "Eris",
+    "aliases": []
+  },
+  "violet-evergarden-gilbert-bougainvillea": {
+    "name": "Gilbert Bougainvillea",
     "aliases": []
   },
   "violet-evergarden-hugo-morini": {
@@ -143,8 +103,16 @@
     "name": "Illias Vandal",
     "aliases": []
   },
+  "violet-evergarden-iris-cannary": {
+    "name": "Iris Cannary",
+    "aliases": []
+  },
   "violet-evergarden-irma-felice": {
     "name": "Irma Felice",
+    "aliases": []
+  },
+  "violet-evergarden-isabella-york": {
+    "name": "Isabella York",
     "aliases": []
   },
   "violet-evergarden-isidor": {
@@ -163,6 +131,10 @@
     "name": "Le Verrier",
     "aliases": []
   },
+  "violet-evergarden-leon-stephanotis": {
+    "name": "Leon Stephanotis",
+    "aliases": []
+  },
   "violet-evergarden-lilian": {
     "name": "Lilian",
     "aliases": []
@@ -171,8 +143,20 @@
     "name": "Lindzy Nicks",
     "aliases": []
   },
+  "violet-evergarden-lucas": {
+    "name": "Lucas",
+    "aliases": []
+  },
+  "violet-evergarden-luculia-marlborough": {
+    "name": "Luculia Marlborough",
+    "aliases": []
+  },
   "violet-evergarden-male-client": {
     "name": "Male Client",
+    "aliases": []
+  },
+  "violet-evergarden-maria": {
+    "name": "Maria",
     "aliases": []
   },
   "violet-evergarden-mikhail-lucent": {
@@ -195,6 +179,14 @@
     "name": "Oliver",
     "aliases": []
   },
+  "violet-evergarden-olivia-webster": {
+    "name": "Olivia Webster",
+    "aliases": []
+  },
+  "violet-evergarden-oscar-webster": {
+    "name": "Oscar Webster",
+    "aliases": []
+  },
   "violet-evergarden-rhodanthe": {
     "name": "Rhodanthe",
     "aliases": []
@@ -215,6 +207,10 @@
     "name": "Subordinate Person",
     "aliases": []
   },
+  "violet-evergarden-taylor-bartlett": {
+    "name": "Taylor Bartlett",
+    "aliases": []
+  },
   "violet-evergarden-tiffany-evergarden": {
     "name": "Tiffany Evergarden",
     "aliases": []
@@ -225,6 +221,10 @@
   },
   "violet-evergarden-uncle-cannary": {
     "name": "Uncle Cannary",
+    "aliases": []
+  },
+  "violet-evergarden-violet-evergarden": {
+    "name": "Violet Evergarden",
     "aliases": []
   },
   "violet-evergarden-yale-coster": {

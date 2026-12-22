@@ -1,78 +1,34 @@
 {
-  "death-parade-decim": {
-    "name": "Decim",
-    "aliases": []
-  },
-  "death-parade-chiyuki": {
-    "name": "Chiyuki",
-    "aliases": []
-  },
-  "death-parade-nona": {
-    "name": "Nona",
-    "aliases": []
-  },
-  "death-parade-ginti": {
-    "name": "Ginti",
-    "aliases": []
-  },
-  "death-parade-clavis": {
-    "name": "Clavis",
-    "aliases": []
-  },
-  "death-parade-oculus": {
-    "name": "Oculus",
-    "aliases": []
-  },
   "death-parade-castra": {
     "name": "Castra",
-    "aliases": []
-  },
-  "death-parade-quin": {
-    "name": "Quin",
-    "aliases": []
-  },
-  "death-parade-machiko": {
-    "name": "Machiko",
-    "aliases": []
-  },
-  "death-parade-takashi": {
-    "name": "Takashi",
-    "aliases": []
-  },
-  "death-parade-mai-takada": {
-    "name": "Mai Takada",
-    "aliases": []
-  },
-  "death-parade-shigeru-miura": {
-    "name": "Shigeru Miura",
-    "aliases": []
-  },
-  "death-parade-yousuke-tateishi": {
-    "name": "Yousuke Tateishi",
-    "aliases": []
-  },
-  "death-parade-misaki-tachibana": {
-    "name": "Misaki Tachibana",
-    "aliases": []
-  },
-  "death-parade-harada": {
-    "name": "Harada",
-    "aliases": []
-  },
-  "death-parade-tatsumi": {
-    "name": "Tatsumi",
-    "aliases": []
-  },
-  "death-parade-kurokami-no-onna": {
-    "name": "Kurokami no Onna",
     "aliases": []
   },
   "death-parade-chisato-miyazaki": {
     "name": "Chisato Miyazaki",
     "aliases": []
   },
+  "death-parade-chiyuki": {
+    "name": "Chiyuki",
+    "aliases": []
+  },
+  "death-parade-clavis": {
+    "name": "Clavis",
+    "aliases": []
+  },
+  "death-parade-decim": {
+    "name": "Decim",
+    "aliases": []
+  },
   "death-parade-fujii": {
     "name": "Fujii",
+    "aliases": []
+  },
+  "death-parade-ginti": {
+    "name": "Ginti",
+    "aliases": []
+  },
+  "death-parade-harada": {
+    "name": "Harada",
     "aliases": []
   },
   "death-parade-jirou": {
@@ -83,8 +39,20 @@
     "name": "Kana",
     "aliases": []
   },
+  "death-parade-kurokami-no-onna": {
+    "name": "Kurokami no Onna",
+    "aliases": []
+  },
   "death-parade-lisa": {
     "name": "Lisa",
+    "aliases": []
+  },
+  "death-parade-machiko": {
+    "name": "Machiko",
+    "aliases": []
+  },
+  "death-parade-mai-takada": {
+    "name": "Mai Takada",
     "aliases": []
   },
   "death-parade-manager": {
@@ -95,8 +63,24 @@
     "name": "Mayu Arita",
     "aliases": []
   },
+  "death-parade-misaki-tachibana": {
+    "name": "Misaki Tachibana",
+    "aliases": []
+  },
+  "death-parade-nona": {
+    "name": "Nona",
+    "aliases": []
+  },
   "death-parade-novem": {
     "name": "Novem",
+    "aliases": []
+  },
+  "death-parade-oculus": {
+    "name": "Oculus",
+    "aliases": []
+  },
+  "death-parade-quin": {
+    "name": "Quin",
     "aliases": []
   },
   "death-parade-sachiko-uemura": {
@@ -107,6 +91,10 @@
     "name": "Sae Shimada",
     "aliases": []
   },
+  "death-parade-shigeru-miura": {
+    "name": "Shigeru Miura",
+    "aliases": []
+  },
   "death-parade-shimada": {
     "name": "Shimada",
     "aliases": []
@@ -115,8 +103,20 @@
     "name": "Stepmother Tateishi",
     "aliases": []
   },
+  "death-parade-takashi": {
+    "name": "Takashi",
+    "aliases": []
+  },
+  "death-parade-tatsumi": {
+    "name": "Tatsumi",
+    "aliases": []
+  },
   "death-parade-tria": {
     "name": "Tria",
+    "aliases": []
+  },
+  "death-parade-yousuke-tateishi": {
+    "name": "Yousuke Tateishi",
     "aliases": []
   },
   "death-parade-yumi-tatsumi": {

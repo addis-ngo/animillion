@@ -1,194 +1,194 @@
 {
-  "ouran-host-club-tamaki-suou": {
-    "name": "Tamaki Suou",
-    "aliases": []
-  },
-  "ouran-host-club-haruhi-fujioka": {
-    "name": "Haruhi Fujioka",
-    "aliases": []
-  },
-  "ouran-host-club-takashi-morinozuka": {
-    "name": "Takashi Morinozuka",
-    "aliases": []
-  },
-  "ouran-host-club-mitsukuni-haninozuka": {
-    "name": "Mitsukuni Haninozuka",
-    "aliases": []
-  },
-  "ouran-host-club-kyouya-ootori": {
-    "name": "Kyouya Ootori",
-    "aliases": []
-  },
-  "ouran-host-club-hikaru-hitachiin": {
-    "name": "Hikaru Hitachiin",
-    "aliases": []
-  },
-  "ouran-host-club-kaoru-hitachiin": {
-    "name": "Kaoru Hitachiin",
-    "aliases": []
-  },
-  "ouran-host-club-renge-houshakuji": {
-    "name": "Renge Houshakuji",
-    "aliases": []
-  },
-  "ouran-host-club-umehito-nekozawa": {
-    "name": "Umehito Nekozawa",
-    "aliases": []
-  },
-  "ouran-host-club-benio-amakusa": {
-    "name": "Benio Amakusa",
+  "ouran-host-club-akira-komatsuzawa": {
+    "name": "Akira Komatsuzawa",
     "aliases": []
   },
   "ouran-host-club-arai": {
     "name": "Arai",
     "aliases": []
   },
+  "ouran-host-club-ayame-jounouchi": {
+    "name": "Ayame Jounouchi",
+    "aliases": []
+  },
   "ouran-host-club-ayanokouji": {
     "name": "Ayanokouji",
+    "aliases": []
+  },
+  "ouran-host-club-benio-amakusa": {
+    "name": "Benio Amakusa",
     "aliases": []
   },
   "ouran-host-club-benio-amakusa-fan-club-executive": {
     "name": "Benio Amakusa Fan Club Executive",
     "aliases": []
   },
-  "ouran-host-club-kotoko-fujioka": {
-    "name": "Kotoko Fujioka",
-    "aliases": []
-  },
-  "ouran-host-club-ryouji-fujioka": {
-    "name": "Ryouji Fujioka",
-    "aliases": []
-  },
-  "ouran-host-club-yasuchika-haninozuka": {
-    "name": "Yasuchika Haninozuka",
-    "aliases": []
-  },
-  "ouran-host-club-hitachiin-maid": {
-    "name": "Hitachiin Maid",
-    "aliases": []
-  },
-  "ouran-host-club-reynard-houshakuji": {
-    "name": "Reynard Houshakuji",
-    "aliases": []
-  },
-  "ouran-host-club-ayame-jounouchi": {
-    "name": "Ayame Jounouchi",
-    "aliases": []
-  },
-  "ouran-host-club-kadomatsu": {
-    "name": "Kadomatsu",
-    "aliases": []
-  },
-  "ouran-host-club-tsubaki-kamigamo": {
-    "name": "Tsubaki Kamigamo",
-    "aliases": []
-  },
-  "ouran-host-club-hina-kamishiro": {
-    "name": "Hina Kamishiro",
-    "aliases": []
-  },
-  "ouran-host-club-ritsu-kasanoda": {
-    "name": "Ritsu Kasanoda",
-    "aliases": []
-  },
-  "ouran-host-club-kanako-kasugazaki": {
-    "name": "Kanako Kasugazaki",
-    "aliases": []
-  },
-  "ouran-host-club-akira-komatsuzawa": {
-    "name": "Akira Komatsuzawa",
-    "aliases": []
-  },
-  "ouran-host-club-momoka-kurakano": {
-    "name": "Momoka Kurakano",
-    "aliases": []
-  },
-  "ouran-host-club-kuretake": {
-    "name": "Kuretake",
-    "aliases": []
-  },
-  "ouran-host-club-landlady": {
-    "name": "Landlady",
-    "aliases": []
-  },
-  "ouran-host-club-shima-maezono": {
-    "name": "Shima Maezono",
+  "ouran-host-club-chikage-ukyou": {
+    "name": "Chikage Ukyou",
     "aliases": []
   },
   "ouran-host-club-chizuru-maihara": {
     "name": "Chizuru Maihara",
     "aliases": []
   },
-  "ouran-host-club-kirimi-nekozawa": {
-    "name": "Kirimi Nekozawa",
-    "aliases": []
-  },
-  "ouran-host-club-yoshio-ootori": {
-    "name": "Yoshio Ootori",
+  "ouran-host-club-eclair-tonnerre": {
+    "name": "Eclair Tonnerre",
     "aliases": []
   },
   "ouran-host-club-fuyumi-ootori": {
     "name": "Fuyumi Ootori",
     "aliases": []
   },
-  "ouran-host-club-pottery-seller": {
-    "name": "Pottery Seller",
+  "ouran-host-club-haruhi-fujioka": {
+    "name": "Haruhi Fujioka",
     "aliases": []
   },
-  "ouran-host-club-kimiko-sakurazaka": {
-    "name": "Kimiko Sakurazaka",
+  "ouran-host-club-hikaru-hitachiin": {
+    "name": "Hikaru Hitachiin",
     "aliases": []
   },
-  "ouran-host-club-tomochika-sakyou": {
-    "name": "Tomochika Sakyou",
-    "aliases": []
-  },
-  "ouran-host-club-tetsuya-sendou": {
-    "name": "Tetsuya Sendou",
-    "aliases": []
-  },
-  "ouran-host-club-isao-sonoda": {
-    "name": "Isao Sonoda",
-    "aliases": []
-  },
-  "ouran-host-club-kazukiyo-souga": {
-    "name": "Kazukiyo Souga",
-    "aliases": []
-  },
-  "ouran-host-club-sumire": {
-    "name": "Sumire",
-    "aliases": []
-  },
-  "ouran-host-club-shizue-suou": {
-    "name": "Shizue Suou",
-    "aliases": []
-  },
-  "ouran-host-club-yuzuru-suou": {
-    "name": "Yuzuru Suou",
-    "aliases": []
-  },
-  "ouran-host-club-tooru-suzushima": {
-    "name": "Tooru Suzushima",
-    "aliases": []
-  },
-  "ouran-host-club-shiro-takaoji": {
-    "name": "Shiro Takaoji",
-    "aliases": []
-  },
-  "ouran-host-club-eclair-tonnerre": {
-    "name": "Eclair Tonnerre",
+  "ouran-host-club-hina-kamishiro": {
+    "name": "Hina Kamishiro",
     "aliases": []
   },
   "ouran-host-club-hinako-tsuwabuki": {
     "name": "Hinako Tsuwabuki",
     "aliases": []
   },
-  "ouran-host-club-chikage-ukyou": {
-    "name": "Chikage Ukyou",
+  "ouran-host-club-hitachiin-maid": {
+    "name": "Hitachiin Maid",
+    "aliases": []
+  },
+  "ouran-host-club-isao-sonoda": {
+    "name": "Isao Sonoda",
+    "aliases": []
+  },
+  "ouran-host-club-kadomatsu": {
+    "name": "Kadomatsu",
+    "aliases": []
+  },
+  "ouran-host-club-kanako-kasugazaki": {
+    "name": "Kanako Kasugazaki",
+    "aliases": []
+  },
+  "ouran-host-club-kaoru-hitachiin": {
+    "name": "Kaoru Hitachiin",
+    "aliases": []
+  },
+  "ouran-host-club-kazukiyo-souga": {
+    "name": "Kazukiyo Souga",
+    "aliases": []
+  },
+  "ouran-host-club-kimiko-sakurazaka": {
+    "name": "Kimiko Sakurazaka",
+    "aliases": []
+  },
+  "ouran-host-club-kirimi-nekozawa": {
+    "name": "Kirimi Nekozawa",
+    "aliases": []
+  },
+  "ouran-host-club-kotoko-fujioka": {
+    "name": "Kotoko Fujioka",
+    "aliases": []
+  },
+  "ouran-host-club-kuretake": {
+    "name": "Kuretake",
+    "aliases": []
+  },
+  "ouran-host-club-kyouya-ootori": {
+    "name": "Kyouya Ootori",
+    "aliases": []
+  },
+  "ouran-host-club-landlady": {
+    "name": "Landlady",
+    "aliases": []
+  },
+  "ouran-host-club-mitsukuni-haninozuka": {
+    "name": "Mitsukuni Haninozuka",
+    "aliases": []
+  },
+  "ouran-host-club-momoka-kurakano": {
+    "name": "Momoka Kurakano",
+    "aliases": []
+  },
+  "ouran-host-club-pottery-seller": {
+    "name": "Pottery Seller",
+    "aliases": []
+  },
+  "ouran-host-club-renge-houshakuji": {
+    "name": "Renge Houshakuji",
+    "aliases": []
+  },
+  "ouran-host-club-reynard-houshakuji": {
+    "name": "Reynard Houshakuji",
+    "aliases": []
+  },
+  "ouran-host-club-ritsu-kasanoda": {
+    "name": "Ritsu Kasanoda",
+    "aliases": []
+  },
+  "ouran-host-club-ryouji-fujioka": {
+    "name": "Ryouji Fujioka",
+    "aliases": []
+  },
+  "ouran-host-club-shima-maezono": {
+    "name": "Shima Maezono",
+    "aliases": []
+  },
+  "ouran-host-club-shiro-takaoji": {
+    "name": "Shiro Takaoji",
+    "aliases": []
+  },
+  "ouran-host-club-shizue-suou": {
+    "name": "Shizue Suou",
+    "aliases": []
+  },
+  "ouran-host-club-sumire": {
+    "name": "Sumire",
+    "aliases": []
+  },
+  "ouran-host-club-takashi-morinozuka": {
+    "name": "Takashi Morinozuka",
+    "aliases": []
+  },
+  "ouran-host-club-tamaki-suou": {
+    "name": "Tamaki Suou",
+    "aliases": []
+  },
+  "ouran-host-club-tetsuya-sendou": {
+    "name": "Tetsuya Sendou",
+    "aliases": []
+  },
+  "ouran-host-club-tomochika-sakyou": {
+    "name": "Tomochika Sakyou",
+    "aliases": []
+  },
+  "ouran-host-club-tooru-suzushima": {
+    "name": "Tooru Suzushima",
+    "aliases": []
+  },
+  "ouran-host-club-tsubaki-kamigamo": {
+    "name": "Tsubaki Kamigamo",
+    "aliases": []
+  },
+  "ouran-host-club-umehito-nekozawa": {
+    "name": "Umehito Nekozawa",
     "aliases": []
   },
   "ouran-host-club-yabu": {
     "name": "Yabu",
+    "aliases": []
+  },
+  "ouran-host-club-yasuchika-haninozuka": {
+    "name": "Yasuchika Haninozuka",
+    "aliases": []
+  },
+  "ouran-host-club-yoshio-ootori": {
+    "name": "Yoshio Ootori",
+    "aliases": []
+  },
+  "ouran-host-club-yuzuru-suou": {
+    "name": "Yuzuru Suou",
     "aliases": []
   }
 }

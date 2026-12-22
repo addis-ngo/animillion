@@ -1,28 +1,4 @@
 {
-  "my-neighbor-totoro-satsuki-kusakabe": {
-    "name": "Satsuki Kusakabe",
-    "aliases": []
-  },
-  "my-neighbor-totoro-totoro": {
-    "name": "Totoro",
-    "aliases": []
-  },
-  "my-neighbor-totoro-mei-kusakabe": {
-    "name": "Mei Kusakabe",
-    "aliases": []
-  },
-  "my-neighbor-totoro-nekobus": {
-    "name": "Nekobus",
-    "aliases": []
-  },
-  "my-neighbor-totoro-kanta-oogaki": {
-    "name": "Kanta Oogaki",
-    "aliases": []
-  },
-  "my-neighbor-totoro-makkuro-kurosuke": {
-    "name": "Makkuro-Kurosuke",
-    "aliases": []
-  },
   "my-neighbor-totoro-bus-conductor": {
     "name": "Bus Conductor",
     "aliases": []
@@ -35,20 +11,28 @@
     "name": "Hospitalized Patient",
     "aliases": []
   },
+  "my-neighbor-totoro-kanta-oogaki": {
+    "name": "Kanta Oogaki",
+    "aliases": []
+  },
   "my-neighbor-totoro-kanta-s-grandmother": {
     "name": "Kanta's Grandmother",
     "aliases": []
   },
-  "my-neighbor-totoro-yasuko-kusakabe": {
-    "name": "Yasuko Kusakabe",
+  "my-neighbor-totoro-makkuro-kurosuke": {
+    "name": "Makkuro-Kurosuke",
     "aliases": []
   },
-  "my-neighbor-totoro-tatsuo-kusakabe": {
-    "name": "Tatsuo Kusakabe",
+  "my-neighbor-totoro-mei-kusakabe": {
+    "name": "Mei Kusakabe",
     "aliases": []
   },
   "my-neighbor-totoro-michiko": {
     "name": "Michiko",
+    "aliases": []
+  },
+  "my-neighbor-totoro-nekobus": {
+    "name": "Nekobus",
     "aliases": []
   },
   "my-neighbor-totoro-originator-grandma": {
@@ -61,6 +45,22 @@
   },
   "my-neighbor-totoro-ryoko": {
     "name": "Ryoko",
+    "aliases": []
+  },
+  "my-neighbor-totoro-satsuki-kusakabe": {
+    "name": "Satsuki Kusakabe",
+    "aliases": []
+  },
+  "my-neighbor-totoro-tatsuo-kusakabe": {
+    "name": "Tatsuo Kusakabe",
+    "aliases": []
+  },
+  "my-neighbor-totoro-totoro": {
+    "name": "Totoro",
+    "aliases": []
+  },
+  "my-neighbor-totoro-yasuko-kusakabe": {
+    "name": "Yasuko Kusakabe",
     "aliases": []
   }
 }

@@ -1,92 +1,4 @@
 {
-  "shield-hero-naofumi-iwatani": {
-    "name": "Naofumi Iwatani",
-    "aliases": []
-  },
-  "shield-hero-raphtalia": {
-    "name": "Raphtalia",
-    "aliases": []
-  },
-  "shield-hero-filo": {
-    "name": "Filo",
-    "aliases": []
-  },
-  "shield-hero-motoyasu-kitamura": {
-    "name": "Motoyasu Kitamura",
-    "aliases": []
-  },
-  "shield-hero-ren-amaki": {
-    "name": "Ren Amaki",
-    "aliases": []
-  },
-  "shield-hero-itsuki-kawasumi": {
-    "name": "Itsuki Kawasumi",
-    "aliases": []
-  },
-  "shield-hero-mirellia-q-melromarc": {
-    "name": "Mirellia Q Melromarc",
-    "aliases": []
-  },
-  "shield-hero-melty-q-melromarc": {
-    "name": "Melty Q Melromarc",
-    "aliases": []
-  },
-  "shield-hero-malty-s-melromarc": {
-    "name": "Malty S Melromarc",
-    "aliases": []
-  },
-  "shield-hero-eclair-seaetto": {
-    "name": "Eclair Seaetto",
-    "aliases": []
-  },
-  "shield-hero-rishia-ivyred": {
-    "name": "Rishia Ivyred",
-    "aliases": []
-  },
-  "shield-hero-sadeena": {
-    "name": "Sadeena",
-    "aliases": []
-  },
-  "shield-hero-atla-fayon": {
-    "name": "Atla Fayon",
-    "aliases": []
-  },
-  "shield-hero-fohl-fayon": {
-    "name": "Fohl Fayon",
-    "aliases": []
-  },
-  "shield-hero-glass": {
-    "name": "Glass",
-    "aliases": []
-  },
-  "shield-hero-l-arc-berg": {
-    "name": "L Arc Berg",
-    "aliases": []
-  },
-  "shield-hero-therese-alexanderite": {
-    "name": "Therese Alexanderite",
-    "aliases": []
-  },
-  "shield-hero-ost-horai": {
-    "name": "Ost Horai",
-    "aliases": []
-  },
-  "shield-hero-kizuna-kazayama": {
-    "name": "Kizuna Kazayama",
-    "aliases": []
-  },
-  "shield-hero-ethnobalt": {
-    "name": "Ethnobalt",
-    "aliases": []
-  },
-  "shield-hero-mirelia-q-melromarc": {
-    "name": "Mirelia Q Melromarc",
-    "aliases": []
-  },
-  "shield-hero-elhart": {
-    "name": "Elhart",
-    "aliases": []
-  },
   "shield-hero-ake": {
     "name": "Ake",
     "aliases": []
@@ -97,6 +9,10 @@
   },
   "shield-hero-atla": {
     "name": "Atla",
+    "aliases": []
+  },
+  "shield-hero-atla-fayon": {
+    "name": "Atla Fayon",
     "aliases": []
   },
   "shield-hero-auction-host": {
@@ -119,12 +35,28 @@
     "name": "Earl of Habenburg",
     "aliases": []
   },
+  "shield-hero-eclair-seaetto": {
+    "name": "Eclair Seaetto",
+    "aliases": []
+  },
   "shield-hero-elena-haven": {
     "name": "Elena Haven",
     "aliases": []
   },
+  "shield-hero-elhart": {
+    "name": "Elhart",
+    "aliases": []
+  },
   "shield-hero-elrasla-grilaroc": {
     "name": "Elrasla Grilaroc",
+    "aliases": []
+  },
+  "shield-hero-ethnobalt": {
+    "name": "Ethnobalt",
+    "aliases": []
+  },
+  "shield-hero-filo": {
+    "name": "Filo",
     "aliases": []
   },
   "shield-hero-fitoria": {
@@ -135,8 +67,16 @@
     "name": "Fohl",
     "aliases": []
   },
+  "shield-hero-fohl-fayon": {
+    "name": "Fohl Fayon",
+    "aliases": []
+  },
   "shield-hero-gaelion": {
     "name": "Gaelion",
+    "aliases": []
+  },
+  "shield-hero-glass": {
+    "name": "Glass",
     "aliases": []
   },
   "shield-hero-head-of-the-village": {
@@ -155,8 +95,20 @@
     "name": "Imiya Leuthurn Reethela Teleti Kuwariz",
     "aliases": []
   },
+  "shield-hero-itsuki-kawasumi": {
+    "name": "Itsuki Kawasumi",
+    "aliases": []
+  },
   "shield-hero-keel": {
     "name": "Keel",
+    "aliases": []
+  },
+  "shield-hero-kizuna-kazayama": {
+    "name": "Kizuna Kazayama",
+    "aliases": []
+  },
+  "shield-hero-l-arc-berg": {
+    "name": "L Arc Berg",
     "aliases": []
   },
   "shield-hero-lesty": {
@@ -171,8 +123,36 @@
     "name": "Mald",
     "aliases": []
   },
+  "shield-hero-malty-s-melromarc": {
+    "name": "Malty S Melromarc",
+    "aliases": []
+  },
+  "shield-hero-melty-q-melromarc": {
+    "name": "Melty Q Melromarc",
+    "aliases": []
+  },
   "shield-hero-milkie": {
     "name": "Milkie",
+    "aliases": []
+  },
+  "shield-hero-mirelia-q-melromarc": {
+    "name": "Mirelia Q Melromarc",
+    "aliases": []
+  },
+  "shield-hero-mirellia-q-melromarc": {
+    "name": "Mirellia Q Melromarc",
+    "aliases": []
+  },
+  "shield-hero-motoyasu-kitamura": {
+    "name": "Motoyasu Kitamura",
+    "aliases": []
+  },
+  "shield-hero-naofumi-iwatani": {
+    "name": "Naofumi Iwatani",
+    "aliases": []
+  },
+  "shield-hero-ost-horai": {
+    "name": "Ost Horai",
     "aliases": []
   },
   "shield-hero-previous-shield-hero": {
@@ -183,16 +163,36 @@
     "name": "Raph-chan",
     "aliases": []
   },
+  "shield-hero-raphtalia": {
+    "name": "Raphtalia",
+    "aliases": []
+  },
   "shield-hero-ratotil-anthreya": {
     "name": "Ratotil Anthreya",
+    "aliases": []
+  },
+  "shield-hero-ren-amaki": {
+    "name": "Ren Amaki",
     "aliases": []
   },
   "shield-hero-rifana": {
     "name": "Rifana",
     "aliases": []
   },
+  "shield-hero-rishia-ivyred": {
+    "name": "Rishia Ivyred",
+    "aliases": []
+  },
   "shield-hero-s-yne-lokk": {
     "name": "S'yne Lokk",
+    "aliases": []
+  },
+  "shield-hero-sadeena": {
+    "name": "Sadeena",
+    "aliases": []
+  },
+  "shield-hero-therese-alexanderite": {
+    "name": "Therese Alexanderite",
     "aliases": []
   },
   "shield-hero-tollynemiya-leuthurn-reethela-teleti-kuwariz": {

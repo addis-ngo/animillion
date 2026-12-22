@@ -1,158 +1,26 @@
 {
-  "classroom-of-the-elite-kiyotaka-ayanokoji": {
-    "name": "Kiyotaka Ayanokoji",
+  "classroom-of-the-elite-airi-sakura": {
+    "name": "Airi Sakura",
     "aliases": []
   },
-  "classroom-of-the-elite-suzune-horikita": {
-    "name": "Suzune Horikita",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kikyo-kushida": {
-    "name": "Kikyo Kushida",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kei-karuizawa": {
-    "name": "Kei Karuizawa",
-    "aliases": []
-  },
-  "classroom-of-the-elite-yosuke-hirata": {
-    "name": "Yosuke Hirata",
-    "aliases": []
-  },
-  "classroom-of-the-elite-ken-sudo": {
-    "name": "Ken Sudo",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kanji-ike": {
-    "name": "Kanji Ike",
-    "aliases": []
-  },
-  "classroom-of-the-elite-haruki-yamauchi": {
-    "name": "Haruki Yamauchi",
-    "aliases": []
-  },
-  "classroom-of-the-elite-teruhiko-yukimura": {
-    "name": "Teruhiko Yukimura",
+  "classroom-of-the-elite-akane-tachibana": {
+    "name": "Akane Tachibana",
     "aliases": []
   },
   "classroom-of-the-elite-akito-miyake": {
     "name": "Akito Miyake",
     "aliases": []
   },
-  "classroom-of-the-elite-airi-sakura": {
-    "name": "Airi Sakura",
-    "aliases": []
-  },
-  "classroom-of-the-elite-honami-ichinose": {
-    "name": "Honami Ichinose",
-    "aliases": []
-  },
-  "classroom-of-the-elite-ryuji-kanzaki": {
-    "name": "Ryuji Kanzaki",
-    "aliases": []
-  },
-  "classroom-of-the-elite-hiyori-shiina": {
-    "name": "Hiyori Shiina",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kakeru-ryuen": {
-    "name": "Kakeru Ryuen",
-    "aliases": []
-  },
-  "classroom-of-the-elite-mio-ibuki": {
-    "name": "Mio Ibuki",
-    "aliases": []
-  },
-  "classroom-of-the-elite-daichi-ishizaki": {
-    "name": "Daichi Ishizaki",
-    "aliases": []
-  },
   "classroom-of-the-elite-albert-yamada": {
     "name": "Albert Yamada",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kohei-katsuragi": {
-    "name": "Kohei Katsuragi",
     "aliases": []
   },
   "classroom-of-the-elite-arisu-sakayanagi": {
     "name": "Arisu Sakayanagi",
     "aliases": []
   },
-  "classroom-of-the-elite-masumi-kamuro": {
-    "name": "Masumi Kamuro",
-    "aliases": []
-  },
-  "classroom-of-the-elite-sae-chabashira": {
-    "name": "Sae Chabashira",
-    "aliases": []
-  },
-  "classroom-of-the-elite-chie-hoshinomiya": {
-    "name": "Chie Hoshinomiya",
-    "aliases": []
-  },
-  "classroom-of-the-elite-manabu-horikita": {
-    "name": "Manabu Horikita",
-    "aliases": []
-  },
-  "classroom-of-the-elite-miyabi-nagumo": {
-    "name": "Miyabi Nagumo",
-    "aliases": []
-  },
   "classroom-of-the-elite-atsuomi-ayanokoji": {
     "name": "Atsuomi Ayanokoji",
-    "aliases": []
-  },
-  "classroom-of-the-elite-tsubasa-nanase": {
-    "name": "Tsubasa Nanase",
-    "aliases": []
-  },
-  "classroom-of-the-elite-ichika-amasawa": {
-    "name": "Ichika Amasawa",
-    "aliases": []
-  },
-  "classroom-of-the-elite-takuya-yagami": {
-    "name": "Takuya Yagami",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kazuomi-hosen": {
-    "name": "Kazuomi Hosen",
-    "aliases": []
-  },
-  "classroom-of-the-elite-yuki-himeno": {
-    "name": "Yuki Himeno",
-    "aliases": []
-  },
-  "classroom-of-the-elite-sakurako-tsubaki": {
-    "name": "Sakurako Tsubaki",
-    "aliases": []
-  },
-  "classroom-of-the-elite-riku-utomiya": {
-    "name": "Riku Utomiya",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kyo-ishigami": {
-    "name": "Kyo Ishigami",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kiyotaka-ayanokouji": {
-    "name": "Kiyotaka Ayanokouji",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kakeru-ryuuen": {
-    "name": "Kakeru Ryuuen",
-    "aliases": []
-  },
-  "classroom-of-the-elite-rokusuke-kouenji": {
-    "name": "Rokusuke Kouenji",
-    "aliases": []
-  },
-  "classroom-of-the-elite-kikyou-kushida": {
-    "name": "Kikyou Kushida",
-    "aliases": []
-  },
-  "classroom-of-the-elite-akane-tachibana": {
-    "name": "Akane Tachibana",
     "aliases": []
   },
   "classroom-of-the-elite-atsuomi-ayanokouji": {
@@ -163,12 +31,24 @@
     "name": "Chiaki Matsushita",
     "aliases": []
   },
+  "classroom-of-the-elite-chie-hoshinomiya": {
+    "name": "Chie Hoshinomiya",
+    "aliases": []
+  },
   "classroom-of-the-elite-chihiro-shiranami": {
     "name": "Chihiro Shiranami",
     "aliases": []
   },
+  "classroom-of-the-elite-daichi-ishizaki": {
+    "name": "Daichi Ishizaki",
+    "aliases": []
+  },
   "classroom-of-the-elite-haruka-hasebe": {
     "name": "Haruka Hasebe",
+    "aliases": []
+  },
+  "classroom-of-the-elite-haruki-yamauchi": {
+    "name": "Haruki Yamauchi",
     "aliases": []
   },
   "classroom-of-the-elite-hayato-kitou": {
@@ -179,8 +59,32 @@
     "name": "Hideo Sotomura",
     "aliases": []
   },
+  "classroom-of-the-elite-hiyori-shiina": {
+    "name": "Hiyori Shiina",
+    "aliases": []
+  },
+  "classroom-of-the-elite-honami-ichinose": {
+    "name": "Honami Ichinose",
+    "aliases": []
+  },
+  "classroom-of-the-elite-ichika-amasawa": {
+    "name": "Ichika Amasawa",
+    "aliases": []
+  },
   "classroom-of-the-elite-ikuto-kiriyama": {
     "name": "Ikuto Kiriyama",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kakeru-ryuen": {
+    "name": "Kakeru Ryuen",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kakeru-ryuuen": {
+    "name": "Kakeru Ryuuen",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kanji-ike": {
+    "name": "Kanji Ike",
     "aliases": []
   },
   "classroom-of-the-elite-kayano-onodera": {
@@ -191,8 +95,40 @@
     "name": "Kazuma Sakagami",
     "aliases": []
   },
+  "classroom-of-the-elite-kazuomi-hosen": {
+    "name": "Kazuomi Hosen",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kei-karuizawa": {
+    "name": "Kei Karuizawa",
+    "aliases": []
+  },
+  "classroom-of-the-elite-ken-sudo": {
+    "name": "Ken Sudo",
+    "aliases": []
+  },
   "classroom-of-the-elite-ken-sudou": {
     "name": "Ken Sudou",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kikyo-kushida": {
+    "name": "Kikyo Kushida",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kikyou-kushida": {
+    "name": "Kikyou Kushida",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kiyotaka-ayanokoji": {
+    "name": "Kiyotaka Ayanokoji",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kiyotaka-ayanokouji": {
+    "name": "Kiyotaka Ayanokouji",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kohei-katsuragi": {
+    "name": "Kohei Katsuragi",
     "aliases": []
   },
   "classroom-of-the-elite-kokoro-inogashira": {
@@ -205,6 +141,10 @@
   },
   "classroom-of-the-elite-kouji-machida": {
     "name": "Kouji Machida",
+    "aliases": []
+  },
+  "classroom-of-the-elite-kyo-ishigami": {
+    "name": "Kyo Ishigami",
     "aliases": []
   },
   "classroom-of-the-elite-kyougo-komiya": {
@@ -223,8 +163,16 @@
     "name": "Makoto Sumida",
     "aliases": []
   },
+  "classroom-of-the-elite-manabu-horikita": {
+    "name": "Manabu Horikita",
+    "aliases": []
+  },
   "classroom-of-the-elite-masayoshi-hashimoto": {
     "name": "Masayoshi Hashimoto",
+    "aliases": []
+  },
+  "classroom-of-the-elite-masumi-kamuro": {
+    "name": "Masumi Kamuro",
     "aliases": []
   },
   "classroom-of-the-elite-maya-satou": {
@@ -237,6 +185,14 @@
   },
   "classroom-of-the-elite-minori-kinoshita": {
     "name": "Minori Kinoshita",
+    "aliases": []
+  },
+  "classroom-of-the-elite-mio-ibuki": {
+    "name": "Mio Ibuki",
+    "aliases": []
+  },
+  "classroom-of-the-elite-miyabi-nagumo": {
+    "name": "Miyabi Nagumo",
     "aliases": []
   },
   "classroom-of-the-elite-momoko-ikari": {
@@ -267,6 +223,14 @@
     "name": "Rika Morofuji",
     "aliases": []
   },
+  "classroom-of-the-elite-riku-utomiya": {
+    "name": "Riku Utomiya",
+    "aliases": []
+  },
+  "classroom-of-the-elite-rokusuke-kouenji": {
+    "name": "Rokusuke Kouenji",
+    "aliases": []
+  },
   "classroom-of-the-elite-ryouta-beppu": {
     "name": "Ryouta Beppu",
     "aliases": []
@@ -275,12 +239,24 @@
     "name": "Ryoutarou Hondou",
     "aliases": []
   },
+  "classroom-of-the-elite-ryuji-kanzaki": {
+    "name": "Ryuji Kanzaki",
+    "aliases": []
+  },
   "classroom-of-the-elite-ryuuji-kanzaki": {
     "name": "Ryuuji Kanzaki",
     "aliases": []
   },
+  "classroom-of-the-elite-sae-chabashira": {
+    "name": "Sae Chabashira",
+    "aliases": []
+  },
   "classroom-of-the-elite-saki-yamashita": {
     "name": "Saki Yamashita",
+    "aliases": []
+  },
+  "classroom-of-the-elite-sakurako-tsubaki": {
+    "name": "Sakurako Tsubaki",
     "aliases": []
   },
   "classroom-of-the-elite-satoru-kaneda": {
@@ -307,8 +283,20 @@
     "name": "Susumu Moriyama",
     "aliases": []
   },
+  "classroom-of-the-elite-suzune-horikita": {
+    "name": "Suzune Horikita",
+    "aliases": []
+  },
   "classroom-of-the-elite-takeko-nishino": {
     "name": "Takeko Nishino",
+    "aliases": []
+  },
+  "classroom-of-the-elite-takuya-yagami": {
+    "name": "Takuya Yagami",
+    "aliases": []
+  },
+  "classroom-of-the-elite-teruhiko-yukimura": {
+    "name": "Teruhiko Yukimura",
     "aliases": []
   },
   "classroom-of-the-elite-tetsuya-hamaguchi": {
@@ -323,12 +311,24 @@
     "name": "Tomonari Mashima",
     "aliases": []
   },
+  "classroom-of-the-elite-tsubasa-nanase": {
+    "name": "Tsubasa Nanase",
+    "aliases": []
+  },
   "classroom-of-the-elite-yahiko-totsuka": {
     "name": "Yahiko Totsuka",
     "aliases": []
   },
+  "classroom-of-the-elite-yosuke-hirata": {
+    "name": "Yosuke Hirata",
+    "aliases": []
+  },
   "classroom-of-the-elite-yousuke-hirata": {
     "name": "Yousuke Hirata",
+    "aliases": []
+  },
+  "classroom-of-the-elite-yuki-himeno": {
+    "name": "Yuki Himeno",
     "aliases": []
   },
   "classroom-of-the-elite-yukitsu-kusuda": {

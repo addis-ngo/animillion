@@ -1,136 +1,4 @@
 {
-  "reincarnated-as-a-slime-rimuru-tempest": {
-    "name": "Rimuru Tempest",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-veldora-tempest": {
-    "name": "Veldora Tempest",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-benimaru": {
-    "name": "Benimaru",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-shuna": {
-    "name": "Shuna",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-shion": {
-    "name": "Shion",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-souei": {
-    "name": "Souei",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-hakuro": {
-    "name": "Hakuro",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-gobta": {
-    "name": "Gobta",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-ranga": {
-    "name": "Ranga",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-milim-nava": {
-    "name": "Milim Nava",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-diablo": {
-    "name": "Diablo",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-guy-crimson": {
-    "name": "Guy Crimson",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-hinata-sakaguchi": {
-    "name": "Hinata Sakaguchi",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-ramiris": {
-    "name": "Ramiris",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-treyni": {
-    "name": "Treyni",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-geld": {
-    "name": "Geld",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-gabil": {
-    "name": "Gabil",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-gabiru": {
-    "name": "Gabiru",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-kaijin": {
-    "name": "Kaijin",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-kurobe": {
-    "name": "Kurobe",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-hakurou": {
-    "name": "Hakurou",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-chloe-aubert": {
-    "name": "Chloe Aubert",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-leon-cromwell": {
-    "name": "Leon Cromwell",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-luminous-valentine": {
-    "name": "Luminous Valentine",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-clayman": {
-    "name": "Clayman",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-carrion": {
-    "name": "Carrion",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-frey": {
-    "name": "Frey",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-shizue-izawa": {
-    "name": "Shizue Izawa",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-blanc": {
-    "name": "Blanc",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-henrietta": {
-    "name": "Henrietta",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-kaidou": {
-    "name": "Kaidou",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-haruna": {
-    "name": "Haruna",
-    "aliases": []
-  },
-  "reincarnated-as-a-slime-hermes": {
-    "name": "Hermes",
-    "aliases": []
-  },
   "reincarnated-as-a-slime-abil": {
     "name": "Abil",
     "aliases": []
@@ -171,6 +39,10 @@
     "name": "Basson",
     "aliases": []
   },
+  "reincarnated-as-a-slime-benimaru": {
+    "name": "Benimaru",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-beretta": {
     "name": "Beretta",
     "aliases": []
@@ -179,12 +51,20 @@
     "name": "Bernie",
     "aliases": []
   },
+  "reincarnated-as-a-slime-blanc": {
+    "name": "Blanc",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-carl": {
     "name": "Carl",
     "aliases": []
   },
   "reincarnated-as-a-slime-carlos": {
     "name": "Carlos",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-carrion": {
+    "name": "Carrion",
     "aliases": []
   },
   "reincarnated-as-a-slime-charys": {
@@ -199,8 +79,16 @@
     "name": "Chikuan",
     "aliases": []
   },
+  "reincarnated-as-a-slime-chloe-aubert": {
+    "name": "Chloe Aubert",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-chonkra": {
     "name": "Chonkra",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-clayman": {
+    "name": "Clayman",
     "aliases": []
   },
   "reincarnated-as-a-slime-cougar": {
@@ -225,6 +113,10 @@
   },
   "reincarnated-as-a-slime-dena": {
     "name": "Dena",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-diablo": {
+    "name": "Diablo",
     "aliases": []
   },
   "reincarnated-as-a-slime-dino": {
@@ -271,12 +163,24 @@
     "name": "Footman",
     "aliases": []
   },
+  "reincarnated-as-a-slime-frey": {
+    "name": "Frey",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-fritz": {
     "name": "Fritz",
     "aliases": []
   },
   "reincarnated-as-a-slime-fuse": {
     "name": "Fuse",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-gabil": {
+    "name": "Gabil",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-gabiru": {
+    "name": "Gabiru",
     "aliases": []
   },
   "reincarnated-as-a-slime-gaiye": {
@@ -303,6 +207,10 @@
     "name": "Gazeru Dwargo",
     "aliases": []
   },
+  "reincarnated-as-a-slime-geld": {
+    "name": "Geld",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-geld-i": {
     "name": "Geld I",
     "aliases": []
@@ -325,6 +233,10 @@
   },
   "reincarnated-as-a-slime-gobkyuu": {
     "name": "Gobkyuu",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-gobta": {
+    "name": "Gobta",
     "aliases": []
   },
   "reincarnated-as-a-slime-gobuemon": {
@@ -367,8 +279,36 @@
     "name": "Gustav",
     "aliases": []
   },
+  "reincarnated-as-a-slime-guy-crimson": {
+    "name": "Guy Crimson",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-hakuro": {
+    "name": "Hakuro",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-hakurou": {
+    "name": "Hakurou",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-haruna": {
+    "name": "Haruna",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-henrietta": {
+    "name": "Henrietta",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-hermes": {
+    "name": "Hermes",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-hiiro": {
     "name": "Hiiro",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-hinata-sakaguchi": {
+    "name": "Hinata Sakaguchi",
     "aliases": []
   },
   "reincarnated-as-a-slime-jaine": {
@@ -397,6 +337,14 @@
   },
   "reincarnated-as-a-slime-kagali": {
     "name": "Kagali",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-kaidou": {
+    "name": "Kaidou",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-kaijin": {
+    "name": "Kaijin",
     "aliases": []
   },
   "reincarnated-as-a-slime-kakushin": {
@@ -435,6 +383,10 @@
     "name": "Kumara",
     "aliases": []
   },
+  "reincarnated-as-a-slime-kurobe": {
+    "name": "Kurobe",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-kurobee": {
     "name": "Kurobee",
     "aliases": []
@@ -451,12 +403,20 @@
     "name": "Laplace",
     "aliases": []
   },
+  "reincarnated-as-a-slime-leon-cromwell": {
+    "name": "Leon Cromwell",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-liura": {
     "name": "Liura",
     "aliases": []
   },
   "reincarnated-as-a-slime-louis-valentin": {
     "name": "Louis Valentin",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-luminous-valentine": {
+    "name": "Luminous Valentine",
     "aliases": []
   },
   "reincarnated-as-a-slime-maribel-rozzo": {
@@ -481,6 +441,10 @@
   },
   "reincarnated-as-a-slime-miho-sawatari": {
     "name": "Miho Sawatari",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-milim-nava": {
+    "name": "Milim Nava",
     "aliases": []
   },
   "reincarnated-as-a-slime-minister": {
@@ -543,6 +507,14 @@
     "name": "Raja's Minister",
     "aliases": []
   },
+  "reincarnated-as-a-slime-ramiris": {
+    "name": "Ramiris",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-ranga": {
+    "name": "Ranga",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-razen": {
     "name": "Razen",
     "aliases": []
@@ -561,6 +533,10 @@
   },
   "reincarnated-as-a-slime-rigurd": {
     "name": "Rigurd",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-rimuru-tempest": {
+    "name": "Rimuru Tempest",
     "aliases": []
   },
   "reincarnated-as-a-slime-ritus": {
@@ -583,12 +559,28 @@
     "name": "Satoru Mikami",
     "aliases": []
   },
+  "reincarnated-as-a-slime-shion": {
+    "name": "Shion",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-shizue-izawa": {
+    "name": "Shizue Izawa",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-shougo-taguchi": {
     "name": "Shougo Taguchi",
     "aliases": []
   },
+  "reincarnated-as-a-slime-shuna": {
+    "name": "Shuna",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-silver-wing": {
     "name": "Silver Wing",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-souei": {
+    "name": "Souei",
     "aliases": []
   },
   "reincarnated-as-a-slime-souka": {
@@ -627,12 +619,20 @@
     "name": "Towa",
     "aliases": []
   },
+  "reincarnated-as-a-slime-treyni": {
+    "name": "Treyni",
+    "aliases": []
+  },
   "reincarnated-as-a-slime-trya": {
     "name": "Trya",
     "aliases": []
   },
   "reincarnated-as-a-slime-vaughn": {
     "name": "Vaughn",
+    "aliases": []
+  },
+  "reincarnated-as-a-slime-veldora-tempest": {
+    "name": "Veldora Tempest",
     "aliases": []
   },
   "reincarnated-as-a-slime-velzard": {
