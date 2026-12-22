@@ -1,5 +1,10 @@
 const assert=require('node:assert/strict'),{questions,play,norm,match}=require('./public/rules'),bank=require('./bank.json'),vm=require('node:vm'),fs=require('node:fs')
-assert.equal(new Set(bank.prompts.map(q=>q.id)).size,100)
+assert.equal(new Set(bank.prompts.map(q=>q.id)).size,200)
+for (const q of bank.prompts.filter(q => Number(q.id.slice(1)) >= 101)) {
+ const byTier = Object.fromEntries(['common', 'uncommon', 'rare', 'mythic', 'legendary'].map(tier => [tier, q.answers.filter(answer => answer.rarity === tier).length]))
+ assert.equal(byTier.legendary, 1, `${q.id} must have exactly one legendary answer`)
+ assert(byTier.rare + byTier.mythic > byTier.common + byTier.uncommon + byTier.legendary, `${q.id} must favor rare and mythic answers`)
+}
 for(let q of bank.prompts){
  let keys=new Set()
  for(let a of q.answers)for(let s of [a.name,...a.aliases]){

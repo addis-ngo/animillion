@@ -538,5 +538,497 @@
         "otaku-no-video"
       ]
     }
+  },
+  {
+    "id": "p191",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “girl”.",
+    "answers": {
+      "common": [
+        "bad-girl"
+      ],
+      "uncommon": [
+        "hell-girl"
+      ],
+      "rare": [
+        "peach-girl",
+        "hi-score-girl",
+        "video-girl-ai",
+        "gunslinger-girl",
+        "aho-girl",
+        "tomo-chan-is-a-girl",
+        "kaiju-girl-caramelise",
+        "heidi-girl-of-the-alps",
+        "revolutionary-girl-utena"
+      ],
+      "mythic": [
+        "undead-girl-murder-farce",
+        "the-pet-girl-of-sakurasou",
+        "magical-girl-lyrical-nanoha",
+        "magical-girl-raising-project",
+        "night-is-short-walk-on-girl",
+        "the-gorilla-god-s-go-to-girl",
+        "the-girl-who-leapt-through-time",
+        "the-girl-i-like-forgot-her-glasses",
+        "rascal-does-not-dream-of-bunny-girl-senpai"
+      ],
+      "legendary": [
+        "i-m-getting-married-to-a-girl-i-hate-in-my-class"
+      ]
+    },
+    "aliasOverrides": {
+      "aho-girl": [],
+      "bad-girl": [],
+      "gunslinger-girl": [],
+      "heidi-girl-of-the-alps": [],
+      "hell-girl": [],
+      "hi-score-girl": [],
+      "i-m-getting-married-to-a-girl-i-hate-in-my-class": [],
+      "kaiju-girl-caramelise": [],
+      "magical-girl-lyrical-nanoha": [],
+      "magical-girl-raising-project": [],
+      "night-is-short-walk-on-girl": [],
+      "peach-girl": [],
+      "rascal-does-not-dream-of-bunny-girl-senpai": [],
+      "revolutionary-girl-utena": [],
+      "the-girl-i-like-forgot-her-glasses": [],
+      "the-girl-who-leapt-through-time": [],
+      "the-gorilla-god-s-go-to-girl": [],
+      "the-pet-girl-of-sakurasou": [],
+      "tomo-chan-is-a-girl": [],
+      "undead-girl-murder-farce": [],
+      "video-girl-ai": []
+    }
+  },
+  {
+    "id": "p192",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “world”.",
+    "answers": {
+      "common": [
+        "accel-world"
+      ],
+      "uncommon": [
+        "world-trigger"
+      ],
+      "rare": [
+        "world-s-end-harem",
+        "from-the-new-world",
+        "the-world-god-only-knows",
+        "restaurant-to-another-world",
+        "one-piece-film-strong-world",
+        "the-secret-world-of-arrietty",
+        "dusk-beyond-the-end-of-the-world",
+        "no-longer-allowed-in-another-world",
+        "quality-assurance-in-another-world"
+      ],
+      "mythic": [
+        "re-zero-starting-life-in-another-world",
+        "our-last-crusade-or-the-rise-of-a-new-world",
+        "problem-children-are-coming-from-another-world",
+        "isekai-izakaya-japanese-food-from-another-world",
+        "arifureta-from-commonplace-to-world-s-strongest",
+        "the-red-ranger-becomes-an-adventurer-in-another-world",
+        "campfire-cooking-in-another-world-with-my-absurd-skill",
+        "chillin-in-another-world-with-level-2-super-cheat-powers"
+      ],
+      "legendary": [
+        "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world"
+      ]
+    },
+    "aliasOverrides": {
+      "accel-world": [],
+      "arifureta-from-commonplace-to-world-s-strongest": [],
+      "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world": [],
+      "campfire-cooking-in-another-world-with-my-absurd-skill": [],
+      "chillin-in-another-world-with-level-2-super-cheat-powers": [],
+      "dusk-beyond-the-end-of-the-world": [],
+      "from-the-new-world": [],
+      "isekai-izakaya-japanese-food-from-another-world": [],
+      "no-longer-allowed-in-another-world": [],
+      "one-piece-film-strong-world": [],
+      "our-last-crusade-or-the-rise-of-a-new-world": [],
+      "problem-children-are-coming-from-another-world": [],
+      "quality-assurance-in-another-world": [],
+      "re-zero-starting-life-in-another-world": [],
+      "restaurant-to-another-world": [],
+      "the-red-ranger-becomes-an-adventurer-in-another-world": [],
+      "the-secret-world-of-arrietty": [],
+      "the-world-god-only-knows": [],
+      "world-trigger": [],
+      "world-s-end-harem": []
+    }
+  },
+  {
+    "id": "p193",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “blue”.",
+    "answers": {
+      "common": [
+        "blue-box"
+      ],
+      "uncommon": [
+        "blue-drop"
+      ],
+      "rare": [
+        "blue-flag",
+        "blue-lock",
+        "kill-blue",
+        "blue-giant",
+        "blue-gender",
+        "blue-period",
+        "perfect-blue",
+        "blue-exorcist"
+      ],
+      "mythic": [
+        "blue-spring-ride",
+        "sweet-blue-flowers",
+        "grand-blue-dreaming",
+        "blue-submarine-no-6",
+        "liz-and-the-blue-bird",
+        "arpeggio-of-blue-steel",
+        "daphne-in-the-brilliant-blue",
+        "nadia-the-secret-of-blue-water"
+      ],
+      "legendary": [
+        "aokana-four-rhythm-across-the-blue"
+      ]
+    },
+    "aliasOverrides": {
+      "aokana-four-rhythm-across-the-blue": [],
+      "arpeggio-of-blue-steel": [],
+      "blue-box": [],
+      "blue-drop": [],
+      "blue-exorcist": [],
+      "blue-flag": [],
+      "blue-gender": [],
+      "blue-giant": [],
+      "blue-lock": [],
+      "blue-period": [],
+      "blue-spring-ride": [],
+      "blue-submarine-no-6": [],
+      "daphne-in-the-brilliant-blue": [],
+      "grand-blue-dreaming": [],
+      "kill-blue": [],
+      "liz-and-the-blue-bird": [],
+      "nadia-the-secret-of-blue-water": [],
+      "perfect-blue": [],
+      "sweet-blue-flowers": []
+    }
+  },
+  {
+    "id": "p194",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “love”.",
+    "answers": {
+      "common": [
+        "love-hina"
+      ],
+      "uncommon": [
+        "to-love-ru"
+      ],
+      "rare": [
+        "my-love-story",
+        "asteroid-in-love",
+        "tamako-love-story",
+        "sankarea-undying-love",
+        "a-condition-called-love",
+        "love-is-like-a-cocktail",
+        "kaguya-sama-love-is-war"
+      ],
+      "mythic": [
+        "tada-never-falls-in-love",
+        "love-live-school-idol-project",
+        "i-m-in-love-with-the-villainess",
+        "wotakoi-love-is-hard-for-otaku",
+        "love-chunibyo-other-delusions",
+        "100-girlfriends-who-really-love-you"
+      ],
+      "legendary": [
+        "anyway-i-m-falling-in-love-with-you"
+      ]
+    },
+    "aliasOverrides": {
+      "100-girlfriends-who-really-love-you": [],
+      "a-condition-called-love": [],
+      "anyway-i-m-falling-in-love-with-you": [],
+      "asteroid-in-love": [],
+      "i-m-in-love-with-the-villainess": [],
+      "kaguya-sama-love-is-war": [],
+      "love-hina": [],
+      "love-is-like-a-cocktail": [],
+      "love-live-school-idol-project": [],
+      "love-chunibyo-other-delusions": [],
+      "my-love-story": [],
+      "sankarea-undying-love": [],
+      "tada-never-falls-in-love": [],
+      "tamako-love-story": [],
+      "to-love-ru": [],
+      "wotakoi-love-is-hard-for-otaku": []
+    }
+  },
+  {
+    "id": "p195",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “hero”.",
+    "answers": {
+      "common": [
+        "to-be-hero-x"
+      ],
+      "uncommon": [
+        "cautious-hero"
+      ],
+      "rare": [
+        "my-hero-academia",
+        "sentenced-to-be-a-hero",
+        "my-hero-academia-two-heroes",
+        "dragon-ball-super-super-hero",
+        "the-rising-of-the-shield-hero"
+      ],
+      "mythic": [
+        "banished-from-the-hero-s-party",
+        "my-hero-academia-heroes-rising",
+        "level-1-demon-lord-and-one-room-hero",
+        "vigilante-my-hero-academia-illegals",
+        "a-nobody-s-way-up-to-an-exploration-hero"
+      ],
+      "legendary": [
+        "my-status-as-an-assassin-obviously-exceeds-the-hero-s"
+      ]
+    },
+    "aliasOverrides": {
+      "a-nobody-s-way-up-to-an-exploration-hero": [],
+      "banished-from-the-hero-s-party": [],
+      "cautious-hero": [],
+      "dragon-ball-super-super-hero": [],
+      "level-1-demon-lord-and-one-room-hero": [],
+      "my-hero-academia": [],
+      "my-hero-academia-heroes-rising": [],
+      "my-hero-academia-two-heroes": [],
+      "my-status-as-an-assassin-obviously-exceeds-the-hero-s": [],
+      "sentenced-to-be-a-hero": [],
+      "the-rising-of-the-shield-hero": [],
+      "to-be-hero-x": [],
+      "vigilante-my-hero-academia-illegals": []
+    }
+  },
+  {
+    "id": "p196",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “black”.",
+    "answers": {
+      "common": [
+        "black-cat"
+      ],
+      "uncommon": [
+        "black-god"
+      ],
+      "rare": [
+        "black-jack",
+        "black-torch",
+        "black-bullet",
+        "black-butler",
+        "black-clover"
+      ],
+      "mythic": [
+        "black-lagoon",
+        "black-summoner",
+        "darker-than-black",
+        "black-rock-shooter",
+        "bleach-fade-to-black"
+      ],
+      "legendary": [
+        "cells-at-work-code-black"
+      ]
+    },
+    "aliasOverrides": {
+      "black-bullet": [],
+      "black-butler": [],
+      "black-cat": [],
+      "black-clover": [],
+      "black-god": [],
+      "black-jack": [],
+      "black-lagoon": [],
+      "black-rock-shooter": [],
+      "black-summoner": [],
+      "black-torch": [],
+      "bleach-fade-to-black": [],
+      "cells-at-work-code-black": [],
+      "darker-than-black": []
+    }
+  },
+  {
+    "id": "p197",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “school”.",
+    "answers": {
+      "common": [
+        "school-days"
+      ],
+      "uncommon": [
+        "prison-school"
+      ],
+      "rare": [
+        "school-rumble",
+        "high-school-dxd",
+        "high-school-fleet",
+        "boarding-school-juliet",
+        "high-school-of-the-dead"
+      ],
+      "mythic": [
+        "insomniacs-after-school",
+        "ouran-high-school-host-club",
+        "love-live-school-idol-project",
+        "daily-lives-of-high-school-boys",
+        "the-irregular-at-magic-high-school"
+      ],
+      "legendary": [
+        "welcome-to-demon-school-iruma-kun"
+      ]
+    },
+    "aliasOverrides": {
+      "boarding-school-juliet": [],
+      "daily-lives-of-high-school-boys": [],
+      "high-school-dxd": [],
+      "high-school-fleet": [],
+      "high-school-of-the-dead": [],
+      "insomniacs-after-school": [],
+      "love-live-school-idol-project": [],
+      "ouran-high-school-host-club": [],
+      "prison-school": [],
+      "school-days": [],
+      "school-rumble": [],
+      "the-irregular-at-magic-high-school": [],
+      "welcome-to-demon-school-iruma-kun": []
+    }
+  },
+  {
+    "id": "p198",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “dragon”.",
+    "answers": {
+      "common": [
+        "dragon-ball"
+      ],
+      "uncommon": [
+        "dragon-ball-z"
+      ],
+      "rare": [
+        "dragon-ball-gt",
+        "dragon-ball-daima",
+        "dragon-ball-super",
+        "the-cat-and-the-dragon",
+        "dragon-ball-super-broly"
+      ],
+      "mythic": [
+        "dragon-ball-super-beerus",
+        "miss-kobayashi-s-dragon-maid",
+        "dragon-ball-super-super-hero",
+        "dragon-ball-z-battle-of-gods",
+        "dragon-ball-z-resurrection-f"
+      ],
+      "legendary": [
+        "dragon-quest-the-adventure-of-dai"
+      ]
+    },
+    "aliasOverrides": {
+      "dragon-ball": [],
+      "dragon-ball-daima": [],
+      "dragon-ball-gt": [],
+      "dragon-ball-super": [],
+      "dragon-ball-super-beerus": [],
+      "dragon-ball-super-broly": [],
+      "dragon-ball-super-super-hero": [],
+      "dragon-ball-z": [],
+      "dragon-ball-z-battle-of-gods": [],
+      "dragon-ball-z-resurrection-f": [],
+      "dragon-quest-the-adventure-of-dai": [],
+      "miss-kobayashi-s-dragon-maid": [],
+      "the-cat-and-the-dragon": []
+    }
+  },
+  {
+    "id": "p199",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “witch”.",
+    "answers": {
+      "common": [
+        "flying-witch"
+      ],
+      "uncommon": [
+        "burn-the-witch"
+      ],
+      "rare": [
+        "champignon-witch",
+        "witch-hat-atelier",
+        "witch-hunter-robin",
+        "little-witch-academia",
+        "the-witch-and-the-beast"
+      ],
+      "mythic": [
+        "witch-on-the-holy-night",
+        "mary-and-the-witch-s-flower",
+        "jaadugar-a-witch-in-mongolia",
+        "wandering-witch-the-journey-of-elaina"
+      ],
+      "legendary": [
+        "mobile-suit-gundam-the-witch-from-mercury"
+      ]
+    },
+    "aliasOverrides": {
+      "burn-the-witch": [],
+      "champignon-witch": [],
+      "flying-witch": [],
+      "jaadugar-a-witch-in-mongolia": [],
+      "little-witch-academia": [],
+      "mary-and-the-witch-s-flower": [],
+      "mobile-suit-gundam-the-witch-from-mercury": [],
+      "the-witch-and-the-beast": [],
+      "wandering-witch-the-journey-of-elaina": [],
+      "witch-hat-atelier": [],
+      "witch-hunter-robin": [],
+      "witch-on-the-holy-night": []
+    }
+  },
+  {
+    "id": "p200",
+    "category": "themes",
+    "prompt": "Name a listed anime title containing the word “princess”.",
+    "answers": {
+      "common": [
+        "princess-tutu"
+      ],
+      "uncommon": [
+        "corpse-princess"
+      ],
+      "rare": [
+        "sister-princess",
+        "princess-mononoke",
+        "scrapped-princess",
+        "princess-jellyfish"
+      ],
+      "mythic": [
+        "princess-principal",
+        "vampire-princess-miyu",
+        "the-tale-of-the-princess-kaguya",
+        "the-warrior-princess-and-the-barbaric-king"
+      ],
+      "legendary": [
+        "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady"
+      ]
+    },
+    "aliasOverrides": {
+      "corpse-princess": [],
+      "princess-jellyfish": [],
+      "princess-mononoke": [],
+      "princess-principal": [],
+      "princess-tutu": [],
+      "scrapped-princess": [],
+      "sister-princess": [],
+      "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady": [],
+      "the-tale-of-the-princess-kaguya": [],
+      "the-warrior-princess-and-the-barbaric-king": [],
+      "vampire-princess-miyu": []
+    }
   }
 ]
