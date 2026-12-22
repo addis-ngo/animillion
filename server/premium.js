@@ -1,5 +1,4 @@
-const { initializeApp, getApps } = require('firebase-admin/app')
-const { getAuth } = require('firebase-admin/auth')
+const jwt = require('jsonwebtoken')
 const firebaseConfig = require('../firebase-applet-config.json')
 const Stripe = require('stripe')
 const { configured, redis, entitlementKey, purchaseKey } = require('./redis')
@@ -7,6 +6,10 @@ const { configured, redis, entitlementKey, purchaseKey } = require('./redis')
 const FEATURE = 'anime_krillion_unlimited'
 const PRICE_CENTS = 500
 const LIVE_MODE = process.env.VERCEL_ENV === 'production'
+const CERTIFICATE_URL = 'https://www.googleapis.com/robot/v1/metadata/x509/securetoken@system.gserviceaccount.com'
+let certificates = null
+let certificatesExpireAt = 0
+let certificateRequest = null
 
 class HttpError extends Error {
   constructor(status, message) {
@@ -15,9 +18,42 @@ class HttpError extends Error {
   }
 }
 
-function firebaseAuth() {
-  if (!getApps().length) initializeApp({ projectId: firebaseConfig.projectId })
-  return getAuth()
+async function firebaseCertificates() {
+  if (certificates && Date.now() < certificatesExpireAt) return certificates
+  if (!certificateRequest) {
+    certificateRequest = (async () => {
+      const response = await fetch(CERTIFICATE_URL, { signal: AbortSignal.timeout(8000), redirect: 'error' })
+      if (!response.ok) throw new Error('Firebase public certificates are unavailable')
+      certificates = await response.json()
+      const maxAge = Number(/(?:^|,)\s*max-age=(\d+)/i.exec(response.headers.get('cache-control') || '')?.[1] || 0)
+      certificatesExpireAt = Date.now() + maxAge * 1000
+      return certificates
+    })().finally(() => { certificateRequest = null })
+  }
+  return certificateRequest
+}
+
+async function verifyFirebaseToken(token) {
+  const header = jwt.decode(token, { complete: true })?.header
+  if (header?.alg !== 'RS256' || typeof header.kid !== 'string' || !header.kid) {
+    throw new Error('Invalid Firebase token header')
+  }
+  const keys = await firebaseCertificates()
+  if (!Object.hasOwn(keys, header.kid)) throw new Error('Unknown Firebase signing key')
+  const projectId = firebaseConfig.projectId
+  const claims = jwt.verify(token, keys[header.kid], {
+    algorithms: ['RS256'],
+    audience: projectId,
+    issuer: 'https://securetoken.google.com/' + projectId,
+  })
+  const now = Math.floor(Date.now() / 1000)
+  if (claims.aud !== projectId || !Number.isFinite(claims.exp) || claims.exp <= now ||
+      !Number.isFinite(claims.iat) || claims.iat > now || claims.iat <= 0 ||
+      !Number.isFinite(claims.auth_time) || claims.auth_time > now || claims.auth_time <= 0 ||
+      typeof claims.sub !== 'string' || !claims.sub || claims.sub.length > 128) {
+    throw new Error('Invalid Firebase token claims')
+  }
+  return { ...claims, uid: claims.sub }
 }
 
 async function signedIn(req) {
@@ -25,7 +61,7 @@ async function signedIn(req) {
   if (!token) throw new HttpError(401, 'Sign in to use Anime Krillion Unlimited.')
   let user
   try {
-    user = await firebaseAuth().verifyIdToken(token)
+    user = await verifyFirebaseToken(token)
   } catch {
     throw new HttpError(401, 'Please sign in again.')
   }
