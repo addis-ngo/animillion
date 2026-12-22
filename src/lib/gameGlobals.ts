@@ -65,6 +65,8 @@ export interface TravelPlan {
   from: number;
   to: number;
   len: number;
+  reverse?: boolean;
+  duration?: number;
   [key: string]: unknown;
 }
 

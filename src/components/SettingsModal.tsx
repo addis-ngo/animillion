@@ -3,6 +3,8 @@ import { useAccount } from '../context/AccountContext';
 import { RUNNER_NAMES, RUNNER_SERIES } from '../lib/gameGlobals';
 import { auth } from '../lib/firebase';
 import { billing, UNLIMITED_FEATURE } from '../lib/premium';
+import { computeActiveStreak } from '../lib/accounts';
+import { CharacterPortrait } from './CharacterPortrait';
 
 interface SettingsModalProps {
   sound: boolean;
@@ -10,6 +12,7 @@ interface SettingsModalProps {
   gameMode: 'daily' | 'unlimited';
   onChangeGameMode: (mode: 'daily' | 'unlimited') => void;
   runnerId: number;
+  onSelectRunner: (runnerId: number) => void;
   onOpenCharacters: () => void;
 }
 
@@ -19,6 +22,7 @@ export function SettingsModal({
   gameMode,
   onChangeGameMode,
   runnerId,
+  onSelectRunner,
   onOpenCharacters,
 }: SettingsModalProps) {
   const { ready, user, profile, entitlements, entitlementsReady, billingError, checkoutNotice, runs, busy, error, syncNote, signIn, signOut, refresh } =
@@ -96,16 +100,29 @@ export function SettingsModal({
       <section className="stg-section">
         <div className="stg-label">CHARACTERS</div>
         <div className="stg-card stg-char-card">
-          <button
-            type="button"
-            className="stg-btn stg-char-btn"
-            onClick={onOpenCharacters}
-          >
-            Characters
-          </button>
-          <small className="stg-char-meta">
-            Current: {RUNNER_NAMES[runnerId]} · {RUNNER_SERIES[runnerId]}
-          </small>
+          <div className="stg-char-row" role="group" aria-label="Choose character">
+            {[1, 2].map((id) => {
+              const selected = runnerId === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  className={`stg-char-tile ${selected ? 'selected' : ''}`}
+                  aria-pressed={selected}
+                  aria-label={`${RUNNER_NAMES[id]} (${RUNNER_SERIES[id]})`}
+                  onClick={() => onSelectRunner(id)}
+                >
+                  <span className="stg-char-frame">
+                    <CharacterPortrait runnerId={id} size={64} />
+                  </span>
+                  <span className="stg-char-name">{RUNNER_NAMES[id]}</span>
+                </button>
+              );
+            })}
+            <button type="button" className="plain stg-char-preview" onClick={onOpenCharacters}>
+              Landmarks →
+            </button>
+          </div>
         </div>
       </section>
 
@@ -125,21 +142,30 @@ export function SettingsModal({
                   <small>{user.email}</small>
                 </div>
               </div>
-              <div className="stg-stats">
+              <div className="stg-stats stg-stats-4">
                 <div className="stg-stat">
-                  <small>BEST SCORE</small>
+                  <small>BEST</small>
                   <strong>{Number(profile?.bestScore || 0).toLocaleString('en-US')}</strong>
                 </div>
                 <div className="stg-stat">
-                  <small>BEST DIST</small>
-                  <strong>{Number(profile?.bestDistance || 0).toLocaleString('en-US')} m</strong>
+                  <small>DIST</small>
+                  <strong>{Number(profile?.bestDistance || 0).toLocaleString('en-US')}m</strong>
                 </div>
                 <div className="stg-stat">
-                  <small>RUNS</small>
+                  <small>STREAK</small>
+                  <strong className="stg-streak">
+                    {computeActiveStreak(Number(profile?.currentStreak || 0), String(profile?.lastDailyKey || ''))}d
+                  </strong>
+                </div>
+                <div className="stg-stat">
+                  <small>DAILY</small>
                   <strong>{Number(profile?.totalRuns || 0).toLocaleString('en-US')}</strong>
                 </div>
               </div>
-              <div className="stg-subhead">RECENT RUNS</div>
+              {Number(profile?.bestStreak || 0) > 0 && (
+                <p className="stg-best-streak">Best daily streak: {Number(profile?.bestStreak || 0)} days</p>
+              )}
+              <div className="stg-subhead">RECENT DAILY RUNS</div>
               {runs.length ? (
                 <div className="stg-runs">
                   {runs.slice(0, 5).map((r) => (
@@ -156,7 +182,7 @@ export function SettingsModal({
                   ))}
                 </div>
               ) : (
-                <p className="stg-empty">Complete a 7-prompt run to save it here.</p>
+                <p className="stg-empty">Complete a daily 7-prompt run to save it here.</p>
               )}
               <button className="stg-btn" disabled={busy} onClick={() => void signOut()}>
                 {busy ? 'Updating…' : 'Sign out'}

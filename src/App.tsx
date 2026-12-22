@@ -54,6 +54,8 @@ export function App() {
   );
   const [ready, setReady] = useState(false);
   const [resumed, setResumed] = useState(false);
+  const [rewinding, setRewinding] = useState(false);
+  const [logoFadeIn, setLogoFadeIn] = useState(false);
 
   const worldRef = useRef<WorldCanvasHandle | null>(null);
   const dialogRef = useRef<HTMLDialogElement | null>(null);
@@ -61,6 +63,7 @@ export function App() {
   const audioRef = useRef<AudioContext | null>(null);
   const motionRef = useRef<(TravelPlan & { started: number }) | null>(null);
   const stateRef = useRef<GameState | null>(null);
+  const pendingReplayRef = useRef<{ prompt: string; suggest: string; msg: string } | null>(null);
   const busyRef = useRef(false);
   const accessVersionRef = useRef(0);
   const offsetTimeRef = useRef(0);
@@ -132,15 +135,35 @@ export function App() {
       setMode('end');
       setReady(true);
       if (account.user && account.profile && s.rows.length === 7 && !s.deadline) {
-        void account.recordCompletedRun(s, runnerRef.current);
+        void account.recordCompletedRun(s, runnerRef.current, activeUnlimited);
       }
     },
-    [account],
+    [account, activeUnlimited],
   );
 
   const finishMotion = useCallback(() => {
     const s = stateRef.current;
+    const m = motionRef.current;
     motionRef.current = null;
+    if (m?.reverse) {
+      const pending = pendingReplayRef.current;
+      pendingReplayRef.current = null;
+      setDisplayDist(0);
+      setRewinding(false);
+      setLogoFadeIn(true);
+      if (s?.deadline && pending) {
+        setPromptText(pending.prompt);
+        setAnswerInput('');
+        setSuggest(pending.suggest || '');
+        setNoteMsg(pending.suggest ? '' : pending.msg || '');
+        setMode('play');
+        setReady(true);
+        return;
+      }
+      setMode('home');
+      setReady(true);
+      return;
+    }
     if (!s) return;
     if (s.rows.length === 7) {
       showResults(s);
@@ -225,6 +248,32 @@ export function App() {
           return;
         }
 
+        if (action === 'replay' && (cur?.total || 0) > 0 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          const prevDist = cur!.total;
+          const base = g.travelPlan(runnerRef.current, 0, prevDist);
+          const stageCount = Array.isArray(base.cuts) ? base.cuts.length : 0;
+          const duration = Math.min(3200, Math.max(1600, 1100 + stageCount * 380 + Math.round(prevDist * 0.25)));
+          worldRef.current?.hideBubble();
+          pendingReplayRef.current = { prompt: r.prompt, suggest: r.suggest || '', msg: r.msg || '' };
+          setDisplayDist(prevDist);
+          setRewinding(true);
+          setLogoFadeIn(false);
+          setMode('run');
+          setReady(true);
+          motionRef.current = {
+            ...base,
+            duration,
+            reverse: true,
+            started: performance.now(),
+          };
+          beep(560);
+          return;
+        }
+
+        if (action === 'start' || action === 'replay') {
+          setLogoFadeIn(false);
+        }
+        setRewinding(false);
         setMode('play');
         setReady(true);
         if (r.prompt !== promptText || action === 'start' || action === 'replay') {
@@ -284,12 +333,12 @@ export function App() {
       wasSignedInRef.current = signedIn;
       const s = stateRef.current;
       if (justSignedIn && account.profile && s?.rows.length === 7 && !s.deadline) {
-        void account.recordCompletedRun(s, runnerRef.current);
+        void account.recordCompletedRun(s, runnerRef.current, activeUnlimited);
       }
     } else if (!signedIn) {
       wasSignedInRef.current = false;
     }
-  }, [account]);
+  }, [account, activeUnlimited]);
 
   // Smooth countdown timer loop
   useEffect(() => {
@@ -315,6 +364,16 @@ export function App() {
     return () => clearInterval(timer);
   }, [act, activeUnlimited]);
 
+  // Automatically focus the answer box whenever a prompt is active and no modal is open
+  useEffect(() => {
+    if (mode === 'play' && !modal && !syncError) {
+      const id = window.requestAnimationFrame(() => {
+        answerRef.current?.focus({ preventScroll: true });
+      });
+      return () => window.cancelAnimationFrame(id);
+    }
+  }, [mode, promptText, modal, syncError]);
+
   // Pressing Enter in rest mode clicks Next prompt
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -338,7 +397,7 @@ export function App() {
   const handleFrame = useCallback((d: number, ms: number) => {
     setDisplayDist(d);
     const m = motionRef.current;
-    if (m && ms - m.started >= m.len) {
+    if (m && ms - m.started >= (m.duration ?? m.len)) {
       finishRef.current();
     }
   }, []);
@@ -381,13 +440,17 @@ export function App() {
   const done = mode === 'end';
   const current = Math.min(7, rows.length + (gameState?.deadline || mode === 'home' ? 1 : 0));
   const locked = Boolean(gameState?.deadline) || mode === 'run';
-  const logoClassName = done
-    ? 'return'
-    : mode === 'home' || (mode === 'play' && !rows.length)
-      ? ''
-      : resumed
-        ? 'away resume'
-        : 'away';
+  const logoClassName = rewinding
+    ? 'rewind-hide'
+    : done
+      ? 'return'
+      : mode === 'play' && !rows.length && logoFadeIn
+        ? 'return'
+        : mode === 'home' || (mode === 'play' && !rows.length)
+          ? ''
+          : resumed
+            ? 'away resume'
+            : 'away';
 
   const modalTitle =
     modal?.type === 'settings'
@@ -455,6 +518,20 @@ export function App() {
                   className="row"
                   onSubmit={(e) => {
                     e.preventDefault();
+                    if (suggest) {
+                      const replacement = suggest;
+                      setAnswerInput(replacement);
+                      setSuggest('');
+                      setNoteMsg('');
+                      window.requestAnimationFrame(() => {
+                        const el = answerRef.current;
+                        if (el) {
+                          el.focus({ preventScroll: true });
+                          el.setSelectionRange(replacement.length, replacement.length);
+                        }
+                      });
+                      return;
+                    }
                     void act('answer', answerInput);
                   }}
                 >
@@ -474,6 +551,7 @@ export function App() {
                     id="answer"
                     aria-label="Your answer"
                     autoComplete="off"
+                    autoFocus
                     placeholder="Type an answer…"
                     maxLength={100}
                     required
@@ -530,7 +608,7 @@ export function App() {
               </button>
             ) : mode === 'end' && activeUnlimited ? (
               <button className="primary wide" onClick={() => void act('replay')}>
-                Play Again
+                Play unlimited
               </button>
             ) : null}
           </div>
@@ -538,12 +616,14 @@ export function App() {
           <div id="bar">
             <button
               id="shareBtn"
+              className={shareCopied ? 'copied' : undefined}
               hidden={!done}
               disabled={locked}
-              aria-label="Share result"
+              aria-label={shareCopied ? 'Result copied' : 'Share result'}
+              title={shareCopied ? 'Copied!' : 'Share result'}
               onClick={() => void handleShare()}
             >
-              {shareCopied ? 'Copied!' : 'Share'}
+              <img src="/assets/aistudio/image_e696f016.png" alt="" aria-hidden="true" />
             </button>
             <button
               id="answersBtn"
@@ -566,7 +646,7 @@ export function App() {
               className={account.user ? 'signed-in' : undefined}
               onClick={() => openModal({ type: 'settings' })}
             >
-              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" shapeRendering="crispEdges" aria-hidden="true">
                 <rect x="2" y="3" width="16" height="3" fill="currentColor" />
                 <rect x="2" y="8.5" width="16" height="3" fill="currentColor" />
                 <rect x="2" y="14" width="16" height="3" fill="currentColor" />
@@ -603,6 +683,7 @@ export function App() {
                   closeModal();
                 }}
                 runnerId={runnerId}
+                onSelectRunner={changeRunner}
                 onOpenCharacters={() => openModal({ type: 'scenario' })}
               />
             )}

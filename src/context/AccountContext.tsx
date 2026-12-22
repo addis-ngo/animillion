@@ -43,7 +43,7 @@ interface AccountContextValue {
   signIn: () => Promise<void>;
   signOut: () => Promise<void>;
   refresh: () => Promise<void>;
-  recordCompletedRun: (runState: GameState, runnerId: number) => Promise<void>;
+  recordCompletedRun: (runState: GameState, runnerId: number, isUnlimited?: boolean) => Promise<void>;
 }
 
 const AccountContext = createContext<AccountContextValue | null>(null);
@@ -186,11 +186,10 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
   }, [firebaseUser, hydrateUser]);
 
   const recordCompletedRun = useCallback(
-    async (runState: GameState, runnerId: number) => {
+    async (runState: GameState, runnerId: number, isUnlimited = false) => {
       if (!firebaseUser || !profile) return;
-      setSyncNote('Saving run to account…');
       try {
-        const res = await saveCompletedRun(firebaseUser, runState, runnerId, lastSyncedRef.current);
+        const res = await saveCompletedRun(firebaseUser, runState, runnerId, lastSyncedRef.current, isUnlimited);
         if (!res) {
           setSyncNote('');
           return;
@@ -199,9 +198,17 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
         try {
           localStorage.setItem('ak_last_synced_run', res.runSig);
         } catch {}
-        setProfile((prev) => (prev ? { ...prev, ...res.stats } : prev));
-        setRuns((prev) => [res.run, ...prev].slice(0, 10));
-        setSyncNote('Run saved to your account.');
+        if (Object.keys(res.stats).length) {
+          setProfile((prev) => (prev ? { ...prev, ...res.stats } : prev));
+        }
+        if (res.run) {
+          setRuns((prev) => [res.run!, ...prev.filter((x) => x.dayKey !== res.run!.dayKey)].slice(0, 10));
+          setSyncNote('Daily run saved to your account.');
+        } else if (res.stats.bestDistance !== undefined) {
+          setSyncNote('New best score saved!');
+        } else {
+          setSyncNote('');
+        }
         setError('');
       } catch (err) {
         setSyncNote('');

@@ -35,7 +35,9 @@ service cloud.firestore {
         ])
         && data.keys().hasOnly([
           'ownerId', 'displayName', 'email', 'photoURL',
-          'bestScore', 'bestDistance', 'totalRuns', 'createdAt', 'updatedAt'
+          'bestScore', 'bestDistance', 'totalRuns',
+          'currentStreak', 'bestStreak', 'lastDailyKey',
+          'createdAt', 'updatedAt'
         ])
         && data.ownerId is string
         && data.ownerId.size() <= 128
@@ -57,11 +59,14 @@ service cloud.firestore {
         && data.totalRuns is int
         && data.totalRuns >= 0
         && data.totalRuns <= 1000000
+        && (!('currentStreak' in data) || (data.currentStreak is int && data.currentStreak >= 0 && data.currentStreak <= 100000))
+        && (!('bestStreak' in data) || (data.bestStreak is int && data.bestStreak >= 0 && data.bestStreak <= 100000))
+        && (!('lastDailyKey' in data) || (data.lastDailyKey is string && data.lastDailyKey.size() <= 10 && data.lastDailyKey.matches('^(|\\d{4}-\\d{2}-\\d{2})$')))
         && data.createdAt is timestamp
         && data.updatedAt is timestamp;
     }
 
-    // Validation blueprint: RunRecord (matches firebase-blueprint.json verbatim)
+    // Validation blueprint: RunRecord (daily runs only; matches firebase-blueprint.json verbatim)
     function isValidRunRecord(data, userId) {
       return data.keys().hasAll([
           'ownerId', 'dayKey', 'distance', 'score', 'promptsCompleted', 'characterId',
@@ -114,6 +119,9 @@ service cloud.firestore {
         && incoming().bestScore == 0
         && incoming().bestDistance == 0
         && incoming().totalRuns == 0
+        && (!('currentStreak' in incoming()) || incoming().currentStreak == 0)
+        && (!('bestStreak' in incoming()) || incoming().bestStreak == 0)
+        && (!('lastDailyKey' in incoming()) || incoming().lastDailyKey == '')
         && incoming().createdAt == request.time
         && incoming().updatedAt == request.time;
       allow update: if isVerifiedOwner(userId)
@@ -128,11 +136,21 @@ service cloud.firestore {
             && request.auth.token.email is string
             && incoming().email.lower() == request.auth.token.email.lower())
           ||
-          // Action 2: Atomically record a completed run's stats update
-          (incoming().diff(existing()).affectedKeys().hasOnly(['bestScore', 'bestDistance', 'totalRuns', 'updatedAt'])
+          // Action 2: Atomically record a completed daily run's stats & streak update
+          (incoming().diff(existing()).affectedKeys().hasOnly([
+              'bestScore', 'bestDistance', 'totalRuns',
+              'currentStreak', 'bestStreak', 'lastDailyKey', 'updatedAt'
+            ])
             && incoming().totalRuns == existing().totalRuns + 1
             && incoming().bestScore >= existing().bestScore
-            && incoming().bestDistance >= existing().bestDistance)
+            && incoming().bestDistance >= existing().bestDistance
+            && (!('bestStreak' in existing()) || !('bestStreak' in incoming()) || incoming().bestStreak >= existing().bestStreak)
+            && (!('currentStreak' in incoming()) || !('bestStreak' in incoming()) || incoming().bestStreak >= incoming().currentStreak))
+          ||
+          // Action 3: Save improved best score/distance from an unlimited run (does not affect streak or daily history)
+          (incoming().diff(existing()).affectedKeys().hasOnly(['bestScore', 'bestDistance', 'updatedAt'])
+            && incoming().bestScore > existing().bestScore
+            && incoming().bestDistance > existing().bestDistance)
         );
       allow delete: if false;
 
@@ -142,7 +160,7 @@ service cloud.firestore {
         allow list, create, update, delete: if false;
       }
 
-      // Immutable completed 7-prompt run summaries
+      // Immutable completed 7-prompt DAILY run summaries
       match /runs/{runId} {
         allow get: if isVerifiedOwner(userId) && isValidId(userId) && isValidId(runId);
         allow list: if isSignedIn()

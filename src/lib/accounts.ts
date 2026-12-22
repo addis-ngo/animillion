@@ -24,6 +24,9 @@ export interface UserProfile {
   bestScore: number;
   bestDistance: number;
   totalRuns: number;
+  currentStreak: number;
+  bestStreak: number;
+  lastDailyKey: string;
 }
 
 export type { EntitlementStatus } from './premium';
@@ -100,6 +103,22 @@ export function friendlyAccountError(error: unknown, fallback: string): string {
   return fallback;
 }
 
+export function dayKeyFromDay(day: number): string {
+  return new Date(Number(day) * 86400000).toISOString().slice(0, 10);
+}
+
+export function prevDayKey(dayKey: string): string {
+  const ms = Date.parse(`${dayKey}T00:00:00Z`);
+  if (!Number.isFinite(ms)) return '';
+  return new Date(ms - 86400000).toISOString().slice(0, 10);
+}
+
+export function computeActiveStreak(currentStreak: number, lastDailyKey: string, todayKey = dayKeyFromDay(Math.floor(Date.now() / 86400000))): number {
+  if (!currentStreak || !lastDailyKey) return 0;
+  if (lastDailyKey === todayKey || lastDailyKey === prevDayKey(todayKey)) return currentStreak;
+  return 0;
+}
+
 export async function ensureProfile(user: User): Promise<UserProfile> {
   if (profilePromise) return profilePromise;
   profilePromise = (async () => {
@@ -125,6 +144,9 @@ export async function ensureProfile(user: User): Promise<UserProfile> {
         bestScore: 0,
         bestDistance: 0,
         totalRuns: 0,
+        currentStreak: 0,
+        bestStreak: 0,
+        lastDailyKey: '',
         createdAt: serverTimestamp(),
         updatedAt: serverTimestamp(),
       };
@@ -141,6 +163,9 @@ export async function ensureProfile(user: User): Promise<UserProfile> {
         bestScore: 0,
         bestDistance: 0,
         totalRuns: 0,
+        currentStreak: 0,
+        bestStreak: 0,
+        lastDailyKey: '',
       };
     }
 
@@ -167,6 +192,9 @@ export async function ensureProfile(user: User): Promise<UserProfile> {
       bestScore: Number(data.bestScore) || 0,
       bestDistance: Number(data.bestDistance) || 0,
       totalRuns: Number(data.totalRuns) || 0,
+      currentStreak: Number(data.currentStreak) || 0,
+      bestStreak: Number(data.bestStreak) || 0,
+      lastDailyKey: typeof data.lastDailyKey === 'string' && DAY_REGEX.test(data.lastDailyKey) ? data.lastDailyKey : '',
     };
   })().finally(() => {
     profilePromise = null;
@@ -204,7 +232,16 @@ export async function loadRecentRuns(uid: string): Promise<RunRecord[]> {
       };
     });
     items.sort((a, b) => b.createdAtMs - a.createdAtMs);
-    return items.slice(0, 10);
+    // Show at most one entry per UTC day so Recent Runs strictly reflects daily runs.
+    const seenDays = new Set<string>();
+    const dailyOnly: RunRecord[] = [];
+    for (const item of items) {
+      if (!item.dayKey || seenDays.has(item.dayKey)) continue;
+      seenDays.add(item.dayKey);
+      dailyOnly.push(item);
+      if (dailyOnly.length >= 10) break;
+    }
+    return dailyOnly;
   } catch (error) {
     handleFirestoreError(error, OperationType.LIST, path);
   }
@@ -215,20 +252,58 @@ export async function saveCompletedRun(
   runState: GameState,
   runnerId: number,
   lastSyncedKey: string,
-): Promise<{ runSig: string; run: RunRecord; stats: { bestScore: number; bestDistance: number; totalRuns: number } } | null> {
+  isUnlimited = false,
+): Promise<{
+  runSig: string;
+  run: RunRecord | null;
+  stats: Partial<Pick<UserProfile, 'bestScore' | 'bestDistance' | 'totalRuns' | 'currentStreak' | 'bestStreak' | 'lastDailyKey'>>;
+} | null> {
   if (savingRun) return null;
   if (!user.emailVerified || !runState || !Array.isArray(runState.rows)) return null;
   if (runState.rows.length !== 7 || runState.deadline) return null;
   if (!ID_REGEX.test(user.uid)) return null;
 
-  const dayKey = new Date(Number(runState.day) * 86400000).toISOString().slice(0, 10);
-  if (!DAY_REGEX.test(dayKey)) return null;
-
   const rawDist = Math.max(0, Math.min(5600, Math.round(Number(runState.total) || 0)));
   const distance = Math.floor(rawDist / 10) * 10;
   const score = Math.round(distance / 10);
-  const characterId = runnerId === 2 ? 2 : 1;
 
+  // Unlimited runs only update best score/distance; they never appear in Recent Runs or affect streaks.
+  if (isUnlimited || Boolean(runState.roundId)) {
+    const runSig = `${user.uid}:unlimited:${runState.roundId || distance}`;
+    if (lastSyncedKey === runSig) return null;
+    savingRun = true;
+    try {
+      await ensureProfile(user);
+      const userRef = doc(db, 'users', user.uid);
+      let updatedBest: { bestScore: number; bestDistance: number } | null = null;
+      try {
+        updatedBest = await runTransaction(db, async (tx) => {
+          const userSnap = await tx.get(userRef);
+          if (!userSnap.exists()) return null;
+          const cur = userSnap.data();
+          const curBestDist = Number(cur.bestDistance) || 0;
+          if (distance <= curBestDist) return null;
+          tx.update(userRef, {
+            bestScore: score,
+            bestDistance: distance,
+            updatedAt: serverTimestamp(),
+          });
+          return { bestScore: score, bestDistance: distance };
+        });
+      } catch (error) {
+        handleFirestoreError(error, OperationType.UPDATE, `users/${user.uid}`);
+      }
+      if (!updatedBest) return null;
+      return { runSig, run: null, stats: updatedBest };
+    } finally {
+      savingRun = false;
+    }
+  }
+
+  const dayKey = dayKeyFromDay(Number(runState.day));
+  if (!DAY_REGEX.test(dayKey)) return null;
+
+  const characterId = runnerId === 2 ? 2 : 1;
   const counts = { common: 0, uncommon: 0, rare: 0, mythic: 0, legendary: 0 };
   let bestAnswer = '';
   let bestRank = 0;
@@ -245,16 +320,14 @@ export async function saveCompletedRun(
     }
   }
 
-    const runSig = runState.roundId
-      ? `${user.uid}:${runState.roundId}`
-      : `${user.uid}:${dayKey}:${distance}:${counts.common}${counts.uncommon}${counts.rare}${counts.mythic}${counts.legendary}:${bestAnswer}`;
+  const runSig = `${user.uid}:daily:${dayKey}`;
   if (lastSyncedKey === runSig) return null;
 
   savingRun = true;
   try {
     await ensureProfile(user);
     const userRef = doc(db, 'users', user.uid);
-    const runId = `${dayKey}_${Date.now()}`;
+    const runId = `daily_${dayKey}`;
     if (!ID_REGEX.test(runId) || runId.length > 128) return null;
     const runRef = doc(db, 'users', user.uid, 'runs', runId);
 
@@ -273,17 +346,37 @@ export async function saveCompletedRun(
       bestAnswer,
     };
 
-    let stats;
+    let stats: {
+      bestScore: number;
+      bestDistance: number;
+      totalRuns: number;
+      currentStreak: number;
+      bestStreak: number;
+      lastDailyKey: string;
+    } | null;
     try {
       stats = await runTransaction(db, async (tx) => {
         const userSnap = await tx.get(userRef);
         if (!userSnap.exists()) {
           throw new Error('Profile document not ready yet.');
         }
+        const existingRunSnap = await tx.get(runRef);
+        if (existingRunSnap.exists()) return null;
+
         const cur = userSnap.data();
         const nextBestDistance = Math.max(Number(cur.bestDistance) || 0, distance);
         const nextBestScore = Math.round(nextBestDistance / 10);
         const nextTotalRuns = (Number(cur.totalRuns) || 0) + 1;
+
+        const curLastKey = typeof cur.lastDailyKey === 'string' && DAY_REGEX.test(cur.lastDailyKey) ? cur.lastDailyKey : '';
+        const curStreak = Number(cur.currentStreak) || 0;
+        const curBestStreak = Number(cur.bestStreak) || 0;
+        let nextStreak = curStreak;
+        if (curLastKey !== dayKey) {
+          nextStreak = curLastKey === prevDayKey(dayKey) ? curStreak + 1 : 1;
+        }
+        const nextBestStreak = Math.max(curBestStreak, nextStreak);
+        const nextLastDailyKey = curLastKey > dayKey ? curLastKey : dayKey;
 
         tx.set(runRef, {
           ...payload,
@@ -293,16 +386,26 @@ export async function saveCompletedRun(
           bestScore: nextBestScore,
           bestDistance: nextBestDistance,
           totalRuns: nextTotalRuns,
+          currentStreak: nextStreak,
+          bestStreak: nextBestStreak,
+          lastDailyKey: nextLastDailyKey,
           updatedAt: serverTimestamp(),
         });
         return {
           bestScore: nextBestScore,
           bestDistance: nextBestDistance,
           totalRuns: nextTotalRuns,
+          currentStreak: nextStreak,
+          bestStreak: nextBestStreak,
+          lastDailyKey: nextLastDailyKey,
         };
       });
     } catch (error) {
       handleFirestoreError(error, OperationType.WRITE, `users/${user.uid}/runs/${runId}`);
+    }
+
+    if (!stats) {
+      return { runSig, run: null, stats: {} };
     }
 
     return {

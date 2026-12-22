@@ -36,7 +36,21 @@
         },
         "totalRuns": {
           "type": "number",
-          "description": "Total completed 7-prompt runs saved to this account."
+          "description": "Total completed 7-prompt daily runs saved to this account."
+        },
+        "currentStreak": {
+          "type": "number",
+          "description": "Consecutive UTC days with a completed daily run."
+        },
+        "bestStreak": {
+          "type": "number",
+          "description": "Highest daily run streak achieved on this account."
+        },
+        "lastDailyKey": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^(|\\d{4}-\\d{2}-\\d{2})$",
+          "description": "UTC date string (YYYY-MM-DD) of the most recent completed daily run, or empty string."
         },
         "createdAt": {
           "type": "string",

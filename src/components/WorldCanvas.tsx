@@ -197,9 +197,16 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
     useEffect(() => {
       let raf = 0;
       let prev = -50;
+      let lastMs = 0;
+      let revPhase = 0;
+      let wasReversing = false;
       const loop = (ms: number) => {
         raf = requestAnimationFrame(loop);
-        if (ms - prev < 33) return;
+        const m = motionRef.current;
+        const reversing = Boolean(m?.reverse);
+        if (!reversing && ms - prev < 33) return;
+        const dt = lastMs ? Math.min(0.05, (ms - lastMs) / 1000) : 0.016;
+        lastMs = ms;
         prev = ms;
         const canvas = canvasRef.current;
         const land = landRef.current;
@@ -208,8 +215,27 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         const g = gameGlobals();
         const t = ms / 1000;
         const { runnerId: id, distance: baseDist, onFrame: cb } = propsRef.current;
-        const m = motionRef.current;
-        const tile = m ? g.travelFrame(m, ms - m.started) : { d: baseDist, index: g.arc(id, baseDist), pan: 0 };
+
+        let tile: { d: number; index: number; pan: number };
+        let runnerTime = t;
+        if (m && reversing) {
+          if (!wasReversing) {
+            revPhase = 0;
+            wasReversing = true;
+          }
+          const dur = m.duration ?? m.len;
+          const p = Math.max(0, Math.min((ms - m.started) / Math.max(1, dur), 1));
+          // Quintic smootherstep for silky slow -> fast -> slow reverse motion.
+          const ease = p * p * p * (p * (p * 6 - 15) + 10);
+          const virtualElapsed = (1 - ease) * m.len;
+          tile = g.travelFrame(m, virtualElapsed);
+          const speed = Math.sin(Math.PI * p);
+          revPhase += dt * (0.2 + 2.0 * speed);
+          runnerTime = Math.max(0, 10000 - revPhase);
+        } else {
+          wasReversing = false;
+          tile = m ? g.travelFrame(m, ms - m.started) : { d: baseDist, index: g.arc(id, baseDist), pan: 0 };
+        }
         const d = tile.d;
         cb(d, ms);
 
@@ -264,7 +290,7 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         c.globalAlpha = 1;
         c.save();
         c.translate(0, sky);
-        g.drawPlayer(canvas, id, t, Boolean(m), null);
+        g.drawPlayer(canvas, id, runnerTime, Boolean(m), null);
         c.restore();
         positionBubble();
       };
