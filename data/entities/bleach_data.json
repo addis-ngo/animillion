@@ -111,7 +111,10 @@
     "name": "Baraggan Louisenbairn",
     "aliases": [
       "Baraggan",
-      "Barragan Luisenbarn"
+      "Barragan",
+      "Barragan Luisenbarn",
+      "Louisenbairn",
+      "Louisenbairn Baraggan"
     ]
   },
   "bleach-batsu-unsai-katori": {
@@ -186,6 +189,7 @@
     "name": "Byakuya Kuchiki",
     "aliases": [
       "Byakuya",
+      "Kuchiki",
       "Kuchiki Byakuya"
     ]
   },
@@ -260,7 +264,9 @@
     "name": "Coyote Starrk",
     "aliases": [
       "Coyote Stark",
-      "Starrk"
+      "Stark",
+      "Starrk",
+      "Starrk Coyote"
     ]
   },
   "cyan-sung-sun": {
@@ -2076,7 +2082,10 @@
   "soifon": {
     "name": "Soifon (Bleach)",
     "aliases": [
+      "Fon",
+      "Fon Soi",
       "Shaolin Fon",
+      "Soi",
       "Soi Fon",
       "Sui-Feng"
     ]
@@ -2386,6 +2395,7 @@
   "tier-harribel": {
     "name": "Tier Harribel",
     "aliases": [
+      "Halibel",
       "Harribel",
       "Tia Halibel"
     ]
@@ -2457,6 +2467,8 @@
   "ulquiorra-cifer": {
     "name": "Ulquiorra Cifer",
     "aliases": [
+      "Cifer",
+      "Cifer Ulquiorra",
       "Ulquiorra",
       "Ulquiorra Schiffer"
     ]

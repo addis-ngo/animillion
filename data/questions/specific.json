@@ -24,18 +24,6 @@
       "legendary": [
         "franky"
       ]
-    },
-    "aliasOverrides": {
-      "tony-tony-chopper": [
-        "Chopper"
-      ],
-      "franky": [
-        "Cutty Flam"
-      ],
-      "jinbe": [
-        "Jimbei",
-        "Jinbei"
-      ]
     }
   },
   {
@@ -158,33 +146,6 @@
       "legendary": [
         "zommari-rureaux"
       ]
-    },
-    "aliasOverrides": {
-      "ulquiorra-cifer": [
-        "Ulquiorra Schiffer",
-        "Cifer Ulquiorra",
-        "Ulquiorra",
-        "Cifer"
-      ],
-      "coyote-starrk": [
-        "Stark",
-        "Starrk Coyote",
-        "Starrk"
-      ],
-      "nelliel-tu-odelschwanck": [
-        "Nel",
-        "Nelliel"
-      ],
-      "tier-harribel": [
-        "Halibel",
-        "Harribel"
-      ],
-      "baraggan-louisenbairn": [
-        "Barragan",
-        "Louisenbairn Baraggan",
-        "Baraggan",
-        "Louisenbairn"
-      ]
     }
   },
   {
@@ -214,19 +175,6 @@
       ],
       "legendary": [
         "sajin-komamura"
-      ]
-    },
-    "aliasOverrides": {
-      "byakuya-kuchiki": [
-        "Kuchiki Byakuya",
-        "Byakuya",
-        "Kuchiki"
-      ],
-      "soifon": [
-        "Sui Feng",
-        "Fon Soi",
-        "Soi",
-        "Fon"
       ]
     }
   },
@@ -264,105 +212,6 @@
       ],
       "legendary": [
         "mashirao-ojiro"
-      ]
-    },
-    "aliasOverrides": {
-      "ochaco-uraraka": [
-        "Uraraka",
-        "Ochako",
-        "Uravity",
-        "Uraraka Ochaco",
-        "Ochaco"
-      ],
-      "tenya-iida": [
-        "Ida",
-        "Iida Tenya",
-        "Tenya",
-        "Iida"
-      ],
-      "eijiro-kirishima": [
-        "Red Riot",
-        "Kirishima Eijiro",
-        "Eijiro",
-        "Kirishima"
-      ],
-      "momo-yaoyorozu": [
-        "Creati",
-        "Yaoyorozu Momo",
-        "Momo",
-        "Yaoyorozu"
-      ],
-      "denki-kaminari": [
-        "Chargebolt",
-        "Kaminari Denki",
-        "Denki",
-        "Kaminari"
-      ],
-      "fumikage-tokoyami": [
-        "Tsukuyomi",
-        "Tokoyami Fumikage",
-        "Fumikage",
-        "Tokoyami"
-      ],
-      "mina-ashido": [
-        "Pinky",
-        "Ashido Mina",
-        "Mina",
-        "Ashido"
-      ],
-      "kyoka-jiro": [
-        "Earphone Jack",
-        "Jiro Kyoka",
-        "Kyoka",
-        "Jiro"
-      ],
-      "minoru-mineta": [
-        "Grape Juice",
-        "Mineta Minoru",
-        "Minoru",
-        "Mineta"
-      ],
-      "toru-hagakure": [
-        "Invisible Girl",
-        "Hagakure Toru",
-        "Toru",
-        "Hagakure"
-      ],
-      "yuga-aoyama": [
-        "Can't Stop Twinkling",
-        "Aoyama Yuga",
-        "Yuga",
-        "Aoyama"
-      ],
-      "hanta-sero": [
-        "Cellophane",
-        "Sero Hanta",
-        "Hanta",
-        "Sero"
-      ],
-      "mashirao-ojiro": [
-        "Tailman",
-        "Ojiro Mashirao",
-        "Mashirao",
-        "Ojiro"
-      ],
-      "mezo-shoji": [
-        "Dupli-Arms",
-        "Shoji Mezo",
-        "Mezo",
-        "Shoji"
-      ],
-      "koji-koda": [
-        "Anima",
-        "Koda Koji",
-        "Koji",
-        "Koda"
-      ],
-      "rikido-sato": [
-        "Sugarman",
-        "Sato Rikido",
-        "Rikido",
-        "Sato"
       ]
     }
   },
@@ -436,9 +285,6 @@
     "aliasOverrides": {
       "all-might": [],
       "eraser-head": [],
-      "mirko": [
-        "Miruko"
-      ],
       "best-jeanist": [],
       "present-mic": [],
       "kamui-woods": []
@@ -503,16 +349,6 @@
       ],
       "legendary": [
         "orochimaru"
-      ]
-    },
-    "aliasOverrides": {
-      "pain": [
-        "Nagato"
-      ],
-      "obito-uchiha": [
-        "Tobi",
-        "Uchiha Obito",
-        "Obito"
       ]
     }
   },
@@ -915,29 +751,6 @@
       ],
       "legendary": [
         "alex-louis-armstrong"
-      ]
-    },
-    "aliasOverrides": {
-      "edward-elric": [
-        "Fullmetal Alchemist",
-        "Elric Edward",
-        "Edward",
-        "Elric"
-      ],
-      "roy-mustang": [
-        "Flame Alchemist",
-        "Mustang Roy",
-        "Roy",
-        "Mustang"
-      ],
-      "pride": [
-        "Selim Bradley"
-      ],
-      "solf-j-kimblee": [
-        "Kimblee"
-      ],
-      "alex-louis-armstrong": [
-        "Armstrong"
       ]
     }
   }

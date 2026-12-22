@@ -9,7 +9,9 @@
   },
   "alex-louis-armstrong": {
     "name": "Alex Louis Armstrong",
-    "aliases": []
+    "aliases": [
+      "Armstrong"
+    ]
   },
   "fullmetal-alchemist-alfons-heiderich": {
     "name": "Alfons Heiderich",
@@ -124,7 +126,9 @@
     "aliases": [
       "Ed",
       "Edward",
-      "Elric Edward"
+      "Elric",
+      "Elric Edward",
+      "Fullmetal Alchemist"
     ]
   },
   "fullmetal-alchemist-elicia-hughes": {
@@ -469,7 +473,9 @@
   },
   "pride": {
     "name": "Pride",
-    "aliases": []
+    "aliases": [
+      "Selim Bradley"
+    ]
   },
   "fullmetal-alchemist-psiren": {
     "name": "Psiren",
@@ -514,6 +520,7 @@
   "roy-mustang": {
     "name": "Roy Mustang",
     "aliases": [
+      "Flame Alchemist",
       "Mustang",
       "Mustang Roy",
       "Roy"
@@ -585,7 +592,9 @@
   },
   "solf-j-kimblee": {
     "name": "Solf J. Kimblee",
-    "aliases": []
+    "aliases": [
+      "Kimblee"
+    ]
   },
   "fullmetal-alchemist-storch": {
     "name": "Storch",

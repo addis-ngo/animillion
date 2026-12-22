@@ -14,12 +14,16 @@
         "slam-dunk",
         "yuri-on-ice",
         "hajime-no-ippo",
-        "kuroko-s-basketball"
+        "kuroko-s-basketball",
+        "ping-pong-the-animation",
+        "sk8-the-infinity"
       ],
       "mythic": [
         "free",
         "run-with-the-wind",
-        "chihayafuru"
+        "chihayafuru",
+        "aoashi",
+        "ace-of-diamond"
       ],
       "legendary": [
         "one-outs"
@@ -46,7 +50,8 @@
       "mythic": [
         "blue-giant",
         "carole-tuesday",
-        "kids-on-the-slope"
+        "kids-on-the-slope",
+        "nodame-cantabile"
       ],
       "legendary": [
         "beck-mongolian-chop-squad"
@@ -68,12 +73,24 @@
         "ponyo",
         "princess-mononoke",
         "howl-s-moving-castle",
-        "kiki-s-delivery-service"
+        "kiki-s-delivery-service",
+        "the-secret-world-of-arrietty",
+        "castle-in-the-sky",
+        "grave-of-the-fireflies",
+        "the-cat-returns",
+        "when-marnie-was-there",
+        "the-red-turtle"
       ],
       "mythic": [
         "the-wind-rises",
         "whisper-of-the-heart",
-        "my-neighbors-the-yamadas"
+        "my-neighbors-the-yamadas",
+        "the-boy-and-the-heron",
+        "pom-poko",
+        "porco-rosso",
+        "tales-from-earthsea",
+        "the-tale-of-the-princess-kaguya",
+        "from-up-on-poppy-hill"
       ],
       "legendary": [
         "only-yesterday"
@@ -95,12 +112,15 @@
         "no-game-no-life",
         "konosuba",
         "overlord",
-        "mushoku-tensei-jobless-reincarnation"
+        "mushoku-tensei-jobless-reincarnation",
+        "ascendance-of-a-bookworm"
       ],
       "mythic": [
         "log-horizon",
         "the-vision-of-escaflowne",
-        "the-rising-of-the-shield-hero"
+        "the-rising-of-the-shield-hero",
+        "grimgar-of-fantasy-and-ash",
+        "saga-of-tanya-the-evil"
       ],
       "legendary": [
         "the-twelve-kingdoms"
@@ -122,12 +142,14 @@
         "the-big-o",
         "gurren-lagann",
         "darling-in-the-franxx",
-        "code-geass-lelouch-of-the-rebellion"
+        "code-geass-lelouch-of-the-rebellion",
+        "mobile-suit-gundam-wing"
       ],
       "mythic": [
         "eureka-seven",
         "full-metal-panic",
-        "rahxephon"
+        "rahxephon",
+        "mobile-suit-gundam-seed"
       ],
       "legendary": [
         "patlabor"
@@ -149,12 +171,14 @@
         "your-name",
         "erased",
         "the-girl-who-leapt-through-time",
-        "re-zero-starting-life-in-another-world"
+        "re-zero-starting-life-in-another-world",
+        "higurashi-when-they-cry"
       ],
       "mythic": [
         "orange",
         "sakurada-reset",
-        "summer-time-rendering"
+        "summer-time-rendering",
+        "puella-magi-madoka-magica"
       ],
       "legendary": [
         "the-tatami-time-machine-blues"
@@ -176,12 +200,14 @@
         "fruits-basket",
         "your-lie-in-april",
         "my-dress-up-darling",
-        "kaguya-sama-love-is-war"
+        "kaguya-sama-love-is-war",
+        "my-happy-marriage"
       ],
       "mythic": [
         "tsuki-ga-kirei",
         "clannad",
-        "my-love-story"
+        "my-love-story",
+        "a-sign-of-affection"
       ],
       "legendary": [
         "lovely-complex"
@@ -203,12 +229,14 @@
         "call-of-the-night",
         "seraph-of-the-end",
         "jojo-s-bizarre-adventure",
-        "the-case-study-of-vanitas"
+        "the-case-study-of-vanitas",
+        "blood-lad"
       ],
       "mythic": [
         "shiki",
         "blood",
-        "vampire-princess-miyu"
+        "vampire-princess-miyu",
+        "hellsing-ultimate"
       ],
       "legendary": [
         "trinity-blood"
@@ -235,7 +263,8 @@
       "mythic": [
         "space-dandy",
         "sankarea-undying-love",
-        "the-empire-of-corpses"
+        "the-empire-of-corpses",
+        "kabaneri-of-the-iron-fortress"
       ],
       "legendary": [
         "zombie-loan"
@@ -262,7 +291,8 @@
       "mythic": [
         "antique-bakery",
         "yakitate-japan",
-        "isekai-izakaya-japanese-food-from-another-world"
+        "isekai-izakaya-japanese-food-from-another-world",
+        "yumeiro-patissiere"
       ],
       "legendary": [
         "todays-menu-for-the-emiya-family"
@@ -284,12 +314,14 @@
         "id-invaded",
         "bungo-stray-dogs",
         "psycho-pass",
-        "the-millionaire-detective-balance-unlimited"
+        "the-millionaire-detective-balance-unlimited",
+        "moriarty-the-patriot"
       ],
       "mythic": [
         "undead-murder-farce",
         "the-kindaichi-case-files",
-        "beautiful-bones-sakurakos-investigation"
+        "beautiful-bones-sakurakos-investigation",
+        "gosick"
       ],
       "legendary": [
         "un-go"
@@ -316,7 +348,8 @@
       "mythic": [
         "space-brothers",
         "knights-of-sidonia",
-        "legend-of-the-galactic-heroes"
+        "legend-of-the-galactic-heroes",
+        "space-battleship-yamato"
       ],
       "legendary": [
         "planetes"
@@ -343,7 +376,8 @@
       "mythic": [
         "princess-tutu",
         "wedding-peach",
-        "magical-girl-lyrical-nanoha"
+        "magical-girl-lyrical-nanoha",
+        "puella-magi-madoka-magica-rebellion"
       ],
       "legendary": [
         "corrector-yui"
@@ -370,7 +404,8 @@
       "mythic": [
         "ninja-kamui",
         "nabari-no-ou",
-        "basilisk"
+        "basilisk",
+        "ninja-nonsense"
       ],
       "legendary": [
         "ninja-hattori-kun"
@@ -392,12 +427,15 @@
         "one-piece",
         "afro-samurai",
         "rurouni-kenshin",
-        "samurai-deeper-kyo"
+        "samurai-deeper-kyo",
+        "sword-of-the-stranger"
       ],
       "mythic": [
         "shigurui",
         "samurai-7",
-        "dororo"
+        "dororo",
+        "blade-of-the-immortal",
+        "hakuoki"
       ],
       "legendary": [
         "house-of-five-leaves"
@@ -424,7 +462,8 @@
       "mythic": [
         "akb0048",
         "locodol",
-        "wake-up-girls"
+        "wake-up-girls",
+        "zombie-land-saga-revenge"
       ],
       "legendary": [
         "idoly-pride"
@@ -446,12 +485,16 @@
         "free",
         "hyouka",
         "sound-euphonium",
-        "ouran-high-school-host-club"
+        "ouran-high-school-host-club",
+        "love-chunibyo-other-delusions",
+        "d-frag"
       ],
       "mythic": [
         "chihayafuru",
         "keep-your-hands-off-eizouken",
-        "diary-of-our-days-at-the-breakwater"
+        "diary-of-our-days-at-the-breakwater",
+        "haruhi-suzumiya",
+        "asobi-asobase"
       ],
       "legendary": [
         "laid-back-camp"
@@ -505,7 +548,8 @@
       "mythic": [
         "aggretsuko",
         "land-of-the-lustrous",
-        "so-im-a-spider-so-what"
+        "so-im-a-spider-so-what",
+        "wolf-s-rain"
       ],
       "legendary": [
         "odd-taxi"
@@ -577,27 +621,18 @@
       ]
     },
     "aliasOverrides": {
-      "aho-girl": [],
-      "bad-girl": [],
-      "gunslinger-girl": [],
       "heidi-girl-of-the-alps": [],
       "hell-girl": [],
       "hi-score-girl": [],
-      "i-m-getting-married-to-a-girl-i-hate-in-my-class": [],
       "kaiju-girl-caramelise": [],
       "magical-girl-lyrical-nanoha": [],
       "magical-girl-raising-project": [],
       "night-is-short-walk-on-girl": [],
-      "peach-girl": [],
       "rascal-does-not-dream-of-bunny-girl-senpai": [],
       "revolutionary-girl-utena": [],
-      "the-girl-i-like-forgot-her-glasses": [],
       "the-girl-who-leapt-through-time": [],
-      "the-gorilla-god-s-go-to-girl": [],
       "the-pet-girl-of-sakurasou": [],
-      "tomo-chan-is-a-girl": [],
-      "undead-girl-murder-farce": [],
-      "video-girl-ai": []
+      "tomo-chan-is-a-girl": []
     }
   },
   {
@@ -637,26 +672,14 @@
       ]
     },
     "aliasOverrides": {
-      "accel-world": [],
       "arifureta-from-commonplace-to-world-s-strongest": [],
-      "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world": [],
       "campfire-cooking-in-another-world-with-my-absurd-skill": [],
-      "chillin-in-another-world-with-level-2-super-cheat-powers": [],
-      "dusk-beyond-the-end-of-the-world": [],
       "from-the-new-world": [],
-      "isekai-izakaya-japanese-food-from-another-world": [],
-      "no-longer-allowed-in-another-world": [],
-      "one-piece-film-strong-world": [],
       "our-last-crusade-or-the-rise-of-a-new-world": [],
       "problem-children-are-coming-from-another-world": [],
-      "quality-assurance-in-another-world": [],
       "re-zero-starting-life-in-another-world": [],
-      "restaurant-to-another-world": [],
-      "the-red-ranger-becomes-an-adventurer-in-another-world": [],
       "the-secret-world-of-arrietty": [],
-      "the-world-god-only-knows": [],
-      "world-trigger": [],
-      "world-s-end-harem": []
+      "the-world-god-only-knows": []
     }
   },
   {
@@ -695,24 +718,12 @@
       ]
     },
     "aliasOverrides": {
-      "aokana-four-rhythm-across-the-blue": [],
       "arpeggio-of-blue-steel": [],
       "blue-box": [],
-      "blue-drop": [],
       "blue-exorcist": [],
-      "blue-flag": [],
-      "blue-gender": [],
-      "blue-giant": [],
-      "blue-lock": [],
-      "blue-period": [],
       "blue-spring-ride": [],
-      "blue-submarine-no-6": [],
-      "daphne-in-the-brilliant-blue": [],
       "grand-blue-dreaming": [],
-      "kill-blue": [],
       "liz-and-the-blue-bird": [],
-      "nadia-the-secret-of-blue-water": [],
-      "perfect-blue": [],
       "sweet-blue-flowers": []
     }
   },
@@ -751,19 +762,14 @@
     "aliasOverrides": {
       "100-girlfriends-who-really-love-you": [],
       "a-condition-called-love": [],
-      "anyway-i-m-falling-in-love-with-you": [],
       "asteroid-in-love": [],
       "i-m-in-love-with-the-villainess": [],
       "kaguya-sama-love-is-war": [],
-      "love-hina": [],
       "love-is-like-a-cocktail": [],
       "love-live-school-idol-project": [],
       "love-chunibyo-other-delusions": [],
       "my-love-story": [],
-      "sankarea-undying-love": [],
       "tada-never-falls-in-love": [],
-      "tamako-love-story": [],
-      "to-love-ru": [],
       "wotakoi-love-is-hard-for-otaku": []
     }
   },
@@ -797,19 +803,10 @@
       ]
     },
     "aliasOverrides": {
-      "a-nobody-s-way-up-to-an-exploration-hero": [],
-      "banished-from-the-hero-s-party": [],
       "cautious-hero": [],
-      "dragon-ball-super-super-hero": [],
-      "level-1-demon-lord-and-one-room-hero": [],
       "my-hero-academia": [],
-      "my-hero-academia-heroes-rising": [],
-      "my-hero-academia-two-heroes": [],
-      "my-status-as-an-assassin-obviously-exceeds-the-hero-s": [],
       "sentenced-to-be-a-hero": [],
-      "the-rising-of-the-shield-hero": [],
-      "to-be-hero-x": [],
-      "vigilante-my-hero-academia-illegals": []
+      "the-rising-of-the-shield-hero": []
     }
   },
   {
@@ -842,19 +839,9 @@
       ]
     },
     "aliasOverrides": {
-      "black-bullet": [],
       "black-butler": [],
-      "black-cat": [],
-      "black-clover": [],
       "black-god": [],
-      "black-jack": [],
-      "black-lagoon": [],
-      "black-rock-shooter": [],
-      "black-summoner": [],
-      "black-torch": [],
-      "bleach-fade-to-black": [],
-      "cells-at-work-code-black": [],
-      "darker-than-black": []
+      "black-summoner": []
     }
   },
   {
@@ -889,15 +876,11 @@
     "aliasOverrides": {
       "boarding-school-juliet": [],
       "daily-lives-of-high-school-boys": [],
-      "high-school-dxd": [],
       "high-school-fleet": [],
-      "high-school-of-the-dead": [],
       "insomniacs-after-school": [],
       "love-live-school-idol-project": [],
       "ouran-high-school-host-club": [],
       "prison-school": [],
-      "school-days": [],
-      "school-rumble": [],
       "the-irregular-at-magic-high-school": [],
       "welcome-to-demon-school-iruma-kun": []
     }
@@ -932,19 +915,9 @@
       ]
     },
     "aliasOverrides": {
-      "dragon-ball": [],
-      "dragon-ball-daima": [],
-      "dragon-ball-gt": [],
-      "dragon-ball-super": [],
-      "dragon-ball-super-beerus": [],
-      "dragon-ball-super-broly": [],
-      "dragon-ball-super-super-hero": [],
       "dragon-ball-z": [],
-      "dragon-ball-z-battle-of-gods": [],
-      "dragon-ball-z-resurrection-f": [],
       "dragon-quest-the-adventure-of-dai": [],
-      "miss-kobayashi-s-dragon-maid": [],
-      "the-cat-and-the-dragon": []
+      "miss-kobayashi-s-dragon-maid": []
     }
   },
   {
@@ -976,17 +949,11 @@
       ]
     },
     "aliasOverrides": {
-      "burn-the-witch": [],
-      "champignon-witch": [],
-      "flying-witch": [],
       "jaadugar-a-witch-in-mongolia": [],
-      "little-witch-academia": [],
       "mary-and-the-witch-s-flower": [],
       "mobile-suit-gundam-the-witch-from-mercury": [],
-      "the-witch-and-the-beast": [],
       "wandering-witch-the-journey-of-elaina": [],
       "witch-hat-atelier": [],
-      "witch-hunter-robin": [],
       "witch-on-the-holy-night": []
     }
   },
@@ -1021,14 +988,7 @@
       "corpse-princess": [],
       "princess-jellyfish": [],
       "princess-mononoke": [],
-      "princess-principal": [],
-      "princess-tutu": [],
-      "scrapped-princess": [],
-      "sister-princess": [],
-      "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady": [],
-      "the-tale-of-the-princess-kaguya": [],
-      "the-warrior-princess-and-the-barbaric-king": [],
-      "vampire-princess-miyu": []
+      "the-tale-of-the-princess-kaguya": []
     }
   },
   {
@@ -1058,16 +1018,9 @@
       ]
     },
     "aliasOverrides": {
-      "another": [],
-      "restaurant-to-another-world": [],
-      "no-longer-allowed-in-another-world": [],
-      "quality-assurance-in-another-world": [],
       "re-zero-starting-life-in-another-world": [],
       "problem-children-are-coming-from-another-world": [],
-      "isekai-izakaya-japanese-food-from-another-world": [],
-      "the-red-ranger-becomes-an-adventurer-in-another-world": [],
-      "campfire-cooking-in-another-world-with-my-absurd-skill": [],
-      "chillin-in-another-world-with-level-2-super-cheat-powers": []
+      "campfire-cooking-in-another-world-with-my-absurd-skill": []
     }
   },
   {
@@ -1099,13 +1052,10 @@
     "aliasOverrides": {
       "demon-king-daimao": [],
       "demon-lord-retry": [],
-      "demon-slayer-mugen-train": [],
-      "demon-slayer-infinity-castle": [],
       "demon-slayer-kimetsu-no-yaiba": [],
       "how-not-to-summon-a-demon-lord": [],
       "the-misfit-of-demon-king-academy": [],
       "welcome-to-demon-school-iruma-kun": [],
-      "level-1-demon-lord-and-one-room-hero": [],
       "dead-dead-demon-s-dededede-destruction": []
     }
   },
@@ -1136,16 +1086,7 @@
       ]
     },
     "aliasOverrides": {
-      "dragon-ball": [],
-      "dragon-ball-z": [],
-      "dragon-ball-gt": [],
-      "dragon-ball-daima": [],
-      "dragon-ball-super": [],
-      "dragon-ball-super-broly": [],
-      "dragon-ball-super-beerus": [],
-      "dragon-ball-super-super-hero": [],
-      "dragon-ball-z-battle-of-gods": [],
-      "dragon-ball-z-resurrection-f": []
+      "dragon-ball-z": []
     }
   },
   {
@@ -1172,17 +1113,6 @@
       "legendary": [
         "the-place-promised-in-our-early-days"
       ]
-    },
-    "aliasOverrides": {
-      "91-days": [],
-      "dog-days": [],
-      "midori-days": [],
-      "school-days": [],
-      "days": [],
-      "sakamoto-days": [],
-      "waste-days-with-delinquents": [],
-      "diary-of-our-days-at-the-breakwater": [],
-      "the-place-promised-in-our-early-days": []
     }
   },
   {
@@ -1211,14 +1141,7 @@
       ]
     },
     "aliasOverrides": {
-      "blood-lad": [],
-      "trinity-blood": [],
-      "blood": [],
-      "blood-c": [],
-      "strike-the-blood": [],
-      "blood-the-last-vampire": [],
       "blood-blockade-battlefront": [],
-      "dark-moon-the-blood-altar": [],
       "bleach-thousand-year-blood-war": []
     }
   },
@@ -1248,13 +1171,9 @@
       ]
     },
     "aliasOverrides": {
-      "fool-night": [],
-      "fate-stay-night": [],
       "call-of-the-night": [],
       "witch-on-the-holy-night": [],
-      "call-of-the-night-season-2": [],
       "night-is-short-walk-on-girl": [],
-      "fate-stay-night-heaven-s-feel": [],
       "jellyfish-can-t-swim-in-the-night": [],
       "fate-stay-night-unlimited-blade-works": []
     }
@@ -1285,13 +1204,7 @@
       ]
     },
     "aliasOverrides": {
-      "fate-stay-night": [],
-      "fate-zero": [],
-      "fate-strange-fake": [],
-      "fate-apocrypha": [],
       "fate-kaleid-liner-prisma-illya": [],
-      "fate-stay-night-heaven-s-feel": [],
-      "tasuketsu-fate-of-the-majority": [],
       "fate-stay-night-unlimited-blade-works": [],
       "fate-grand-order-absolute-demonic-front-babylonia": []
     }
@@ -1322,15 +1235,8 @@
       ]
     },
     "aliasOverrides": {
-      "lucky-star": [],
-      "outlaw-star": [],
-      "star-driver": [],
-      "kaleido-star": [],
-      "oban-star-racers": [],
       "twin-star-exorcists": [],
-      "fist-of-the-north-star": [],
-      "star-detective-precure": [],
-      "voices-of-a-distant-star": []
+      "fist-of-the-north-star": []
     }
   },
   {
@@ -1358,10 +1264,6 @@
       ]
     },
     "aliasOverrides": {
-      "comic-girls": [],
-      "girls-band-cry": [],
-      "wake-up-girls": [],
-      "girls-und-panzer": [],
       "girls-last-tour": [],
       "monthly-girls-nozaki-kun": [],
       "birdie-wing-golf-girls-story": [],
@@ -1393,14 +1295,8 @@
       ]
     },
     "aliasOverrides": {
-      "no-guns-life": [],
-      "no-game-no-life": [],
-      "happy-sugar-life": [],
-      "estab-life-great-escape": [],
       "my-next-life-as-a-villainess": [],
-      "the-daily-life-of-the-immortal-king": [],
-      "re-zero-starting-life-in-another-world": [],
-      "the-brilliant-healer-s-new-life-in-the-shadows": []
+      "re-zero-starting-life-in-another-world": []
     }
   },
   {
@@ -1427,12 +1323,9 @@
       ]
     },
     "aliasOverrides": {
-      "magic-knight-rayearth": [],
       "mashle-magic-and-muscles": [],
       "magi-the-labyrinth-of-magic": [],
       "the-irregular-at-magic-high-school": [],
-      "the-wrong-way-to-use-healing-magic": [],
-      "a-returner-s-magic-should-be-special": [],
       "akashic-records-of-bastard-magic-instructor": []
     }
   },
@@ -1460,13 +1353,8 @@
       ]
     },
     "aliasOverrides": {
-      "edens-zero": [],
-      "fate-zero": [],
-      "cosmo-warrior-zero": [],
-      "aldnoah-zero": [],
       "the-familiar-of-zero": [],
-      "re-zero-starting-life-in-another-world": [],
-      "the-frontier-lord-begins-with-zero-subjects": []
+      "re-zero-starting-life-in-another-world": []
     }
   },
   {
@@ -1496,9 +1384,7 @@
       "wolf-children": [],
       "tsuredure-children": [],
       "children-of-the-sea": [],
-      "the-orbital-children": [],
       "the-shiunji-family-children": [],
-      "children-who-chase-lost-voices": [],
       "problem-children-are-coming-from-another-world": []
     }
   },
@@ -1526,13 +1412,9 @@
       ]
     },
     "aliasOverrides": {
-      "shaman-king": [],
-      "tomb-raider-king": [],
       "demon-king-daimao": [],
       "the-king-s-avatar": [],
-      "the-misfit-of-demon-king-academy": [],
-      "the-daily-life-of-the-immortal-king": [],
-      "the-warrior-princess-and-the-barbaric-king": []
+      "the-misfit-of-demon-king-academy": []
     }
   },
   {
@@ -1562,10 +1444,7 @@
       "lord-of-mysteries": [],
       "demon-lord-retry": [],
       "lord-marksman-and-vanadis": [],
-      "how-not-to-summon-a-demon-lord": [],
-      "level-1-demon-lord-and-one-room-hero": [],
-      "the-frontier-lord-begins-with-zero-subjects": [],
-      "i-m-the-evil-lord-of-an-intergalactic-empire": []
+      "how-not-to-summon-a-demon-lord": []
     }
   },
   {
@@ -1590,15 +1469,6 @@
       "legendary": [
         "gyo-tokyo-fish-attack"
       ]
-    },
-    "aliasOverrides": {
-      "tokyo-ghoul": [],
-      "tokyo-mew-mew": [],
-      "tokyo-24th-ward": [],
-      "tokyo-revengers": [],
-      "tokyo-godfathers": [],
-      "tokyo-magnitude-8-0": [],
-      "gyo-tokyo-fish-attack": []
     }
   },
   {
@@ -1628,16 +1498,7 @@
       ]
     },
     "aliasOverrides": {
-      "one-outs": [],
-      "one-room": [],
-      "one-piece": [],
-      "one-punch-man": [],
-      "one-piece-film-z": [],
-      "one-piece-film-red": [],
-      "one-piece-film-gold": [],
-      "the-elder-sister-like-one": [],
-      "one-piece-film-strong-world": [],
-      "level-1-demon-lord-and-one-room-hero": []
+      "one-punch-man": []
     }
   },
   {
@@ -1664,17 +1525,6 @@
       "legendary": [
         "danganronpa-the-animation"
       ]
-    },
-    "aliasOverrides": {
-      "aria-the-animation": [],
-      "city-the-animation": [],
-      "ragnarok-the-animation": [],
-      "animation-runner-kuromi": [],
-      "ping-pong-the-animation": [],
-      "persona-4-the-animation": [],
-      "persona-5-the-animation": [],
-      "iria-zeiram-the-animation": [],
-      "danganronpa-the-animation": []
     }
   },
   {
@@ -1701,13 +1551,7 @@
       ]
     },
     "aliasOverrides": {
-      "super-cub": [],
-      "dragon-ball-super": [],
-      "dragon-ball-super-broly": [],
-      "dragon-ball-super-beerus": [],
-      "dragon-ball-super-super-hero": [],
-      "hokkaido-gals-are-super-adorable": [],
-      "chillin-in-another-world-with-level-2-super-cheat-powers": []
+      "hokkaido-gals-are-super-adorable": []
     }
   },
   {
@@ -1840,12 +1684,8 @@
     },
     "aliasOverrides": {
       "astro-boy": [],
-      "sonny-boy": [],
-      "golden-boy": [],
-      "marmalade-boy": [],
       "the-boy-and-the-beast": [],
-      "the-boy-and-the-heron": [],
-      "the-dreaming-boy-is-a-realist": []
+      "the-boy-and-the-heron": []
     }
   },
   {
@@ -1872,13 +1712,9 @@
       ]
     },
     "aliasOverrides": {
-      "black-cat": [],
-      "cat-s-eye": [],
       "chainsmoker-cat": [],
-      "she-and-her-cat": [],
       "the-cat-returns": [],
-      "cat-planet-cuties": [],
-      "the-cat-and-the-dragon": []
+      "cat-planet-cuties": []
     }
   },
   {
@@ -1905,13 +1741,9 @@
       ]
     },
     "aliasOverrides": {
-      "new-saga": [],
-      "new-game": [],
-      "new-cutie-honey": [],
       "from-the-new-world": [],
       "bna-brand-new-animal": [],
-      "our-last-crusade-or-the-rise-of-a-new-world": [],
-      "the-brilliant-healer-s-new-life-in-the-shadows": []
+      "our-last-crusade-or-the-rise-of-a-new-world": []
     }
   },
   {
@@ -1938,13 +1770,8 @@
       ]
     },
     "aliasOverrides": {
-      "skull-man": [],
-      "chainsaw-man": [],
       "one-punch-man": [],
-      "d-gray-man": [],
-      "wise-man-s-grandchild": [],
-      "chainsaw-man-the-movie-reze-arc": [],
-      "butareba-the-story-of-a-man-turned-into-a-pig": []
+      "wise-man-s-grandchild": []
     }
   },
   {
@@ -1971,12 +1798,8 @@
       ]
     },
     "aliasOverrides": {
-      "dororon-enma-kun": [],
-      "handa-kun": [],
-      "ninja-hattori-kun": [],
       "hanako-kun": [],
       "monthly-girls-nozaki-kun": [],
-      "yamada-kun-and-the-seven-witches": [],
       "welcome-to-demon-school-iruma-kun": []
     }
   },
@@ -2016,9 +1839,7 @@
       "a-sister-s-all-you-need": [],
       "you-and-i-are-polar-opposites": [],
       "tonikawa-over-the-moon-for-you": [],
-      "see-you-tomorrow-at-the-food-court": [],
       "100-girlfriends-who-really-love-you": [],
-      "anyway-i-m-falling-in-love-with-you": [],
       "how-heavy-are-the-dumbbells-you-lift": [],
       "smoking-behind-the-supermarket-with-you": []
     }
@@ -2048,14 +1869,9 @@
       ]
     },
     "aliasOverrides": {
-      "grow-up-show": [],
-      "wake-up-girls": [],
       "my-dress-up-darling": [],
       "from-up-on-poppy-hill": [],
-      "a-nobody-s-way-up-to-an-exploration-hero": [],
-      "why-raeliana-ended-up-at-the-duke-s-mansion": [],
-      "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon": [],
-      "the-weakest-tamer-began-a-journey-to-pick-up-trash": []
+      "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon": []
     }
   },
   {
@@ -2087,7 +1903,6 @@
       "to-your-eternity": [],
       "your-lie-in-april": [],
       "i-want-to-eat-your-pancreas": [],
-      "keep-your-hands-off-eizouken": [],
       "there-s-no-freaking-way-i-ll-be-your-lover-unless": []
     }
   },
@@ -2114,16 +1929,6 @@
       "legendary": [
         "kakushigoto"
       ]
-    },
-    "aliasOverrides": {
-      "aggretsuko": [],
-      "akb0048": [],
-      "bokurano": [],
-      "kakushigoto": [],
-      "kemonozume": [],
-      "locodol": [],
-      "shigurui": [],
-      "tsuritama": []
     }
   },
   {
@@ -2292,153 +2097,34 @@
     },
     "aliasOverrides": {
       "100-meters": [],
-      "3x3-eyes": [],
-      "7-seeds": [],
-      "91-days": [],
-      "another": [],
-      "area-88": [],
       "astro-boy": [],
-      "babylon": [],
-      "back-arrow": [],
-      "bad-girl": [],
-      "bakuman": [],
-      "bananya": [],
       "berserk": [],
-      "big-order": [],
-      "black-cat": [],
       "black-god": [],
-      "black-jack": [],
-      "blend-s": [],
-      "blood-lad": [],
       "blue-box": [],
-      "blue-drop": [],
-      "blue-flag": [],
-      "blue-giant": [],
-      "blue-lock": [],
-      "brave-10": [],
-      "btooom": [],
       "bunny-drop": [],
       "captain-harlock": [],
-      "captain-tsubasa": [],
       "chained-soldier": [],
       "chainsmoker-cat": [],
-      "chobits": [],
-      "cinderella-nine": [],
-      "clannad": [],
       "corpse-princess": [],
-      "cross-ange": [],
-      "cross-game": [],
-      "death-note": [],
-      "deca-dence": [],
       "detective-conan": [],
-      "diabolik-lovers": [],
-      "dirty-pair": [],
-      "dog-days": [],
-      "dororo": [],
-      "dr-slump": [],
-      "dr-stone": [],
-      "dungeon-people": [],
-      "edens-zero": [],
-      "elfen-lied": [],
       "erased": [],
-      "ergo-proxy": [],
-      "eromanga-sensei": [],
-      "etotama": [],
-      "excel-saga": [],
-      "fairy-tail": [],
-      "fantasista-doll": [],
-      "figure-17": [],
       "fire-force": [],
-      "fool-night": [],
-      "gad-guard": [],
-      "ghost-hunt": [],
       "gimai-seikatsu": [],
-      "gin-tama": [],
-      "gnosia": [],
-      "god-eater": [],
-      "gosick": [],
-      "haibane-renmei": [],
-      "hanasaku-iroha": [],
       "hell-girl": [],
-      "hell-mode": [],
-      "hotel-inhumans": [],
-      "hyouka": [],
-      "idaten-deities": [],
-      "inazuma-eleven": [],
-      "initial-d": [],
-      "isekai-quartet": [],
-      "ishura": [],
-      "jinsei": [],
       "jujutsu-kaisen": [],
       "k": [],
-      "kamisama-dolls": [],
-      "kemono-friends": [],
-      "kill-blue": [],
-      "kokoro-connect": [],
-      "look-back": [],
-      "love-hina": [],
       "lovely-complex": [],
       "lupin-iii": [],
-      "lycoris-recoil": [],
-      "mayonaka-punch": [],
-      "metallic-rouge": [],
-      "mf-ghost": [],
-      "momentary-lily": [],
-      "monster-musume": [],
-      "mysterious-disappearances": [],
-      "naruto": [],
-      "new-game": [],
-      "new-saga": [],
-      "niea-7": [],
-      "ninja-nonsense": [],
-      "no-6": [],
-      "odd-taxi": [],
-      "omamori-himari": [],
-      "one-outs": [],
-      "one-piece": [],
-      "one-room": [],
       "onegai-teacher": [],
       "only-yesterday": [],
-      "orange": [],
       "oreimo": [],
-      "pandora-hearts": [],
       "paranoia-agent": [],
       "pom-poko": [],
-      "psyren": [],
-      "relife": [],
       "saiki-k": [],
-      "sakurada-reset": [],
-      "samurai-7": [],
-      "sengoku-basara": [],
       "shin-chan": [],
-      "simoun": [],
-      "skull-man": [],
-      "slam-dunk": [],
-      "snowball-earth": [],
-      "sonny-boy": [],
       "space-brothers": [],
-      "stratos-4": [],
-      "strike-witches": [],
-      "super-cub": [],
       "suzume": [],
-      "tari-tari": [],
-      "tasokare-hotel": [],
-      "the-fable": [],
-      "the-idolmaster": [],
-      "toriko": [],
-      "trigun": [],
-      "tweeny-witches": [],
-      "two-car": [],
-      "ufo-baby": [],
-      "un-go": [],
-      "unnamed-memory": [],
-      "urusei-yatsura": [],
-      "vampire-knight": [],
-      "x": [],
-      "your-name": [],
-      "zenshu": [],
-      "zetman": [],
-      "zipang": []
+      "your-name": []
     }
   },
   {
@@ -2606,8 +2292,6 @@
       ]
     },
     "aliasOverrides": {
-      "hack-sign": [],
-      "7th-time-loop": [],
       "86-eighty-six": [],
       "a-silent-voice": [],
       "a-whisker-away": [],
@@ -2615,145 +2299,56 @@
       "actually-i-am": [],
       "after-the-rain": [],
       "ah-my-goddess": [],
-      "ai-yori-aoshi": [],
-      "akame-ga-kill": [],
       "angel-s-egg": [],
-      "angels-of-delusion": [],
-      "aoi-bungaku-series": [],
-      "aria-the-animation": [],
       "baka-and-test": [],
-      "ben-to": [],
       "berserk-of-gluttony": [],
       "beyond-the-boundary": [],
-      "black-rock-shooter": [],
-      "bleach-hell-verse": [],
       "bloom-into-you": [],
-      "burn-the-witch": [],
-      "cat-s-eye": [],
       "cells-at-work": [],
-      "chaos-child": [],
-      "chaos-head": [],
-      "city-the-animation": [],
-      "cosmo-warrior-zero": [],
-      "d4dj-first-mix": [],
-      "dan-da-dan": [],
-      "date-a-live": [],
       "demon-lord-retry": [],
       "den-noh-coil": [],
-      "devil-may-cry": [],
-      "di-gi-charat": [],
-      "dragon-ball-gt": [],
       "dragon-ball-z": [],
-      "earl-and-fairy": [],
-      "earth-maiden-arjuna": [],
       "flame-of-recca": [],
       "fullmetal-alchemist-brotherhood": [],
       "fune-wo-amu": [],
       "galaxy-express-999": [],
-      "ganbare-douki-chan": [],
       "genesis-of-aquarion": [],
-      "girls-band-cry": [],
-      "goodbye-don-glees": [],
       "grand-blue-dreaming": [],
-      "grow-up-show": [],
-      "gun-x-sword": [],
       "hajime-no-ippo": [],
-      "hakumei-and-mikochi": [],
       "hana-kimi": [],
       "hanako-kun": [],
-      "hanaukyo-maid-team": [],
-      "handa-kun": [],
       "hanyo-no-yashahime": [],
-      "hayate-x-blade": [],
-      "heat-guy-j": [],
       "hell-teacher-nube": [],
       "hi-score-girl": [],
       "high-school-fleet": [],
-      "hikaru-no-go": [],
-      "himouto-umaru-chan": [],
-      "i-parry-everything": [],
       "in-spectre": [],
-      "jubei-chan": [],
       "jungle-emperor-leo": [],
-      "junkers-come-here": [],
-      "k-on": [],
       "kaiju-no-8": [],
-      "kill-la-kill": [],
-      "kill-me-baby": [],
       "kimi-ni-todoke": [],
       "kino-s-journey": [],
-      "kiss-x-sis": [],
-      "knights-of-sidonia": [],
       "kotaro-lives-alone": [],
       "kuroko-s-basketball": [],
-      "kyo-kara-maoh": [],
       "laid-back-camp": [],
       "lord-of-mysteries": [],
-      "made-in-abyss": [],
-      "maoyuu-maou-yuusha": [],
-      "mob-psycho-100": [],
       "mobile-suit-gundam": [],
       "my-happy-marriage": [],
       "my-little-monster": [],
       "my-neighbor-totoro": [],
-      "nabari-no-ou": [],
-      "ninja-hattori-kun": [],
-      "no-guns-life": [],
-      "nobunaga-the-fool": [],
-      "oh-edo-rocket": [],
       "one-punch-man": [],
-      "oshi-no-ko": [],
-      "otaku-no-video": [],
-      "petshop-of-horrors": [],
-      "plus-sized-elf": [],
-      "pop-team-epic": [],
-      "psycho-pass": [],
-      "queen-s-blade": [],
-      "ranma-1-2": [],
-      "re-creators": [],
       "read-or-die": [],
       "record-of-ragnarok": [],
       "ride-your-wave": [],
-      "ring-ni-kakero": [],
-      "romeo-x-juliet": [],
-      "samurai-deeper-kyo": [],
       "sasaki-and-miyano": [],
       "seven-deadly-sins": [],
-      "shakugan-no-shana": [],
-      "shangri-la-frontier": [],
-      "show-by-rock": [],
-      "sky-wizards-academy": [],
-      "space-patrol-luluco": [],
-      "sparks-of-tomorrow": [],
-      "spy-x-family": [],
-      "steins-gate": [],
-      "steins-gate-0": [],
       "sweet-blue-flowers": [],
       "tales-from-earthsea": [],
-      "tamako-love-story": [],
       "terror-in-resonance": [],
-      "the-big-o": [],
       "the-elusive-samurai": [],
-      "the-faraway-paladin": [],
       "the-twelve-kingdoms": [],
-      "the-water-magician": [],
-      "to-love-ru": [],
-      "tokyo-mew-mew": [],
       "tower-of-god": [],
       "twin-star-exorcists": [],
-      "undead-murder-farce": [],
-      "video-girl-ai": [],
-      "villainess-level-99": [],
-      "viper-s-creed": [],
       "weathering-with-you": [],
-      "white-album-2": [],
-      "witch-hat-atelier": [],
-      "witch-hunter-robin": [],
-      "wolf-s-rain": [],
-      "wonder-egg-priority": [],
-      "yu-yu-hakusho": [],
-      "yuri-on-ice": [],
-      "zombie-loan": []
+      "witch-hat-atelier": []
     }
   },
   {
@@ -2930,63 +2525,36 @@
       "a-letter-to-momo": [],
       "a-sign-of-affection": [],
       "aharen-san-is-indecipherable": [],
-      "ai-the-somnium-files": [],
-      "arakawa-under-the-bridge": [],
       "ascendance-of-a-bookworm": [],
       "astra-lost-in-space": [],
-      "b-gata-h-kei": [],
       "banner-of-the-stars": [],
-      "bartender-glass-of-god": [],
       "beck-mongolian-chop-squad": [],
       "blade-of-the-immortal": [],
-      "bleach-fade-to-black": [],
-      "bleach-memories-of-nobody": [],
-      "blood-the-last-vampire": [],
-      "blue-submarine-no-6": [],
       "bna-brand-new-animal": [],
-      "boruto-naruto-the-movie": [],
-      "bungo-stray-dogs-wan": [],
       "call-of-the-night": [],
       "castle-in-the-sky": [],
       "children-of-the-sea": [],
       "cowboy-bebop-the-movie": [],
       "crest-of-the-stars": [],
-      "cyber-city-oedo-808": [],
-      "d-gray-man": [],
-      "darling-in-the-franxx": [],
-      "demon-slayer-infinity-castle": [],
-      "demon-slayer-mugen-train": [],
-      "dr-stone-science-future": [],
-      "dragon-ball-super-beerus": [],
-      "dragon-ball-super-broly": [],
       "eden-of-the-east": [],
-      "emma-a-victorian-romance": [],
       "engaged-to-the-unidentified": [],
-      "estab-life-great-escape": [],
       "fafner-in-the-azure": [],
       "from-the-new-world": [],
       "ghost-in-the-shell": [],
       "go-go-loser-ranger": [],
-      "gods-games-we-play": [],
       "hayate-the-combat-butler": [],
       "heavenly-official-s-blessing": [],
       "higurashi-when-they-cry": [],
-      "house-of-five-leaves": [],
       "howl-s-moving-castle": [],
-      "iria-zeiram-the-animation": [],
       "is-this-a-zombie": [],
       "jojo-s-bizarre-adventure": [],
-      "juni-taisen-zodiac-war": [],
       "kids-on-the-slope": [],
       "kiki-s-delivery-service": [],
       "komi-can-t-communicate": [],
-      "kuma-kuma-kuma-bear": [],
       "land-of-the-lustrous": [],
       "lord-marksman-and-vanadis": [],
-      "m3-the-dark-metal": [],
       "magical-girl-lyrical-nanoha": [],
       "magical-girl-raising-project": [],
-      "magical-sisters-lulutto-lilly": [],
       "mashle-magic-and-muscles": [],
       "mo-dao-zu-shi": [],
       "mobile-suit-gundam-00": [],
@@ -2997,78 +2565,42 @@
       "mushoku-tensei-jobless-reincarnation": [],
       "my-deer-friend-nokotan": [],
       "my-dress-up-darling": [],
-      "my-neighbors-the-yamadas": [],
-      "nina-the-starry-bride": [],
-      "no-game-no-life": [],
-      "one-piece-film-gold": [],
-      "one-piece-film-red": [],
-      "one-piece-film-z": [],
-      "ooku-the-inner-chambers": [],
-      "persona-4-the-animation": [],
-      "persona-5-the-animation": [],
-      "ping-pong-the-animation": [],
       "pokemon-the-first-movie": [],
       "puella-magi-madoka-magica": [],
       "rage-of-bahamut-genesis": [],
       "record-of-lodoss-war": [],
       "rent-a-girlfriend": [],
-      "restaurant-to-another-world": [],
-      "roll-over-and-die": [],
       "run-with-the-wind": [],
-      "sasami-san-ganbaranai": [],
-      "senpai-is-an-otokonoko": [],
       "seraph-of-the-end": [],
-      "she-and-her-cat": [],
-      "shining-tears-x-wind": [],
       "sing-yesterday-for-me": [],
       "sound-of-the-sky": [],
-      "street-fighter-ii-v": [],
-      "sugar-apple-fairy-tale": [],
       "sword-of-the-stranger": [],
       "taisho-otome-fairy-tale": [],
-      "takahashi-san-is-listening": [],
       "takopi-s-original-sin": [],
       "teasing-master-takagi-san": [],
-      "tegami-bachi-letter-bee": [],
       "the-ancient-magus-bride": [],
       "the-eminence-in-shadow": [],
-      "the-empire-of-corpses": [],
       "the-familiar-of-zero": [],
-      "the-first-slam-dunk": [],
       "the-garden-of-sinners": [],
       "the-garden-of-words": [],
-      "the-kindaichi-case-files": [],
       "the-king-s-avatar": [],
       "the-kingdoms-of-ruin": [],
-      "the-law-of-ueki": [],
-      "the-master-of-ragnarok": [],
-      "the-ogre-s-bride": [],
       "the-ramparts-of-ice": [],
       "the-rose-of-versailles": [],
       "the-shiunji-family-children": [],
       "the-summer-hikaru-died": [],
-      "the-tower-of-druaga": [],
-      "the-unaware-atelier-meister": [],
       "the-vision-of-escaflowne": [],
       "those-snow-white-notes": [],
-      "to-be-hero-x": [],
-      "tokyo-magnitude-8-0": [],
       "umineko-when-they-cry": [],
-      "undead-girl-murder-farce": [],
-      "violet-evergarden-the-movie": [],
       "waiting-in-the-summer": [],
-      "waste-days-with-delinquents": [],
       "wave-listen-to-me": [],
       "when-marnie-was-there": [],
       "whisper-of-the-heart": [],
       "wistoria-wand-and-sword": [],
-      "world-s-end-harem": [],
       "yona-of-the-dawn": [],
       "you-are-ms-servant": [],
       "your-lie-in-april": [],
-      "yu-gi-oh": [],
-      "yu-gi-oh-gx": [],
-      "zombie-land-saga-revenge": []
+      "yu-gi-oh": []
     }
   },
   {
@@ -3194,30 +2726,14 @@
     "aliasOverrides": {
       "a-lull-in-the-sea": [],
       "a-town-where-you-live": [],
-      "a-wild-last-boss-appeared": [],
       "acca-13-territory-inspection-dept": [],
-      "am-i-actually-the-strongest": [],
-      "ameku-m-d-doctor-detective": [],
       "battle-game-in-5-seconds": [],
-      "beautiful-bones-sakurakos-investigation": [],
       "between-the-sky-and-sea": [],
       "birdie-wing-golf-girls-story": [],
       "bleach-thousand-year-blood-war": [],
-      "cells-at-work-code-black": [],
-      "children-who-chase-lost-voices": [],
       "chivalry-of-a-failed-knight": [],
-      "chivalry-of-the-failed-knight": [],
       "daemons-of-the-shadow-realm": [],
-      "dance-in-the-vampire-bund": [],
-      "daphne-in-the-brilliant-blue": [],
-      "dark-moon-the-blood-altar": [],
       "demon-slayer-kimetsu-no-yaiba": [],
-      "denpa-onna-to-seishun-otoko": [],
-      "dr-ramune-mysterious-disease-specialist": [],
-      "dragon-ball-super-super-hero": [],
-      "dragon-ball-z-resurrection-f": [],
-      "ef-a-tale-of-memories": [],
-      "el-cazador-de-la-bruja": [],
       "fate-kaleid-liner-prisma-illya": [],
       "fist-of-the-north-star": [],
       "food-wars-shokugeki-no-soma": [],
@@ -3226,7 +2742,6 @@
       "gargantia-on-the-verdurous-planet": [],
       "grimgar-of-fantasy-and-ash": [],
       "heidi-girl-of-the-alps": [],
-      "high-school-of-the-dead": [],
       "hokkaido-gals-are-super-adorable": [],
       "in-the-clear-moonlit-dusk": [],
       "is-the-order-a-rabbit": [],
@@ -3234,68 +2749,32 @@
       "jin-roh-the-wolf-brigade": [],
       "kabaneri-of-the-iron-fortress": [],
       "kaguya-sama-love-is-war": [],
-      "kaya-chan-isn-t-scary": [],
-      "keep-your-hands-off-eizouken": [],
-      "kunon-the-sorcerer-can-see": [],
-      "l-r-licensed-by-royalty": [],
       "legend-of-the-galactic-heroes": [],
-      "let-this-grieving-soul-retire": [],
       "liz-and-the-blue-bird": [],
       "love-is-like-a-cocktail": [],
       "love-live-school-idol-project": [],
       "magi-the-labyrinth-of-magic": [],
       "makeine-too-many-losing-heroines": [],
-      "mermaid-melody-pichi-pichi-pitch": [],
       "miss-kobayashi-s-dragon-maid": [],
-      "mistress-kanan-is-devilishly-easy": [],
       "my-bride-is-a-mermaid": [],
-      "my-hero-academia-heroes-rising": [],
-      "my-hero-academia-two-heroes": [],
       "my-teen-romantic-comedy-snafu": [],
-      "natsumes-book-of-friends": [],
-      "nia-liston-the-merciless-maiden": [],
-      "one-piece-film-strong-world": [],
       "ouran-high-school-host-club": [],
-      "phantom-requiem-for-the-phantom": [],
-      "puella-magi-madoka-magica-rebellion": [],
-      "quality-assurance-in-another-world": [],
       "rainbow-nisha-rokubou-no-shichinin": [],
-      "ron-kamonohashi-s-forbidden-deductions": [],
       "saga-of-tanya-the-evil": [],
       "sentenced-to-be-a-hero": [],
-      "shoshimin-how-to-become-ordinary": [],
-      "spiral-the-bonds-of-reasoning": [],
-      "spy-x-family-code-white": [],
       "tada-never-falls-in-love": [],
-      "tasuketsu-fate-of-the-majority": [],
-      "the-ambition-of-oda-nobuna": [],
-      "the-beginning-after-the-end": [],
-      "the-betrayal-knows-my-name": [],
       "the-boy-and-the-beast": [],
       "the-boy-and-the-heron": [],
-      "the-case-study-of-vanitas": [],
-      "the-cat-and-the-dragon": [],
       "the-dangers-in-my-heart": [],
       "the-detective-is-already-dead": [],
       "the-disappearance-of-haruhi-suzumiya": [],
-      "the-elder-sister-like-one": [],
       "the-helpful-fox-senko-san": [],
-      "the-holy-grail-of-eris": [],
-      "the-millionaire-detective-balance-unlimited": [],
       "the-pet-girl-of-sakurasou": [],
       "the-secret-world-of-arrietty": [],
-      "the-tatami-time-machine-blues": [],
-      "the-witch-and-the-beast": [],
       "the-world-god-only-knows": [],
       "tomo-chan-is-a-girl": [],
-      "trapped-in-a-dating-sim": [],
-      "vigilante-my-hero-academia-illegals": [],
       "vivy-fluorite-eye-s-song": [],
-      "voices-of-a-distant-star": [],
-      "welcome-to-japan-ms-elf": [],
-      "when-supernatural-battles-became-commonplace": [],
-      "witch-on-the-holy-night": [],
-      "yu-gi-oh-5d-s": []
+      "witch-on-the-holy-night": []
     }
   },
   {
@@ -3381,32 +2860,18 @@
     },
     "aliasOverrides": {
       "100-girlfriends-who-really-love-you": [],
-      "a-gentle-noble-s-vacation-recommendation": [],
       "a-place-further-than-the-universe": [],
       "a-sister-s-all-you-need": [],
-      "a-tale-of-the-secret-saint": [],
       "akashic-records-of-bastard-magic-instructor": [],
-      "aokana-four-rhythm-across-the-blue": [],
-      "aura-maryuuin-kouga-saigo-no-tatakai": [],
-      "banished-from-the-hero-s-party": [],
-      "betrothed-to-my-sister-s-ex": [],
       "by-the-grace-of-the-gods": [],
-      "call-of-the-night-season-2": [],
-      "chainsaw-man-the-movie-reze-arc": [],
       "code-geass-lelouch-of-the-rebellion": [],
       "daily-lives-of-high-school-boys": [],
       "dead-dead-demon-s-dededede-destruction": [],
-      "dragon-ball-z-battle-of-gods": [],
       "dragon-quest-the-adventure-of-dai": [],
-      "fate-stay-night-heaven-s-feel": [],
       "fate-stay-night-unlimited-blade-works": [],
       "gankutsuou-the-count-of-monte-cristo": [],
-      "horizon-in-the-middle-of-nowhere": [],
-      "i-have-a-crush-at-work": [],
       "i-want-to-eat-your-pancreas": [],
       "into-the-forest-of-fireflies-light": [],
-      "josee-the-tiger-and-the-fish": [],
-      "lagrange-the-flower-of-rin-ne": [],
       "lupin-iii-the-castle-of-cagliostro": [],
       "maquia-when-the-promised-flower-blooms": [],
       "march-comes-in-like-a-lion": [],
@@ -3414,36 +2879,23 @@
       "mobile-suit-gundam-char-s-counterattack": [],
       "mobile-suit-gundam-iron-blooded-orphans": [],
       "my-next-life-as-a-villainess": [],
-      "nadia-the-secret-of-blue-water": [],
       "night-is-short-walk-on-girl": [],
-      "no-longer-allowed-in-another-world": [],
       "nura-rise-of-the-yokai-clan": [],
-      "rock-is-a-lady-s-modesty": [],
       "smoking-behind-the-supermarket-with-you": [],
-      "the-100th-regression-of-a-player": [],
-      "the-cafe-terrace-and-its-goddesses": [],
-      "the-comic-artist-and-his-assistants": [],
       "the-devil-is-a-part-timer": [],
-      "the-dreaming-boy-is-a-realist": [],
       "the-fragrant-flower-blooms-with-dignity": [],
       "the-girl-who-leapt-through-time": [],
       "the-irregular-at-magic-high-school": [],
-      "the-legend-of-the-legendary-heroes": [],
       "the-misfit-of-demon-king-academy": [],
-      "the-most-heretical-last-boss-queen": [],
       "the-rising-of-the-shield-hero": [],
       "the-tale-of-the-princess-kaguya": [],
       "the-yakuza-s-guide-to-babysitting": [],
-      "this-art-club-has-a-problem": [],
-      "this-monster-wants-to-eat-me": [],
       "tonikawa-over-the-moon-for-you": [],
       "tune-in-to-the-midnight-heart": [],
-      "uzaki-chan-wants-to-hang-out": [],
       "wandering-witch-the-journey-of-elaina": [],
       "welcome-to-demon-school-iruma-kun": [],
       "welcome-to-the-n-h-k": [],
       "wotakoi-love-is-hard-for-otaku": [],
-      "yamada-kun-and-the-seven-witches": [],
       "you-and-i-are-polar-opposites": []
     }
   },
@@ -3506,47 +2958,24 @@
       ]
     },
     "aliasOverrides": {
-      "a-returner-s-magic-should-be-special": [],
       "alya-sometimes-hides-her-feelings-in-russian": [],
       "anohana-the-flower-we-saw-that-day": [],
       "arifureta-from-commonplace-to-world-s-strongest": [],
-      "dealing-with-mikadono-sisters-is-a-breeze": [],
-      "diary-of-our-days-at-the-breakwater": [],
       "don-t-toy-with-me-miss-nagatoro": [],
-      "dusk-beyond-the-end-of-the-world": [],
-      "even-the-student-council-has-its-holes": [],
       "fate-grand-order-absolute-demonic-front-babylonia": [],
       "from-old-country-bumpkin-to-master-swordsman": [],
-      "ghost-in-the-shell-stand-alone-complex": [],
       "how-heavy-are-the-dumbbells-you-lift": [],
       "how-not-to-summon-a-demon-lord": [],
-      "i-was-reincarnated-as-the-7th-prince": [],
       "i-m-in-love-with-the-villainess": [],
-      "isekai-izakaya-japanese-food-from-another-world": [],
-      "jack-of-all-trades-party-of-none": [],
       "jellyfish-can-t-swim-in-the-night": [],
       "mobile-suit-gundam-the-witch-from-mercury": [],
-      "my-instant-death-ability-is-so-overpowered": [],
-      "my-stepmother-and-stepsisters-aren-t-wicked": [],
       "nausicaa-of-the-valley-of-the-wind": [],
       "orb-on-the-movements-of-the-earth": [],
       "problem-children-are-coming-from-another-world": [],
       "re-zero-starting-life-in-another-world": [],
       "saekano-how-to-raise-a-boring-girlfriend": [],
-      "see-you-tomorrow-at-the-food-court": [],
-      "so-im-a-spider-so-what": [],
       "the-angel-next-door-spoils-me-rotten": [],
-      "the-daily-life-of-the-immortal-king": [],
       "the-duke-of-death-and-his-maid": [],
-      "the-frontier-lord-begins-with-zero-subjects": [],
-      "the-girl-i-like-forgot-her-glasses": [],
-      "the-gorilla-god-s-go-to-girl": [],
-      "the-place-promised-in-our-early-days": [],
-      "the-warrior-princess-and-the-barbaric-king": [],
-      "the-wrong-way-to-use-healing-magic": [],
-      "todays-menu-for-the-emiya-family": [],
-      "tying-the-knot-with-an-amagami-sister": [],
-      "young-ladies-don-t-play-fighting-games": [],
       "zom-100-bucket-list-of-the-dead": []
     }
   },
@@ -3579,18 +3008,10 @@
       ]
     },
     "aliasOverrides": {
-      "agents-of-the-four-seasons-dance-of-spring": [],
-      "anyway-i-m-falling-in-love-with-you": [],
       "c-the-money-of-soul-and-possibility-control": [],
-      "i-ve-been-killing-slimes-for-300-years": [],
-      "level-1-demon-lord-and-one-room-hero": [],
-      "lupin-the-third-the-woman-called-fujiko-mine": [],
       "more-than-a-married-couple-but-not-lovers": [],
       "rascal-does-not-dream-of-bunny-girl-senpai": [],
-      "spice-and-wolf-merchant-meets-the-wise-wolf": [],
-      "that-time-i-got-reincarnated-as-a-slime": [],
-      "the-healer-who-was-banished-from-his-party": [],
-      "the-ice-guy-and-his-cool-female-colleague": []
+      "that-time-i-got-reincarnated-as-a-slime": []
     }
   }
 ]

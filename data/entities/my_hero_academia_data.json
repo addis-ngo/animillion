@@ -176,6 +176,7 @@
   "denki-kaminari": {
     "name": "Denki Kaminari",
     "aliases": [
+      "Chargebolt",
       "Denki",
       "Kaminari",
       "Kaminari Denki"
@@ -210,7 +211,8 @@
     "aliases": [
       "Eijiro",
       "Kirishima",
-      "Kirishima Eijiro"
+      "Kirishima Eijiro",
+      "Red Riot"
     ]
   },
   "my-hero-academia-eijirou-kirishima": {
@@ -294,7 +296,8 @@
     "aliases": [
       "Fumikage",
       "Tokoyami",
-      "Tokoyami Fumikage"
+      "Tokoyami Fumikage",
+      "Tsukuyomi"
     ]
   },
   "my-hero-academia-futo-nagashira": {
@@ -356,6 +359,7 @@
   "hanta-sero": {
     "name": "Hanta Sero",
     "aliases": [
+      "Cellophane",
       "Hanta",
       "Sero",
       "Sero Hanta"
@@ -568,6 +572,7 @@
   "koji-koda": {
     "name": "Koji Koda",
     "aliases": [
+      "Anima",
       "Koda",
       "Koda Koji",
       "Koji"
@@ -624,6 +629,7 @@
   "kyoka-jiro": {
     "name": "Kyoka Jiro",
     "aliases": [
+      "Earphone Jack",
       "Jiro",
       "Jiro Kyoka",
       "Kyoka"
@@ -674,7 +680,8 @@
     "aliases": [
       "Mashirao",
       "Ojiro",
-      "Ojiro Mashirao"
+      "Ojiro Mashirao",
+      "Tailman"
     ]
   },
   "my-hero-academia-mawata-fuwa": {
@@ -700,6 +707,7 @@
   "mezo-shoji": {
     "name": "Mezo Shoji",
     "aliases": [
+      "Dupli-Arms",
       "Mezo",
       "Shoji",
       "Shoji Mezo"
@@ -726,12 +734,14 @@
     "aliases": [
       "Ashido",
       "Ashido Mina",
-      "Mina"
+      "Mina",
+      "Pinky"
     ]
   },
   "minoru-mineta": {
     "name": "Minoru Mineta",
     "aliases": [
+      "Grape Juice",
       "Mineta",
       "Mineta Minoru",
       "Minoru"
@@ -747,7 +757,9 @@
   },
   "mirko": {
     "name": "Mirko",
-    "aliases": []
+    "aliases": [
+      "Miruko"
+    ]
   },
   "my-hero-academia-mitsuki-bakugou": {
     "name": "Mitsuki Bakugou",
@@ -760,6 +772,7 @@
   "momo-yaoyorozu": {
     "name": "Momo Yaoyorozu",
     "aliases": [
+      "Creati",
       "Momo",
       "Yaoyorozu",
       "Yaoyorozu Momo"
@@ -857,8 +870,10 @@
     "name": "Ochaco Uraraka",
     "aliases": [
       "Ochaco",
+      "Ochako",
       "Uraraka",
-      "Uraraka Ochaco"
+      "Uraraka Ochaco",
+      "Uravity"
     ]
   },
   "my-hero-academia-ochako-uraraka": {
@@ -920,7 +935,8 @@
     "aliases": [
       "Rikido",
       "Sato",
-      "Sato Rikido"
+      "Sato Rikido",
+      "Sugarman"
     ]
   },
   "my-hero-academia-rikidou-satou": {
@@ -1162,6 +1178,7 @@
   "tenya-iida": {
     "name": "Tenya Iida",
     "aliases": [
+      "Ida",
       "Iida",
       "Iida Tenya",
       "Tenya"
@@ -1208,6 +1225,7 @@
     "aliases": [
       "Hagakure",
       "Hagakure Toru",
+      "Invisible Girl",
       "Toru"
     ]
   },
@@ -1293,6 +1311,7 @@
     "aliases": [
       "Aoyama",
       "Aoyama Yuga",
+      "Can't Stop Twinkling",
       "Yuga"
     ]
   },

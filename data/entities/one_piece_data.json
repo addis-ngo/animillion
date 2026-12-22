@@ -1823,7 +1823,9 @@
   },
   "franky": {
     "name": "Franky",
-    "aliases": []
+    "aliases": [
+      "Cutty Flam"
+    ]
   },
   "one-piece-fry-panz": {
     "name": "Fry Panz",
@@ -2619,7 +2621,10 @@
   },
   "jinbe": {
     "name": "Jinbe",
-    "aliases": []
+    "aliases": [
+      "Jimbei",
+      "Jinbei"
+    ]
   },
   "one-piece-jiro": {
     "name": "Jiro",
@@ -5231,7 +5236,9 @@
   },
   "tony-tony-chopper": {
     "name": "Tony Tony Chopper",
-    "aliases": []
+    "aliases": [
+      "Chopper"
+    ]
   },
   "one-piece-tooyama-tsujigirou": {
     "name": "Tooyama Tsujigirou",

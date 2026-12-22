@@ -1601,6 +1601,7 @@
     "name": "Obito Uchiha",
     "aliases": [
       "Obito",
+      "Tobi",
       "Uchiha Obito"
     ]
   },
@@ -1639,7 +1640,9 @@
   },
   "pain": {
     "name": "Pain",
-    "aliases": []
+    "aliases": [
+      "Nagato"
+    ]
   },
   "naruto-pakkun": {
     "name": "Pakkun",

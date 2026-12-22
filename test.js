@@ -13,7 +13,7 @@ for(let q of bank.prompts){
  assert.equal(new Set(q.answers.map(x=>x.rarity)).size,5)
 }
 assert.equal(match(bank.prompts[0],'Ichgio').hint,'Ichigo Kurosaki')
-assert.equal(match(bank.prompts[9],'Elric').ans,undefined)
+assert.equal(match(bank.prompts[9],'Elric').ans?.name,'Edward Elric')
 let last=[]
 for(let day=20807;day<20907;day++){
  let qs=questions(bank,day),ids=qs.map(q=>q.id)
