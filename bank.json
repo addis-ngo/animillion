@@ -27,8 +27,7 @@
           "name": "Renji Abarai",
           "aliases": [
             "Abarai Renji",
-            "Renji",
-            "Abarai"
+            "Renji"
           ],
           "rarity": "uncommon"
         },
@@ -36,26 +35,22 @@
           "name": "Orihime Inoue",
           "aliases": [
             "Inoue Orihime",
-            "Orihime",
-            "Inoue"
+            "Orihime"
           ],
           "rarity": "uncommon"
         },
         {
           "name": "Ulquiorra Cifer",
           "aliases": [
-            "Cifer Ulquiorra",
             "Ulquiorra",
-            "Cifer"
+            "Ulquiorra Schiffer"
           ],
           "rarity": "uncommon"
         },
         {
           "name": "Grimmjow Jaegerjaquez",
           "aliases": [
-            "Jaegerjaquez Grimmjow",
-            "Grimmjow",
-            "Jaegerjaquez"
+            "Grimmjow"
           ],
           "rarity": "uncommon"
         },
@@ -71,8 +66,7 @@
           "name": "Kenpachi Zaraki",
           "aliases": [
             "Zaraki Kenpachi",
-            "Kenpachi",
-            "Zaraki"
+            "Kenpachi"
           ],
           "rarity": "uncommon"
         },
@@ -81,29 +75,29 @@
           "aliases": [
             "Hitsugaya Toshiro",
             "Toshiro",
-            "Hitsugaya"
+            "Shiro-chan"
           ],
           "rarity": "uncommon"
         },
         {
           "name": "Uryu Ishida",
           "aliases": [
-            "Uryu",
-            "Uryuu",
             "Ishida Uryu",
-            "Ishida"
+            "Uryu"
           ],
           "rarity": "uncommon"
         },
         {
-          "name": "Chad",
+          "name": "Yasutora Sado",
           "aliases": [
-            "Yasutora Sado"
+            "Sado Yasutora",
+            "Yasutora",
+            "Chad"
           ],
           "rarity": "uncommon"
         },
         {
-          "name": "Kon",
+          "name": "Kon (Bleach)",
           "aliases": [],
           "rarity": "uncommon"
         },
@@ -111,7 +105,9 @@
           "name": "Isshin Kurosaki",
           "aliases": [
             "Kurosaki Isshin",
-            "Isshin"
+            "Isshin",
+            "Isshin Shiba",
+            "Shiba Isshin"
           ],
           "rarity": "uncommon"
         },
@@ -119,8 +115,7 @@
           "name": "Kisuke Urahara",
           "aliases": [
             "Urahara Kisuke",
-            "Kisuke",
-            "Urahara"
+            "Kisuke"
           ],
           "rarity": "rare"
         },
@@ -128,23 +123,24 @@
           "name": "Yoruichi Shihoin",
           "aliases": [
             "Shihoin Yoruichi",
-            "Yoruichi",
-            "Shihoin"
+            "Yoruichi"
           ],
           "rarity": "rare"
         },
         {
           "name": "Coyote Starrk",
           "aliases": [
-            "Starrk Coyote",
-            "Starrk"
+            "Starrk",
+            "Coyote Stark"
           ],
           "rarity": "rare"
         },
         {
           "name": "Nelliel Tu Odelschwanck",
           "aliases": [
-            "Nelliel"
+            "Nelliel",
+            "Nel",
+            "Nel Tu"
           ],
           "rarity": "rare"
         },
@@ -161,8 +157,7 @@
           "name": "Gin Ichimaru",
           "aliases": [
             "Ichimaru Gin",
-            "Gin",
-            "Ichimaru"
+            "Gin"
           ],
           "rarity": "rare"
         },
@@ -170,8 +165,7 @@
           "name": "Shunsui Kyoraku",
           "aliases": [
             "Kyoraku Shunsui",
-            "Shunsui",
-            "Kyoraku"
+            "Shunsui"
           ],
           "rarity": "rare"
         },
@@ -184,16 +178,17 @@
           "rarity": "rare"
         },
         {
-          "name": "Yhwach",
-          "aliases": [],
+          "name": "Yhwach (Bleach)",
+          "aliases": [
+            "Juha Bach"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Izuru Kira",
           "aliases": [
             "Kira Izuru",
-            "Izuru",
-            "Kira"
+            "Izuru"
           ],
           "rarity": "mythic"
         },
@@ -201,24 +196,23 @@
           "name": "Momo Hinamori",
           "aliases": [
             "Hinamori Momo",
-            "Momo",
-            "Hinamori"
+            "Momo"
           ],
           "rarity": "mythic"
         },
         {
           "name": "Tier Harribel",
           "aliases": [
-            "Harribel"
+            "Harribel",
+            "Tia Halibel"
           ],
           "rarity": "mythic"
         },
         {
           "name": "Nnoitra Gilga",
           "aliases": [
-            "Gilga Nnoitra",
             "Nnoitra",
-            "Gilga"
+            "Nnoitora Gilga"
           ],
           "rarity": "mythic"
         },
@@ -226,8 +220,7 @@
           "name": "Mayuri Kurotsuchi",
           "aliases": [
             "Kurotsuchi Mayuri",
-            "Mayuri",
-            "Kurotsuchi"
+            "Mayuri"
           ],
           "rarity": "mythic"
         },
@@ -236,7 +229,7 @@
           "aliases": [
             "Unohana Retsu",
             "Retsu",
-            "Unohana"
+            "Yachiru Unohana"
           ],
           "rarity": "mythic"
         },
@@ -244,8 +237,7 @@
           "name": "Hanataro Yamada",
           "aliases": [
             "Yamada Hanataro",
-            "Hanataro",
-            "Yamada"
+            "Hanataro"
           ],
           "rarity": "legendary"
         },
@@ -259,36 +251,29 @@
         {
           "name": "Baraggan Louisenbairn",
           "aliases": [
-            "Louisenbairn Baraggan",
             "Baraggan",
-            "Louisenbairn"
+            "Barragan Luisenbarn"
           ],
           "rarity": "legendary"
         },
         {
           "name": "Szayelaporro Granz",
           "aliases": [
-            "Granz Szayelaporro",
-            "Szayelaporro",
-            "Granz"
+            "Szayelaporro"
           ],
           "rarity": "legendary"
         },
         {
           "name": "Zommari Rureaux",
           "aliases": [
-            "Rureaux Zommari",
-            "Zommari",
-            "Rureaux"
+            "Zommari"
           ],
           "rarity": "legendary"
         },
         {
           "name": "Aaroniero Arruruerie",
           "aliases": [
-            "Arruruerie Aaroniero",
-            "Aaroniero",
-            "Arruruerie"
+            "Aaroniero"
           ],
           "rarity": "legendary"
         },
@@ -296,8 +281,7 @@
           "name": "Jushiro Ukitake",
           "aliases": [
             "Ukitake Jushiro",
-            "Jushiro",
-            "Ukitake"
+            "Jushiro"
           ],
           "rarity": "legendary"
         },
@@ -305,17 +289,16 @@
           "name": "Kaname Tosen",
           "aliases": [
             "Tosen Kaname",
-            "Kaname",
-            "Tosen"
+            "Kaname"
           ],
           "rarity": "legendary"
         },
         {
-          "name": "Soi Fon",
+          "name": "Soifon (Bleach)",
           "aliases": [
-            "Fon Soi",
-            "Soi",
-            "Fon"
+            "Soi Fon",
+            "Sui-Feng",
+            "Shaolin Fon"
           ],
           "rarity": "legendary"
         },
@@ -323,17 +306,18 @@
           "name": "Sajin Komamura",
           "aliases": [
             "Komamura Sajin",
-            "Sajin",
-            "Komamura"
+            "Sajin"
           ],
           "rarity": "legendary"
         },
         {
-          "name": "Genryusai Yamamoto",
+          "name": "Genryusai Shigekuni Yamamoto",
           "aliases": [
-            "Yamamoto Genryusai",
-            "Genryusai",
-            "Yamamoto"
+            "Yamamoto Genryusai Shigekuni",
+            "Genryusai Shigekuni",
+            "Yamamoto",
+            "Head Captain Yamamoto",
+            "Yama-jii"
           ],
           "rarity": "legendary"
         }
@@ -7648,13 +7632,18 @@
       "prompt": "Name a Bleach Zanpakuto by its own name.",
       "answers": [
         {
-          "name": "Zangetsu",
-          "aliases": [],
+          "name": "Zangetsu (Bleach)",
+          "aliases": [
+            "Old Man Zangetsu",
+            "Tensa Zangetsu"
+          ],
           "rarity": "common"
         },
         {
-          "name": "Senbonzakura",
-          "aliases": [],
+          "name": "Senbonzakura (Bleach)",
+          "aliases": [
+            "Senbonzakura Kageyoshi"
+          ],
           "rarity": "common"
         },
         {
@@ -7663,59 +7652,72 @@
           "rarity": "uncommon"
         },
         {
-          "name": "Hyōrinmaru",
+          "name": "Hyorinmaru (Bleach)",
           "aliases": [
-            "Hyourinmaru"
+            "Daiguren Hyorinmaru"
           ],
           "rarity": "uncommon"
         },
         {
           "name": "Ryujin Jakka",
-          "aliases": [],
+          "aliases": [
+            "Zanka no Tachi"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Katen Kyokotsu",
+          "aliases": [
+            "Katen Kyokotsu: Karamatsu Shinju"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Minazuki (Bleach)",
           "aliases": [],
           "rarity": "uncommon"
         },
         {
-          "name": "Minazuki",
-          "aliases": [],
-          "rarity": "uncommon"
-        },
-        {
-          "name": "Nozarashi",
+          "name": "Nozarashi (Bleach)",
           "aliases": [],
           "rarity": "uncommon"
         },
         {
           "name": "Sode no Shirayuki",
-          "aliases": [],
+          "aliases": [
+            "Hakka no Togame"
+          ],
           "rarity": "rare"
         },
         {
-          "name": "Zabimaru",
-          "aliases": [],
+          "name": "Zabimaru (Bleach)",
+          "aliases": [
+            "Hihio Zabimaru",
+            "Soo Zabimaru"
+          ],
           "rarity": "rare"
         },
         {
-          "name": "Benihime",
-          "aliases": [],
+          "name": "Benihime (Bleach)",
+          "aliases": [
+            "Kannonbiraki Benihime Aratame"
+          ],
           "rarity": "mythic"
         },
         {
-          "name": "Shinso",
-          "aliases": [],
+          "name": "Shinso (Bleach)",
+          "aliases": [
+            "Kamishini no Yari"
+          ],
           "rarity": "mythic"
         },
         {
-          "name": "Wabisuke",
+          "name": "Wabisuke (Bleach)",
           "aliases": [],
           "rarity": "legendary"
         },
         {
-          "name": "Tobiume",
+          "name": "Tobiume (Bleach)",
           "aliases": [],
           "rarity": "legendary"
         }
@@ -7739,9 +7741,7 @@
         {
           "name": "Grimmjow Jaegerjaquez",
           "aliases": [
-            "Jaegerjaquez Grimmjow",
-            "Grimmjow",
-            "Jaegerjaquez"
+            "Grimmjow"
           ],
           "rarity": "common"
         },
@@ -7765,18 +7765,15 @@
         {
           "name": "Luppi Antenor",
           "aliases": [
-            "Antenor Luppi",
-            "Luppi",
-            "Antenor"
+            "Luppi"
           ],
           "rarity": "uncommon"
         },
         {
           "name": "Yammy Llargo",
           "aliases": [
-            "Llargo Yammy",
             "Yammy",
-            "Llargo"
+            "Yammy Riyalgo"
           ],
           "rarity": "uncommon"
         },
@@ -7791,9 +7788,8 @@
         {
           "name": "Nnoitra Gilga",
           "aliases": [
-            "Gilga Nnoitra",
             "Nnoitra",
-            "Gilga"
+            "Nnoitora Gilga"
           ],
           "rarity": "rare"
         },
@@ -7810,27 +7806,21 @@
         {
           "name": "Szayelaporro Granz",
           "aliases": [
-            "Granz Szayelaporro",
-            "Szayelaporro",
-            "Granz"
+            "Szayelaporro"
           ],
           "rarity": "mythic"
         },
         {
           "name": "Zommari Rureaux",
           "aliases": [
-            "Rureaux Zommari",
-            "Zommari",
-            "Rureaux"
+            "Zommari"
           ],
           "rarity": "legendary"
         },
         {
           "name": "Aaroniero Arruruerie",
           "aliases": [
-            "Arruruerie Aaroniero",
-            "Aaroniero",
-            "Arruruerie"
+            "Aaroniero"
           ],
           "rarity": "legendary"
         }
@@ -7854,8 +7844,7 @@
           "name": "Kenpachi Zaraki",
           "aliases": [
             "Zaraki Kenpachi",
-            "Kenpachi",
-            "Zaraki"
+            "Kenpachi"
           ],
           "rarity": "common"
         },
@@ -7864,7 +7853,7 @@
           "aliases": [
             "Hitsugaya Toshiro",
             "Toshiro",
-            "Hitsugaya"
+            "Shiro-chan"
           ],
           "rarity": "common"
         },
@@ -7881,8 +7870,7 @@
           "name": "Gin Ichimaru",
           "aliases": [
             "Ichimaru Gin",
-            "Gin",
-            "Ichimaru"
+            "Gin"
           ],
           "rarity": "uncommon"
         },
@@ -7890,8 +7878,7 @@
           "name": "Shunsui Kyoraku",
           "aliases": [
             "Kyoraku Shunsui",
-            "Shunsui",
-            "Kyoraku"
+            "Shunsui"
           ],
           "rarity": "uncommon"
         },
@@ -7899,8 +7886,7 @@
           "name": "Mayuri Kurotsuchi",
           "aliases": [
             "Kurotsuchi Mayuri",
-            "Mayuri",
-            "Kurotsuchi"
+            "Mayuri"
           ],
           "rarity": "rare"
         },
@@ -7909,7 +7895,7 @@
           "aliases": [
             "Unohana Retsu",
             "Retsu",
-            "Unohana"
+            "Yachiru Unohana"
           ],
           "rarity": "rare"
         },
@@ -7917,8 +7903,7 @@
           "name": "Jushiro Ukitake",
           "aliases": [
             "Ukitake Jushiro",
-            "Jushiro",
-            "Ukitake"
+            "Jushiro"
           ],
           "rarity": "mythic"
         },
@@ -7926,13 +7911,12 @@
           "name": "Kaname Tosen",
           "aliases": [
             "Tosen Kaname",
-            "Kaname",
-            "Tosen"
+            "Kaname"
           ],
           "rarity": "mythic"
         },
         {
-          "name": "Soi Fon",
+          "name": "Soifon (Bleach)",
           "aliases": [
             "Sui Feng",
             "Fon Soi",
@@ -7945,17 +7929,18 @@
           "name": "Sajin Komamura",
           "aliases": [
             "Komamura Sajin",
-            "Sajin",
-            "Komamura"
+            "Sajin"
           ],
           "rarity": "legendary"
         },
         {
-          "name": "Genryusai Yamamoto",
+          "name": "Genryusai Shigekuni Yamamoto",
           "aliases": [
-            "Yamamoto Genryusai",
-            "Genryusai",
-            "Yamamoto"
+            "Yamamoto Genryusai Shigekuni",
+            "Genryusai Shigekuni",
+            "Yamamoto",
+            "Head Captain Yamamoto",
+            "Yama-jii"
           ],
           "rarity": "legendary"
         }

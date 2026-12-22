@@ -209,11 +209,11 @@
       "mythic": [
         "jushiro-ukitake",
         "kaname-tosen",
-        "soi-fon"
+        "soifon"
       ],
       "legendary": [
         "sajin-komamura",
-        "genryusai-yamamoto"
+        "genryusai-shigekuni-yamamoto"
       ]
     },
     "aliasOverrides": {
@@ -222,7 +222,7 @@
         "Byakuya",
         "Kuchiki"
       ],
-      "soi-fon": [
+      "soifon": [
         "Sui Feng",
         "Fon Soi",
         "Soi",

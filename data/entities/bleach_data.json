@@ -24,8 +24,7 @@
     "name": "Uryu Ishida",
     "aliases": [
       "Ishida Uryu",
-      "Uryu",
-      "Uryū Ishida"
+      "Uryu"
     ]
   },
   "yasutora-sado": {
@@ -172,24 +171,21 @@
   "don-kanonji": {
     "name": "Don Kanonji",
     "aliases": [
-      "Kanonji",
-      "Don Kan'onji"
+      "Kanonji"
     ]
   },
   "ryuken-ishida": {
     "name": "Ryuken Ishida",
     "aliases": [
       "Ishida Ryuken",
-      "Ryuken",
-      "Ryūken Ishida"
+      "Ryuken"
     ]
   },
   "soken-ishida": {
     "name": "Soken Ishida",
     "aliases": [
       "Ishida Soken",
-      "Soken",
-      "Sōken Ishida"
+      "Soken"
     ]
   },
   "kanae-katagiri": {
@@ -224,8 +220,7 @@
     "name": "Yoruichi Shihoin",
     "aliases": [
       "Shihoin Yoruichi",
-      "Yoruichi",
-      "Yoruichi Shihōin"
+      "Yoruichi"
     ]
   },
   "tessai-tsukabishi": {
@@ -254,7 +249,6 @@
     "aliases": [
       "Yamamoto Genryusai Shigekuni",
       "Genryusai Shigekuni",
-      "Genryūsai Shigekuni Yamamoto",
       "Yamamoto",
       "Head Captain Yamamoto",
       "Yama-jii"
@@ -264,8 +258,7 @@
     "name": "Chojiro Sasakibe",
     "aliases": [
       "Sasakibe Chojiro",
-      "Chojiro",
-      "Chōjirō Sasakibe"
+      "Chojiro"
     ]
   },
   "genshiro-okikiba": {
@@ -302,7 +295,6 @@
     "aliases": [
       "Otoribashi Rojuro",
       "Rojuro",
-      "Rōjūrō Ōtoribashi",
       "Rose"
     ]
   },
@@ -339,8 +331,7 @@
     "name": "Hanataro Yamada",
     "aliases": [
       "Yamada Hanataro",
-      "Hanataro",
-      "Hanatarō Yamada"
+      "Hanataro"
     ]
   },
   "yasochika-iemura": {
@@ -362,7 +353,6 @@
     "aliases": [
       "Aizen Sosuke",
       "Sosuke",
-      "Sōsuke Aizen",
       "Aizen"
     ]
   },
@@ -430,8 +420,7 @@
     "name": "Shunsui Kyoraku",
     "aliases": [
       "Kyoraku Shunsui",
-      "Shunsui",
-      "Shunsui Kyōraku"
+      "Shunsui"
     ]
   },
   "nanao-ise": {
@@ -452,8 +441,7 @@
     "name": "Kaname Tosen",
     "aliases": [
       "Tosen Kaname",
-      "Kaname",
-      "Kaname Tōsen"
+      "Kaname"
     ]
   },
   "kensei-muguruma": {
@@ -467,8 +455,7 @@
     "name": "Shuhei Hisagi",
     "aliases": [
       "Hisagi Shuhei",
-      "Shuhei",
-      "Shūhei Hisagi"
+      "Shuhei"
     ]
   },
   "mashiro-kuna": {
@@ -483,7 +470,6 @@
     "aliases": [
       "Hitsugaya Toshiro",
       "Toshiro",
-      "Tōshirō Hitsugaya",
       "Shiro-chan"
     ]
   },
@@ -558,8 +544,7 @@
     "name": "Jushiro Ukitake",
     "aliases": [
       "Ukitake Jushiro",
-      "Jushiro",
-      "Jūshirō Ukitake"
+      "Jushiro"
     ]
   },
   "sentaro-kotsubaki": {
@@ -587,8 +572,7 @@
     "name": "Kukaku Shiba",
     "aliases": [
       "Shiba Kukaku",
-      "Kukaku",
-      "Kūkaku Shiba"
+      "Kukaku"
     ]
   },
   "ganju-shiba": {
@@ -624,16 +608,14 @@
     "name": "Ichibe Hyosube",
     "aliases": [
       "Hyosube Ichibe",
-      "Ichibe",
-      "Ichibē Hyōsube"
+      "Ichibe"
     ]
   },
   "oetsu-nimaiya": {
     "name": "Oetsu Nimaiya",
     "aliases": [
       "Nimaiya Oetsu",
-      "Oetsu",
-      "Ōetsu Nimaiya"
+      "Oetsu"
     ]
   },
   "senjumaru-shutara": {
@@ -647,8 +629,7 @@
     "name": "Tenjiro Kirinji",
     "aliases": [
       "Kirinji Tenjiro",
-      "Tenjiro",
-      "Tenjirō Kirinji"
+      "Tenjiro"
     ]
   },
   "kirio-hikifune": {
@@ -677,7 +658,6 @@
     "aliases": [
       "Ushoda Hachigen",
       "Hachigen",
-      "Hachigen Ushōda",
       "Hachi"
     ]
   },
@@ -709,8 +689,7 @@
     "name": "Kugo Ginjo",
     "aliases": [
       "Ginjo Kugo",
-      "Kugo",
-      "Kūgo Ginjō"
+      "Kugo"
     ]
   },
   "shukuro-tsukishima": {
@@ -821,8 +800,7 @@
   "szayelaporro-granz": {
     "name": "Szayelaporro Granz",
     "aliases": [
-      "Szayelaporro",
-      "Szayel Aporro Granz"
+      "Szayelaporro"
     ]
   },
   "aaroniero-arruruerie": {
@@ -1050,9 +1028,7 @@
   },
   "as-nodt": {
     "name": "Äs Nödt",
-    "aliases": [
-      "As Nodt"
-    ]
+    "aliases": []
   },
   "liltotto-lamperd": {
     "name": "Liltotto Lamperd",
