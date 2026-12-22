@@ -1,123 +1,833 @@
 {
-  "attack-on-titan": {
-    "name": "Attack on Titan",
+  "hack-sign": {
+    "name": ".hack//Sign (Anime)",
+    "aliases": []
+  },
+  "100-girlfriends-who-really-love-you": {
+    "name": "100 Girlfriends Who Really Love You",
     "aliases": [
-      "AoT",
-      "Shingeki no Kyojin"
+      "Hyakkano"
     ]
   },
-  "akira": {
-    "name": "Akira",
+  "3x3-eyes": {
+    "name": "3x3 Eyes",
     "aliases": []
+  },
+  "5-centimeters-per-second": {
+    "name": "5 Centimeters per Second",
+    "aliases": [
+      "Byousoku 5 Centimeter"
+    ]
+  },
+  "7-seeds": {
+    "name": "7 Seeds",
+    "aliases": []
+  },
+  "86-eighty-six": {
+    "name": "86 Eighty-Six",
+    "aliases": [
+      "86",
+      "Eighty-Six"
+    ]
+  },
+  "91-days": {
+    "name": "91 Days",
+    "aliases": []
+  },
+  "a-certain-magical-index": {
+    "name": "A Certain Magical Index",
+    "aliases": [
+      "Toaru Majutsu no Index"
+    ]
+  },
+  "a-certain-scientific-accelerator": {
+    "name": "A Certain Scientific Accelerator",
+    "aliases": [
+      "Toaru Kagaku no Accelerator"
+    ]
+  },
+  "a-certain-scientific-railgun": {
+    "name": "A Certain Scientific Railgun",
+    "aliases": [
+      "Toaru Kagaku no Railgun"
+    ]
+  },
+  "a-condition-called-love": {
+    "name": "A Condition Called Love",
+    "aliases": [
+      "Hananoi-kun to Koi no Yamai"
+    ]
+  },
+  "a-couple-of-cuckoos": {
+    "name": "A Couple of Cuckoos",
+    "aliases": [
+      "Kakkou no Iinazuke"
+    ]
+  },
+  "a-gentle-noble-s-vacation-recommendation": {
+    "name": "A Gentle Noble's Vacation Recommendation",
+    "aliases": []
+  },
+  "a-letter-to-momo": {
+    "name": "A Letter to Momo",
+    "aliases": [
+      "Momo e no Tegami"
+    ]
+  },
+  "a-lull-in-the-sea": {
+    "name": "A Lull in the Sea",
+    "aliases": [
+      "Nagi no Asukara",
+      "Nagi-Asu"
+    ]
+  },
+  "a-place-further-than-the-universe": {
+    "name": "A Place Further Than the Universe",
+    "aliases": [
+      "Sora yori mo Tooi Basho",
+      "Yorimoi"
+    ]
+  },
+  "a-returner-s-magic-should-be-special": {
+    "name": "A Returner's Magic Should Be Special",
+    "aliases": []
+  },
+  "a-sign-of-affection": {
+    "name": "A Sign of Affection",
+    "aliases": [
+      "Yubisaki to Renren"
+    ]
   },
   "a-silent-voice": {
     "name": "A Silent Voice",
     "aliases": [
-      "Koe no Katachi"
+      "Koe no Katachi",
+      "The Shape of Voice"
     ]
   },
-  "assassination-classroom": {
-    "name": "Assassination Classroom",
+  "a-sister-s-all-you-need": {
+    "name": "A Sister's All You Need",
+    "aliases": [
+      "Imouto sae Ireba Ii"
+    ]
+  },
+  "a-tale-of-the-secret-saint": {
+    "name": "A Tale of the Secret Saint",
     "aliases": []
   },
-  "another": {
-    "name": "Another",
+  "a-town-where-you-live": {
+    "name": "A Town Where You Live",
+    "aliases": [
+      "Kimi no Iru Machi"
+    ]
+  },
+  "a-whisker-away": {
+    "name": "A Whisker Away",
+    "aliases": [
+      "Nakitai Watashi wa Neko wo Kaburu"
+    ]
+  },
+  "a-wild-last-boss-appeared": {
+    "name": "A Wild Last Boss Appeared!",
+    "aliases": []
+  },
+  "a-channel": {
+    "name": "A-Channel (Anime)",
+    "aliases": []
+  },
+  "absolute-duo": {
+    "name": "Absolute Duo",
+    "aliases": []
+  },
+  "acca-13-territory-inspection-dept": {
+    "name": "Acca: 13-Territory Inspection Dept.",
+    "aliases": [
+      "ACCA"
+    ]
+  },
+  "accel-world": {
+    "name": "Accel World",
+    "aliases": []
+  },
+  "ace-attorney": {
+    "name": "Ace Attorney",
+    "aliases": [
+      "Gyakuten Saiban"
+    ]
+  },
+  "ace-of-diamond": {
+    "name": "Ace of Diamond",
+    "aliases": [
+      "Diamond no Ace",
+      "Ace of the Diamond"
+    ]
+  },
+  "actually-i-am": {
+    "name": "Actually, I Am",
+    "aliases": [
+      "Jitsu wa Watashi wa"
+    ]
+  },
+  "afro-samurai": {
+    "name": "Afro Samurai",
+    "aliases": []
+  },
+  "after-the-rain": {
+    "name": "After the Rain",
+    "aliases": [
+      "Koi wa Ameagari no You ni"
+    ]
+  },
+  "agents-of-the-four-seasons-dance-of-spring": {
+    "name": "Agents of the Four Seasons: Dance of Spring",
+    "aliases": []
+  },
+  "ah-my-goddess": {
+    "name": "Ah! My Goddess",
+    "aliases": [
+      "Aa! Megami-sama"
+    ]
+  },
+  "aharen-san-is-indecipherable": {
+    "name": "Aharen-san Is Indecipherable",
+    "aliases": [
+      "Aharen-san wa Hakarenai"
+    ]
+  },
+  "aho-girl": {
+    "name": "Aho-Girl (Anime)",
+    "aliases": []
+  },
+  "ai-yori-aoshi": {
+    "name": "Ai Yori Aoshi",
+    "aliases": []
+  },
+  "ai-the-somnium-files": {
+    "name": "AI: The Somnium Files",
+    "aliases": []
+  },
+  "ajin-demi-human": {
+    "name": "Ajin: Demi-Human",
+    "aliases": [
+      "Ajin"
+    ]
+  },
+  "akame-ga-kill": {
+    "name": "Akame ga Kill!",
+    "aliases": []
+  },
+  "akane-banashi": {
+    "name": "Akane-banashi (Anime)",
+    "aliases": []
+  },
+  "akashic-records-of-bastard-magic-instructor": {
+    "name": "Akashic Records of Bastard Magic Instructor",
+    "aliases": [
+      "Rokudenashi Majutsu Koushi to Akashic Records"
+    ]
+  },
+  "akebi-s-sailor-uniform": {
+    "name": "Akebi's Sailor Uniform",
+    "aliases": [
+      "Akebi-chan no Sailor-fuku"
+    ]
+  },
+  "akira": {
+    "name": "Akira (Anime)",
+    "aliases": []
+  },
+  "akudama-drive": {
+    "name": "Akudama Drive",
+    "aliases": []
+  },
+  "aldnoah-zero": {
+    "name": "Aldnoah.Zero (Anime)",
+    "aliases": []
+  },
+  "alice-zoroku": {
+    "name": "Alice & Zoroku",
+    "aliases": [
+      "Alice to Zouroku"
+    ]
+  },
+  "always-a-catch": {
+    "name": "Always a Catch!",
+    "aliases": []
+  },
+  "amagi-brilliant-park": {
+    "name": "Amagi Brilliant Park",
+    "aliases": []
+  },
+  "amanchu": {
+    "name": "Amanchu! (Anime)",
+    "aliases": []
+  },
+  "ameku-m-d-doctor-detective": {
+    "name": "Ameku M.D.: Doctor Detective",
     "aliases": []
   },
   "angel-beats": {
     "name": "Angel Beats!",
     "aliases": []
   },
-  "a-certain-magical-index": {
-    "name": "A Certain Magical Index",
+  "angel-s-egg": {
+    "name": "Angel's Egg",
+    "aliases": [
+      "Tenshi no Tamago"
+    ]
+  },
+  "angelic-layer": {
+    "name": "Angelic Layer",
+    "aliases": []
+  },
+  "angels-of-death": {
+    "name": "Angels of Death",
+    "aliases": [
+      "Satsuriku no Tenshi"
+    ]
+  },
+  "anohana-the-flower-we-saw-that-day": {
+    "name": "Anohana: The Flower We Saw That Day",
+    "aliases": [
+      "Anohana",
+      "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai"
+    ]
+  },
+  "another": {
+    "name": "Another (Anime)",
+    "aliases": []
+  },
+  "aoashi": {
+    "name": "Aoashi (Anime)",
+    "aliases": [
+      "Ao Ashi"
+    ]
+  },
+  "aoi-bungaku-series": {
+    "name": "Aoi Bungaku Series",
+    "aliases": []
+  },
+  "aokana-four-rhythm-across-the-blue": {
+    "name": "Aokana: Four Rhythm Across the Blue",
+    "aliases": []
+  },
+  "apocalypse-hotel": {
+    "name": "Apocalypse Hotel",
+    "aliases": []
+  },
+  "appare-ranman": {
+    "name": "Appare-Ranman! (Anime)",
+    "aliases": []
+  },
+  "aquarion": {
+    "name": "Aquarion (Anime)",
+    "aliases": []
+  },
+  "aquarion-evol": {
+    "name": "Aquarion Evol",
+    "aliases": []
+  },
+  "arakawa-under-the-bridge": {
+    "name": "Arakawa Under the Bridge",
+    "aliases": []
+  },
+  "area-88": {
+    "name": "Area 88",
+    "aliases": []
+  },
+  "argevollen": {
+    "name": "Argevollen (Anime)",
     "aliases": []
   },
   "aria-the-animation": {
     "name": "Aria the Animation",
     "aliases": []
   },
+  "arifureta-from-commonplace-to-world-s-strongest": {
+    "name": "Arifureta: From Commonplace to World's Strongest",
+    "aliases": [
+      "Arifureta",
+      "Arifureta Shokugyou de Sekai Saikyou"
+    ]
+  },
+  "armored-trooper-votoms": {
+    "name": "Armored Trooper VOTOMS",
+    "aliases": [
+      "Soukou Kihei Votoms"
+    ]
+  },
+  "arpeggio-of-blue-steel": {
+    "name": "Arpeggio of Blue Steel",
+    "aliases": [
+      "Aoki Hagane no Arpeggio"
+    ]
+  },
+  "arslan-senki": {
+    "name": "Arslan Senki",
+    "aliases": [
+      "The Heroic Legend of Arslan"
+    ]
+  },
+  "ascendance-of-a-bookworm": {
+    "name": "Ascendance of a Bookworm",
+    "aliases": [
+      "Honzuki no Gekokujou"
+    ]
+  },
+  "asobi-asobase": {
+    "name": "Asobi Asobase",
+    "aliases": []
+  },
+  "assassination-classroom": {
+    "name": "Assassination Classroom",
+    "aliases": [
+      "Ansatsu Kyoushitsu"
+    ]
+  },
+  "astarotte-s-toy": {
+    "name": "Astarotte's Toy",
+    "aliases": []
+  },
+  "asteroid-in-love": {
+    "name": "Asteroid in Love",
+    "aliases": [
+      "Koisuru Asteroid"
+    ]
+  },
   "astra-lost-in-space": {
     "name": "Astra Lost in Space",
+    "aliases": [
+      "Kanata no Astra"
+    ]
+  },
+  "astro-boy": {
+    "name": "Astro Boy",
+    "aliases": [
+      "Tetsuwan Atom",
+      "Mighty Atom"
+    ]
+  },
+  "attack-on-titan": {
+    "name": "Attack on Titan",
+    "aliases": [
+      "Shingeki no Kyojin",
+      "AoT",
+      "SnK"
+    ]
+  },
+  "aura-maryuuin-kouga-saigo-no-tatakai": {
+    "name": "Aura: Maryuuin Kouga Saigo no Tatakai",
     "aliases": []
   },
-  "acca-13-territory-inspection-dept": {
-    "name": "ACCA 13-Territory Inspection Dept.",
+  "ayakashi-triangle": {
+    "name": "Ayakashi Triangle",
     "aliases": []
   },
-  "antique-bakery": {
-    "name": "Antique Bakery",
+  "ayakashi-japanese-classic-horror": {
+    "name": "Ayakashi: Japanese Classic Horror",
     "aliases": []
   },
-  "afro-samurai": {
-    "name": "Afro Samurai",
+  "azumanga-daioh": {
+    "name": "Azumanga Daioh",
     "aliases": []
   },
-  "akb0048": {
-    "name": "AKB0048",
+  "b-gata-h-kei": {
+    "name": "B Gata H Kei",
     "aliases": []
   },
-  "aggretsuko": {
-    "name": "Aggretsuko",
+  "b-the-beginning": {
+    "name": "B: The Beginning",
     "aliases": []
   },
-  "animation-runner-kuromi": {
-    "name": "Animation Runner Kuromi",
-    "aliases": []
-  },
-  "bleach": {
-    "name": "Bleach",
-    "aliases": []
-  },
-  "black-clover": {
-    "name": "Black Clover",
-    "aliases": []
-  },
-  "blue-lock": {
-    "name": "Blue Lock",
-    "aliases": []
-  },
-  "berserk": {
-    "name": "Berserk",
-    "aliases": []
-  },
-  "black-butler": {
-    "name": "Black Butler",
-    "aliases": []
-  },
-  "blue-exorcist": {
-    "name": "Blue Exorcist",
+  "babylon": {
+    "name": "Babylon (Anime)",
     "aliases": []
   },
   "baccano": {
-    "name": "Baccano!",
+    "name": "Baccano! (Anime)",
+    "aliases": []
+  },
+  "back-arrow": {
+    "name": "Back Arrow",
+    "aliases": []
+  },
+  "baka-and-test": {
+    "name": "Baka and Test",
+    "aliases": [
+      "Baka to Test to Shoukanjuu"
+    ]
+  },
+  "baki": {
+    "name": "Baki (Anime)",
+    "aliases": [
+      "Baki the Grappler"
+    ]
+  },
+  "bakuman": {
+    "name": "Bakuman (Anime)",
+    "aliases": []
+  },
+  "bamboo-blade": {
+    "name": "Bamboo Blade",
     "aliases": []
   },
   "banana-fish": {
     "name": "Banana Fish",
     "aliases": []
   },
-  "barakamon": {
-    "name": "Barakamon",
+  "bananya": {
+    "name": "Bananya (Anime)",
     "aliases": []
   },
-  "bokurano": {
-    "name": "Bokurano",
+  "banished-from-the-hero-s-party": {
+    "name": "Banished from the Hero's Party",
     "aliases": []
+  },
+  "banner-of-the-stars": {
+    "name": "Banner of the Stars",
+    "aliases": [
+      "Seikai no Senki"
+    ]
+  },
+  "barakamon": {
+    "name": "Barakamon (Anime)",
+    "aliases": []
+  },
+  "bartender": {
+    "name": "Bartender (Anime)",
+    "aliases": []
+  },
+  "basilisk": {
+    "name": "Basilisk (Anime)",
+    "aliases": [
+      "Basilisk: Kouga Ninpou Chou"
+    ]
+  },
+  "battle-angel": {
+    "name": "Battle Angel",
+    "aliases": [
+      "Gunnm"
+    ]
+  },
+  "battle-game-in-5-seconds": {
+    "name": "Battle Game in 5 Seconds",
+    "aliases": [
+      "Deatte 5-byou de Battle"
+    ]
+  },
+  "beastars": {
+    "name": "Beastars (Anime)",
+    "aliases": []
+  },
+  "beck-mongolian-chop-squad": {
+    "name": "Beck: Mongolian Chop Squad",
+    "aliases": [
+      "Beck"
+    ]
+  },
+  "beelzebub": {
+    "name": "Beelzebub (Anime)",
+    "aliases": []
+  },
+  "beheneko": {
+    "name": "Beheneko (Anime)",
+    "aliases": []
+  },
+  "ben-to": {
+    "name": "Ben-To (Anime)",
+    "aliases": []
+  },
+  "berserk": {
+    "name": "Berserk (Anime)",
+    "aliases": [
+      "Kenpuu Denki Berserk"
+    ]
+  },
+  "berserk-of-gluttony": {
+    "name": "Berserk of Gluttony",
+    "aliases": [
+      "Boushoku no Berserk"
+    ]
+  },
+  "between-the-sky-and-sea": {
+    "name": "Between the Sky and Sea",
+    "aliases": [
+      "Sora to Umi no Aida"
+    ]
+  },
+  "beyblade": {
+    "name": "Beyblade (Anime)",
+    "aliases": [
+      "Bakuten Shoot Beyblade"
+    ]
+  },
+  "beyblade-burst": {
+    "name": "Beyblade Burst",
+    "aliases": []
+  },
+  "beyond-the-boundary": {
+    "name": "Beyond the Boundary",
+    "aliases": [
+      "Kyoukai no Kanata"
+    ]
+  },
+  "big-order": {
+    "name": "Big Order",
+    "aliases": []
+  },
+  "big-windup": {
+    "name": "Big Windup!",
+    "aliases": [
+      "Ookiku Furikabutte"
+    ]
+  },
+  "birdie-wing-golf-girls-story": {
+    "name": "Birdie Wing: Golf Girls' Story",
+    "aliases": [
+      "Birdie Wing"
+    ]
+  },
+  "birdy-the-mighty": {
+    "name": "Birdy the Mighty",
+    "aliases": []
+  },
+  "black-bullet": {
+    "name": "Black Bullet",
+    "aliases": []
+  },
+  "black-butler": {
+    "name": "Black Butler",
+    "aliases": [
+      "Kuroshitsuji"
+    ]
+  },
+  "black-cat": {
+    "name": "Black Cat",
+    "aliases": []
+  },
+  "black-clover": {
+    "name": "Black Clover",
+    "aliases": []
+  },
+  "black-god": {
+    "name": "Black God",
+    "aliases": [
+      "Kurokami"
+    ]
+  },
+  "black-jack": {
+    "name": "Black Jack",
+    "aliases": []
+  },
+  "black-lagoon": {
+    "name": "Black Lagoon",
+    "aliases": []
+  },
+  "black-rock-shooter": {
+    "name": "Black Rock Shooter",
+    "aliases": []
+  },
+  "black-torch": {
+    "name": "Black Torch",
+    "aliases": []
+  },
+  "blade-of-the-immortal": {
+    "name": "Blade of the Immortal",
+    "aliases": [
+      "Mugen no Juunin"
+    ]
+  },
+  "blast-of-tempest": {
+    "name": "Blast of Tempest",
+    "aliases": [
+      "Zetsuen no Tempest"
+    ]
+  },
+  "blazblue-alter-memory": {
+    "name": "BlazBlue: Alter Memory",
+    "aliases": []
+  },
+  "bleach": {
+    "name": "Bleach (Anime)",
+    "aliases": [
+      "Bleach (2004)"
+    ]
+  },
+  "bleach-fade-to-black": {
+    "name": "Bleach: Fade to Black",
+    "aliases": []
+  },
+  "bleach-hell-verse": {
+    "name": "Bleach: Hell Verse",
+    "aliases": []
+  },
+  "bleach-memories-of-nobody": {
+    "name": "Bleach: Memories of Nobody",
+    "aliases": []
+  },
+  "bleach-the-diamonddust-rebellion": {
+    "name": "Bleach: The DiamondDust Rebellion",
+    "aliases": []
+  },
+  "bleach-thousand-year-blood-war": {
+    "name": "Bleach: Thousand-Year Blood War",
+    "aliases": [
+      "Bleach TYBW",
+      "Bleach: Sennen Kessen-hen"
+    ]
+  },
+  "blend-s": {
+    "name": "Blend S",
+    "aliases": []
+  },
+  "blood-blockade-battlefront": {
+    "name": "Blood Blockade Battlefront",
+    "aliases": [
+      "Kekkai Sensen"
+    ]
+  },
+  "blood-lad": {
+    "name": "Blood Lad",
+    "aliases": []
+  },
+  "blood": {
+    "name": "Blood+ (Anime)",
+    "aliases": []
+  },
+  "blood-c": {
+    "name": "Blood-C (Anime)",
+    "aliases": []
+  },
+  "blood-the-last-vampire": {
+    "name": "Blood: The Last Vampire",
+    "aliases": []
+  },
+  "bloom-into-you": {
+    "name": "Bloom Into You",
+    "aliases": [
+      "Yagate Kimi ni Naru"
+    ]
+  },
+  "blue-box": {
+    "name": "Blue Box",
+    "aliases": [
+      "Ao no Hako"
+    ]
+  },
+  "blue-drop": {
+    "name": "Blue Drop",
+    "aliases": []
+  },
+  "blue-exorcist": {
+    "name": "Blue Exorcist",
+    "aliases": [
+      "Ao no Exorcist"
+    ]
+  },
+  "blue-flag": {
+    "name": "Blue Flag",
+    "aliases": []
+  },
+  "blue-gender": {
+    "name": "Blue Gender",
+    "aliases": []
+  },
+  "blue-lock": {
+    "name": "Blue Lock",
+    "aliases": []
+  },
+  "blue-period": {
+    "name": "Blue Period",
+    "aliases": []
+  },
+  "blue-spring-ride": {
+    "name": "Blue Spring Ride",
+    "aliases": [
+      "Ao Haru Ride"
+    ]
+  },
+  "blue-submarine-no-6": {
+    "name": "Blue Submarine No. 6",
+    "aliases": []
+  },
+  "bna-brand-new-animal": {
+    "name": "BNA: Brand New Animal",
+    "aliases": [
+      "BNA"
+    ]
+  },
+  "boarding-school-juliet": {
+    "name": "Boarding School Juliet",
+    "aliases": [
+      "Kishuku Gakkou no Juliet"
+    ]
   },
   "bocchi-the-rock": {
     "name": "Bocchi the Rock!",
     "aliases": []
   },
-  "beck-mongolian-chop-squad": {
-    "name": "Beck Mongolian Chop Squad",
+  "bodacious-space-pirates": {
+    "name": "Bodacious Space Pirates",
+    "aliases": [
+      "Mouretsu Pirates"
+    ]
+  },
+  "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense": {
+    "name": "Bofuri: I Don't Want to Get Hurt, So I'll Max Out My Defense",
+    "aliases": [
+      "Bofuri"
+    ]
+  },
+  "boogiepop-and-others": {
+    "name": "Boogiepop and Others",
+    "aliases": [
+      "Boogiepop wa Warawanai"
+    ]
+  },
+  "boogiepop-phantom": {
+    "name": "Boogiepop Phantom",
     "aliases": []
   },
-  "blue-giant": {
-    "name": "Blue Giant",
+  "boruto-naruto-next-generations": {
+    "name": "Boruto: Naruto Next Generations",
+    "aliases": [
+      "Boruto"
+    ]
+  },
+  "boruto-naruto-the-movie": {
+    "name": "Boruto: Naruto the Movie",
     "aliases": []
   },
-  "blood": {
-    "name": "Blood+",
+  "brave-10": {
+    "name": "Brave 10",
+    "aliases": []
+  },
+  "brave-witches": {
+    "name": "Brave Witches",
+    "aliases": []
+  },
+  "brothers-conflict": {
+    "name": "Brothers Conflict",
+    "aliases": []
+  },
+  "btooom": {
+    "name": "Btooom! (Anime)",
+    "aliases": []
+  },
+  "bubble": {
+    "name": "Bubble (Anime)",
+    "aliases": []
+  },
+  "bubblegum-crisis": {
+    "name": "Bubblegum Crisis",
+    "aliases": []
+  },
+  "buddy-complex": {
+    "name": "Buddy Complex",
+    "aliases": []
+  },
+  "buddy-daddies": {
+    "name": "Buddy Daddies",
     "aliases": []
   },
   "bungo-stray-dogs": {
@@ -126,142 +836,589 @@
       "Bungou Stray Dogs"
     ]
   },
-  "beautiful-bones-sakurakos-investigation": {
-    "name": "Beautiful Bones Sakurako’s Investigation",
+  "bunny-drop": {
+    "name": "Bunny Drop",
+    "aliases": [
+      "Usagi Drop"
+    ]
+  },
+  "burn-the-witch": {
+    "name": "BURN THE WITCH",
     "aliases": []
   },
-  "boruto": {
-    "name": "Boruto",
-    "aliases": []
+  "burst-angel": {
+    "name": "Burst Angel",
+    "aliases": [
+      "Bakuretsu Tenshi"
+    ]
   },
-  "basilisk": {
-    "name": "Basilisk",
-    "aliases": []
+  "buso-renkin": {
+    "name": "Buso Renkin",
+    "aliases": [
+      "Busou Renkin"
+    ]
   },
-  "beastars": {
-    "name": "Beastars",
-    "aliases": []
+  "by-the-grace-of-the-gods": {
+    "name": "By the Grace of the Gods",
+    "aliases": [
+      "Kami-tachi ni Hirowareta Otoko"
+    ]
   },
-  "bakuman": {
-    "name": "Bakuman",
-    "aliases": []
-  },
-  "chainsaw-man": {
-    "name": "Chainsaw Man",
-    "aliases": []
-  },
-  "cowboy-bebop": {
-    "name": "Cowboy Bebop",
-    "aliases": []
-  },
-  "code-geass": {
-    "name": "Code Geass",
-    "aliases": []
-  },
-  "clannad": {
-    "name": "Clannad",
-    "aliases": []
-  },
-  "charlotte": {
-    "name": "Charlotte",
-    "aliases": []
-  },
-  "cyberpunk-edgerunners": {
-    "name": "Cyberpunk Edgerunners",
-    "aliases": []
-  },
-  "claymore": {
-    "name": "Claymore",
-    "aliases": []
-  },
-  "chobits": {
-    "name": "Chobits",
-    "aliases": []
-  },
-  "casshern-sins": {
-    "name": "Casshern Sins",
-    "aliases": []
-  },
-  "canaan": {
-    "name": "Canaan",
-    "aliases": []
-  },
-  "chihayafuru": {
-    "name": "Chihayafuru",
-    "aliases": []
-  },
-  "carole-tuesday": {
-    "name": "Carole & Tuesday",
-    "aliases": []
+  "c-the-money-of-soul-and-possibility-control": {
+    "name": "C: The Money of Soul and Possibility Control",
+    "aliases": [
+      "C: Control"
+    ]
   },
   "call-of-the-night": {
     "name": "Call of the Night",
-    "aliases": []
+    "aliases": [
+      "Yofukashi no Uta"
+    ]
   },
   "campfire-cooking-in-another-world-with-my-absurd-skill": {
     "name": "Campfire Cooking in Another World with My Absurd Skill",
+    "aliases": [
+      "Tondemo Skill de Isekai Hourou Meshi"
+    ]
+  },
+  "canaan": {
+    "name": "Canaan (Anime)",
+    "aliases": []
+  },
+  "candy-candy": {
+    "name": "Candy Candy",
+    "aliases": []
+  },
+  "captain-harlock": {
+    "name": "Captain Harlock",
+    "aliases": [
+      "Space Pirate Captain Harlock"
+    ]
+  },
+  "captain-tsubasa": {
+    "name": "Captain Tsubasa",
     "aliases": []
   },
   "cardcaptor-sakura": {
     "name": "Cardcaptor Sakura",
     "aliases": []
   },
-  "corrector-yui": {
-    "name": "Corrector Yui",
+  "cardfight-vanguard": {
+    "name": "Cardfight!! Vanguard",
     "aliases": []
   },
-  "children-who-chase-lost-voices": {
-    "name": "Children Who Chase Lost Voices",
+  "carole-tuesday": {
+    "name": "Carole & Tuesday",
     "aliases": []
+  },
+  "casshern-sins": {
+    "name": "Casshern Sins",
+    "aliases": []
+  },
+  "castle-in-the-sky": {
+    "name": "Castle in the Sky",
+    "aliases": [
+      "Laputa",
+      "Tenkuu no Shiro Laputa"
+    ]
+  },
+  "castlevania-nocturne": {
+    "name": "Castlevania: Nocturne",
+    "aliases": []
+  },
+  "cat-planet-cuties": {
+    "name": "Cat Planet Cuties",
+    "aliases": [
+      "Asobi ni Iku yo!"
+    ]
+  },
+  "cat-s-eye": {
+    "name": "Cat's Eye",
+    "aliases": []
+  },
+  "cautious-hero": {
+    "name": "Cautious Hero",
+    "aliases": [
+      "Shinchou Yuusha"
+    ]
   },
   "cells-at-work": {
     "name": "Cells at Work!",
+    "aliases": [
+      "Hataraku Saibou"
+    ]
+  },
+  "cells-at-work-code-black": {
+    "name": "Cells at Work! Code Black",
     "aliases": []
   },
-  "comic-girls": {
-    "name": "Comic Girls",
+  "chainsaw-man": {
+    "name": "Chainsaw Man",
+    "aliases": []
+  },
+  "chainsaw-man-the-movie-reze-arc": {
+    "name": "Chainsaw Man - The Movie: Reze Arc",
+    "aliases": []
+  },
+  "chainsmoker-cat": {
+    "name": "Chainsmoker Cat",
+    "aliases": [
+      "Yani Neko"
+    ]
+  },
+  "champignon-witch": {
+    "name": "Champignon Witch",
+    "aliases": []
+  },
+  "chaos-child": {
+    "name": "Chaos;Child (Anime)",
+    "aliases": []
+  },
+  "chaos-head": {
+    "name": "Chaos;Head (Anime)",
+    "aliases": []
+  },
+  "charlotte": {
+    "name": "Charlotte (Anime)",
+    "aliases": []
+  },
+  "chibi-maruko-chan": {
+    "name": "Chibi Maruko-chan",
+    "aliases": []
+  },
+  "chihayafuru": {
+    "name": "Chihayafuru (Anime)",
+    "aliases": []
+  },
+  "children-of-the-sea": {
+    "name": "Children of the Sea",
+    "aliases": [
+      "Kaijuu no Kodomo"
+    ]
+  },
+  "chivalry-of-a-failed-knight": {
+    "name": "Chivalry of a Failed Knight",
+    "aliases": [
+      "Rakudai Kishi no Cavalry"
+    ]
+  },
+  "chivalry-of-the-failed-knight": {
+    "name": "Chivalry of the Failed Knight",
+    "aliases": []
+  },
+  "chobits": {
+    "name": "Chobits (Anime)",
+    "aliases": []
+  },
+  "chrono-crusade": {
+    "name": "Chrono Crusade",
+    "aliases": []
+  },
+  "cinderella-nine": {
+    "name": "Cinderella Nine",
+    "aliases": []
+  },
+  "citrus": {
+    "name": "Citrus (Anime)",
+    "aliases": []
+  },
+  "city-hunter": {
+    "name": "City Hunter",
+    "aliases": []
+  },
+  "clannad": {
+    "name": "Clannad (Anime)",
+    "aliases": []
+  },
+  "clannad-after-story": {
+    "name": "Clannad: After Story",
+    "aliases": []
+  },
+  "classroom-crisis": {
+    "name": "Classroom Crisis",
+    "aliases": []
+  },
+  "classroom-of-the-elite": {
+    "name": "Classroom of the Elite",
+    "aliases": [
+      "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
+    ]
+  },
+  "claymore": {
+    "name": "Claymore (Anime)",
+    "aliases": []
+  },
+  "clevatess": {
+    "name": "Clevatess (Anime)",
+    "aliases": []
+  },
+  "cobra": {
+    "name": "Cobra (Anime)",
+    "aliases": [
+      "Space Adventure Cobra"
+    ]
+  },
+  "code-geass-lelouch-of-the-rebellion": {
+    "name": "Code Geass: Lelouch of the Rebellion",
+    "aliases": [
+      "Code Geass"
+    ]
+  },
+  "code-breaker": {
+    "name": "Code:Breaker (Anime)",
+    "aliases": []
+  },
+  "colorful": {
+    "name": "Colorful (Anime)",
+    "aliases": []
+  },
+  "combatants-will-be-dispatched": {
+    "name": "Combatants Will Be Dispatched!",
+    "aliases": [
+      "Sentouin, Hakenshimasu!"
+    ]
+  },
+  "coppelion": {
+    "name": "Coppelion (Anime)",
+    "aliases": []
+  },
+  "corpse-princess": {
+    "name": "Corpse Princess",
+    "aliases": [
+      "Shikabane Hime"
+    ]
+  },
+  "cosmo-warrior-zero": {
+    "name": "Cosmo Warrior Zero",
+    "aliases": []
+  },
+  "cowboy-bebop": {
+    "name": "Cowboy Bebop",
+    "aliases": []
+  },
+  "cowboy-bebop-the-movie": {
+    "name": "Cowboy Bebop: The Movie",
+    "aliases": [
+      "Knockin' on Heaven's Door"
+    ]
+  },
+  "crest-of-the-stars": {
+    "name": "Crest of the Stars",
+    "aliases": [
+      "Seikai no Monshou"
+    ]
+  },
+  "cross-ange": {
+    "name": "Cross Ange",
+    "aliases": []
+  },
+  "cross-game": {
+    "name": "Cross Game",
+    "aliases": []
+  },
+  "cuticle-detective-inaba": {
+    "name": "Cuticle Detective Inaba",
+    "aliases": []
+  },
+  "cyber-city-oedo-808": {
+    "name": "Cyber City Oedo 808",
+    "aliases": []
+  },
+  "cyberpunk-edgerunners": {
+    "name": "Cyberpunk: Edgerunners",
+    "aliases": []
+  },
+  "cyberpunk-edgerunners-2": {
+    "name": "Cyberpunk: Edgerunners 2",
+    "aliases": []
+  },
+  "d-frag": {
+    "name": "D-Frag! (Anime)",
+    "aliases": []
+  },
+  "d-gray-man": {
+    "name": "D.Gray-man (Anime)",
+    "aliases": []
+  },
+  "d4dj-first-mix": {
+    "name": "D4DJ First Mix",
+    "aliases": []
+  },
+  "daemons-of-the-shadow-realm": {
+    "name": "Daemons of the Shadow Realm",
+    "aliases": [
+      "Yomi no Tsugai"
+    ]
+  },
+  "dagashi-kashi": {
+    "name": "Dagashi Kashi",
+    "aliases": []
+  },
+  "daily-lives-of-high-school-boys": {
+    "name": "Daily Lives of High School Boys",
+    "aliases": [
+      "Danshi Koukousei no Nichijou"
+    ]
+  },
+  "damekko-doubutsu": {
+    "name": "Damekko Doubutsu",
+    "aliases": []
+  },
+  "dan-da-dan": {
+    "name": "Dan Da Dan",
+    "aliases": [
+      "Dandadan"
+    ]
+  },
+  "danball-senki": {
+    "name": "Danball Senki",
+    "aliases": []
+  },
+  "dance-in-the-vampire-bund": {
+    "name": "Dance in the Vampire Bund",
+    "aliases": []
+  },
+  "dance-with-devils": {
+    "name": "Dance with Devils",
+    "aliases": []
+  },
+  "danganronpa-the-animation": {
+    "name": "Danganronpa: The Animation",
+    "aliases": []
+  },
+  "daphne-in-the-brilliant-blue": {
+    "name": "Daphne in the Brilliant Blue",
+    "aliases": []
+  },
+  "dark-moon-the-blood-altar": {
+    "name": "Dark Moon: The Blood Altar",
+    "aliases": []
+  },
+  "darker-than-black": {
+    "name": "Darker than Black",
+    "aliases": []
+  },
+  "darling-in-the-franxx": {
+    "name": "Darling in the Franxx",
+    "aliases": []
+  },
+  "date-a-live": {
+    "name": "Date A Live",
+    "aliases": []
+  },
+  "days": {
+    "name": "Days (Anime)",
+    "aliases": []
+  },
+  "dead-account": {
+    "name": "Dead Account",
+    "aliases": []
+  },
+  "dead-dead-demon-s-dededede-destruction": {
+    "name": "Dead Dead Demon's Dededede Destruction",
+    "aliases": [
+      "DeDeDeDe"
+    ]
+  },
+  "deadman-wonderland": {
+    "name": "Deadman Wonderland",
+    "aliases": []
+  },
+  "dealing-with-mikadono-sisters-is-a-breeze": {
+    "name": "Dealing with Mikadono Sisters Is a Breeze",
     "aliases": []
   },
   "death-note": {
     "name": "Death Note",
     "aliases": []
   },
-  "demon-slayer": {
-    "name": "Demon Slayer",
-    "aliases": [
-      "Kimetsu no Yaiba"
-    ]
-  },
-  "dragon-ball": {
-    "name": "Dragon Ball",
-    "aliases": []
-  },
-  "dr-stone": {
-    "name": "Dr. Stone",
-    "aliases": []
-  },
-  "dandadan": {
-    "name": "Dandadan",
-    "aliases": []
-  },
   "death-parade": {
     "name": "Death Parade",
     "aliases": []
   },
-  "dorohedoro": {
-    "name": "Dorohedoro",
+  "decadence": {
+    "name": "Decadence (Anime)",
+    "aliases": [
+      "Deca-Dence"
+    ]
+  },
+  "delicious-in-dungeon": {
+    "name": "Delicious in Dungeon",
+    "aliases": [
+      "Dungeon Meshi"
+    ]
+  },
+  "demi-chan-wa-kataritai": {
+    "name": "Demi-chan wa Kataritai",
+    "aliases": [
+      "Interviews with Monster Girls"
+    ]
+  },
+  "demon-king-daimao": {
+    "name": "Demon King Daimao",
+    "aliases": [
+      "Ichiban Ushiro no Daimaou"
+    ]
+  },
+  "demon-lord-retry": {
+    "name": "Demon Lord, Retry!",
+    "aliases": [
+      "Maou-sama, Retry!"
+    ]
+  },
+  "demon-slayer-infinity-castle": {
+    "name": "Demon Slayer: Infinity Castle",
+    "aliases": []
+  },
+  "demon-slayer-kimetsu-no-yaiba": {
+    "name": "Demon Slayer: Kimetsu no Yaiba",
+    "aliases": [
+      "Demon Slayer",
+      "Kimetsu no Yaiba"
+    ]
+  },
+  "demon-slayer-mugen-train": {
+    "name": "Demon Slayer: Mugen Train",
+    "aliases": []
+  },
+  "den-noh-coil": {
+    "name": "Den-noh Coil",
+    "aliases": [
+      "Dennou Coil"
+    ]
+  },
+  "denpa-onna-to-seishun-otoko": {
+    "name": "Denpa Onna to Seishun Otoko",
+    "aliases": []
+  },
+  "desert-punk": {
+    "name": "Desert Punk",
+    "aliases": [
+      "Sunabouzu"
+    ]
+  },
+  "detective-conan": {
+    "name": "Detective Conan",
+    "aliases": [
+      "Case Closed",
+      "Meitantei Conan"
+    ]
+  },
+  "devil-may-cry": {
+    "name": "Devil May Cry",
     "aliases": []
   },
   "devilman-crybaby": {
     "name": "Devilman Crybaby",
     "aliases": []
   },
-  "dennou-coil": {
-    "name": "Dennou Coil",
+  "devils-line": {
+    "name": "Devils' Line",
     "aliases": []
   },
-  "deca-dence": {
-    "name": "Deca-Dence",
+  "di-gi-charat": {
+    "name": "Di Gi Charat",
+    "aliases": []
+  },
+  "diabolik-lovers": {
+    "name": "Diabolik Lovers",
+    "aliases": []
+  },
+  "digimon-adventure": {
+    "name": "Digimon Adventure",
+    "aliases": []
+  },
+  "digimon-adventure-02": {
+    "name": "Digimon Adventure 02",
+    "aliases": []
+  },
+  "digimon-tamers": {
+    "name": "Digimon Tamers",
+    "aliases": []
+  },
+  "dimension-w": {
+    "name": "Dimension W",
+    "aliases": []
+  },
+  "dirty-pair": {
+    "name": "Dirty Pair",
+    "aliases": []
+  },
+  "divine-gate": {
+    "name": "Divine Gate",
+    "aliases": []
+  },
+  "dog-days": {
+    "name": "Dog Days",
+    "aliases": []
+  },
+  "domestic-girlfriend": {
+    "name": "Domestic Girlfriend",
+    "aliases": [
+      "Domestic na Kanojo"
+    ]
+  },
+  "don-t-toy-with-me-miss-nagatoro": {
+    "name": "Don't Toy with Me, Miss Nagatoro",
+    "aliases": [
+      "Ijiranaide, Nagatoro-san"
+    ]
+  },
+  "doraemon": {
+    "name": "Doraemon (Anime)",
+    "aliases": []
+  },
+  "dorohedoro": {
+    "name": "Dorohedoro (Anime)",
+    "aliases": []
+  },
+  "dororo": {
+    "name": "Dororo (Anime)",
+    "aliases": []
+  },
+  "dororon-enma-kun": {
+    "name": "Dororon Enma-kun",
+    "aliases": []
+  },
+  "dr-ramune-mysterious-disease-specialist": {
+    "name": "Dr. Ramune: Mysterious Disease Specialist",
+    "aliases": []
+  },
+  "dr-slump": {
+    "name": "Dr. Slump",
+    "aliases": []
+  },
+  "dr-stone": {
+    "name": "Dr. Stone",
+    "aliases": []
+  },
+  "dragon-ball": {
+    "name": "Dragon Ball",
+    "aliases": []
+  },
+  "dragon-ball-daima": {
+    "name": "Dragon Ball Daima",
+    "aliases": []
+  },
+  "dragon-ball-gt": {
+    "name": "Dragon Ball GT",
+    "aliases": []
+  },
+  "dragon-ball-super": {
+    "name": "Dragon Ball Super",
+    "aliases": []
+  },
+  "dragon-ball-super-beerus": {
+    "name": "Dragon Ball Super: Beerus",
+    "aliases": []
+  },
+  "dragon-ball-super-broly": {
+    "name": "Dragon Ball Super: Broly",
+    "aliases": []
+  },
+  "dragon-ball-super-super-hero": {
+    "name": "Dragon Ball Super: Super Hero",
     "aliases": []
   },
   "dragon-ball-z": {
@@ -270,148 +1427,511 @@
       "DBZ"
     ]
   },
-  "darling-in-the-franxx": {
-    "name": "Darling in the Franxx",
+  "dragon-ball-z-battle-of-gods": {
+    "name": "Dragon Ball Z: Battle of Gods",
     "aliases": []
   },
-  "delicious-in-dungeon": {
-    "name": "Delicious in Dungeon",
+  "dragon-ball-z-resurrection-f": {
+    "name": "Dragon Ball Z: Resurrection 'F'",
+    "aliases": []
+  },
+  "dragon-quest-the-adventure-of-dai": {
+    "name": "Dragon Quest: The Adventure of Dai",
     "aliases": [
-      "Dungeon Meshi"
+      "Dai no Daibouken"
     ]
   },
-  "detective-conan": {
-    "name": "Detective Conan",
+  "dramatical-murder": {
+    "name": "DRAMAtical Murder",
+    "aliases": []
+  },
+  "dream-eater-merry": {
+    "name": "Dream Eater Merry",
     "aliases": [
-      "Case Closed"
+      "Yumekui Merry"
     ]
   },
-  "dororo": {
-    "name": "Dororo",
+  "drifters": {
+    "name": "Drifters (Anime)",
     "aliases": []
   },
-  "diary-of-our-days-at-the-breakwater": {
-    "name": "Diary of Our Days at the Breakwater",
+  "durarara": {
+    "name": "Durarara!! (Anime)",
     "aliases": []
   },
-  "erased": {
-    "name": "Erased",
+  "dusk-beyond-the-end-of-the-world": {
+    "name": "Dusk Beyond the End of the World",
+    "aliases": []
+  },
+  "dusk-maiden-of-amnesia": {
+    "name": "Dusk Maiden of Amnesia",
+    "aliases": [
+      "Tasogare Otome x Amnesia"
+    ]
+  },
+  "earl-and-fairy": {
+    "name": "Earl and Fairy",
+    "aliases": []
+  },
+  "eden-of-the-east": {
+    "name": "Eden of the East",
+    "aliases": [
+      "Higashi no Eden"
+    ]
+  },
+  "edens-zero": {
+    "name": "Edens Zero",
+    "aliases": []
+  },
+  "ef-a-tale-of-memories": {
+    "name": "Ef: A Tale of Memories",
+    "aliases": []
+  },
+  "el-cazador-de-la-bruja": {
+    "name": "El Cazador de la Bruja",
+    "aliases": []
+  },
+  "elemental-gelade": {
+    "name": "Elemental Gelade",
     "aliases": []
   },
   "elfen-lied": {
     "name": "Elfen Lied",
     "aliases": []
   },
-  "edens-zero": {
-    "name": "Edens Zero",
-    "aliases": []
+  "encouragement-of-climb": {
+    "name": "Encouragement of Climb",
+    "aliases": [
+      "Yama no Susume"
+    ]
+  },
+  "engaged-to-the-unidentified": {
+    "name": "Engaged to the Unidentified",
+    "aliases": [
+      "Mikakunin de Shinkoukei"
+    ]
+  },
+  "erased": {
+    "name": "Erased (Anime)",
+    "aliases": [
+      "Boku dake ga Inai Machi"
+    ]
   },
   "ergo-proxy": {
     "name": "Ergo Proxy",
+    "aliases": []
+  },
+  "eromanga-sensei": {
+    "name": "Eromanga Sensei",
+    "aliases": []
+  },
+  "etotama": {
+    "name": "Etotama (Anime)",
     "aliases": []
   },
   "eureka-seven": {
     "name": "Eureka Seven",
     "aliases": []
   },
+  "eureka-seven-ao": {
+    "name": "Eureka Seven AO",
+    "aliases": []
+  },
+  "even-the-student-council-has-its-holes": {
+    "name": "Even the Student Council Has Its Holes!",
+    "aliases": []
+  },
   "excel-saga": {
     "name": "Excel Saga",
     "aliases": []
   },
-  "eden-of-the-east": {
-    "name": "Eden of the East",
+  "eyeshield-21": {
+    "name": "Eyeshield 21",
     "aliases": []
   },
-  "emma-a-victorian-romance": {
-    "name": "Emma A Victorian Romance",
-    "aliases": []
-  },
-  "earth-maiden-arjuna": {
-    "name": "Earth Maiden Arjuna",
-    "aliases": []
-  },
-  "estab-life-great-escape": {
-    "name": "Estab Life Great Escape",
-    "aliases": []
-  },
-  "fullmetal-alchemist": {
-    "name": "Fullmetal Alchemist",
-    "aliases": []
+  "fafner-in-the-azure": {
+    "name": "Fafner in the Azure",
+    "aliases": [
+      "Soukyuu no Fafner"
+    ]
   },
   "fairy-tail": {
     "name": "Fairy Tail",
     "aliases": []
   },
-  "frieren-beyond-journeys-end": {
-    "name": "Frieren Beyond Journey’s End",
+  "fantasista-doll": {
+    "name": "Fantasista Doll",
+    "aliases": []
+  },
+  "fate-apocrypha": {
+    "name": "Fate/Apocrypha (Anime)",
+    "aliases": []
+  },
+  "fate-grand-order-absolute-demonic-front-babylonia": {
+    "name": "Fate/Grand Order - Absolute Demonic Front: Babylonia",
+    "aliases": [
+      "FGO Babylonia"
+    ]
+  },
+  "fate-kaleid-liner-prisma-illya": {
+    "name": "Fate/kaleid liner Prisma Illya",
+    "aliases": [
+      "Prisma Illya"
+    ]
+  },
+  "fate-stay-night": {
+    "name": "Fate/stay night",
+    "aliases": []
+  },
+  "fate-stay-night-heaven-s-feel": {
+    "name": "Fate/stay night: Heaven's Feel",
+    "aliases": []
+  },
+  "fate-stay-night-unlimited-blade-works": {
+    "name": "Fate/stay night: Unlimited Blade Works",
+    "aliases": [
+      "Unlimited Blade Works"
+    ]
+  },
+  "fate-strange-fake": {
+    "name": "Fate/strange Fake",
+    "aliases": []
+  },
+  "fate-zero": {
+    "name": "Fate/Zero (Anime)",
+    "aliases": []
+  },
+  "figure-17": {
+    "name": "Figure 17",
+    "aliases": []
+  },
+  "fire-emblem": {
+    "name": "Fire Emblem",
+    "aliases": []
+  },
+  "fire-force": {
+    "name": "Fire Force",
+    "aliases": [
+      "Enen no Shouboutai"
+    ]
+  },
+  "firefly-wedding": {
+    "name": "Firefly Wedding",
+    "aliases": []
+  },
+  "fist-of-the-north-star": {
+    "name": "Fist of the North Star",
+    "aliases": [
+      "Hokuto no Ken"
+    ]
+  },
+  "flame-of-recca": {
+    "name": "Flame of Recca",
+    "aliases": [
+      "Recca no Honoo"
+    ]
+  },
+  "flcl": {
+    "name": "FLCL (Anime)",
+    "aliases": [
+      "Fooly Cooly"
+    ]
+  },
+  "flip-flappers": {
+    "name": "Flip Flappers",
+    "aliases": []
+  },
+  "flowers-of-evil": {
+    "name": "Flowers of Evil",
+    "aliases": [
+      "Aku no Hana"
+    ]
+  },
+  "flying-witch": {
+    "name": "Flying Witch",
+    "aliases": []
+  },
+  "food-wars-shokugeki-no-soma": {
+    "name": "Food Wars!: Shokugeki no Soma",
+    "aliases": [
+      "Food Wars",
+      "Shokugeki no Soma"
+    ]
+  },
+  "fool-night": {
+    "name": "Fool Night",
+    "aliases": []
+  },
+  "fractale": {
+    "name": "Fractale (Anime)",
+    "aliases": []
+  },
+  "free": {
+    "name": "Free! (Anime)",
+    "aliases": [
+      "Free! Iwatobi Swim Club"
+    ]
+  },
+  "frieren-beyond-journey-s-end": {
+    "name": "Frieren: Beyond Journey's End",
     "aliases": [
       "Frieren",
       "Sousou no Frieren"
+    ]
+  },
+  "from-the-new-world": {
+    "name": "From the New World",
+    "aliases": [
+      "Shinsekai yori"
+    ]
+  },
+  "from-up-on-poppy-hill": {
+    "name": "From Up on Poppy Hill",
+    "aliases": [
+      "Kokuriko-zaka kara"
     ]
   },
   "fruits-basket": {
     "name": "Fruits Basket",
     "aliases": []
   },
-  "fire-force": {
-    "name": "Fire Force",
-    "aliases": []
-  },
-  "fate-zero": {
-    "name": "Fate Zero",
-    "aliases": []
-  },
-  "flcl": {
-    "name": "FLCL",
-    "aliases": []
-  },
-  "free": {
-    "name": "Free!",
-    "aliases": []
-  },
-  "flying-witch": {
-    "name": "Flying Witch",
-    "aliases": []
-  },
-  "flip-flappers": {
-    "name": "Flip Flappers",
-    "aliases": []
-  },
-  "fullmetal-alchemist-brotherhood": {
-    "name": "Fullmetal Alchemist Brotherhood",
-    "aliases": [
-      "FMAB",
-      "FMA Brotherhood"
-    ]
-  },
   "full-metal-panic": {
     "name": "Full Metal Panic!",
     "aliases": []
   },
-  "food-wars": {
-    "name": "Food Wars!",
+  "fullmetal-alchemist": {
+    "name": "Fullmetal Alchemist",
     "aliases": [
-      "Shokugeki no Soma"
+      "Hagane no Renkinjutsushi",
+      "FMA"
     ]
+  },
+  "fullmetal-alchemist-brotherhood": {
+    "name": "Fullmetal Alchemist: Brotherhood",
+    "aliases": [
+      "FMAB"
+    ]
+  },
+  "fune-wo-amu": {
+    "name": "Fune wo Amu",
+    "aliases": [
+      "The Great Passage"
+    ]
+  },
+  "future-diary": {
+    "name": "Future Diary",
+    "aliases": [
+      "Mirai Nikki"
+    ]
+  },
+  "fx-fighter-kurumi-chan": {
+    "name": "FX Fighter Kurumi-chan",
+    "aliases": []
+  },
+  "gachiakuta": {
+    "name": "Gachiakuta (Anime)",
+    "aliases": []
+  },
+  "gad-guard": {
+    "name": "Gad Guard",
+    "aliases": []
+  },
+  "gakkou-gurashi": {
+    "name": "Gakkou Gurashi!",
+    "aliases": [
+      "School-Live!"
+    ]
+  },
+  "gakuen-alice": {
+    "name": "Gakuen Alice",
+    "aliases": []
+  },
+  "galaxy-angel": {
+    "name": "Galaxy Angel",
+    "aliases": []
+  },
+  "galaxy-express-999": {
+    "name": "Galaxy Express 999",
+    "aliases": [
+      "Ginga Tetsudou 999"
+    ]
+  },
+  "gamers": {
+    "name": "Gamers! (Anime)",
+    "aliases": []
+  },
+  "ganbare-douki-chan": {
+    "name": "Ganbare Douki-chan",
+    "aliases": []
+  },
+  "gangsta": {
+    "name": "Gangsta. (Anime)",
+    "aliases": []
+  },
+  "gankutsuou-the-count-of-monte-cristo": {
+    "name": "Gankutsuou: The Count of Monte Cristo",
+    "aliases": [
+      "Gankutsuou"
+    ]
+  },
+  "gantz": {
+    "name": "Gantz (Anime)",
+    "aliases": []
+  },
+  "gargantia-on-the-verdurous-planet": {
+    "name": "Gargantia on the Verdurous Planet",
+    "aliases": [
+      "Suisei no Gargantia"
+    ]
+  },
+  "gasaraki": {
+    "name": "Gasaraki (Anime)",
+    "aliases": []
+  },
+  "gatchaman": {
+    "name": "Gatchaman (Anime)",
+    "aliases": [
+      "Science Ninja Team Gatchaman"
+    ]
+  },
+  "gatchaman-crowds": {
+    "name": "Gatchaman Crowds",
+    "aliases": []
+  },
+  "gate": {
+    "name": "Gate (Anime)",
+    "aliases": [
+      "Gate: Jieitai Kanochi nite, Kaku Tatakaeri"
+    ]
+  },
+  "gegege-no-kitaro": {
+    "name": "GeGeGe no Kitaro",
+    "aliases": []
+  },
+  "genesis-of-aquarion": {
+    "name": "Genesis of Aquarion",
+    "aliases": [
+      "Sousei no Aquarion"
+    ]
+  },
+  "genshiken": {
+    "name": "Genshiken (Anime)",
+    "aliases": []
+  },
+  "getter-robo": {
+    "name": "Getter Robo",
+    "aliases": []
+  },
+  "ghost-hunt": {
+    "name": "Ghost Hunt",
+    "aliases": []
   },
   "ghost-in-the-shell": {
     "name": "Ghost in the Shell",
+    "aliases": [
+      "Koukaku Kidoutai"
+    ]
+  },
+  "ghost-in-the-shell-stand-alone-complex": {
+    "name": "Ghost in the Shell: Stand Alone Complex",
     "aliases": []
   },
-  "gintama": {
-    "name": "Gintama",
+  "ghost-stories": {
+    "name": "Ghost Stories",
+    "aliases": [
+      "Gakkou no Kaidan"
+    ]
+  },
+  "gin-tama": {
+    "name": "Gin Tama",
+    "aliases": [
+      "Gintama"
+    ]
+  },
+  "girlfriend-girlfriend": {
+    "name": "Girlfriend, Girlfriend",
+    "aliases": [
+      "Kanojo mo Kanojo"
+    ]
+  },
+  "girls-und-panzer": {
+    "name": "Girls und Panzer",
+    "aliases": []
+  },
+  "girls-last-tour": {
+    "name": "Girls' Last Tour",
+    "aliases": [
+      "Shoujo Shuumatsu Ryokou"
+    ]
+  },
+  "given": {
+    "name": "Given (Anime)",
+    "aliases": []
+  },
+  "glass-mask": {
+    "name": "Glass Mask",
+    "aliases": [
+      "Glass no Kamen"
+    ]
+  },
+  "glasslip": {
+    "name": "Glasslip (Anime)",
+    "aliases": []
+  },
+  "gleipnir": {
+    "name": "Gleipnir (Anime)",
     "aliases": []
   },
   "goblin-slayer": {
     "name": "Goblin Slayer",
     "aliases": []
   },
-  "gurren-lagann": {
-    "name": "Gurren Lagann",
+  "god-eater": {
+    "name": "God Eater",
+    "aliases": []
+  },
+  "golden-boy": {
+    "name": "Golden Boy",
     "aliases": []
   },
   "golden-kamuy": {
     "name": "Golden Kamuy",
+    "aliases": []
+  },
+  "golden-time": {
+    "name": "Golden Time",
+    "aliases": []
+  },
+  "goodbye-lara": {
+    "name": "Goodbye, Lara",
+    "aliases": []
+  },
+  "gosick": {
+    "name": "Gosick (Anime)",
+    "aliases": []
+  },
+  "grand-blue-dreaming": {
+    "name": "Grand Blue Dreaming",
+    "aliases": [
+      "Grand Blue"
+    ]
+  },
+  "grave-of-the-fireflies": {
+    "name": "Grave of the Fireflies",
+    "aliases": [
+      "Hotaru no Haka"
+    ]
+  },
+  "gravion": {
+    "name": "Gravion (Anime)",
+    "aliases": []
+  },
+  "gravitation": {
+    "name": "Gravitation (Anime)",
+    "aliases": []
+  },
+  "great-pretender": {
+    "name": "Great Pretender",
     "aliases": []
   },
   "great-teacher-onizuka": {
@@ -420,135 +1940,452 @@
       "GTO"
     ]
   },
-  "given": {
-    "name": "Given",
+  "grenadier": {
+    "name": "Grenadier (Anime)",
     "aliases": []
   },
-  "gosick": {
-    "name": "Gosick",
-    "aliases": []
-  },
-  "gankutsuou": {
-    "name": "Gankutsuou",
-    "aliases": []
-  },
-  "gatchaman-crowds": {
-    "name": "Gatchaman Crowds",
-    "aliases": []
-  },
-  "hunter-x-hunter": {
-    "name": "Hunter x Hunter",
+  "grimgar-of-fantasy-and-ash": {
+    "name": "Grimgar of Fantasy and Ash",
     "aliases": [
-      "HxH",
-      "Hunter Hunter"
+      "Hai to Gensou no Grimgar"
     ]
   },
-  "haikyu": {
-    "name": "Haikyu!!",
+  "grow-up-show": {
+    "name": "Grow Up Show",
+    "aliases": []
+  },
+  "guilty-crown": {
+    "name": "Guilty Crown",
+    "aliases": []
+  },
+  "gun-x-sword": {
+    "name": "Gun x Sword",
+    "aliases": []
+  },
+  "gunbuster": {
+    "name": "Gunbuster (Anime)",
     "aliases": [
-      "Haikyuu"
+      "Aim for the Top!"
+    ]
+  },
+  "gungrave": {
+    "name": "Gungrave (Anime)",
+    "aliases": []
+  },
+  "gunslinger-girl": {
+    "name": "Gunslinger Girl",
+    "aliases": []
+  },
+  "gurazeni": {
+    "name": "Gurazeni (Anime)",
+    "aliases": []
+  },
+  "gurren-lagann": {
+    "name": "Gurren Lagann",
+    "aliases": [
+      "Tengen Toppa Gurren Lagann"
+    ]
+  },
+  "gyo-tokyo-fish-attack": {
+    "name": "Gyo: Tokyo Fish Attack",
+    "aliases": []
+  },
+  "haganai": {
+    "name": "Haganai (Anime)",
+    "aliases": [
+      "Boku wa Tomodachi ga Sukunai"
+    ]
+  },
+  "haibane-renmei": {
+    "name": "Haibane Renmei",
+    "aliases": []
+  },
+  "haikyu": {
+    "name": "Haikyu!! (Anime)",
+    "aliases": []
+  },
+  "haiyore-nyaruko-san": {
+    "name": "Haiyore! Nyaruko-san",
+    "aliases": [
+      "Nyaruko: Crawling with Love"
+    ]
+  },
+  "hajime-no-ippo": {
+    "name": "Hajime no Ippo",
+    "aliases": [
+      "Fighting Spirit"
+    ]
+  },
+  "hakuoki": {
+    "name": "Hakuoki (Anime)",
+    "aliases": []
+  },
+  "hana-kimi": {
+    "name": "Hana-Kimi (Anime)",
+    "aliases": [
+      "Hanazakari no Kimitachi e"
+    ]
+  },
+  "hanako-kun": {
+    "name": "Hanako-kun (Anime)",
+    "aliases": [
+      "Toilet-Bound Hanako-kun",
+      "Jibaku Shounen Hanako-kun"
+    ]
+  },
+  "hanasaku-iroha": {
+    "name": "Hanasaku Iroha",
+    "aliases": []
+  },
+  "hanaukyo-maid-team": {
+    "name": "Hanaukyo Maid Team",
+    "aliases": []
+  },
+  "handa-kun": {
+    "name": "Handa-kun (Anime)",
+    "aliases": []
+  },
+  "hanebado": {
+    "name": "Hanebado! (Anime)",
+    "aliases": []
+  },
+  "hanyo-no-yashahime": {
+    "name": "Hanyo no Yashahime",
+    "aliases": [
+      "Yashahime: Princess Half-Demon"
+    ]
+  },
+  "happy-sugar-life": {
+    "name": "Happy Sugar Life",
+    "aliases": []
+  },
+  "haruhi-suzumiya": {
+    "name": "Haruhi Suzumiya",
+    "aliases": [
+      "The Melancholy of Haruhi Suzumiya",
+      "Suzumiya Haruhi no Yuuutsu"
+    ]
+  },
+  "harukana-receive": {
+    "name": "Harukana Receive",
+    "aliases": []
+  },
+  "hayate-the-combat-butler": {
+    "name": "Hayate the Combat Butler",
+    "aliases": [
+      "Hayate no Gotoku!"
+    ]
+  },
+  "hayate-x-blade": {
+    "name": "Hayate x Blade",
+    "aliases": []
+  },
+  "heat-guy-j": {
+    "name": "Heat Guy J",
+    "aliases": []
+  },
+  "heaven-s-lost-property": {
+    "name": "Heaven's Lost Property",
+    "aliases": [
+      "Sora no Otoshimono"
+    ]
+  },
+  "heavenly-delusion": {
+    "name": "Heavenly Delusion",
+    "aliases": [
+      "Tengoku Daimakyou"
+    ]
+  },
+  "heidi-girl-of-the-alps": {
+    "name": "Heidi, Girl of the Alps",
+    "aliases": [
+      "Alps no Shoujo Heidi"
+    ]
+  },
+  "hell-girl": {
+    "name": "Hell Girl",
+    "aliases": [
+      "Jigoku Shoujo"
+    ]
+  },
+  "hell-mode": {
+    "name": "Hell Mode",
+    "aliases": []
+  },
+  "hell-teacher-nube": {
+    "name": "Hell Teacher Nube",
+    "aliases": [
+      "Jigoku Sensei Nube"
+    ]
+  },
+  "hell-s-paradise": {
+    "name": "Hell's Paradise",
+    "aliases": [
+      "Jigokuraku"
     ]
   },
   "hellsing": {
-    "name": "Hellsing",
+    "name": "Hellsing (Anime)",
     "aliases": []
   },
-  "horimiya": {
-    "name": "Horimiya",
+  "hellsing-ultimate": {
+    "name": "Hellsing Ultimate",
+    "aliases": []
+  },
+  "heroman": {
+    "name": "Heroman (Anime)",
+    "aliases": []
+  },
+  "hetalia-axis-powers": {
+    "name": "Hetalia: Axis Powers",
+    "aliases": [
+      "Hetalia"
+    ]
+  },
+  "hi-score-girl": {
+    "name": "Hi Score Girl",
+    "aliases": [
+      "High Score Girl"
+    ]
+  },
+  "hidamari-sketch": {
+    "name": "Hidamari Sketch",
     "aliases": []
   },
   "high-school-dxd": {
     "name": "High School DxD",
     "aliases": []
   },
-  "howls-moving-castle": {
-    "name": "Howl’s Moving Castle",
+  "high-school-fleet": {
+    "name": "High School Fleet",
+    "aliases": [
+      "Haifuri"
+    ]
+  },
+  "high-school-of-the-dead": {
+    "name": "High School of the Dead",
+    "aliases": [
+      "Highschool of the Dead"
+    ]
+  },
+  "higurashi-when-they-cry": {
+    "name": "Higurashi: When They Cry",
+    "aliases": [
+      "Higurashi no Naku Koro ni"
+    ]
+  },
+  "hikaru-no-go": {
+    "name": "Hikaru no Go",
     "aliases": []
   },
-  "hyouka": {
-    "name": "Hyouka",
+  "himouto-umaru-chan": {
+    "name": "Himouto! Umaru-chan",
     "aliases": []
   },
   "hinamatsuri": {
-    "name": "Hinamatsuri",
+    "name": "Hinamatsuri (Anime)",
     "aliases": []
   },
-  "haibane-renmei": {
-    "name": "Haibane Renmei",
+  "honey-and-clover": {
+    "name": "Honey and Clover",
+    "aliases": [
+      "Hachimitsu to Clover"
+    ]
+  },
+  "honey-lemon-soda": {
+    "name": "Honey Lemon Soda",
     "aliases": []
   },
-  "hakumei-and-mikochi": {
-    "name": "Hakumei and Mikochi",
+  "horimiya": {
+    "name": "Horimiya (Anime)",
     "aliases": []
   },
-  "hajime-no-ippo": {
-    "name": "Hajime no Ippo",
+  "horizon-in-the-middle-of-nowhere": {
+    "name": "Horizon in the Middle of Nowhere",
     "aliases": []
   },
-  "highschool-of-the-dead": {
-    "name": "Highschool of the Dead",
+  "hotel-inhumans": {
+    "name": "Hotel Inhumans",
     "aliases": []
   },
-  "hells-paradise": {
-    "name": "Hell’s Paradise",
+  "how-heavy-are-the-dumbbells-you-lift": {
+    "name": "How Heavy Are the Dumbbells You Lift?",
+    "aliases": [
+      "Dumbbell Nan Kilo Moteru?"
+    ]
+  },
+  "how-not-to-summon-a-demon-lord": {
+    "name": "How Not to Summon a Demon Lord",
+    "aliases": [
+      "Isekai Maou"
+    ]
+  },
+  "howl-s-moving-castle": {
+    "name": "Howl's Moving Castle",
+    "aliases": [
+      "Howl no Ugoku Shiro"
+    ]
+  },
+  "humanity-has-declined": {
+    "name": "Humanity Has Declined",
+    "aliases": [
+      "Jinrui wa Suitai Shimashita"
+    ]
+  },
+  "hunter-x-hunter": {
+    "name": "Hunter x Hunter",
+    "aliases": [
+      "HxH"
+    ]
+  },
+  "hyouka": {
+    "name": "Hyouka (Anime)",
     "aliases": []
   },
-  "house-of-five-leaves": {
-    "name": "House of Five Leaves",
+  "i-want-to-eat-your-pancreas": {
+    "name": "I Want to Eat Your Pancreas",
+    "aliases": [
+      "Kimi no Suizou wo Tabetai"
+    ]
+  },
+  "i-m-in-love-with-the-villainess": {
+    "name": "I'm in Love with the Villainess",
+    "aliases": [
+      "WataOshi"
+    ]
+  },
+  "i-ve-been-killing-slimes-for-300-years": {
+    "name": "I've Been Killing Slimes for 300 Years",
     "aliases": []
   },
-  "inuyasha": {
-    "name": "Inuyasha",
+  "id-invaded": {
+    "name": "ID: Invaded",
+    "aliases": []
+  },
+  "idaten-deities": {
+    "name": "Idaten Deities",
+    "aliases": []
+  },
+  "ikki-tousen": {
+    "name": "Ikki Tousen",
+    "aliases": []
+  },
+  "in-the-clear-moonlit-dusk": {
+    "name": "In the Clear Moonlit Dusk",
+    "aliases": [
+      "Uruwashi no Yoi no Tsuki"
+    ]
+  },
+  "in-spectre": {
+    "name": "In/Spectre (Anime)",
+    "aliases": [
+      "Kyokou Suiri"
+    ]
+  },
+  "inazuma-eleven": {
+    "name": "Inazuma Eleven",
+    "aliases": []
+  },
+  "infinite-dendrogram": {
+    "name": "Infinite Dendrogram",
+    "aliases": []
+  },
+  "infinite-stratos": {
+    "name": "Infinite Stratos",
     "aliases": []
   },
   "initial-d": {
     "name": "Initial D",
     "aliases": []
   },
-  "inazuma-eleven": {
-    "name": "Inazuma Eleven",
+  "insomniacs-after-school": {
+    "name": "Insomniacs After School",
+    "aliases": [
+      "Kimi wa Houkago Insomnia"
+    ]
+  },
+  "interstella-5555": {
+    "name": "Interstella 5555",
     "aliases": []
   },
-  "i-want-to-eat-your-pancreas": {
-    "name": "I Want to Eat Your Pancreas",
+  "inuyasha": {
+    "name": "Inuyasha (Anime)",
+    "aliases": []
+  },
+  "inuyashiki": {
+    "name": "Inuyashiki (Anime)",
+    "aliases": []
+  },
+  "irresponsible-captain-tylor": {
+    "name": "Irresponsible Captain Tylor",
     "aliases": []
   },
   "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon": {
     "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
     "aliases": [
-      "Danmachi"
+      "DanMachi"
     ]
   },
-  "infinite-stratos": {
-    "name": "Infinite Stratos",
-    "aliases": []
-  },
-  "inuyashiki": {
-    "name": "Inuyashiki",
-    "aliases": []
-  },
-  "insomniacs-after-school": {
-    "name": "Insomniacs After School",
-    "aliases": []
-  },
-  "id-invaded": {
-    "name": "ID Invaded",
-    "aliases": []
-  },
-  "iria-zeiram-the-animation": {
-    "name": "Iria Zeiram the Animation",
-    "aliases": []
+  "is-the-order-a-rabbit": {
+    "name": "Is the Order a Rabbit?",
+    "aliases": [
+      "Gochuumon wa Usagi Desu ka?",
+      "GochiUsa"
+    ]
   },
   "is-this-a-zombie": {
     "name": "Is This a Zombie?",
+    "aliases": [
+      "Kore wa Zombie Desu ka?"
+    ]
+  },
+  "isekai-quartet": {
+    "name": "Isekai Quartet",
     "aliases": []
   },
-  "isekai-izakaya-japanese-food-from-another-world": {
-    "name": "Isekai Izakaya Japanese Food From Another World",
+  "ishura": {
+    "name": "Ishura (Anime)",
     "aliases": []
   },
-  "idoly-pride": {
-    "name": "Idoly Pride",
+  "jaadugar-a-witch-in-mongolia": {
+    "name": "Jaadugar: A Witch in Mongolia",
+    "aliases": [
+      "Tenmaku no Jaadugar"
+    ]
+  },
+  "jack-of-all-trades-party-of-none": {
+    "name": "Jack-of-All-Trades, Party of None",
+    "aliases": []
+  },
+  "jellyfish-can-t-swim-in-the-night": {
+    "name": "Jellyfish Can't Swim in the Night",
+    "aliases": [
+      "Yoru no Kurage wa Oyogenai"
+    ]
+  },
+  "jin-roh-the-wolf-brigade": {
+    "name": "Jin-Roh: The Wolf Brigade",
+    "aliases": [
+      "Jin-Roh"
+    ]
+  },
+  "jinsei": {
+    "name": "Jinsei (Anime)",
+    "aliases": []
+  },
+  "jojo-s-bizarre-adventure": {
+    "name": "JoJo's Bizarre Adventure",
+    "aliases": [
+      "JoJo no Kimyou na Bouken",
+      "JJBA"
+    ]
+  },
+  "jormungand": {
+    "name": "Jormungand (Anime)",
+    "aliases": []
+  },
+  "jubei-chan": {
+    "name": "Jubei-chan (Anime)",
     "aliases": []
   },
   "jujutsu-kaisen": {
@@ -557,240 +2394,916 @@
       "JJK"
     ]
   },
-  "jojos-bizarre-adventure": {
-    "name": "JoJo’s Bizarre Adventure",
+  "jujutsu-kaisen-0": {
+    "name": "Jujutsu Kaisen 0",
     "aliases": []
   },
-  "josee-the-tiger-and-the-fish": {
-    "name": "Josee the Tiger and the Fish",
-    "aliases": []
-  },
-  "junji-ito-collection": {
-    "name": "Junji Ito Collection",
-    "aliases": []
-  },
-  "jormungand": {
-    "name": "Jormungand",
-    "aliases": []
-  },
-  "jellyfish-cant-swim-in-the-night": {
-    "name": "Jellyfish Can’t Swim in the Night",
-    "aliases": []
-  },
-  "juni-taisen-zodiac-war": {
-    "name": "Juni Taisen Zodiac War",
-    "aliases": []
-  },
-  "just-because": {
-    "name": "Just Because!",
-    "aliases": []
-  },
-  "jin-roh-the-wolf-brigade": {
-    "name": "Jin-Roh The Wolf Brigade",
-    "aliases": []
-  },
-  "junkers-come-here": {
-    "name": "Junkers Come Here",
-    "aliases": []
-  },
-  "kaguya-sama-love-is-war": {
-    "name": "Kaguya-sama Love Is War",
+  "jungle-emperor-leo": {
+    "name": "Jungle Emperor Leo",
     "aliases": [
-      "Love Is War",
-      "Kaguya Sama"
+      "Kimba the White Lion"
     ]
   },
-  "konosuba": {
-    "name": "KonoSuba",
+  "junjo-romantica": {
+    "name": "Junjo Romantica",
+    "aliases": []
+  },
+  "k": {
+    "name": "K (Anime)",
     "aliases": [
-      "Konosuba Gods Blessing on This Wonderful World"
+      "K Project"
     ]
   },
   "k-on": {
-    "name": "K-On!",
+    "name": "K-On! (Anime)",
     "aliases": []
   },
-  "kikis-delivery-service": {
-    "name": "Kiki’s Delivery Service",
+  "kabaneri-of-the-iron-fortress": {
+    "name": "Kabaneri of the Iron Fortress",
+    "aliases": [
+      "Koutetsujou no Kabaneri"
+    ]
+  },
+  "kaguya-sama-love-is-war": {
+    "name": "Kaguya-sama: Love Is War",
+    "aliases": [
+      "Kaguya-sama"
+    ]
+  },
+  "kaiba": {
+    "name": "Kaiba (Anime)",
+    "aliases": []
+  },
+  "kaiji": {
+    "name": "Kaiji (Anime)",
+    "aliases": [
+      "Gyakkyou Burai Kaiji"
+    ]
+  },
+  "kaiju-girl-caramelise": {
+    "name": "Kaiju Girl Caramelise",
+    "aliases": [
+      "Otome Kaijuu Caramelise"
+    ]
+  },
+  "kaiju-no-8": {
+    "name": "Kaiju No. 8",
+    "aliases": [
+      "Kaijuu 8-gou"
+    ]
+  },
+  "kakegurui": {
+    "name": "Kakegurui (Anime)",
+    "aliases": [
+      "Kakegurui: Compulsive Gambler"
+    ]
+  },
+  "kaleido-star": {
+    "name": "Kaleido Star",
+    "aliases": []
+  },
+  "kamichu": {
+    "name": "Kamichu! (Anime)",
+    "aliases": []
+  },
+  "kamisama-dolls": {
+    "name": "Kamisama Dolls",
+    "aliases": []
+  },
+  "kamisama-kiss": {
+    "name": "Kamisama Kiss",
+    "aliases": [
+      "Kamisama Hajimemashita"
+    ]
+  },
+  "kanon": {
+    "name": "Kanon (Anime)",
+    "aliases": []
+  },
+  "karakuri-circus": {
+    "name": "Karakuri Circus",
+    "aliases": []
+  },
+  "karas": {
+    "name": "Karas (Anime)",
+    "aliases": []
+  },
+  "karneval": {
+    "name": "Karneval (Anime)",
+    "aliases": []
+  },
+  "katanagatari": {
+    "name": "Katanagatari (Anime)",
+    "aliases": []
+  },
+  "kaya-chan-isn-t-scary": {
+    "name": "Kaya-chan Isn't Scary",
+    "aliases": []
+  },
+  "kekkaishi": {
+    "name": "Kekkaishi (Anime)",
+    "aliases": []
+  },
+  "kemono-friends": {
+    "name": "Kemono Friends",
+    "aliases": []
+  },
+  "kemono-jihen": {
+    "name": "Kemono Jihen",
+    "aliases": []
+  },
+  "kenichi-the-mightiest-disciple": {
+    "name": "Kenichi: The Mightiest Disciple",
+    "aliases": []
+  },
+  "keroro-gunso": {
+    "name": "Keroro Gunso",
+    "aliases": [
+      "Sgt. Frog"
+    ]
+  },
+  "kids-on-the-slope": {
+    "name": "Kids on the Slope",
+    "aliases": [
+      "Sakamichi no Apollon"
+    ]
+  },
+  "kiki-s-delivery-service": {
+    "name": "Kiki's Delivery Service",
+    "aliases": [
+      "Majo no Takkyuubin"
+    ]
+  },
+  "kill-blue": {
+    "name": "Kill Blue",
     "aliases": []
   },
   "kill-la-kill": {
     "name": "Kill la Kill",
     "aliases": []
   },
-  "kurokos-basketball": {
-    "name": "Kuroko’s Basketball",
+  "kill-me-baby": {
+    "name": "Kill Me Baby",
     "aliases": []
   },
-  "kakegurui": {
-    "name": "Kakegurui",
+  "kimagure-orange-road": {
+    "name": "Kimagure Orange Road",
     "aliases": []
   },
-  "kinos-journey": {
-    "name": "Kino’s Journey",
-    "aliases": []
-  },
-  "kaiba": {
-    "name": "Kaiba",
-    "aliases": []
-  },
-  "kemonozume": {
-    "name": "Kemonozume",
-    "aliases": []
-  },
-  "kids-on-the-slope": {
-    "name": "Kids on the Slope",
-    "aliases": []
-  },
-  "knights-of-sidonia": {
-    "name": "Knights of Sidonia",
-    "aliases": []
-  },
-  "keep-your-hands-off-eizouken": {
-    "name": "Keep Your Hands Off Eizouken!",
-    "aliases": []
-  },
-  "kakushigoto": {
-    "name": "Kakushigoto",
-    "aliases": []
-  },
-  "my-hero-academia": {
-    "name": "My Hero Academia",
+  "kimi-ni-todoke": {
+    "name": "Kimi ni Todoke",
     "aliases": [
-      "MHA",
-      "Boku no Hero Academia",
-      "BNHA"
+      "From Me to You"
     ]
   },
-  "mob-psycho-100": {
-    "name": "Mob Psycho 100",
+  "kingdom": {
+    "name": "Kingdom (Anime)",
     "aliases": []
   },
-  "monster": {
-    "name": "Monster",
+  "kinnikuman": {
+    "name": "Kinnikuman (Anime)",
     "aliases": []
   },
-  "my-neighbor-totoro": {
-    "name": "My Neighbor Totoro",
+  "kino-s-journey": {
+    "name": "Kino's Journey",
+    "aliases": [
+      "Kino no Tabi"
+    ]
+  },
+  "kiss-x-sis": {
+    "name": "Kiss x Sis",
+    "aliases": []
+  },
+  "kiznaiver": {
+    "name": "Kiznaiver (Anime)",
+    "aliases": []
+  },
+  "kodocha": {
+    "name": "Kodocha (Anime)",
+    "aliases": [
+      "Child's Toy"
+    ]
+  },
+  "kokkoku": {
+    "name": "Kokkoku (Anime)",
+    "aliases": []
+  },
+  "kokoro-connect": {
+    "name": "Kokoro Connect",
+    "aliases": []
+  },
+  "komi-can-t-communicate": {
+    "name": "Komi Can't Communicate",
+    "aliases": [
+      "Komi-san wa, Comyushou desu"
+    ]
+  },
+  "konosuba": {
+    "name": "KonoSuba (Anime)",
+    "aliases": [
+      "Kono Subarashii Sekai ni Shukufuku wo!"
+    ]
+  },
+  "kotaro-lives-alone": {
+    "name": "Kotaro Lives Alone",
+    "aliases": [
+      "Kotarou wa Hitorigurashi"
+    ]
+  },
+  "kowloon-generic-romance": {
+    "name": "Kowloon Generic Romance",
+    "aliases": []
+  },
+  "kuma-kuma-kuma-bear": {
+    "name": "Kuma Kuma Kuma Bear",
+    "aliases": []
+  },
+  "kunon-the-sorcerer-can-see": {
+    "name": "Kunon the Sorcerer Can See",
+    "aliases": []
+  },
+  "kuroko-s-basketball": {
+    "name": "Kuroko's Basketball",
+    "aliases": [
+      "Kuroko no Basket"
+    ]
+  },
+  "kyo-kara-maoh": {
+    "name": "Kyo Kara Maoh!",
+    "aliases": []
+  },
+  "kyousougiga": {
+    "name": "Kyousougiga (Anime)",
+    "aliases": []
+  },
+  "l-r-licensed-by-royalty": {
+    "name": "L/R: Licensed by Royalty",
+    "aliases": []
+  },
+  "ladies-versus-butlers": {
+    "name": "Ladies versus Butlers!",
+    "aliases": []
+  },
+  "lagrange-the-flower-of-rin-ne": {
+    "name": "Lagrange: The Flower of Rin-ne",
+    "aliases": []
+  },
+  "laid-back-camp": {
+    "name": "Laid-Back Camp",
+    "aliases": [
+      "Yuru Camp"
+    ]
+  },
+  "land-of-the-lustrous": {
+    "name": "Land of the Lustrous",
+    "aliases": [
+      "Houseki no Kuni"
+    ]
+  },
+  "last-exile": {
+    "name": "Last Exile",
+    "aliases": []
+  },
+  "legend-of-the-galactic-heroes": {
+    "name": "Legend of the Galactic Heroes",
+    "aliases": [
+      "Ginga Eiyuu Densetsu",
+      "LOGH"
+    ]
+  },
+  "listeners": {
+    "name": "Listeners (Anime)",
+    "aliases": []
+  },
+  "little-busters": {
+    "name": "Little Busters!",
+    "aliases": []
+  },
+  "little-witch-academia": {
+    "name": "Little Witch Academia",
+    "aliases": []
+  },
+  "liz-and-the-blue-bird": {
+    "name": "Liz and the Blue Bird",
+    "aliases": [
+      "Liz to Aoi Tori"
+    ]
+  },
+  "log-horizon": {
+    "name": "Log Horizon",
+    "aliases": []
+  },
+  "look-back": {
+    "name": "Look Back",
+    "aliases": []
+  },
+  "lord-marksman-and-vanadis": {
+    "name": "Lord Marksman and Vanadis",
+    "aliases": [
+      "Madan no Ou to Vanadis"
+    ]
+  },
+  "love-hina": {
+    "name": "Love Hina",
+    "aliases": []
+  },
+  "love-is-like-a-cocktail": {
+    "name": "Love Is Like a Cocktail",
+    "aliases": [
+      "Osake wa Fuufu ni Natte kara"
+    ]
+  },
+  "love-live-school-idol-project": {
+    "name": "Love Live! School Idol Project",
+    "aliases": [
+      "Love Live!"
+    ]
+  },
+  "love-chunibyo-other-delusions": {
+    "name": "Love, Chunibyo & Other Delusions",
+    "aliases": [
+      "Chuunibyou demo Koi ga Shitai!"
+    ]
+  },
+  "lovely-complex": {
+    "name": "Lovely Complex",
+    "aliases": [
+      "Lovecom"
+    ]
+  },
+  "lucky-star": {
+    "name": "Lucky Star",
+    "aliases": []
+  },
+  "lupin-iii": {
+    "name": "Lupin III",
+    "aliases": [
+      "Lupin the Third"
+    ]
+  },
+  "lupin-iii-the-castle-of-cagliostro": {
+    "name": "Lupin III: The Castle of Cagliostro",
+    "aliases": [
+      "The Castle of Cagliostro"
+    ]
+  },
+  "lupin-the-third-the-woman-called-fujiko-mine": {
+    "name": "Lupin the Third: The Woman Called Fujiko Mine",
+    "aliases": []
+  },
+  "lycoris-recoil": {
+    "name": "Lycoris Recoil",
+    "aliases": []
+  },
+  "m3-the-dark-metal": {
+    "name": "M3: The Dark Metal",
+    "aliases": []
+  },
+  "macross": {
+    "name": "Macross (Anime)",
+    "aliases": [
+      "Super Dimension Fortress Macross"
+    ]
+  },
+  "macross-frontier": {
+    "name": "Macross Frontier",
     "aliases": []
   },
   "made-in-abyss": {
     "name": "Made in Abyss",
     "aliases": []
   },
-  "mashle-magic-and-muscles": {
-    "name": "Mashle Magic and Muscles",
+  "magi-the-labyrinth-of-magic": {
+    "name": "Magi: The Labyrinth of Magic",
+    "aliases": [
+      "Magi"
+    ]
+  },
+  "magic-knight-rayearth": {
+    "name": "Magic Knight Rayearth",
     "aliases": []
   },
-  "mushishi": {
-    "name": "Mushishi",
+  "magical-explorer": {
+    "name": "Magical Explorer",
     "aliases": []
+  },
+  "magical-girl-lyrical-nanoha": {
+    "name": "Magical Girl Lyrical Nanoha",
+    "aliases": [
+      "Nanoha"
+    ]
+  },
+  "magical-girl-raising-project": {
+    "name": "Magical Girl Raising Project",
+    "aliases": [
+      "Mahou Shoujo Ikusei Keikaku"
+    ]
+  },
+  "magical-sisters-lulutto-lilly": {
+    "name": "Magical Sisters Lulutto Lilly",
+    "aliases": []
+  },
+  "maid-sama": {
+    "name": "Maid Sama!",
+    "aliases": [
+      "Kaichou wa Maid-sama!"
+    ]
+  },
+  "maison-ikkoku": {
+    "name": "Maison Ikkoku",
+    "aliases": []
+  },
+  "major": {
+    "name": "Major (Anime)",
+    "aliases": []
+  },
+  "mao": {
+    "name": "MAO (Anime)",
+    "aliases": []
+  },
+  "maoyuu-maou-yuusha": {
+    "name": "Maoyuu Maou Yuusha",
+    "aliases": []
+  },
+  "maquia-when-the-promised-flower-blooms": {
+    "name": "Maquia: When the Promised Flower Blooms",
+    "aliases": [
+      "Maquia"
+    ]
   },
   "march-comes-in-like-a-lion": {
-    "name": "March Comes in Like a Lion",
+    "name": "March Comes In Like a Lion",
+    "aliases": [
+      "3-gatsu no Lion"
+    ]
+  },
+  "marmalade-boy": {
+    "name": "Marmalade Boy",
     "aliases": []
   },
-  "mononoke": {
-    "name": "Mononoke",
+  "martian-successor-nadesico": {
+    "name": "Martian Successor Nadesico",
+    "aliases": []
+  },
+  "mary-and-the-witch-s-flower": {
+    "name": "Mary and the Witch's Flower",
+    "aliases": [
+      "Mary to Majo no Hana"
+    ]
+  },
+  "mashle-magic-and-muscles": {
+    "name": "Mashle: Magic and Muscles",
+    "aliases": [
+      "Mashle"
+    ]
+  },
+  "mazinger-z": {
+    "name": "Mazinger Z",
+    "aliases": []
+  },
+  "medaka-box": {
+    "name": "Medaka Box",
+    "aliases": []
+  },
+  "medalist": {
+    "name": "Medalist (Anime)",
+    "aliases": []
+  },
+  "megalo-box": {
+    "name": "Megalo Box",
+    "aliases": []
+  },
+  "mekakucity-actors": {
+    "name": "Mekakucity Actors",
+    "aliases": []
+  },
+  "memories": {
+    "name": "Memories (Anime)",
+    "aliases": []
+  },
+  "mermaid-melody-pichi-pichi-pitch": {
+    "name": "Mermaid Melody Pichi Pichi Pitch",
+    "aliases": []
+  },
+  "metal-fight-beyblade": {
+    "name": "Metal Fight Beyblade",
+    "aliases": []
+  },
+  "metallic-rouge": {
+    "name": "Metallic Rouge",
+    "aliases": []
+  },
+  "metropolis": {
+    "name": "Metropolis (Anime)",
+    "aliases": []
+  },
+  "mewkledreamy": {
+    "name": "Mewkledreamy (Anime)",
+    "aliases": []
+  },
+  "mf-ghost": {
+    "name": "MF Ghost",
     "aliases": []
   },
   "michiko-hatchin": {
     "name": "Michiko & Hatchin",
     "aliases": []
   },
-  "my-neighbors-the-yamadas": {
-    "name": "My Neighbors the Yamadas",
+  "midori-days": {
+    "name": "Midori Days",
     "aliases": []
   },
-  "mushoku-tensei": {
-    "name": "Mushoku Tensei",
+  "mieruko-chan": {
+    "name": "Mieruko-chan (Anime)",
+    "aliases": []
+  },
+  "millennium-actress": {
+    "name": "Millennium Actress",
+    "aliases": [
+      "Sennen Joyuu"
+    ]
+  },
+  "mirai": {
+    "name": "Mirai (Anime)",
+    "aliases": [
+      "Mirai no Mirai"
+    ]
+  },
+  "miss-kobayashi-s-dragon-maid": {
+    "name": "Miss Kobayashi's Dragon Maid",
+    "aliases": [
+      "Kobayashi-san Chi no Maid Dragon"
+    ]
+  },
+  "mistress-kanan-is-devilishly-easy": {
+    "name": "Mistress Kanan Is Devilishly Easy",
+    "aliases": []
+  },
+  "mitsuboshi-colors": {
+    "name": "Mitsuboshi Colors",
+    "aliases": []
+  },
+  "mob-psycho-100": {
+    "name": "Mob Psycho 100",
     "aliases": []
   },
   "mobile-suit-gundam": {
     "name": "Mobile Suit Gundam",
+    "aliases": [
+      "Kidou Senshi Gundam"
+    ]
+  },
+  "mobile-suit-gundam-00": {
+    "name": "Mobile Suit Gundam 00",
+    "aliases": [
+      "Gundam 00"
+    ]
+  },
+  "mobile-suit-gundam-seed": {
+    "name": "Mobile Suit Gundam SEED",
+    "aliases": [
+      "Gundam SEED"
+    ]
+  },
+  "mobile-suit-gundam-wing": {
+    "name": "Mobile Suit Gundam Wing",
+    "aliases": [
+      "Gundam Wing"
+    ]
+  },
+  "mobile-suit-gundam-char-s-counterattack": {
+    "name": "Mobile Suit Gundam: Char's Counterattack",
+    "aliases": [
+      "Char's Counterattack"
+    ]
+  },
+  "mobile-suit-gundam-iron-blooded-orphans": {
+    "name": "Mobile Suit Gundam: Iron-Blooded Orphans",
+    "aliases": [
+      "Iron-Blooded Orphans"
+    ]
+  },
+  "mobile-suit-gundam-the-witch-from-mercury": {
+    "name": "Mobile Suit Gundam: The Witch from Mercury",
+    "aliases": [
+      "The Witch from Mercury"
+    ]
+  },
+  "mobile-suit-zeta-gundam": {
+    "name": "Mobile Suit Zeta Gundam",
+    "aliases": [
+      "Zeta Gundam"
+    ]
+  },
+  "monogatari-series": {
+    "name": "Monogatari Series",
+    "aliases": [
+      "Bakemonogatari"
+    ]
+  },
+  "mononoke": {
+    "name": "Mononoke (Anime)",
     "aliases": []
   },
-  "my-dress-up-darling": {
-    "name": "My Dress-Up Darling",
+  "monster": {
+    "name": "Monster (Anime)",
     "aliases": []
   },
-  "my-love-story": {
-    "name": "My Love Story!!",
-    "aliases": []
-  },
-  "magical-girl-lyrical-nanoha": {
-    "name": "Magical Girl Lyrical Nanoha",
-    "aliases": []
-  },
-  "macross-frontier": {
-    "name": "Macross Frontier",
+  "monster-musume": {
+    "name": "Monster Musume",
     "aliases": []
   },
   "monthly-girls-nozaki-kun": {
-    "name": "Monthly Girls’ Nozaki-kun",
+    "name": "Monthly Girls' Nozaki-kun",
+    "aliases": [
+      "Gekkan Shoujo Nozaki-kun"
+    ]
+  },
+  "moonphase": {
+    "name": "MoonPhase (Anime)",
+    "aliases": [
+      "Tsukuyomi: Moon Phase"
+    ]
+  },
+  "moriarty-the-patriot": {
+    "name": "Moriarty the Patriot",
+    "aliases": [
+      "Yuukoku no Moriarty"
+    ]
+  },
+  "moyashimon": {
+    "name": "Moyashimon (Anime)",
+    "aliases": []
+  },
+  "mushishi": {
+    "name": "Mushishi (Anime)",
+    "aliases": [
+      "Mushi-Shi"
+    ]
+  },
+  "mushoku-tensei-jobless-reincarnation": {
+    "name": "Mushoku Tensei: Jobless Reincarnation",
+    "aliases": [
+      "Mushoku Tensei"
+    ]
+  },
+  "my-bride-is-a-mermaid": {
+    "name": "My Bride Is a Mermaid",
+    "aliases": [
+      "Seto no Hanayome"
+    ]
+  },
+  "my-deer-friend-nokotan": {
+    "name": "My Deer Friend Nokotan",
+    "aliases": [
+      "Shikanoko Nokonoko Koshitantan"
+    ]
+  },
+  "my-dress-up-darling": {
+    "name": "My Dress-Up Darling",
+    "aliases": [
+      "Sono Bisque Doll wa Koi wo Suru"
+    ]
+  },
+  "my-happy-marriage": {
+    "name": "My Happy Marriage",
+    "aliases": [
+      "Watashi no Shiawase na Kekkon"
+    ]
+  },
+  "my-hero-academia": {
+    "name": "My Hero Academia",
+    "aliases": [
+      "Boku no Hero Academia",
+      "MHA",
+      "BNHA"
+    ]
+  },
+  "my-hero-academia-heroes-rising": {
+    "name": "My Hero Academia: Heroes Rising",
+    "aliases": []
+  },
+  "my-hero-academia-two-heroes": {
+    "name": "My Hero Academia: Two Heroes",
+    "aliases": []
+  },
+  "my-little-monster": {
+    "name": "My Little Monster",
+    "aliases": [
+      "Tonari no Kaibutsu-kun"
+    ]
+  },
+  "my-love-story": {
+    "name": "My Love Story!!",
+    "aliases": [
+      "Ore Monogatari!!"
+    ]
+  },
+  "my-neighbor-totoro": {
+    "name": "My Neighbor Totoro",
+    "aliases": [
+      "Tonari no Totoro"
+    ]
+  },
+  "my-next-life-as-a-villainess": {
+    "name": "My Next Life as a Villainess",
+    "aliases": [
+      "Hamefura"
+    ]
+  },
+  "my-stepmother-and-stepsisters-aren-t-wicked": {
+    "name": "My Stepmother and Stepsisters Aren't Wicked",
+    "aliases": []
+  },
+  "my-teen-romantic-comedy-snafu": {
+    "name": "My Teen Romantic Comedy SNAFU",
+    "aliases": [
+      "Oregairu"
+    ]
+  },
+  "my-hime": {
+    "name": "My-HiME (Anime)",
+    "aliases": []
+  },
+  "my-otome": {
+    "name": "My-Otome (Anime)",
+    "aliases": []
+  },
+  "mysterious-girlfriend-x": {
+    "name": "Mysterious Girlfriend X",
+    "aliases": [
+      "Nazo no Kanojo X"
+    ]
+  },
+  "nabari-no-ou": {
+    "name": "Nabari no Ou",
+    "aliases": []
+  },
+  "nadia-the-secret-of-blue-water": {
+    "name": "Nadia: The Secret of Blue Water",
+    "aliases": []
+  },
+  "nana": {
+    "name": "Nana (Anime)",
     "aliases": []
   },
   "naruto": {
-    "name": "Naruto",
+    "name": "Naruto (Anime)",
     "aliases": []
+  },
+  "naruto-shippuden": {
+    "name": "Naruto: Shippuden",
+    "aliases": []
+  },
+  "nausicaa-of-the-valley-of-the-wind": {
+    "name": "Nausicaa of the Valley of the Wind",
+    "aliases": [
+      "Kaze no Tani no Nausicaa"
+    ]
+  },
+  "needless": {
+    "name": "Needless (Anime)",
+    "aliases": []
+  },
+  "negative-positive-angler": {
+    "name": "Negative Positive Angler",
+    "aliases": []
+  },
+  "negima": {
+    "name": "Negima! (Anime)",
+    "aliases": [
+      "Mahou Sensei Negima!"
+    ]
   },
   "neon-genesis-evangelion": {
     "name": "Neon Genesis Evangelion",
     "aliases": [
-      "NGE",
-      "Evangelion"
+      "Evangelion",
+      "NGE"
     ]
   },
-  "naruto-shippuden": {
-    "name": "Naruto Shippuden",
+  "new-cutie-honey": {
+    "name": "New Cutie Honey",
+    "aliases": []
+  },
+  "new-game": {
+    "name": "New Game!",
+    "aliases": []
+  },
+  "nia-liston-the-merciless-maiden": {
+    "name": "Nia Liston: The Merciless Maiden",
+    "aliases": []
+  },
+  "nichijou": {
+    "name": "Nichijou (Anime)",
+    "aliases": [
+      "My Ordinary Life"
+    ]
+  },
+  "night-is-short-walk-on-girl": {
+    "name": "Night Is Short, Walk On Girl",
+    "aliases": [
+      "Yoru wa Mijikashi Arukeyo Otome"
+    ]
+  },
+  "ninja-kamui": {
+    "name": "Ninja Kamui",
+    "aliases": []
+  },
+  "ninja-nonsense": {
+    "name": "Ninja Nonsense",
+    "aliases": []
+  },
+  "ninja-scroll": {
+    "name": "Ninja Scroll",
+    "aliases": [
+      "Juubee Ninpuuchou"
+    ]
+  },
+  "nisekoi": {
+    "name": "Nisekoi (Anime)",
     "aliases": []
   },
   "no-game-no-life": {
     "name": "No Game No Life",
     "aliases": []
   },
-  "noragami": {
-    "name": "Noragami",
+  "no-guns-life": {
+    "name": "No Guns Life",
     "aliases": []
   },
-  "nana": {
-    "name": "Nana",
+  "no-6": {
+    "name": "No. 6",
     "aliases": []
   },
-  "nichijou": {
-    "name": "Nichijou",
+  "noble-reincarnation-born-blessed-so-i-ll-obtain-ultimate-power": {
+    "name": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
     "aliases": []
   },
-  "natsumes-book-of-friends": {
-    "name": "Natsume’s Book of Friends",
+  "nobunaga-concerto": {
+    "name": "Nobunaga Concerto",
+    "aliases": []
+  },
+  "nobunaga-the-fool": {
+    "name": "Nobunaga the Fool",
+    "aliases": []
+  },
+  "nodame-cantabile": {
+    "name": "Nodame Cantabile",
     "aliases": []
   },
   "noein": {
-    "name": "Noein",
+    "name": "Noein (Anime)",
     "aliases": []
   },
-  "niea-7": {
-    "name": "NieA_7",
+  "noragami": {
+    "name": "Noragami (Anime)",
     "aliases": []
   },
-  "ninja-scroll": {
-    "name": "Ninja Scroll",
+  "nura-rise-of-the-yokai-clan": {
+    "name": "Nura: Rise of the Yokai Clan",
+    "aliases": [
+      "Nurarihyon no Mago"
+    ]
+  },
+  "occultic-nine": {
+    "name": "Occultic;Nine (Anime)",
     "aliases": []
   },
-  "ninja-kamui": {
-    "name": "Ninja Kamui",
+  "odd-taxi": {
+    "name": "Odd Taxi",
     "aliases": []
   },
-  "ninja-hattori-kun": {
-    "name": "Ninja Hattori-kun",
+  "oh-edo-rocket": {
+    "name": "Oh! Edo Rocket",
     "aliases": []
   },
-  "nabari-no-ou": {
-    "name": "Nabari no Ou",
+  "omamori-himari": {
+    "name": "Omamori Himari",
+    "aliases": []
+  },
+  "one-outs": {
+    "name": "One Outs",
     "aliases": []
   },
   "one-piece": {
     "name": "One Piece",
+    "aliases": []
+  },
+  "one-piece-film-gold": {
+    "name": "One Piece Film: Gold",
+    "aliases": []
+  },
+  "one-piece-film-red": {
+    "name": "One Piece Film: Red",
+    "aliases": []
+  },
+  "one-piece-film-strong-world": {
+    "name": "One Piece Film: Strong World",
+    "aliases": []
+  },
+  "one-piece-film-z": {
+    "name": "One Piece Film: Z",
     "aliases": []
   },
   "one-punch-man": {
@@ -799,174 +3312,790 @@
       "OPM"
     ]
   },
-  "oshi-no-ko": {
-    "name": "Oshi no Ko",
+  "one-room": {
+    "name": "One Room",
     "aliases": []
   },
-  "overlord": {
-    "name": "Overlord",
-    "aliases": []
-  },
-  "ouran-high-school-host-club": {
-    "name": "Ouran High School Host Club",
-    "aliases": []
-  },
-  "orange": {
-    "name": "Orange",
-    "aliases": []
-  },
-  "odd-taxi": {
-    "name": "Odd Taxi",
-    "aliases": []
-  },
-  "oreimo": {
-    "name": "Oreimo",
-    "aliases": []
-  },
-  "oban-star-racers": {
-    "name": "Oban Star-Racers",
-    "aliases": []
-  },
-  "one-outs": {
-    "name": "One Outs",
-    "aliases": []
+  "onegai-teacher": {
+    "name": "Onegai Teacher",
+    "aliases": [
+      "Please Teacher!"
+    ]
   },
   "only-yesterday": {
     "name": "Only Yesterday",
+    "aliases": [
+      "Omoide Poro Poro"
+    ]
+  },
+  "ooku-the-inner-chambers": {
+    "name": "Ooku: The Inner Chambers",
+    "aliases": []
+  },
+  "orange": {
+    "name": "Orange (Anime)",
+    "aliases": []
+  },
+  "orb-on-the-movements-of-the-earth": {
+    "name": "Orb: On the Movements of the Earth",
+    "aliases": [
+      "Chi: Chikyuu no Undou ni Tsuite"
+    ]
+  },
+  "oreimo": {
+    "name": "Oreimo (Anime)",
+    "aliases": [
+      "Ore no Imouto ga Konnani Kawaii Wake ga Nai"
+    ]
+  },
+  "oshi-no-ko": {
+    "name": "Oshi no Ko",
+    "aliases": [
+      "[Oshi no Ko]"
+    ]
+  },
+  "ouran-high-school-host-club": {
+    "name": "Ouran High School Host Club",
+    "aliases": [
+      "Ouran Koukou Host Club"
+    ]
+  },
+  "outbreak-company": {
+    "name": "Outbreak Company",
     "aliases": []
   },
   "outlaw-star": {
     "name": "Outlaw Star",
     "aliases": []
   },
-  "otaku-no-video": {
-    "name": "Otaku no Video",
+  "overgeared": {
+    "name": "Overgeared (Anime)",
     "aliases": []
   },
-  "pokemon": {
-    "name": "Pokémon",
+  "overlord": {
+    "name": "Overlord (Anime)",
     "aliases": []
   },
-  "ponyo": {
-    "name": "Ponyo",
+  "pandora-hearts": {
+    "name": "Pandora Hearts",
     "aliases": []
   },
-  "princess-mononoke": {
-    "name": "Princess Mononoke",
+  "panty-stocking-with-garterbelt": {
+    "name": "Panty & Stocking with Garterbelt",
     "aliases": []
+  },
+  "paprika": {
+    "name": "Paprika (Anime)",
+    "aliases": []
+  },
+  "paradise-kiss": {
+    "name": "Paradise Kiss",
+    "aliases": []
+  },
+  "paranoia-agent": {
+    "name": "Paranoia Agent",
+    "aliases": [
+      "Mousou Dairinin"
+    ]
   },
   "parasyte-the-maxim": {
-    "name": "Parasyte The Maxim",
+    "name": "Parasyte -the maxim-",
+    "aliases": [
+      "Parasyte",
+      "Kiseijuu"
+    ]
+  },
+  "patema-inverted": {
+    "name": "Patema Inverted",
+    "aliases": [
+      "Sakasama no Patema"
+    ]
+  },
+  "patlabor": {
+    "name": "Patlabor (Anime)",
+    "aliases": [
+      "Mobile Police Patlabor"
+    ]
+  },
+  "peace-maker-kurogane": {
+    "name": "Peace Maker Kurogane",
     "aliases": []
   },
-  "psycho-pass": {
-    "name": "Psycho-Pass",
+  "peach-girl": {
+    "name": "Peach Girl",
     "aliases": []
+  },
+  "penguindrum": {
+    "name": "Penguindrum (Anime)",
+    "aliases": [
+      "Mawaru Penguindrum"
+    ]
   },
   "perfect-blue": {
     "name": "Perfect Blue",
     "aliases": []
   },
-  "paprika": {
-    "name": "Paprika",
+  "persona-4-the-animation": {
+    "name": "Persona 4: The Animation",
     "aliases": []
   },
-  "pluto": {
-    "name": "Pluto",
+  "persona-5-the-animation": {
+    "name": "Persona 5: The Animation",
     "aliases": []
   },
-  "planetes": {
-    "name": "Planetes",
+  "petshop-of-horrors": {
+    "name": "Petshop of Horrors",
+    "aliases": []
+  },
+  "phantom-requiem-for-the-phantom": {
+    "name": "Phantom: Requiem for the Phantom",
+    "aliases": []
+  },
+  "photo-kano": {
+    "name": "Photo Kano",
     "aliases": []
   },
   "ping-pong-the-animation": {
     "name": "Ping Pong the Animation",
     "aliases": []
   },
-  "patlabor": {
-    "name": "Patlabor",
+  "planet-with": {
+    "name": "Planet With",
     "aliases": []
   },
-  "puella-magi-madoka-magica": {
-    "name": "Puella Magi Madoka Magica",
+  "planetes": {
+    "name": "Planetes (Anime)",
+    "aliases": []
+  },
+  "plastic-memories": {
+    "name": "Plastic Memories",
+    "aliases": []
+  },
+  "platinum-end": {
+    "name": "Platinum End",
+    "aliases": []
+  },
+  "please-twins": {
+    "name": "Please Twins!",
+    "aliases": []
+  },
+  "plunderer": {
+    "name": "Plunderer (Anime)",
+    "aliases": []
+  },
+  "pluto": {
+    "name": "Pluto (Anime)",
+    "aliases": []
+  },
+  "pokemon": {
+    "name": "Pokemon (Anime)",
     "aliases": [
-      "Madoka Magica"
+      "Pocket Monsters"
+    ]
+  },
+  "pokemon-the-first-movie": {
+    "name": "Pokemon: The First Movie",
+    "aliases": [
+      "Mewtwo Strikes Back"
+    ]
+  },
+  "pom-poko": {
+    "name": "Pom Poko",
+    "aliases": [
+      "Heisei Tanuki Gassen Ponpoko"
+    ]
+  },
+  "ponyo": {
+    "name": "Ponyo (Anime)",
+    "aliases": [
+      "Gake no Ue no Ponyo"
+    ]
+  },
+  "pop-team-epic": {
+    "name": "Pop Team Epic",
+    "aliases": []
+  },
+  "popotan": {
+    "name": "Popotan (Anime)",
+    "aliases": []
+  },
+  "porco-rosso": {
+    "name": "Porco Rosso",
+    "aliases": [
+      "Kurenai no Buta"
     ]
   },
   "pretty-cure": {
     "name": "Pretty Cure",
     "aliases": [
-      "Precure"
+      "Futari wa Precure"
     ]
+  },
+  "pretty-rhythm": {
+    "name": "Pretty Rhythm",
+    "aliases": []
+  },
+  "prince-of-stride": {
+    "name": "Prince of Stride",
+    "aliases": []
+  },
+  "prince-of-tennis": {
+    "name": "Prince of Tennis",
+    "aliases": [
+      "Tennis no Oujisama"
+    ]
+  },
+  "princess-jellyfish": {
+    "name": "Princess Jellyfish",
+    "aliases": [
+      "Kuragehime"
+    ]
+  },
+  "princess-mononoke": {
+    "name": "Princess Mononoke",
+    "aliases": [
+      "Mononoke Hime"
+    ]
+  },
+  "princess-principal": {
+    "name": "Princess Principal",
+    "aliases": []
   },
   "princess-tutu": {
     "name": "Princess Tutu",
     "aliases": []
   },
-  "re-zero": {
-    "name": "Re:Zero",
+  "pripara": {
+    "name": "PriPara (Anime)",
+    "aliases": []
+  },
+  "prison-school": {
+    "name": "Prison School",
     "aliases": [
-      "Re Zero Starting Life in Another World"
+      "Kangoku Gakuen"
     ]
+  },
+  "problem-children-are-coming-from-another-world": {
+    "name": "Problem Children Are Coming from Another World",
+    "aliases": [
+      "Mondaiji"
+    ]
+  },
+  "project-arms": {
+    "name": "Project ARMS",
+    "aliases": []
+  },
+  "promare": {
+    "name": "Promare (Anime)",
+    "aliases": []
+  },
+  "psycho-pass": {
+    "name": "Psycho-Pass (Anime)",
+    "aliases": []
+  },
+  "psyren": {
+    "name": "Psyren (Anime)",
+    "aliases": []
+  },
+  "puella-magi-madoka-magica": {
+    "name": "Puella Magi Madoka Magica",
+    "aliases": [
+      "Madoka Magica",
+      "Mahou Shoujo Madoka Magica"
+    ]
+  },
+  "puella-magi-madoka-magica-rebellion": {
+    "name": "Puella Magi Madoka Magica: Rebellion",
+    "aliases": []
+  },
+  "punch-line": {
+    "name": "Punch Line",
+    "aliases": []
+  },
+  "queen-s-blade": {
+    "name": "Queen's Blade",
+    "aliases": []
+  },
+  "rage-of-bahamut-genesis": {
+    "name": "Rage of Bahamut: Genesis",
+    "aliases": [
+      "Shingeki no Bahamut"
+    ]
+  },
+  "ragna-crimson": {
+    "name": "Ragna Crimson",
+    "aliases": []
+  },
+  "ragnarok-the-animation": {
+    "name": "Ragnarok the Animation",
+    "aliases": []
+  },
+  "rahxephon": {
+    "name": "RahXephon (Anime)",
+    "aliases": []
+  },
+  "rail-wars": {
+    "name": "Rail Wars!",
+    "aliases": []
+  },
+  "rainbow-nisha-rokubou-no-shichinin": {
+    "name": "Rainbow: Nisha Rokubou no Shichinin",
+    "aliases": [
+      "Rainbow"
+    ]
+  },
+  "ranking-of-kings": {
+    "name": "Ranking of Kings",
+    "aliases": [
+      "Ousama Ranking"
+    ]
+  },
+  "ranma-1-2": {
+    "name": "Ranma 1/2",
+    "aliases": []
   },
   "rascal-does-not-dream-of-bunny-girl-senpai": {
     "name": "Rascal Does Not Dream of Bunny Girl Senpai",
     "aliases": [
-      "Bunny Girl Senpai"
+      "Bunny Girl Senpai",
+      "Seishun Buta Yarou"
     ]
   },
-  "ranma-half": {
-    "name": "Ranma ½",
+  "re-creators": {
+    "name": "Re:Creators (Anime)",
     "aliases": []
   },
-  "rurouni-kenshin": {
-    "name": "Rurouni Kenshin",
+  "re-zero-starting-life-in-another-world": {
+    "name": "Re:Zero - Starting Life in Another World",
+    "aliases": [
+      "Re:Zero"
+    ]
+  },
+  "read-or-die": {
+    "name": "Read or Die",
+    "aliases": [
+      "R.O.D"
+    ]
+  },
+  "real-drive": {
+    "name": "Real Drive",
     "aliases": []
   },
-  "relife": {
-    "name": "ReLIFE",
+  "rec": {
+    "name": "Rec (Anime)",
     "aliases": []
   },
-  "ranking-of-kings": {
-    "name": "Ranking of Kings",
-    "aliases": []
+  "record-of-lodoss-war": {
+    "name": "Record of Lodoss War",
+    "aliases": [
+      "Lodoss-tou Senki"
+    ]
   },
-  "revolutionary-girl-utena": {
-    "name": "Revolutionary Girl Utena",
+  "record-of-ragnarok": {
+    "name": "Record of Ragnarok",
+    "aliases": [
+      "Shuumatsu no Valkyrie"
+    ]
+  },
+  "red-garden": {
+    "name": "Red Garden",
     "aliases": []
   },
   "redline": {
-    "name": "Redline",
+    "name": "Redline (Anime)",
     "aliases": []
   },
-  "rahxephon": {
-    "name": "RahXephon",
+  "relife": {
+    "name": "ReLIFE (Anime)",
     "aliases": []
   },
-  "rainbow": {
-    "name": "Rainbow",
+  "rent-a-girlfriend": {
+    "name": "Rent-a-Girlfriend (Anime)",
+    "aliases": [
+      "Kanojo, Okarishimasu"
+    ]
+  },
+  "revolutionary-girl-utena": {
+    "name": "Revolutionary Girl Utena",
+    "aliases": [
+      "Shoujo Kakumei Utena"
+    ]
+  },
+  "ride-your-wave": {
+    "name": "Ride Your Wave",
+    "aliases": [
+      "Kimi to, Nami ni Noretara"
+    ]
+  },
+  "rideback": {
+    "name": "Rideback (Anime)",
     "aliases": []
+  },
+  "ring-ni-kakero": {
+    "name": "Ring ni Kakero",
+    "aliases": []
+  },
+  "robotics-notes": {
+    "name": "Robotics;Notes (Anime)",
+    "aliases": []
+  },
+  "roll-over-and-die": {
+    "name": "Roll Over and Die",
+    "aliases": []
+  },
+  "romeo-x-juliet": {
+    "name": "Romeo x Juliet",
+    "aliases": []
+  },
+  "rosario-vampire": {
+    "name": "Rosario + Vampire",
+    "aliases": []
+  },
+  "rumbling-hearts": {
+    "name": "Rumbling Hearts",
+    "aliases": [
+      "Kimi ga Nozomu Eien"
+    ]
   },
   "run-with-the-wind": {
     "name": "Run with the Wind",
-    "aliases": []
-  },
-  "restaurant-to-another-world": {
-    "name": "Restaurant to Another World",
-    "aliases": []
-  },
-  "spy-x-family": {
-    "name": "Spy x Family",
-    "aliases": []
-  },
-  "sword-art-online": {
-    "name": "Sword Art Online",
     "aliases": [
-      "SAO"
+      "Kaze ga Tsuyoku Fuiteiru"
+    ]
+  },
+  "rurouni-kenshin": {
+    "name": "Rurouni Kenshin",
+    "aliases": [
+      "Samurai X"
+    ]
+  },
+  "sabikui-bisco": {
+    "name": "Sabikui Bisco",
+    "aliases": []
+  },
+  "saekano-how-to-raise-a-boring-girlfriend": {
+    "name": "Saekano: How to Raise a Boring Girlfriend",
+    "aliases": [
+      "Saekano"
+    ]
+  },
+  "saga-of-tanya-the-evil": {
+    "name": "Saga of Tanya the Evil",
+    "aliases": [
+      "Youjo Senki"
+    ]
+  },
+  "saiki-k": {
+    "name": "Saiki K.",
+    "aliases": [
+      "The Disastrous Life of Saiki K.",
+      "Saiki Kusuo no Psi-nan"
     ]
   },
   "sailor-moon": {
     "name": "Sailor Moon",
+    "aliases": [
+      "Bishoujo Senshi Sailor Moon"
+    ]
+  },
+  "saint-seiya": {
+    "name": "Saint Seiya",
+    "aliases": [
+      "Knights of the Zodiac"
+    ]
+  },
+  "saiyuki": {
+    "name": "Saiyuki (Anime)",
+    "aliases": []
+  },
+  "sakamoto-days": {
+    "name": "Sakamoto Days",
+    "aliases": []
+  },
+  "sakura-trick": {
+    "name": "Sakura Trick",
+    "aliases": []
+  },
+  "samurai-7": {
+    "name": "Samurai 7",
+    "aliases": []
+  },
+  "samurai-champloo": {
+    "name": "Samurai Champloo",
+    "aliases": []
+  },
+  "sanda": {
+    "name": "Sanda (Anime)",
+    "aliases": []
+  },
+  "sankarea": {
+    "name": "Sankarea (Anime)",
+    "aliases": []
+  },
+  "sarazanmai": {
+    "name": "Sarazanmai (Anime)",
+    "aliases": []
+  },
+  "sasaki-and-miyano": {
+    "name": "Sasaki and Miyano",
+    "aliases": [
+      "Sasaki to Miyano"
+    ]
+  },
+  "sasaki-and-peeps": {
+    "name": "Sasaki and Peeps",
+    "aliases": []
+  },
+  "sasami-san-ganbaranai": {
+    "name": "Sasami-san@Ganbaranai (Anime)",
+    "aliases": []
+  },
+  "school-days": {
+    "name": "School Days",
+    "aliases": []
+  },
+  "school-rumble": {
+    "name": "School Rumble",
+    "aliases": []
+  },
+  "scrapped-princess": {
+    "name": "Scrapped Princess",
+    "aliases": []
+  },
+  "sekirei": {
+    "name": "Sekirei (Anime)",
+    "aliases": []
+  },
+  "sengoku-basara": {
+    "name": "Sengoku Basara",
+    "aliases": []
+  },
+  "sengoku-youko": {
+    "name": "Sengoku Youko",
+    "aliases": []
+  },
+  "senki-zesshou-symphogear": {
+    "name": "Senki Zesshou Symphogear",
+    "aliases": [
+      "Symphogear"
+    ]
+  },
+  "sentenced-to-be-a-hero": {
+    "name": "Sentenced to Be a Hero",
+    "aliases": [
+      "Yuusha-kei ni Shosu"
+    ]
+  },
+  "seraph-of-the-end": {
+    "name": "Seraph of the End",
+    "aliases": [
+      "Owari no Seraph"
+    ]
+  },
+  "serial-experiments-lain": {
+    "name": "Serial Experiments Lain",
+    "aliases": [
+      "Lain"
+    ]
+  },
+  "seven-deadly-sins": {
+    "name": "Seven Deadly Sins",
+    "aliases": [
+      "The Seven Deadly Sins",
+      "Nanatsu no Taizai"
+    ]
+  },
+  "shadows-house": {
+    "name": "Shadows House",
+    "aliases": []
+  },
+  "shakugan-no-shana": {
+    "name": "Shakugan no Shana",
+    "aliases": []
+  },
+  "shaman-king": {
+    "name": "Shaman King",
+    "aliases": []
+  },
+  "shangri-la-frontier": {
+    "name": "Shangri-La Frontier",
+    "aliases": []
+  },
+  "shiboyugi": {
+    "name": "Shiboyugi (Anime)",
+    "aliases": []
+  },
+  "shiki": {
+    "name": "Shiki (Anime)",
+    "aliases": []
+  },
+  "shimoneta": {
+    "name": "Shimoneta (Anime)",
+    "aliases": []
+  },
+  "shin-chan": {
+    "name": "Shin Chan",
+    "aliases": [
+      "Crayon Shin-chan"
+    ]
+  },
+  "shining-tears-x-wind": {
+    "name": "Shining Tears X Wind",
+    "aliases": []
+  },
+  "shinsengumi-peacemaker": {
+    "name": "Shinsengumi Peacemaker",
+    "aliases": []
+  },
+  "shirobako": {
+    "name": "Shirobako (Anime)",
+    "aliases": []
+  },
+  "shoshimin-how-to-become-ordinary": {
+    "name": "Shoshimin: How to Become Ordinary",
+    "aliases": []
+  },
+  "show-by-rock": {
+    "name": "Show by Rock!!",
+    "aliases": []
+  },
+  "silver-spoon": {
+    "name": "Silver Spoon",
+    "aliases": [
+      "Gin no Saji"
+    ]
+  },
+  "simoun": {
+    "name": "Simoun (Anime)",
+    "aliases": []
+  },
+  "sing-yesterday-for-me": {
+    "name": "Sing \"Yesterday\" for Me",
+    "aliases": [
+      "Yesterday wo Utatte"
+    ]
+  },
+  "sister-princess": {
+    "name": "Sister Princess",
+    "aliases": []
+  },
+  "sk8-the-infinity": {
+    "name": "Sk8 the Infinity",
+    "aliases": [
+      "SK∞"
+    ]
+  },
+  "sket-dance": {
+    "name": "Sket Dance",
+    "aliases": []
+  },
+  "skip-and-loafer": {
+    "name": "Skip and Loafer",
+    "aliases": [
+      "Skip to Loafer"
+    ]
+  },
+  "skull-man": {
+    "name": "Skull Man",
+    "aliases": []
+  },
+  "sky-wizards-academy": {
+    "name": "Sky Wizards Academy",
+    "aliases": []
+  },
+  "slam-dunk": {
+    "name": "Slam Dunk",
+    "aliases": []
+  },
+  "slayers": {
+    "name": "Slayers (Anime)",
+    "aliases": []
+  },
+  "smoking-behind-the-supermarket-with-you": {
+    "name": "Smoking Behind the Supermarket with You",
+    "aliases": [
+      "Super no Ura de Yani Suu Futari"
+    ]
+  },
+  "snowball-earth": {
+    "name": "Snowball Earth",
+    "aliases": []
+  },
+  "sola": {
+    "name": "Sola (Anime)",
+    "aliases": []
+  },
+  "solo-leveling": {
+    "name": "Solo Leveling",
+    "aliases": [
+      "Ore dake Level Up na Ken"
+    ]
+  },
+  "soniani": {
+    "name": "SoniAni (Anime)",
+    "aliases": []
+  },
+  "sonny-boy": {
+    "name": "Sonny Boy",
+    "aliases": []
+  },
+  "sorcerous-stabber-orphen": {
+    "name": "Sorcerous Stabber Orphen",
+    "aliases": [
+      "Orphen"
+    ]
+  },
+  "soul-buster": {
+    "name": "Soul Buster",
+    "aliases": []
+  },
+  "soul-eater": {
+    "name": "Soul Eater",
+    "aliases": []
+  },
+  "sound-euphonium": {
+    "name": "Sound! Euphonium",
+    "aliases": [
+      "Hibike! Euphonium"
+    ]
+  },
+  "space-battleship-yamato": {
+    "name": "Space Battleship Yamato",
+    "aliases": [
+      "Uchuu Senkan Yamato",
+      "Star Blazers"
+    ]
+  },
+  "space-brothers": {
+    "name": "Space Brothers",
+    "aliases": [
+      "Uchuu Kyoudai"
+    ]
+  },
+  "space-dandy": {
+    "name": "Space Dandy",
+    "aliases": []
+  },
+  "space-patrol-luluco": {
+    "name": "Space Patrol Luluco",
+    "aliases": []
+  },
+  "sparks-of-tomorrow": {
+    "name": "Sparks of Tomorrow",
+    "aliases": []
+  },
+  "speed-grapher": {
+    "name": "Speed Grapher",
+    "aliases": []
+  },
+  "spice-and-wolf": {
+    "name": "Spice and Wolf",
+    "aliases": [
+      "Ookami to Koushinryou"
+    ]
+  },
+  "spiral-the-bonds-of-reasoning": {
+    "name": "Spiral: The Bonds of Reasoning",
     "aliases": []
   },
   "spirited-away": {
@@ -975,121 +4104,225 @@
       "Sen to Chihiro no Kamikakushi"
     ]
   },
+  "spriggan": {
+    "name": "Spriggan (Anime)",
+    "aliases": []
+  },
+  "spy-x-family": {
+    "name": "Spy x Family",
+    "aliases": []
+  },
+  "spy-x-family-code-white": {
+    "name": "Spy x Family Code: White",
+    "aliases": []
+  },
+  "star-detective-precure": {
+    "name": "Star Detective Precure!",
+    "aliases": []
+  },
+  "star-driver": {
+    "name": "Star Driver",
+    "aliases": []
+  },
   "steins-gate": {
-    "name": "Steins;Gate",
+    "name": "Steins;Gate (Anime)",
     "aliases": []
   },
-  "soul-eater": {
-    "name": "Soul Eater",
+  "steins-gate-0": {
+    "name": "Steins;Gate 0",
     "aliases": []
   },
-  "samurai-champloo": {
-    "name": "Samurai Champloo",
+  "stellvia": {
+    "name": "Stellvia (Anime)",
     "aliases": []
   },
-  "serial-experiments-lain": {
-    "name": "Serial Experiments Lain",
+  "stratos-4": {
+    "name": "Stratos 4",
     "aliases": []
   },
-  "sonny-boy": {
-    "name": "Sonny Boy",
+  "strawberry-marshmallow": {
+    "name": "Strawberry Marshmallow",
+    "aliases": [
+      "Ichigo Mashimaro"
+    ]
+  },
+  "strawberry-panic": {
+    "name": "Strawberry Panic!",
     "aliases": []
   },
-  "shirobako": {
-    "name": "Shirobako",
+  "street-fighter-ii-v": {
+    "name": "Street Fighter II V",
     "aliases": []
   },
-  "slam-dunk": {
-    "name": "Slam Dunk",
+  "strike-the-blood": {
+    "name": "Strike the Blood",
     "aliases": []
   },
-  "sound-euphonium": {
-    "name": "Sound! Euphonium",
+  "strike-witches": {
+    "name": "Strike Witches",
+    "aliases": []
+  },
+  "suicide-squad-isekai": {
+    "name": "Suicide Squad Isekai",
+    "aliases": []
+  },
+  "sukisho": {
+    "name": "Sukisho (Anime)",
     "aliases": []
   },
   "summer-time-rendering": {
     "name": "Summer Time Rendering",
     "aliases": []
   },
-  "sakurada-reset": {
-    "name": "Sakurada Reset",
+  "summer-wars": {
+    "name": "Summer Wars",
     "aliases": []
   },
-  "seraph-of-the-end": {
-    "name": "Seraph of the End",
-    "aliases": []
-  },
-  "shiki": {
-    "name": "Shiki",
-    "aliases": []
-  },
-  "school-live": {
-    "name": "School-Live!",
-    "aliases": []
-  },
-  "sankarea-undying-love": {
-    "name": "Sankarea Undying Love",
-    "aliases": []
-  },
-  "space-dandy": {
-    "name": "Space Dandy",
-    "aliases": []
-  },
-  "sweetness-and-lightning": {
-    "name": "Sweetness and Lightning",
-    "aliases": []
-  },
-  "space-brothers": {
-    "name": "Space Brothers",
-    "aliases": []
-  },
-  "shugo-chara": {
-    "name": "Shugo Chara!",
-    "aliases": []
-  },
-  "samurai-deeper-kyo": {
-    "name": "Samurai Deeper Kyo",
-    "aliases": []
-  },
-  "samurai-7": {
-    "name": "Samurai 7",
-    "aliases": []
-  },
-  "shigurui": {
-    "name": "Shigurui",
+  "super-cub": {
+    "name": "Super Cub",
     "aliases": []
   },
   "suzume": {
-    "name": "Suzume",
+    "name": "Suzume (Anime)",
+    "aliases": [
+      "Suzume no Tojimari"
+    ]
+  },
+  "sweet-blue-flowers": {
+    "name": "Sweet Blue Flowers",
+    "aliases": [
+      "Aoi Hana"
+    ]
+  },
+  "sweetness-and-lightning": {
+    "name": "Sweetness and Lightning",
+    "aliases": [
+      "Amaama to Inazuma"
+    ]
+  },
+  "sword-art-online": {
+    "name": "Sword Art Online",
+    "aliases": [
+      "SAO"
+    ]
+  },
+  "sword-of-the-stranger": {
+    "name": "Sword of the Stranger",
+    "aliases": [
+      "Stranja: Mukou Hadan"
+    ]
+  },
+  "tactics": {
+    "name": "Tactics (Anime)",
     "aliases": []
   },
-  "she-and-her-cat": {
-    "name": "She and Her Cat",
+  "tada-never-falls-in-love": {
+    "name": "Tada Never Falls in Love",
+    "aliases": [
+      "Tada-kun wa Koi wo Shinai"
+    ]
+  },
+  "taisho-otome-fairy-tale": {
+    "name": "Taisho Otome Fairy Tale",
+    "aliases": [
+      "Taishou Otome Otogibanashi"
+    ]
+  },
+  "takt-op-destiny": {
+    "name": "Takt Op. Destiny",
     "aliases": []
   },
-  "someones-gaze": {
-    "name": "Someone’s Gaze",
+  "tales-from-earthsea": {
+    "name": "Tales from Earthsea",
+    "aliases": [
+      "Gedo Senki"
+    ]
+  },
+  "tamako-love-story": {
+    "name": "Tamako Love Story",
     "aliases": []
   },
-  "so-im-a-spider-so-what": {
-    "name": "So I’m a Spider So What?",
+  "tamako-market": {
+    "name": "Tamako Market",
     "aliases": []
   },
-  "tokyo-ghoul": {
-    "name": "Tokyo Ghoul",
+  "tamayura": {
+    "name": "Tamayura (Anime)",
     "aliases": []
   },
-  "tokyo-revengers": {
-    "name": "Tokyo Revengers",
+  "tari-tari": {
+    "name": "Tari Tari",
     "aliases": []
   },
-  "toradora": {
-    "name": "Toradora!",
+  "tasokare-hotel": {
+    "name": "Tasokare Hotel",
     "aliases": []
   },
-  "the-promised-neverland": {
-    "name": "The Promised Neverland",
+  "tatami-galaxy": {
+    "name": "Tatami Galaxy",
+    "aliases": [
+      "The Tatami Galaxy",
+      "Yojouhan Shinwa Taikei"
+    ]
+  },
+  "teasing-master-takagi-san": {
+    "name": "Teasing Master Takagi-san",
+    "aliases": [
+      "Karakai Jouzu no Takagi-san"
+    ]
+  },
+  "tegami-bachi-letter-bee": {
+    "name": "Tegami Bachi: Letter Bee",
     "aliases": []
+  },
+  "tekkonkinkreet": {
+    "name": "Tekkonkinkreet (Anime)",
+    "aliases": []
+  },
+  "tenchi-muyo": {
+    "name": "Tenchi Muyo!",
+    "aliases": []
+  },
+  "tentai-senshi-sunred": {
+    "name": "Tentai Senshi Sunred",
+    "aliases": []
+  },
+  "terra-formars": {
+    "name": "Terra Formars",
+    "aliases": []
+  },
+  "terror-in-resonance": {
+    "name": "Terror in Resonance",
+    "aliases": [
+      "Zankyou no Terror"
+    ]
+  },
+  "texhnolyze": {
+    "name": "Texhnolyze (Anime)",
+    "aliases": []
+  },
+  "that-time-i-got-reincarnated-as-a-slime": {
+    "name": "That Time I Got Reincarnated as a Slime",
+    "aliases": [
+      "TenSura",
+      "Tensei Shitara Slime Datta Ken"
+    ]
+  },
+  "the-ambition-of-oda-nobuna": {
+    "name": "The Ambition of Oda Nobuna",
+    "aliases": []
+  },
+  "the-ancient-magus-bride": {
+    "name": "The Ancient Magus' Bride",
+    "aliases": [
+      "Mahoutsukai no Yome"
+    ]
+  },
+  "the-angel-next-door-spoils-me-rotten": {
+    "name": "The Angel Next Door Spoils Me Rotten",
+    "aliases": [
+      "Otonari no Tenshi-sama"
+    ]
   },
   "the-apothecary-diaries": {
     "name": "The Apothecary Diaries",
@@ -1097,108 +4330,499 @@
       "Kusuriya no Hitorigoto"
     ]
   },
-  "trigun": {
-    "name": "Trigun",
+  "the-beginning-after-the-end": {
+    "name": "The Beginning After the End",
     "aliases": []
   },
-  "terror-in-resonance": {
-    "name": "Terror in Resonance",
-    "aliases": []
-  },
-  "the-tatami-galaxy": {
-    "name": "The Tatami Galaxy",
-    "aliases": []
-  },
-  "texhnolyze": {
-    "name": "Texhnolyze",
-    "aliases": []
-  },
-  "tsuritama": {
-    "name": "Tsuritama",
-    "aliases": []
-  },
-  "the-wind-rises": {
-    "name": "The Wind Rises",
-    "aliases": []
-  },
-  "that-time-i-got-reincarnated-as-a-slime": {
-    "name": "That Time I Got Reincarnated as a Slime",
-    "aliases": []
-  },
-  "the-rising-of-the-shield-hero": {
-    "name": "The Rising of the Shield Hero",
-    "aliases": []
-  },
-  "the-twelve-kingdoms": {
-    "name": "The Twelve Kingdoms",
-    "aliases": []
-  },
-  "the-vision-of-escaflowne": {
-    "name": "The Vision of Escaflowne",
+  "the-betrayal-knows-my-name": {
+    "name": "The Betrayal Knows My Name",
     "aliases": []
   },
   "the-big-o": {
     "name": "The Big O",
     "aliases": []
   },
+  "the-boy-and-the-beast": {
+    "name": "The Boy and the Beast",
+    "aliases": [
+      "Bakemono no Ko"
+    ]
+  },
+  "the-boy-and-the-heron": {
+    "name": "The Boy and the Heron",
+    "aliases": [
+      "Kimitachi wa Dou Ikiru ka"
+    ]
+  },
+  "the-brilliant-healer-s-new-life-in-the-shadows": {
+    "name": "The Brilliant Healer's New Life in the Shadows",
+    "aliases": []
+  },
+  "the-cafe-terrace-and-its-goddesses": {
+    "name": "The Café Terrace and Its Goddesses",
+    "aliases": []
+  },
+  "the-cat-and-the-dragon": {
+    "name": "The Cat and the Dragon",
+    "aliases": []
+  },
+  "the-cat-returns": {
+    "name": "The Cat Returns",
+    "aliases": [
+      "Neko no Ongaeshi"
+    ]
+  },
+  "the-dangers-in-my-heart": {
+    "name": "The Dangers in My Heart",
+    "aliases": [
+      "Boku no Kokoro no Yabai Yatsu",
+      "BokuYaba"
+    ]
+  },
+  "the-detective-is-already-dead": {
+    "name": "The Detective Is Already Dead",
+    "aliases": [
+      "Tantei wa Mou, Shindeiru"
+    ]
+  },
+  "the-devil-is-a-part-timer": {
+    "name": "The Devil Is a Part-Timer!",
+    "aliases": [
+      "Hataraku Maou-sama!"
+    ]
+  },
+  "the-disappearance-of-haruhi-suzumiya": {
+    "name": "The Disappearance of Haruhi Suzumiya",
+    "aliases": [
+      "Suzumiya Haruhi no Shoushitsu"
+    ]
+  },
+  "the-elusive-samurai": {
+    "name": "The Elusive Samurai",
+    "aliases": [
+      "Nige Jouzu no Wakagimi"
+    ]
+  },
+  "the-eminence-in-shadow": {
+    "name": "The Eminence in Shadow",
+    "aliases": [
+      "Kage no Jitsuryokusha ni Naritakute!"
+    ]
+  },
+  "the-exiled-heavy-knight-knows-how-to-game-the-system": {
+    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "aliases": []
+  },
+  "the-familiar-of-zero": {
+    "name": "The Familiar of Zero",
+    "aliases": [
+      "Zero no Tsukaima"
+    ]
+  },
+  "the-first-slam-dunk": {
+    "name": "The First Slam Dunk",
+    "aliases": []
+  },
+  "the-fragrant-flower-blooms-with-dignity": {
+    "name": "The Fragrant Flower Blooms with Dignity",
+    "aliases": [
+      "Kaoru Hana wa Rin to Saku"
+    ]
+  },
+  "the-frontier-lord-begins-with-zero-subjects": {
+    "name": "The Frontier Lord Begins with Zero Subjects",
+    "aliases": []
+  },
+  "the-garden-of-sinners": {
+    "name": "The Garden of Sinners",
+    "aliases": [
+      "Kara no Kyoukai"
+    ]
+  },
+  "the-garden-of-words": {
+    "name": "The Garden of Words",
+    "aliases": [
+      "Kotonoha no Niwa"
+    ]
+  },
   "the-girl-who-leapt-through-time": {
     "name": "The Girl Who Leapt Through Time",
+    "aliases": [
+      "Toki wo Kakeru Shoujo"
+    ]
+  },
+  "the-great-cleric": {
+    "name": "The Great Cleric",
     "aliases": []
   },
-  "the-tatami-time-machine-blues": {
-    "name": "The Tatami Time Machine Blues",
-    "aliases": []
+  "the-helpful-fox-senko-san": {
+    "name": "The Helpful Fox Senko-san",
+    "aliases": [
+      "Sewayaki Kitsune no Senko-san"
+    ]
   },
-  "tsuki-ga-kirei": {
-    "name": "Tsuki ga Kirei",
-    "aliases": []
-  },
-  "the-case-study-of-vanitas": {
-    "name": "The Case Study of Vanitas",
-    "aliases": []
-  },
-  "trinity-blood": {
-    "name": "Trinity Blood",
-    "aliases": []
-  },
-  "the-empire-of-corpses": {
-    "name": "The Empire of Corpses",
-    "aliases": []
-  },
-  "toriko": {
-    "name": "Toriko",
-    "aliases": []
-  },
-  "todays-menu-for-the-emiya-family": {
-    "name": "Today’s Menu for the Emiya Family",
-    "aliases": []
-  },
-  "the-millionaire-detective-balance-unlimited": {
-    "name": "The Millionaire Detective Balance Unlimited",
-    "aliases": []
-  },
-  "the-kindaichi-case-files": {
-    "name": "The Kindaichi Case Files",
-    "aliases": []
-  },
-  "tokyo-mew-mew": {
-    "name": "Tokyo Mew Mew",
+  "the-holy-grail-of-eris": {
+    "name": "The Holy Grail of Eris",
     "aliases": []
   },
   "the-idolmaster": {
     "name": "The Idolmaster",
     "aliases": []
   },
-  "the-garden-of-words": {
-    "name": "The Garden of Words",
+  "the-irregular-at-magic-high-school": {
+    "name": "The Irregular at Magic High School",
+    "aliases": [
+      "Mahouka Koukou no Rettousei"
+    ]
+  },
+  "the-kindaichi-case-files": {
+    "name": "The Kindaichi Case Files",
     "aliases": []
   },
-  "the-place-promised-in-our-early-days": {
-    "name": "The Place Promised in Our Early Days",
+  "the-law-of-ueki": {
+    "name": "The Law of Ueki",
     "aliases": []
   },
-  "the-comic-artist-and-his-assistants": {
-    "name": "The Comic Artist and His Assistants",
+  "the-legend-of-the-legendary-heroes": {
+    "name": "The Legend of the Legendary Heroes",
+    "aliases": []
+  },
+  "the-master-of-ragnarok": {
+    "name": "The Master of Ragnarok",
+    "aliases": []
+  },
+  "the-misfit-of-demon-king-academy": {
+    "name": "The Misfit of Demon King Academy",
+    "aliases": [
+      "Maou Gakuin no Futekigousha"
+    ]
+  },
+  "the-ogre-s-bride": {
+    "name": "The Ogre's Bride",
+    "aliases": []
+  },
+  "the-ones-within": {
+    "name": "The Ones Within",
+    "aliases": []
+  },
+  "the-orbital-children": {
+    "name": "The Orbital Children",
+    "aliases": []
+  },
+  "the-pet-girl-of-sakurasou": {
+    "name": "The Pet Girl of Sakurasou",
+    "aliases": [
+      "Sakurasou no Pet na Kanojo"
+    ]
+  },
+  "the-promised-neverland": {
+    "name": "The Promised Neverland",
+    "aliases": [
+      "Yakusoku no Neverland"
+    ]
+  },
+  "the-quintessential-quintuplets": {
+    "name": "The Quintessential Quintuplets",
+    "aliases": [
+      "Go-Toubun no Hanayome"
+    ]
+  },
+  "the-ramparts-of-ice": {
+    "name": "The Ramparts of Ice",
+    "aliases": [
+      "Koori no Jouheki"
+    ]
+  },
+  "the-red-turtle": {
+    "name": "The Red Turtle",
+    "aliases": []
+  },
+  "the-rising-of-the-shield-hero": {
+    "name": "The Rising of the Shield Hero",
+    "aliases": [
+      "Tate no Yuusha no Nariagari"
+    ]
+  },
+  "the-rose-of-versailles": {
+    "name": "The Rose of Versailles",
+    "aliases": [
+      "Versailles no Bara"
+    ]
+  },
+  "the-secret-world-of-arrietty": {
+    "name": "The Secret World of Arrietty",
+    "aliases": [
+      "Arrietty",
+      "Karigurashi no Arrietty"
+    ]
+  },
+  "the-summer-hikaru-died": {
+    "name": "The Summer Hikaru Died",
+    "aliases": [
+      "Hikaru ga Shinda Natsu"
+    ]
+  },
+  "the-tale-of-the-princess-kaguya": {
+    "name": "The Tale of the Princess Kaguya",
+    "aliases": [
+      "Kaguya-hime no Monogatari"
+    ]
+  },
+  "the-tower-of-druaga": {
+    "name": "The Tower of Druaga",
+    "aliases": []
+  },
+  "the-twelve-kingdoms": {
+    "name": "The Twelve Kingdoms",
+    "aliases": [
+      "Juuni Kokuki"
+    ]
+  },
+  "the-unwanted-undead-adventurer": {
+    "name": "The Unwanted Undead Adventurer",
+    "aliases": []
+  },
+  "the-vision-of-escaflowne": {
+    "name": "The Vision of Escaflowne",
+    "aliases": [
+      "Escaflowne",
+      "Tenkuu no Escaflowne"
+    ]
+  },
+  "the-warrior-princess-and-the-barbaric-king": {
+    "name": "The Warrior Princess and the Barbaric King",
+    "aliases": []
+  },
+  "the-water-magician": {
+    "name": "The Water Magician",
+    "aliases": []
+  },
+  "the-weakest-tamer-began-a-journey-to-pick-up-trash": {
+    "name": "The Weakest Tamer Began a Journey to Pick Up Trash",
+    "aliases": []
+  },
+  "the-wind-rises": {
+    "name": "The Wind Rises",
+    "aliases": [
+      "Kaze Tachinu"
+    ]
+  },
+  "the-world-god-only-knows": {
+    "name": "The World God Only Knows",
+    "aliases": [
+      "Kami nomi zo Shiru Sekai"
+    ]
+  },
+  "the-wrong-way-to-use-healing-magic": {
+    "name": "The Wrong Way to Use Healing Magic",
+    "aliases": []
+  },
+  "this-art-club-has-a-problem": {
+    "name": "This Art Club Has a Problem!",
+    "aliases": []
+  },
+  "this-monster-wants-to-eat-me": {
+    "name": "This Monster Wants to Eat Me",
+    "aliases": []
+  },
+  "those-snow-white-notes": {
+    "name": "Those Snow White Notes",
+    "aliases": [
+      "Mashiro no Oto"
+    ]
+  },
+  "tiger-bunny": {
+    "name": "Tiger & Bunny",
+    "aliases": []
+  },
+  "to-be-hero-x": {
+    "name": "To Be Hero X",
+    "aliases": []
+  },
+  "to-love-ru": {
+    "name": "To Love Ru",
+    "aliases": [
+      "To Love-Ru"
+    ]
+  },
+  "to-your-eternity": {
+    "name": "To Your Eternity",
+    "aliases": [
+      "Fumetsu no Anata e"
+    ]
+  },
+  "tokyo-24th-ward": {
+    "name": "Tokyo 24th Ward",
+    "aliases": []
+  },
+  "tokyo-ghoul": {
+    "name": "Tokyo Ghoul",
+    "aliases": []
+  },
+  "tokyo-godfathers": {
+    "name": "Tokyo Godfathers",
+    "aliases": []
+  },
+  "tokyo-magnitude-8-0": {
+    "name": "Tokyo Magnitude 8.0",
+    "aliases": []
+  },
+  "tokyo-mew-mew": {
+    "name": "Tokyo Mew Mew",
+    "aliases": []
+  },
+  "tokyo-revengers": {
+    "name": "Tokyo Revengers",
+    "aliases": []
+  },
+  "tomb-raider-king": {
+    "name": "Tomb Raider King",
+    "aliases": []
+  },
+  "tomo-chan-is-a-girl": {
+    "name": "Tomo-chan Is a Girl!",
+    "aliases": [
+      "Tomo-chan wa Onnanoko!"
+    ]
+  },
+  "tonikawa-over-the-moon-for-you": {
+    "name": "Tonikawa: Over the Moon for You",
+    "aliases": [
+      "Tonikaku Kawaii"
+    ]
+  },
+  "toradora": {
+    "name": "Toradora! (Anime)",
+    "aliases": []
+  },
+  "toriko": {
+    "name": "Toriko (Anime)",
+    "aliases": []
+  },
+  "tougen-anki": {
+    "name": "Tougen Anki",
+    "aliases": []
+  },
+  "tower-of-god": {
+    "name": "Tower of God",
+    "aliases": [
+      "Kami no Tou"
+    ]
+  },
+  "trapped-in-a-dating-sim": {
+    "name": "Trapped in a Dating Sim",
+    "aliases": []
+  },
+  "tribe-nine": {
+    "name": "Tribe Nine",
+    "aliases": []
+  },
+  "trigun": {
+    "name": "Trigun (Anime)",
+    "aliases": []
+  },
+  "trigun-stampede": {
+    "name": "Trigun Stampede",
+    "aliases": []
+  },
+  "trinity-blood": {
+    "name": "Trinity Blood",
+    "aliases": []
+  },
+  "tsubasa-reservoir-chronicle": {
+    "name": "Tsubasa: Reservoir Chronicle",
+    "aliases": []
+  },
+  "tsugumomo": {
+    "name": "Tsugumomo (Anime)",
+    "aliases": []
+  },
+  "tsuki-ga-kirei": {
+    "name": "Tsuki ga Kirei",
+    "aliases": [
+      "As the Moon, So Beautiful"
+    ]
+  },
+  "tsukimichi-moonlit-fantasy": {
+    "name": "Tsukimichi: Moonlit Fantasy",
+    "aliases": [
+      "Tsuki ga Michibiku Isekai Douchuu"
+    ]
+  },
+  "tsuredure-children": {
+    "name": "Tsuredure Children",
+    "aliases": [
+      "Tsurezure Children"
+    ]
+  },
+  "tweeny-witches": {
+    "name": "Tweeny Witches",
+    "aliases": []
+  },
+  "twin-star-exorcists": {
+    "name": "Twin Star Exorcists",
+    "aliases": [
+      "Sousei no Onmyouji"
+    ]
+  },
+  "two-car": {
+    "name": "Two Car",
+    "aliases": []
+  },
+  "ufo-baby": {
+    "name": "Ufo Baby",
+    "aliases": []
+  },
+  "umamusume-pretty-derby": {
+    "name": "Umamusume: Pretty Derby",
+    "aliases": [
+      "Uma Musume"
+    ]
+  },
+  "umineko-when-they-cry": {
+    "name": "Umineko: When They Cry",
+    "aliases": [
+      "Umineko no Naku Koro ni"
+    ]
+  },
+  "undead-girl-murder-farce": {
+    "name": "Undead Girl Murder Farce",
+    "aliases": []
+  },
+  "undead-unluck": {
+    "name": "Undead Unluck",
+    "aliases": []
+  },
+  "urusei-yatsura": {
+    "name": "Urusei Yatsura",
+    "aliases": []
+  },
+  "uzaki-chan-wants-to-hang-out": {
+    "name": "Uzaki-chan Wants to Hang Out!",
+    "aliases": []
+  },
+  "uzumaki": {
+    "name": "Uzumaki (Anime)",
+    "aliases": []
+  },
+  "valkyrie-drive-mermaid": {
+    "name": "Valkyrie Drive: Mermaid",
+    "aliases": []
+  },
+  "vampire-hunter-d": {
+    "name": "Vampire Hunter D",
+    "aliases": []
+  },
+  "vampire-knight": {
+    "name": "Vampire Knight",
+    "aliases": []
+  },
+  "vandread": {
+    "name": "Vandread (Anime)",
+    "aliases": []
+  },
+  "vertex-force": {
+    "name": "Vertex Force",
     "aliases": []
   },
   "vinland-saga": {
@@ -1209,51 +4833,199 @@
     "name": "Violet Evergarden",
     "aliases": []
   },
-  "vampire-knight": {
-    "name": "Vampire Knight",
-    "aliases": []
-  },
   "violet-evergarden-the-movie": {
-    "name": "Violet Evergarden The Movie",
+    "name": "Violet Evergarden: The Movie",
     "aliases": []
   },
-  "vivy-fluorite-eyes-song": {
-    "name": "Vivy Fluorite Eye’s Song",
+  "viper-s-creed": {
+    "name": "Viper's Creed",
     "aliases": []
   },
-  "vampire-hunter-d": {
-    "name": "Vampire Hunter D",
-    "aliases": []
-  },
-  "vandread": {
-    "name": "VanDread",
-    "aliases": []
-  },
-  "valvrave-the-liberator": {
-    "name": "Valvrave the Liberator",
-    "aliases": []
-  },
-  "venus-wars": {
-    "name": "Venus Wars",
-    "aliases": []
-  },
-  "video-girl-ai": {
-    "name": "Video Girl Ai",
-    "aliases": []
-  },
-  "vampire-princess-miyu": {
-    "name": "Vampire Princess Miyu",
-    "aliases": []
-  },
-  "voices-of-a-distant-star": {
-    "name": "Voices of a Distant Star",
-    "aliases": []
-  },
-  "your-name": {
-    "name": "Your Name",
+  "vivy-fluorite-eye-s-song": {
+    "name": "Vivy: Fluorite Eye's Song",
     "aliases": [
-      "Kimi no Na wa"
+      "Vivy"
     ]
+  },
+  "waccha-primagi": {
+    "name": "Waccha PriMagi!",
+    "aliases": []
+  },
+  "wagnaria": {
+    "name": "Wagnaria!! (Anime)",
+    "aliases": [
+      "Working!!"
+    ]
+  },
+  "waiting-in-the-summer": {
+    "name": "Waiting in the Summer",
+    "aliases": [
+      "Ano Natsu de Matteru"
+    ]
+  },
+  "wandering-son": {
+    "name": "Wandering Son",
+    "aliases": [
+      "Hourou Musuko"
+    ]
+  },
+  "wandering-witch-the-journey-of-elaina": {
+    "name": "Wandering Witch: The Journey of Elaina",
+    "aliases": [
+      "Majo no Tabitabi"
+    ]
+  },
+  "waste-days-with-delinquents": {
+    "name": "Waste Days with Delinquents",
+    "aliases": []
+  },
+  "wave-listen-to-me": {
+    "name": "Wave, Listen to Me!",
+    "aliases": [
+      "Nami yo Kiitekure"
+    ]
+  },
+  "weathering-with-you": {
+    "name": "Weathering with You",
+    "aliases": [
+      "Tenki no Ko"
+    ]
+  },
+  "welcome-to-demon-school-iruma-kun": {
+    "name": "Welcome to Demon School! Iruma-kun",
+    "aliases": [
+      "Mairimashita! Iruma-kun"
+    ]
+  },
+  "welcome-to-japan-ms-elf": {
+    "name": "Welcome to Japan, Ms. Elf!",
+    "aliases": []
+  },
+  "welcome-to-the-n-h-k": {
+    "name": "Welcome to the N.H.K.",
+    "aliases": [
+      "NHK ni Youkoso!"
+    ]
+  },
+  "when-marnie-was-there": {
+    "name": "When Marnie Was There",
+    "aliases": [
+      "Omoide no Marnie"
+    ]
+  },
+  "when-supernatural-battles-became-commonplace": {
+    "name": "When Supernatural Battles Became Commonplace",
+    "aliases": []
+  },
+  "whisper-of-the-heart": {
+    "name": "Whisper of the Heart",
+    "aliases": [
+      "Mimi wo Sumaseba"
+    ]
+  },
+  "white-album-2": {
+    "name": "White Album 2",
+    "aliases": []
+  },
+  "wind-breaker": {
+    "name": "Wind Breaker",
+    "aliases": []
+  },
+  "wise-man-s-grandchild": {
+    "name": "Wise Man's Grandchild",
+    "aliases": [
+      "Kenja no Mago"
+    ]
+  },
+  "wistoria-wand-and-sword": {
+    "name": "Wistoria: Wand and Sword",
+    "aliases": [
+      "Tsue to Tsurugi no Wistoria"
+    ]
+  },
+  "witch-hat-atelier": {
+    "name": "Witch Hat Atelier",
+    "aliases": [
+      "Tongari Boushi no Atelier"
+    ]
+  },
+  "witch-hunter-robin": {
+    "name": "Witch Hunter Robin",
+    "aliases": []
+  },
+  "witch-on-the-holy-night": {
+    "name": "Witch on the Holy Night",
+    "aliases": [
+      "Mahoutsukai no Yoru"
+    ]
+  },
+  "witchblade": {
+    "name": "Witchblade (Anime)",
+    "aliases": []
+  },
+  "wolf-children": {
+    "name": "Wolf Children",
+    "aliases": [
+      "Ookami Kodomo no Ame to Yuki"
+    ]
+  },
+  "wolf-s-rain": {
+    "name": "Wolf's Rain",
+    "aliases": []
+  },
+  "wonder-egg-priority": {
+    "name": "Wonder Egg Priority",
+    "aliases": []
+  },
+  "world-trigger": {
+    "name": "World Trigger",
+    "aliases": []
+  },
+  "world-s-end-harem": {
+    "name": "World's End Harem",
+    "aliases": []
+  },
+  "wotakoi-love-is-hard-for-otaku": {
+    "name": "Wotakoi: Love is Hard for Otaku",
+    "aliases": [
+      "Wotakoi"
+    ]
+  },
+  "x": {
+    "name": "X (Anime)",
+    "aliases": []
+  },
+  "xxxholic": {
+    "name": "xxxHOLiC (Anime)",
+    "aliases": []
+  },
+  "yakitate-japan": {
+    "name": "Yakitate!! Japan",
+    "aliases": []
+  },
+  "yamada-kun-and-the-seven-witches": {
+    "name": "Yamada-kun and the Seven Witches",
+    "aliases": []
+  },
+  "yatterman": {
+    "name": "Yatterman (Anime)",
+    "aliases": []
+  },
+  "yona-of-the-dawn": {
+    "name": "Yona of the Dawn",
+    "aliases": [
+      "Akatsuki no Yona"
+    ]
+  },
+  "you-and-i-are-polar-opposites": {
+    "name": "You and I Are Polar Opposites",
+    "aliases": [
+      "Seihantai na Kimi to Boku"
+    ]
+  },
+  "young-ladies-don-t-play-fighting-games": {
+    "name": "Young Ladies Don't Play Fighting Games",
+    "aliases": []
   },
   "your-lie-in-april": {
     "name": "Your Lie in April",
@@ -1261,54 +5033,66 @@
       "Shigatsu wa Kimi no Uso"
     ]
   },
-  "yu-gi-oh": {
-    "name": "Yu-Gi-Oh!",
-    "aliases": []
+  "your-name": {
+    "name": "Your Name",
+    "aliases": [
+      "Kimi no Na wa"
+    ]
   },
   "yu-yu-hakusho": {
     "name": "Yu Yu Hakusho",
+    "aliases": [
+      "YuYu Hakusho"
+    ]
+  },
+  "yu-gi-oh": {
+    "name": "Yu-Gi-Oh! (Anime)",
+    "aliases": [
+      "Yu-Gi-Oh! Duel Monsters"
+    ]
+  },
+  "yu-gi-oh-5d-s": {
+    "name": "Yu-Gi-Oh! 5D's",
+    "aliases": []
+  },
+  "yu-gi-oh-gx": {
+    "name": "Yu-Gi-Oh! GX",
+    "aliases": []
+  },
+  "yumeiro-patissiere": {
+    "name": "Yumeiro Patissiere",
     "aliases": []
   },
   "yuri-on-ice": {
     "name": "Yuri on Ice",
-    "aliases": []
-  },
-  "yona-of-the-dawn": {
-    "name": "Yona of the Dawn",
-    "aliases": []
-  },
-  "yuru-camp": {
-    "name": "Yuru Camp",
     "aliases": [
-      "Laid Back Camp"
+      "Yuri!!! on Ice"
     ]
   },
-  "yamada-kun-and-the-seven-witches": {
-    "name": "Yamada-kun and the Seven Witches",
+  "zatch-bell": {
+    "name": "Zatch Bell!",
+    "aliases": [
+      "Konjiki no Gash!!"
+    ]
+  },
+  "zenshu": {
+    "name": "Zenshu (Anime)",
     "aliases": []
   },
-  "yakitate-japan": {
-    "name": "Yakitate!! Japan",
+  "zetman": {
+    "name": "Zetman (Anime)",
     "aliases": []
   },
-  "yokohama-kaidashi-kikou": {
-    "name": "Yokohama Kaidashi Kikou",
+  "zipang": {
+    "name": "Zipang (Anime)",
     "aliases": []
   },
-  "whisper-of-the-heart": {
-    "name": "Whisper of the Heart",
-    "aliases": []
-  },
-  "log-horizon": {
-    "name": "Log Horizon",
-    "aliases": []
-  },
-  "lovely-complex": {
-    "name": "Lovely Complex",
+  "zoids-chaotic-century": {
+    "name": "Zoids: Chaotic Century",
     "aliases": []
   },
   "zom-100-bucket-list-of-the-dead": {
-    "name": "Zom 100 Bucket List of the Dead",
+    "name": "Zom 100: Bucket List of the Dead",
     "aliases": [
       "Zom 100"
     ]
@@ -1317,60 +5101,8 @@
     "name": "Zombie Land Saga",
     "aliases": []
   },
-  "zombie-land-saga-revenge": {
-    "name": "Zombie Land Saga Revenge",
-    "aliases": []
-  },
   "zombie-loan": {
-    "name": "Zombie-Loan",
-    "aliases": []
-  },
-  "undead-murder-farce": {
-    "name": "Undead Murder Farce",
-    "aliases": []
-  },
-  "un-go": {
-    "name": "Un-Go",
-    "aliases": []
-  },
-  "legend-of-the-galactic-heroes": {
-    "name": "Legend of the Galactic Heroes",
-    "aliases": []
-  },
-  "wedding-peach": {
-    "name": "Wedding Peach",
-    "aliases": []
-  },
-  "love-live-school-idol-project": {
-    "name": "Love Live! School Idol Project",
-    "aliases": [
-      "Love Live"
-    ]
-  },
-  "wake-up-girls": {
-    "name": "Wake Up Girls!",
-    "aliases": []
-  },
-  "locodol": {
-    "name": "Locodol",
-    "aliases": []
-  },
-  "weathering-with-you": {
-    "name": "Weathering with You",
-    "aliases": [
-      "Tenki no Ko"
-    ]
-  },
-  "5-centimeters-per-second": {
-    "name": "5 Centimeters per Second",
-    "aliases": []
-  },
-  "land-of-the-lustrous": {
-    "name": "Land of the Lustrous",
-    "aliases": []
-  },
-  "look-back": {
-    "name": "Look Back",
+    "name": "Zombie-Loan (Anime)",
     "aliases": []
   }
 }
