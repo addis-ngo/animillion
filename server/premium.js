@@ -6,6 +6,7 @@ const { configured, redis, entitlementKey, purchaseKey } = require('./redis')
 
 const FEATURE = 'anime_krillion_unlimited'
 const PRICE_CENTS = 500
+const LIVE_MODE = process.env.VERCEL_ENV === 'production'
 
 class HttpError extends Error {
   constructor(status, message) {
@@ -52,8 +53,10 @@ async function entitlements(user) {
 }
 
 function stripe() {
-  if (!process.env.STRIPE_SECRET_KEY) throw new HttpError(503, 'Checkout is not configured yet.')
-  return new Stripe(process.env.STRIPE_SECRET_KEY)
+  const key = process.env.STRIPE_SECRET_KEY || ''
+  const expectedPrefix = LIVE_MODE ? /^(sk|rk)_live_/ : /^(sk|rk)_test_/
+  if (!expectedPrefix.test(key)) throw new HttpError(503, 'Checkout is not configured for this environment yet.')
+  return new Stripe(key)
 }
 
 function appUrl() {
@@ -68,11 +71,14 @@ function appUrl() {
 
 async function fulfill(session, expectedUid) {
   const uid = session.client_reference_id
-  if (session.mode !== 'payment' || session.payment_status !== 'paid' ||
+  if (session.mode !== 'payment' || session.livemode !== LIVE_MODE ||
       session.amount_total !== PRICE_CENTS || session.currency !== 'usd' ||
       session.metadata?.feature !== FEATURE || !/^[a-zA-Z0-9_-]{1,128}$/.test(uid || '') ||
       session.metadata?.uid !== uid || (expectedUid && uid !== expectedUid)) {
     throw new HttpError(400, 'This payment cannot be applied to this account.')
+  }
+  if (session.payment_status !== 'paid') {
+    throw new HttpError(409, 'Payment is still awaiting confirmation. Refresh after it completes.')
   }
   requireStorage()
   const purchase = JSON.stringify({

@@ -26,7 +26,8 @@ module.exports = async (req, res) => {
       const base = appUrl()
       const session = await stripe().checkout.sessions.create({
         mode: 'payment',
-        payment_method_types: ['card'],
+        integration_identifier: 'anime-krillion-unlimited-jrxnhfqb',
+        adaptive_pricing: { enabled: false },
         customer_email: user.email,
         client_reference_id: user.uid,
         metadata: { uid: user.uid, feature: FEATURE },

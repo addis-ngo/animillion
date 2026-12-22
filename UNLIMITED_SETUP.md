@@ -17,13 +17,13 @@ Redis stores purchase history and access records without expiration. Keep the co
 
 ## Configure checkout
 
-1. Set `STRIPE_SECRET_KEY` in Vercel as a Secret. Use Stripe test mode for a preview and live mode for production.
-2. In Stripe, create a webhook endpoint at `https://animillion-two.vercel.app/api/stripe-webhook` for `checkout.session.completed` and `checkout.session.async_payment_succeeded`. Save the signing secret as `STRIPE_WEBHOOK_SECRET` in Vercel.
+1. Set `STRIPE_SECRET_KEY` in Vercel as a Secret. Use a restricted Stripe sandbox API key for Preview and a separate live key for Production. The server validates the key's mode, and sandbox purchase and game records use a separate Redis key prefix.
+2. In Stripe, create a sandbox webhook endpoint using the Vercel preview origin followed by `/api/stripe-webhook`, subscribed to `checkout.session.completed` and `checkout.session.async_payment_succeeded`. For a protected preview, use Vercel's [Protection Bypass for Automation](https://vercel.com/docs/deployment-protection/methods-to-bypass-deployment-protection/protection-bypass-automation) in the webhook URL. Save the signing secret as `STRIPE_WEBHOOK_SECRET` in Vercel Preview. When ready to launch, create a separate live webhook endpoint at `https://animillion-two.vercel.app/api/stripe-webhook` and use its signing secret only for Production.
 3. Set `APP_URL` to the public origin, such as `https://animillion-two.vercel.app`. Use the matching preview origin for a preview deployment.
 4. Deploy the feature branch to a preview first. Redeploy after changing environment variables.
 
 Keep credentials in Vercel secrets or an ignored local `.env.local` file. Never commit them. Use separate test and production storage and Stripe credentials where possible.
 
-The price is set on the server. The webhook verifies the Stripe signature and payment details before granting access. For a refund or dispute, remove the `ak:unlimited:v1:{uid}:entitlement` key in Upstash when access should end, replacing `uid` with the Firebase user ID. Keep the braces in the key. The designated owner retains complimentary access.
+The price is set on the server. The webhook verifies the Stripe signature and payment details before granting access. For a refund or dispute, remove the `ak:unlimited:v1:{uid}:entitlement` key in Upstash when access should end, replacing `uid` with the Firebase user ID. For sandbox records the key begins with `ak:unlimited:v1:sandbox:`. Keep the braces in the key. The designated owner retains complimentary access.
 
 For local development, put the same variables in `.env.local` and use `npm run dev`. Stripe needs a reachable webhook endpoint or Stripe CLI forwarding for webhook delivery.

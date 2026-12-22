@@ -19,7 +19,8 @@ async function redis(...command) {
   return data.result
 }
 
-const accountKey = uid => 'ak:unlimited:v1:{' + uid + '}:'
+const prefix = process.env.VERCEL_ENV === 'production' ? 'ak:unlimited:v1:' : 'ak:unlimited:v1:sandbox:'
+const accountKey = uid => prefix + '{' + uid + '}:'
 const entitlementKey = uid => accountKey(uid) + 'entitlement'
 const gameKey = uid => accountKey(uid) + 'game'
 const purchaseKey = (uid, id) => accountKey(uid) + 'purchase:' + id
