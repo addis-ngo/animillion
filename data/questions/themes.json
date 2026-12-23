@@ -14,15 +14,26 @@
       ],
       "rare": [
         "ace-of-diamond",
+        "big-windup",
+        "birdie-wing-golf-girls-story",
+        "captain-tsubasa",
+        "eyeshield-21",
         "ping-pong-the-animation",
+        "prince-of-tennis",
         "sk8-the-infinity",
         "slam-dunk",
+        "umamusume-pretty-derby",
         "yuri-on-ice"
       ],
       "mythic": [
         "aoashi",
+        "bamboo-blade",
         "chihayafuru",
+        "cross-game",
         "free",
+        "hanebado",
+        "harukana-receive",
+        "ring-ni-kakero",
         "run-with-the-wind"
       ],
       "legendary": [
@@ -45,13 +56,23 @@
       ],
       "rare": [
         "blue-giant",
+        "girls-band-cry",
         "nana",
-        "sound-euphonium"
+        "show-by-rock",
+        "sound-euphonium",
+        "tari-tari",
+        "white-album-2"
       ],
       "mythic": [
         "carole-tuesday",
+        "d4dj-first-mix",
+        "gravitation",
         "kids-on-the-slope",
-        "nodame-cantabile"
+        "macross-frontier",
+        "nodame-cantabile",
+        "rock-is-a-lady-s-modesty",
+        "senki-zesshou-symphogear",
+        "those-snow-white-notes"
       ],
       "legendary": [
         "beck-mongolian-chop-squad"
@@ -111,16 +132,28 @@
         "konosuba"
       ],
       "rare": [
+        "arifureta-from-commonplace-to-world-s-strongest",
         "grimgar-of-fantasy-and-ash",
         "mushoku-tensei-jobless-reincarnation",
         "no-game-no-life",
-        "overlord"
+        "overlord",
+        "the-devil-is-a-part-timer",
+        "the-familiar-of-zero"
       ],
       "mythic": [
+        "cautious-hero",
+        "gate",
         "log-horizon",
+        "outbreak-company",
+        "problem-children-are-coming-from-another-world",
+        "quality-assurance-in-another-world",
         "saga-of-tanya-the-evil",
+        "so-im-a-spider-so-what",
+        "suicide-squad-isekai",
         "the-rising-of-the-shield-hero",
-        "the-vision-of-escaflowne"
+        "the-vision-of-escaflowne",
+        "trapped-in-a-dating-sim",
+        "tsukimichi-moonlit-fantasy"
       ],
       "legendary": [
         "the-twelve-kingdoms"
@@ -141,15 +174,27 @@
         "darling-in-the-franxx"
       ],
       "rare": [
+        "86-eighty-six",
+        "aldnoah-zero",
         "eureka-seven",
+        "gunbuster",
         "gurren-lagann",
         "mobile-suit-gundam-wing",
-        "the-big-o"
+        "the-big-o",
+        "zoids-chaotic-century"
       ],
       "mythic": [
+        "aquarion",
+        "armored-trooper-votoms",
+        "bokurano",
+        "cross-ange",
         "full-metal-panic",
+        "genesis-of-aquarion",
+        "gravion",
         "mobile-suit-gundam-seed",
-        "rahxephon"
+        "rahxephon",
+        "star-driver",
+        "valvrave-the-liberator"
       ],
       "legendary": [
         "patlabor"
@@ -170,15 +215,25 @@
         "higurashi-when-they-cry"
       ],
       "rare": [
+        "7th-time-loop",
         "orange",
         "re-zero-starting-life-in-another-world",
+        "steins-gate-0",
+        "the-disappearance-of-haruhi-suzumiya",
         "the-girl-who-leapt-through-time",
         "your-name"
       ],
       "mythic": [
+        "dragon-ball-super",
+        "dragon-ball-z",
+        "link-click",
+        "noein",
         "puella-magi-madoka-magica",
+        "punch-line",
         "sakurada-reset",
-        "summer-time-rendering"
+        "summer-time-rendering",
+        "tsubasa-reservoir-chronicle",
+        "zipang"
       ],
       "legendary": [
         "the-tatami-time-machine-blues"
@@ -200,14 +255,30 @@
       ],
       "rare": [
         "a-sign-of-affection",
+        "bloom-into-you",
+        "blue-box",
         "my-dress-up-darling",
         "my-happy-marriage",
+        "rent-a-girlfriend",
+        "the-dangers-in-my-heart",
+        "the-quintessential-quintuplets",
+        "tonikawa-over-the-moon-for-you",
+        "wotakoi-love-is-hard-for-otaku",
         "your-lie-in-april"
       ],
       "mythic": [
+        "a-condition-called-love",
+        "a-lull-in-the-sea",
+        "alya-sometimes-hides-her-feelings-in-russian",
+        "boarding-school-juliet",
         "clannad",
+        "more-than-a-married-couple-but-not-lovers",
         "my-love-story",
-        "tsuki-ga-kirei"
+        "sasaki-and-miyano",
+        "the-fragrant-flower-blooms-with-dignity",
+        "tsuki-ga-kirei",
+        "tsuredure-children",
+        "white-album-2"
       ],
       "legendary": [
         "lovely-complex"
@@ -229,13 +300,22 @@
       ],
       "rare": [
         "blood",
+        "castlevania-nocturne",
+        "devils-line",
         "jojo-s-bizarre-adventure",
+        "rosario-vampire",
         "seraph-of-the-end",
+        "strike-the-blood",
         "the-case-study-of-vanitas"
       ],
       "mythic": [
+        "actually-i-am",
+        "blood-the-last-vampire",
+        "dance-in-the-vampire-bund",
+        "diabolik-lovers",
         "hellsing-ultimate",
         "shiki",
+        "vampire-hunter-d",
         "vampire-princess-miyu"
       ],
       "legendary": [
@@ -262,6 +342,8 @@
         "zombie-land-saga-revenge"
       ],
       "mythic": [
+        "corpse-princess",
+        "sankarea",
         "sankarea-undying-love",
         "space-dandy",
         "the-empire-of-corpses"
@@ -286,10 +368,15 @@
       ],
       "rare": [
         "antique-bakery",
+        "ben-to",
+        "silver-spoon",
         "sweetness-and-lightning",
         "toriko"
       ],
       "mythic": [
+        "bartender",
+        "bartender-glass-of-god",
+        "dagashi-kashi",
         "isekai-izakaya-japanese-food-from-another-world",
         "yakitate-japan",
         "yumeiro-patissiere"
@@ -313,13 +400,24 @@
         "id-invaded"
       ],
       "rare": [
+        "ace-attorney",
         "beautiful-bones-sakurakos-investigation",
         "moriarty-the-patriot",
+        "pluto",
         "psycho-pass",
+        "ron-kamonohashi-s-forbidden-deductions",
+        "the-apothecary-diaries",
+        "the-detective-is-already-dead",
         "the-millionaire-detective-balance-unlimited"
       ],
       "mythic": [
+        "ameku-m-d-doctor-detective",
+        "city-hunter",
+        "cuticle-detective-inaba",
+        "ghost-hunt",
         "gosick",
+        "shoshimin-how-to-become-ordinary",
+        "spiral-the-bonds-of-reasoning",
         "the-kindaichi-case-files",
         "undead-murder-farce"
       ],
@@ -342,14 +440,33 @@
         "mobile-suit-gundam"
       ],
       "rare": [
+        "cyberpunk-edgerunners",
+        "dr-stone",
+        "dragon-ball-gt",
+        "dragon-ball-super",
+        "edens-zero",
+        "gintama",
         "knights-of-sidonia",
         "outlaw-star",
-        "space-dandy"
+        "pokemon",
+        "space-dandy",
+        "space-patrol-luluco",
+        "trigun"
       ],
       "mythic": [
+        "banner-of-the-stars",
+        "bodacious-space-pirates",
+        "captain-harlock",
+        "crest-of-the-stars",
+        "galaxy-express-999",
+        "gunbuster",
         "legend-of-the-galactic-heroes",
+        "macross-frontier",
         "space-battleship-yamato",
-        "space-brothers"
+        "space-brothers",
+        "stellvia",
+        "the-orbital-children",
+        "vandread"
       ],
       "legendary": [
         "planetes"
@@ -370,13 +487,18 @@
         "pretty-cure"
       ],
       "rare": [
+        "fate-kaleid-liner-prisma-illya",
+        "flip-flappers",
         "magical-girl-lyrical-nanoha",
+        "senki-zesshou-symphogear",
         "shugo-chara",
         "tokyo-mew-mew"
       ],
       "mythic": [
+        "magical-girl-raising-project",
         "princess-tutu",
         "puella-magi-madoka-magica-rebellion",
+        "tweeny-witches",
         "wedding-peach"
       ],
       "legendary": [
@@ -399,13 +521,20 @@
       ],
       "rare": [
         "basilisk",
+        "brave-10",
+        "flame-of-recca",
+        "gintama",
         "ninja-scroll",
-        "one-piece"
+        "one-piece",
+        "the-elusive-samurai"
       ],
       "mythic": [
         "nabari-no-ou",
         "ninja-kamui",
-        "ninja-nonsense"
+        "ninja-nonsense",
+        "nura-rise-of-the-yokai-clan",
+        "sengoku-basara",
+        "yaiba-samurai-legend"
       ],
       "legendary": [
         "ninja-hattori-kun"
@@ -418,7 +547,7 @@
     "prompt": "Name an anime featuring samurai.",
     "answers": {
       "common": [
-        "gin-tama",
+        "gintama",
         "samurai-champloo"
       ],
       "uncommon": [
@@ -427,15 +556,22 @@
       ],
       "rare": [
         "blade-of-the-immortal",
+        "golden-kamuy",
         "rurouni-kenshin",
         "samurai-deeper-kyo",
-        "sword-of-the-stranger"
+        "sword-of-the-stranger",
+        "yaiba-samurai-legend"
       ],
       "mythic": [
         "dororo",
+        "drifters",
         "hakuoki",
+        "peace-maker-kurogane",
         "samurai-7",
-        "shigurui"
+        "sengoku-basara",
+        "shigurui",
+        "shinsengumi-peacemaker",
+        "the-elusive-samurai"
       ],
       "legendary": [
         "house-of-five-leaves"
@@ -457,11 +593,17 @@
       ],
       "rare": [
         "akb0048",
+        "pretty-rhythm",
+        "pripara",
         "the-idolmaster",
         "zombie-land-saga"
       ],
       "mythic": [
+        "d4dj-first-mix",
         "locodol",
+        "senki-zesshou-symphogear",
+        "show-by-rock",
+        "waccha-primagi",
         "wake-up-girls",
         "zombie-land-saga-revenge"
       ],
@@ -485,16 +627,23 @@
       ],
       "rare": [
         "asobi-asobase",
+        "blue-box",
+        "blue-period",
         "hyouka",
         "love-chunibyo-other-delusions",
         "ouran-high-school-host-club",
+        "sket-dance",
         "sound-euphonium"
       ],
       "mythic": [
+        "asteroid-in-love",
+        "bamboo-blade",
         "chihayafuru",
         "diary-of-our-days-at-the-breakwater",
         "haruhi-suzumiya",
-        "keep-your-hands-off-eizouken"
+        "hidamari-sketch",
+        "keep-your-hands-off-eizouken",
+        "this-art-club-has-a-problem"
       ],
       "legendary": [
         "laid-back-camp"
@@ -543,11 +692,17 @@
       ],
       "rare": [
         "aggretsuko",
+        "dorohedoro",
         "inuyasha",
-        "overlord"
+        "overlord",
+        "to-your-eternity"
       ],
       "mythic": [
+        "bananya",
+        "beheneko",
+        "butareba-the-story-of-a-man-turned-into-a-pig",
         "land-of-the-lustrous",
+        "reborn-as-a-vending-machine-i-now-wander-the-dungeon",
         "so-im-a-spider-so-what",
         "wolf-s-rain"
       ],
@@ -572,9 +727,11 @@
       "rare": [
         "comic-girls",
         "monthly-girls-nozaki-kun",
-        "shirobako"
+        "shirobako",
+        "zenshu"
       ],
       "mythic": [
+        "genshiken",
         "otaku-no-video",
         "the-comic-artist-and-his-assistants"
       ],
