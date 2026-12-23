@@ -62687,7 +62687,12 @@
         },
         {
           "name": "Kimihiko Kimizuka",
-          "aliases": [],
+          "aliases": [
+            "Kimi",
+            "Kimmie",
+            "Kimmy",
+            "Sidekick"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -62697,12 +62702,16 @@
         },
         {
           "name": "Charlotte Arisaka Anderson",
-          "aliases": [],
+          "aliases": [
+            "Char"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Hel",
-          "aliases": [],
+          "aliases": [
+            "Hell"
+          ],
           "rarity": "mythic"
         },
         {
@@ -113744,7 +113753,12 @@
         },
         {
           "name": "Kimihiko Kimizuka",
-          "aliases": [],
+          "aliases": [
+            "Kimi",
+            "Kimmie",
+            "Kimmy",
+            "Sidekick"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -113759,7 +113773,9 @@
         },
         {
           "name": "Charlotte Arisaka Anderson",
-          "aliases": [],
+          "aliases": [
+            "Char"
+          ],
           "rarity": "rare"
         },
         {
@@ -113774,7 +113790,9 @@
         },
         {
           "name": "Hel",
-          "aliases": [],
+          "aliases": [
+            "Hell"
+          ],
           "rarity": "mythic"
         },
         {
@@ -160661,7 +160679,12 @@
         },
         {
           "name": "Kimihiko Kimizuka",
-          "aliases": [],
+          "aliases": [
+            "Kimi",
+            "Kimmie",
+            "Kimmy",
+            "Sidekick"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -161529,7 +161552,9 @@
         },
         {
           "name": "Charlotte Arisaka Anderson",
-          "aliases": [],
+          "aliases": [
+            "Char"
+          ],
           "rarity": "rare"
         },
         {
@@ -162374,7 +162399,9 @@
         },
         {
           "name": "Hel",
-          "aliases": [],
+          "aliases": [
+            "Hell"
+          ],
           "rarity": "mythic"
         },
         {
@@ -226007,7 +226034,12 @@
         },
         {
           "name": "Kimihiko Kimizuka",
-          "aliases": [],
+          "aliases": [
+            "Kimi",
+            "Kimmie",
+            "Kimmy",
+            "Sidekick"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -227327,7 +227359,9 @@
         },
         {
           "name": "Charlotte Arisaka Anderson",
-          "aliases": [],
+          "aliases": [
+            "Char"
+          ],
           "rarity": "rare"
         },
         {
@@ -228448,7 +228482,9 @@
         },
         {
           "name": "Hel",
-          "aliases": [],
+          "aliases": [
+            "Hell"
+          ],
           "rarity": "mythic"
         },
         {
@@ -254850,7 +254886,11 @@
         },
         {
           "name": "Jujutsu Kaisen 0",
-          "aliases": [],
+          "aliases": [
+            "JJK 0",
+            "JJK Zero",
+            "Jujutsu Kaisen Zero"
+          ],
           "rarity": "mythic"
         },
         {
@@ -263859,7 +263899,9 @@
         },
         {
           "name": "Charlotte Arisaka Anderson",
-          "aliases": [],
+          "aliases": [
+            "Char"
+          ],
           "rarity": "rare"
         },
         {
@@ -274851,7 +274893,9 @@
         },
         {
           "name": "Hel",
-          "aliases": [],
+          "aliases": [
+            "Hell"
+          ],
           "rarity": "rare"
         },
         {
@@ -280933,7 +280977,11 @@
         },
         {
           "name": "Kimihiko Kimizuka",
-          "aliases": [],
+          "aliases": [
+            "Kimmie",
+            "Kimmy",
+            "Sidekick"
+          ],
           "rarity": "rare"
         },
         {
@@ -281452,7 +281500,6 @@
         {
           "name": "Kimi Nishino",
           "aliases": [
-            "Kimi",
             "Nishino",
             "Nishino Kimi"
           ],
@@ -314811,6 +314858,21 @@
           "rarity": "common"
         },
         {
+          "name": "My Dress-Up Darling",
+          "aliases": [
+            "Sono Bisque Doll wa Koi wo Suru"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Alya Sometimes Hides Her Feelings in Russian",
+          "aliases": [
+            "Alya",
+            "Roshidere"
+          ],
+          "rarity": "uncommon"
+        },
+        {
           "name": "Fruits Basket",
           "aliases": [],
           "rarity": "uncommon"
@@ -314818,7 +314880,8 @@
         {
           "name": "Kaguya-sama: Love Is War",
           "aliases": [
-            "Kaguya-sama"
+            "Kaguya-sama",
+            "Love is War"
           ],
           "rarity": "uncommon"
         },
@@ -314827,6 +314890,13 @@
           "aliases": [
             "Bunny Girl Senpai",
             "Seishun Buta Yarou"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "The Fragrant Flower Blooms with Dignity",
+          "aliases": [
+            "Kaoru Hana wa Rin to Saku"
           ],
           "rarity": "uncommon"
         },
@@ -314878,16 +314948,14 @@
           "rarity": "rare"
         },
         {
-          "name": "Kamisama Kiss",
-          "aliases": [
-            "Kamisama Hajimemashita"
-          ],
+          "name": "High School DxD",
+          "aliases": [],
           "rarity": "rare"
         },
         {
-          "name": "My Dress-Up Darling",
+          "name": "Kamisama Kiss",
           "aliases": [
-            "Sono Bisque Doll wa Koi wo Suru"
+            "Kamisama Hajimemashita"
           ],
           "rarity": "rare"
         },
@@ -314964,13 +315032,6 @@
           "rarity": "mythic"
         },
         {
-          "name": "Alya Sometimes Hides Her Feelings in Russian",
-          "aliases": [
-            "Roshidere"
-          ],
-          "rarity": "mythic"
-        },
-        {
           "name": "Boarding School Juliet",
           "aliases": [
             "Kishuku Gakkou no Juliet"
@@ -314991,6 +315052,13 @@
           "name": "Maid Sama!",
           "aliases": [
             "Kaichou wa Maid-sama!"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Marriagetoxin (Anime)",
+          "aliases": [
+            "Marriage Toxin"
           ],
           "rarity": "mythic"
         },
@@ -315016,6 +315084,18 @@
           "rarity": "mythic"
         },
         {
+          "name": "My Teen Romantic Comedy SNAFU",
+          "aliases": [
+            "Oregairu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nisekoi (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Pseudo Harem",
           "aliases": [
             "Giji Harem"
@@ -315035,9 +315115,9 @@
           "rarity": "mythic"
         },
         {
-          "name": "The Fragrant Flower Blooms with Dignity",
+          "name": "The Shiunji Family Children",
           "aliases": [
-            "Kaoru Hana wa Rin to Saku"
+            "Shiunji-ke no Kodomotachi"
           ],
           "rarity": "mythic"
         },
@@ -315115,7 +315195,9 @@
           "name": "JoJo's Bizarre Adventure",
           "aliases": [
             "JJBA",
-            "JoJo no Kimyou na Bouken"
+            "JoJo no Kimyou na Bouken",
+            "Jojo",
+            "Jojos"
           ],
           "rarity": "rare"
         },
@@ -316156,6 +316238,14 @@
           "rarity": "mythic"
         },
         {
+          "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+          "aliases": [
+            "Bunny Girl Senpai",
+            "Seishun Buta Yarou"
+          ],
+          "rarity": "mythic"
+        },
+        {
           "name": "Senki Zesshou Symphogear",
           "aliases": [
             "Symphogear"
@@ -316165,6 +316255,13 @@
         {
           "name": "Show by Rock!!",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Detective Is Already Dead",
+          "aliases": [
+            "Tantei wa Mou, Shindeiru"
+          ],
           "rarity": "mythic"
         },
         {
@@ -316219,7 +316316,8 @@
         {
           "name": "Kaguya-sama: Love Is War",
           "aliases": [
-            "Kaguya-sama"
+            "Kaguya-sama",
+            "Love is War"
           ],
           "rarity": "uncommon"
         },
@@ -316349,6 +316447,13 @@
         {
           "name": "This Art Club Has a Problem!",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tune In to the Midnight Heart",
+          "aliases": [
+            "Mayonaka Heart Tune"
+          ],
           "rarity": "mythic"
         },
         {
@@ -321267,7 +321372,9 @@
           "name": "JoJo's Bizarre Adventure",
           "aliases": [
             "JJBA",
-            "JoJo no Kimyou na Bouken"
+            "JoJo no Kimyou na Bouken",
+            "Jojo",
+            "Jojos"
           ],
           "rarity": "rare"
         },
@@ -322402,7 +322509,11 @@
         },
         {
           "name": "Jujutsu Kaisen 0",
-          "aliases": [],
+          "aliases": [
+            "JJK 0",
+            "JJK Zero",
+            "Jujutsu Kaisen Zero"
+          ],
           "rarity": "rare"
         },
         {
@@ -324105,7 +324216,11 @@
         },
         {
           "name": "Jujutsu Kaisen 0",
-          "aliases": [],
+          "aliases": [
+            "JJK 0",
+            "JJK Zero",
+            "Jujutsu Kaisen Zero"
+          ],
           "rarity": "rare"
         },
         {
@@ -324738,7 +324853,11 @@
         },
         {
           "name": "Jujutsu Kaisen 0",
-          "aliases": [],
+          "aliases": [
+            "JJK 0",
+            "JJK Zero",
+            "Jujutsu Kaisen Zero"
+          ],
           "rarity": "mythic"
         },
         {
@@ -324778,7 +324897,9 @@
           "name": "JoJo's Bizarre Adventure",
           "aliases": [
             "JJBA",
-            "JoJo no Kimyou na Bouken"
+            "JoJo no Kimyou na Bouken",
+            "Jojo",
+            "Jojos"
           ],
           "rarity": "common"
         },
