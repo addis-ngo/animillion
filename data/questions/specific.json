@@ -1202,11 +1202,13 @@
       "rare": [
         "ghost-hunt",
         "mononoke",
-        "summer-time-rendering"
+        "summer-time-rendering",
+        "rascal-does-not-dream-of-bunny-girl-senpai"
       ],
       "mythic": [
         "dusk-maiden-of-amnesia",
-        "undead-murder-farce"
+        "undead-murder-farce",
+        "orange"
       ],
       "legendary": [
         "the-garden-of-sinners"
@@ -1220,19 +1222,32 @@
     "answers": {
       "common": [
         "spy-x-family",
-        "assassination-classroom"
+        "assassination-classroom",
+        "hunter-x-hunter"
       ],
       "uncommon": [
         "akame-ga-kill",
-        "black-lagoon"
+        "black-lagoon",
+        "gintama"
       ],
       "rare": [
-        "sakamoto-days"
+        "sakamoto-days",
+        "jujutsu-kaisen"
       ],
       "mythic": [
         "91-days",
         "phantom-requiem-for-the-phantom",
-        "the-eminence-in-shadow"
+        "the-eminence-in-shadow",
+        "the-detective-is-already-dead",
+        "lycoris-recoil",
+        "fate-apocrypha",
+        "fate-grand-order-absolute-demonic-front-babylonia",
+        "fate-kaleid-liner-prisma-illya",
+        "fate-stay-night",
+        "fate-stay-night-heaven-s-feel",
+        "fate-stay-night-unlimited-blade-works",
+        "fate-strange-fake",
+        "fate-zero"
       ],
       "legendary": [
         "the-fable"
@@ -1250,7 +1265,10 @@
       ],
       "uncommon": [
         "the-devil-is-a-part-timer",
-        "the-misfit-of-demon-king-academy"
+        "the-misfit-of-demon-king-academy",
+        "demon-slayer-infinity-castle",
+        "demon-slayer-kimetsu-no-yaiba",
+        "demon-slayer-mugen-train"
       ],
       "rare": [
         "demon-lord-retry",
@@ -1332,11 +1350,13 @@
       ],
       "uncommon": [
         "nura-rise-of-the-yokai-clan",
-        "dororo"
+        "dororo",
+        "dan-da-dan"
       ],
       "rare": [
         "hell-teacher-nube",
-        "xxxholic"
+        "xxxholic",
+        "mob-psycho-100"
       ],
       "mythic": [
         "kamisama-kiss",
