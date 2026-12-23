@@ -4,6 +4,7 @@ import { gradient, panorama } from '../lib/panorama';
 
 export interface WorldCanvasHandle {
   say: (text: string, color?: string, ms?: number) => void;
+  fadeBubble: () => void;
   hideBubble: () => void;
   spawnGain: (points: number, tier: string) => void;
 }
@@ -158,6 +159,21 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         } else {
           bubbleTimerRef.current = null;
         }
+      },
+      fadeBubble() {
+        const el = bubbleRef.current;
+        if (!el || el.hidden || el.classList.contains('fade')) return;
+        if (bubbleTimerRef.current?.timer) clearTimeout(bubbleTimerRef.current.timer);
+        if (bubbleTimerRef.current?.hideTimer) clearTimeout(bubbleTimerRef.current.hideTimer);
+        el.classList.remove('pop');
+        el.classList.add('fade');
+        const hideTimer = window.setTimeout(() => {
+          el.hidden = true;
+          el.className = '';
+          el.style.removeProperty('--bub-bg');
+          bubbleTimerRef.current = null;
+        }, 260);
+        bubbleTimerRef.current = { hideTimer };
       },
       hideBubble() {
         const el = bubbleRef.current;

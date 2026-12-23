@@ -171,6 +171,7 @@ export function App() {
       showResults(s);
       return;
     }
+    worldRef.current?.fadeBubble();
     setMode('rest');
     setReady(true);
   }, [showResults]);
@@ -215,23 +216,26 @@ export function App() {
 
         if (delta && !s.deadline) {
           const last = s.rows[s.rows.length - 1];
+          const shouldRun = Boolean(last?.points && !matchMedia('(prefers-reduced-motion: reduce)').matches);
+          const plan = shouldRun ? g.travelPlan(runnerRef.current, s.total - last.points, s.total) : null;
           if (last?.name && last.points) {
             setJustTimedOut(false);
             const col = RARITY_PALETTE[g.tiers.indexOf(last.tier)] || '#fffef4';
-            worldRef.current?.say(`${last.name}!`, col, 0);
+            const bubbleMs = plan ? Math.max(1200, (plan.duration ?? plan.len) - 60) : 1500;
+            worldRef.current?.say(`${last.name}!`, col, bubbleMs);
             worldRef.current?.spawnGain(last.points, last.tier);
           } else if (last?.name === "Time's Up") {
             setJustTimedOut(true);
-            worldRef.current?.say("Time's Up!", '#ff6591', 0);
+            worldRef.current?.hideBubble();
           } else {
             setJustTimedOut(false);
             worldRef.current?.hideBubble();
           }
-          if (last?.points && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          if (plan) {
             setMode('run');
             setReady(true);
             motionRef.current = {
-              ...g.travelPlan(runnerRef.current, s.total - last.points, s.total),
+              ...plan,
               started: performance.now(),
             };
             beep(700);
@@ -452,6 +456,7 @@ export function App() {
   };
 
   const rows = gameState?.rows || [];
+  const lastRow = rows.length ? rows[rows.length - 1] : null;
   const done = mode === 'end';
   const current = Math.min(7, rows.length + (gameState?.deadline || mode === 'home' ? 1 : 0));
   const locked = Boolean(gameState?.deadline) || mode === 'run';
@@ -607,7 +612,13 @@ export function App() {
               </>
             ) : mode === 'rest' ? (
               <>
-                {justTimedOut && <p className="timeout-msg">Time&apos;s Up</p>}
+                {lastRow && (
+                  <div id="result-card">
+                    <div className="res-answer">
+                      {lastRow.points > 0 ? <>&ldquo;{lastRow.name}&rdquo;</> : lastRow.name}
+                    </div>
+                  </div>
+                )}
                 <button
                   className="primary wide"
                   onClick={() => {
