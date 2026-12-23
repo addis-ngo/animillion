@@ -15,7 +15,7 @@
     "name": "Aruru",
     "aliases": []
   },
-  "asta": {
+  "black-clover-asta": {
     "name": "Asta",
     "aliases": []
   },
@@ -139,7 +139,7 @@
     "name": "Finesse Calmreich",
     "aliases": []
   },
-  "finral-roulacase": {
+  "black-clover-finral-roulacase": {
     "name": "Finral Roulacase",
     "aliases": [
       "Finral",
@@ -199,7 +199,7 @@
     "name": "Goht",
     "aliases": []
   },
-  "gordon-agrippa": {
+  "black-clover-gordon-agrippa": {
     "name": "Gordon Agrippa",
     "aliases": [
       "Agrippa",
@@ -255,7 +255,7 @@
     "name": "Jonna Agrippa",
     "aliases": []
   },
-  "julius-novachrono": {
+  "black-clover-julius-novachrono": {
     "name": "Julius Novachrono",
     "aliases": [
       "Julius",
@@ -351,7 +351,7 @@
     "name": "Luck Voltia",
     "aliases": []
   },
-  "magna-swing": {
+  "black-clover-magna-swing": {
     "name": "Magna Swing",
     "aliases": [
       "Magna",
@@ -399,7 +399,7 @@
     "name": "Millie Maxwell",
     "aliases": []
   },
-  "mimosa-vermillion": {
+  "black-clover-mimosa-vermillion": {
     "name": "Mimosa Vermillion",
     "aliases": [
       "Mimosa",
@@ -443,7 +443,7 @@
     "name": "Nils Ragus",
     "aliases": []
   },
-  "noelle-silva": {
+  "black-clover-noelle-silva": {
     "name": "Noelle Silva",
     "aliases": [
       "Noelle",
@@ -547,7 +547,7 @@
     "name": "Samantha Kravitz",
     "aliases": []
   },
-  "sekke-bronzazza": {
+  "black-clover-sekke-bronzazza": {
     "name": "Sekke Bronzazza",
     "aliases": [
       "Bronzazza",
@@ -631,7 +631,7 @@
     "name": "Yagos",
     "aliases": []
   },
-  "yami-sukehiro": {
+  "black-clover-yami-sukehiro": {
     "name": "Yami Sukehiro",
     "aliases": [
       "Sukehiro",
@@ -639,7 +639,7 @@
       "Yami"
     ]
   },
-  "yuno": {
+  "black-clover-yuno": {
     "name": "Yuno",
     "aliases": []
   },

@@ -99,7 +99,7 @@
     "name": "Binolt",
     "aliases": []
   },
-  "biscuit-krueger": {
+  "hunter-x-hunter-biscuit-krueger": {
     "name": "Biscuit Krueger",
     "aliases": [
       "Biscuit",
@@ -120,7 +120,7 @@
     "name": "Boki",
     "aliases": []
   },
-  "bonolenov-ndongo": {
+  "hunter-x-hunter-bonolenov-ndongo": {
     "name": "Bonolenov Ndongo",
     "aliases": [
       "Bonolenov",
@@ -188,7 +188,7 @@
     "name": "Chimera Ant Queen",
     "aliases": []
   },
-  "chrollo-lucilfer": {
+  "hunter-x-hunter-chrollo-lucilfer": {
     "name": "Chrollo Lucilfer",
     "aliases": [
       "Chrollo",
@@ -232,7 +232,7 @@
     "name": "Eliza",
     "aliases": []
   },
-  "feitan-portor": {
+  "hunter-x-hunter-feitan-portor": {
     "name": "Feitan Portor",
     "aliases": [
       "Feitan",
@@ -244,17 +244,14 @@
     "name": "Flutter",
     "aliases": []
   },
-  "franklin-bordeau": {
+  "hunter-x-hunter-franklin-bordeau": {
     "name": "Franklin Bordeau",
     "aliases": [
       "Bordeau",
       "Bordeau Franklin",
-      "Franklin"
+      "Franklin",
+      "Franklin Bordeaux"
     ]
-  },
-  "hunter-x-hunter-franklin-bordeaux": {
-    "name": "Franklin Bordeaux",
-    "aliases": []
   },
   "hunter-x-hunter-frog": {
     "name": "Frog",
@@ -296,7 +293,7 @@
     "name": "Ginta",
     "aliases": []
   },
-  "gon-freecss": {
+  "hunter-x-hunter-gon-freecss": {
     "name": "Gon Freecss",
     "aliases": [
       "Freecss",
@@ -340,7 +337,7 @@
     "name": "Hishita",
     "aliases": []
   },
-  "hisoka-morow": {
+  "hunter-x-hunter-hisoka-morow": {
     "name": "Hisoka Morow",
     "aliases": [
       "Hisoka",
@@ -360,7 +357,7 @@
     "name": "Imori",
     "aliases": []
   },
-  "isaac-netero": {
+  "hunter-x-hunter-isaac-netero": {
     "name": "Isaac Netero",
     "aliases": [
       "Isaac",
@@ -388,7 +385,7 @@
     "name": "Johness",
     "aliases": []
   },
-  "kalluto-zoldyck": {
+  "hunter-x-hunter-kalluto-zoldyck": {
     "name": "Kalluto Zoldyck",
     "aliases": [
       "Kalluto",
@@ -423,7 +420,7 @@
     "name": "Kikyo Zoldyck",
     "aliases": []
   },
-  "killua-zoldyck": {
+  "hunter-x-hunter-killua-zoldyck": {
     "name": "Killua Zoldyck",
     "aliases": [
       "Killua",
@@ -458,7 +455,7 @@
     "name": "Komugi",
     "aliases": []
   },
-  "kortopi": {
+  "hunter-x-hunter-kortopi": {
     "name": "Kortopi",
     "aliases": []
   },
@@ -466,7 +463,7 @@
     "name": "Kozufutoro",
     "aliases": []
   },
-  "kurapika": {
+  "hunter-x-hunter-kurapika": {
     "name": "Kurapika",
     "aliases": []
   },
@@ -490,7 +487,7 @@
     "name": "Leorio Paladiknight",
     "aliases": []
   },
-  "leorio-paradinight": {
+  "hunter-x-hunter-leorio-paradinight": {
     "name": "Leorio Paradinight",
     "aliases": [
       "Leorio",
@@ -526,16 +523,13 @@
     "name": "Loupe Highland",
     "aliases": []
   },
-  "hunter-x-hunter-machi-komachine": {
-    "name": "Machi Komachine",
-    "aliases": []
-  },
-  "machi-komacine": {
+  "hunter-x-hunter-machi-komacine": {
     "name": "Machi Komacine",
     "aliases": [
       "Komacine",
       "Komacine Machi",
-      "Machi"
+      "Machi",
+      "Machi Komachine"
     ]
   },
   "hunter-x-hunter-maha-zoldyck": {
@@ -558,7 +552,7 @@
     "name": "Meleoron",
     "aliases": []
   },
-  "melody": {
+  "hunter-x-hunter-melody": {
     "name": "Melody",
     "aliases": [
       "Senritsu"
@@ -572,7 +566,7 @@
     "name": "Menthuthuyoupi",
     "aliases": []
   },
-  "meruem": {
+  "hunter-x-hunter-meruem": {
     "name": "Meruem",
     "aliases": []
   },
@@ -612,7 +606,7 @@
     "name": "Nanika",
     "aliases": []
   },
-  "neferpitou": {
+  "hunter-x-hunter-neferpitou": {
     "name": "Neferpitou",
     "aliases": [
       "Pitou"
@@ -630,7 +624,7 @@
     "name": "Nicolas",
     "aliases": []
   },
-  "nobunaga-hazama": {
+  "hunter-x-hunter-nobunaga-hazama": {
     "name": "Nobunaga Hazama",
     "aliases": [
       "Hazama",
@@ -642,7 +636,7 @@
     "name": "Omokage",
     "aliases": []
   },
-  "pakunoda": {
+  "hunter-x-hunter-pakunoda": {
     "name": "Pakunoda",
     "aliases": []
   },
@@ -658,7 +652,7 @@
     "name": "Peggy",
     "aliases": []
   },
-  "phinks-magcub": {
+  "hunter-x-hunter-phinks-magcub": {
     "name": "Phinks Magcub",
     "aliases": [
       "Magcub",
@@ -774,10 +768,6 @@
     "name": "Sengi Guild Agent",
     "aliases": []
   },
-  "hunter-x-hunter-senritsu": {
-    "name": "Senritsu",
-    "aliases": []
-  },
   "hunter-x-hunter-shachmono-tocino": {
     "name": "Shachmono Tocino",
     "aliases": []
@@ -786,7 +776,7 @@
     "name": "Shaiapouf",
     "aliases": []
   },
-  "shalnark": {
+  "hunter-x-hunter-shalnark": {
     "name": "Shalnark",
     "aliases": []
   },
@@ -794,7 +784,7 @@
     "name": "Shalnark Ryuseih",
     "aliases": []
   },
-  "shizuku-murasaki": {
+  "hunter-x-hunter-shizuku-murasaki": {
     "name": "Shizuku Murasaki",
     "aliases": [
       "Murasaki",
@@ -882,7 +872,7 @@
     "name": "Umori",
     "aliases": []
   },
-  "uvogin": {
+  "hunter-x-hunter-uvogin": {
     "name": "Uvogin",
     "aliases": []
   },
@@ -894,7 +884,7 @@
     "name": "Welfin",
     "aliases": []
   },
-  "wing": {
+  "hunter-x-hunter-wing": {
     "name": "Wing",
     "aliases": []
   },
@@ -934,7 +924,7 @@
     "name": "Zepile",
     "aliases": []
   },
-  "zushi": {
+  "hunter-x-hunter-zushi": {
     "name": "Zushi",
     "aliases": []
   }

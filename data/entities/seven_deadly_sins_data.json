@@ -45,11 +45,9 @@
   },
   "seven-deadly-sins-bellion": {
     "name": "Bellion",
-    "aliases": []
-  },
-  "seven-deadly-sins-berlion": {
-    "name": "Berlion",
-    "aliases": []
+    "aliases": [
+      "Berlion"
+    ]
   },
   "seven-deadly-sins-bob": {
     "name": "Bob",

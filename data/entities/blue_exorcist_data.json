@@ -55,10 +55,6 @@
     "name": "Fujimoto",
     "aliases": []
   },
-  "blue-exorcist-fujimoto-shirou": {
-    "name": "Fujimoto Shirou",
-    "aliases": []
-  },
   "blue-exorcist-ghost": {
     "name": "Ghost",
     "aliases": []
@@ -67,13 +63,11 @@
     "name": "Gouzou Shima",
     "aliases": []
   },
-  "blue-exorcist-gunnan-lundstr-m": {
-    "name": "Gunnan Lundström",
-    "aliases": []
-  },
   "blue-exorcist-gunnar-lundstr-m": {
     "name": "Gunnar Lundström",
-    "aliases": []
+    "aliases": [
+      "Gunnan Lundström"
+    ]
   },
   "blue-exorcist-hachiroutarou-oomikami": {
     "name": "Hachiroutarou Oomikami",
@@ -333,7 +327,9 @@
   },
   "blue-exorcist-shirou-fujimoto": {
     "name": "Shirou Fujimoto",
-    "aliases": []
+    "aliases": [
+      "Fujimoto Shirou"
+    ]
   },
   "blue-exorcist-shiyumi-moriyama": {
     "name": "Shiyumi Moriyama",

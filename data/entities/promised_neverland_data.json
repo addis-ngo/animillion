@@ -59,10 +59,6 @@
     "name": "Jemima",
     "aliases": []
   },
-  "promised-neverland-krone": {
-    "name": "Krone",
-    "aliases": []
-  },
   "promised-neverland-lannion": {
     "name": "Lannion",
     "aliases": []
@@ -133,7 +129,9 @@
   },
   "promised-neverland-sister-krone": {
     "name": "Sister Krone",
-    "aliases": []
+    "aliases": [
+      "Krone"
+    ]
   },
   "promised-neverland-sonju": {
     "name": "Sonju",

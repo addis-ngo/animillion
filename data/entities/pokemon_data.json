@@ -1,317 +1,317 @@
 {
-  "abra": {
+  "pokemon-abra": {
     "name": "Abra",
     "aliases": []
   },
-  "aerodactyl": {
+  "pokemon-aerodactyl": {
     "name": "Aerodactyl",
     "aliases": []
   },
-  "alain": {
+  "pokemon-alain": {
     "name": "Alain",
     "aliases": []
   },
-  "alakazam": {
+  "pokemon-alakazam": {
     "name": "Alakazam",
     "aliases": []
   },
-  "amethio": {
+  "pokemon-amethio": {
     "name": "Amethio",
     "aliases": []
   },
-  "arbok": {
+  "pokemon-arbok": {
     "name": "Arbok",
     "aliases": []
   },
-  "arcanine": {
+  "pokemon-arcanine": {
     "name": "Arcanine",
     "aliases": []
   },
-  "articuno": {
+  "pokemon-articuno": {
     "name": "Articuno",
     "aliases": []
   },
-  "arven": {
+  "pokemon-arven": {
     "name": "Arven",
     "aliases": []
   },
-  "ash-ketchum": {
+  "pokemon-ash-ketchum": {
     "name": "Ash Ketchum",
     "aliases": []
   },
-  "beedrill": {
+  "pokemon-beedrill": {
     "name": "Beedrill",
     "aliases": []
   },
-  "bellsprout": {
+  "pokemon-bellsprout": {
     "name": "Bellsprout",
     "aliases": []
   },
-  "blastoise": {
+  "pokemon-blastoise": {
     "name": "Blastoise",
     "aliases": []
   },
-  "blue": {
+  "pokemon-blue": {
     "name": "Blue",
     "aliases": []
   },
-  "bonnie": {
+  "pokemon-bonnie": {
     "name": "Bonnie",
     "aliases": []
   },
-  "brock": {
+  "pokemon-brock": {
     "name": "Brock",
     "aliases": []
   },
-  "bulbasaur": {
+  "pokemon-bulbasaur": {
     "name": "Bulbasaur",
     "aliases": []
   },
-  "butterfree": {
+  "pokemon-butterfree": {
     "name": "Butterfree",
     "aliases": []
   },
-  "caterpie": {
+  "pokemon-caterpie": {
     "name": "Caterpie",
     "aliases": []
   },
-  "chansey": {
+  "pokemon-chansey": {
     "name": "Chansey",
     "aliases": []
   },
-  "charizard": {
+  "pokemon-charizard": {
     "name": "Charizard",
     "aliases": []
   },
-  "charmander": {
+  "pokemon-charmander": {
     "name": "Charmander",
     "aliases": []
   },
-  "charmeleon": {
+  "pokemon-charmeleon": {
     "name": "Charmeleon",
     "aliases": []
   },
-  "chloe-cerise": {
+  "pokemon-chloe-cerise": {
     "name": "Chloe Cerise",
     "aliases": []
   },
-  "clefable": {
+  "pokemon-clefable": {
     "name": "Clefable",
     "aliases": []
   },
-  "clefairy": {
+  "pokemon-clefairy": {
     "name": "Clefairy",
     "aliases": []
   },
-  "clemont": {
+  "pokemon-clemont": {
     "name": "Clemont",
     "aliases": []
   },
-  "cloyster": {
+  "pokemon-cloyster": {
     "name": "Cloyster",
     "aliases": []
   },
-  "cubone": {
+  "pokemon-cubone": {
     "name": "Cubone",
     "aliases": []
   },
-  "cynthia": {
+  "pokemon-cynthia": {
     "name": "Cynthia",
     "aliases": []
   },
-  "cyrus": {
+  "pokemon-cyrus": {
     "name": "Cyrus",
     "aliases": []
   },
-  "dawn": {
+  "pokemon-dawn": {
     "name": "Dawn",
     "aliases": []
   },
-  "dewgong": {
+  "pokemon-dewgong": {
     "name": "Dewgong",
     "aliases": []
   },
-  "diglett": {
+  "pokemon-diglett": {
     "name": "Diglett",
     "aliases": []
   },
-  "ditto": {
+  "pokemon-ditto": {
     "name": "Ditto",
     "aliases": []
   },
-  "dodrio": {
+  "pokemon-dodrio": {
     "name": "Dodrio",
     "aliases": []
   },
-  "doduo": {
+  "pokemon-doduo": {
     "name": "Doduo",
     "aliases": []
   },
-  "dot": {
+  "pokemon-dot": {
     "name": "Dot",
     "aliases": []
   },
-  "dragonair": {
+  "pokemon-dragonair": {
     "name": "Dragonair",
     "aliases": []
   },
-  "dragonite": {
+  "pokemon-dragonite": {
     "name": "Dragonite",
     "aliases": []
   },
-  "dratini": {
+  "pokemon-dratini": {
     "name": "Dratini",
     "aliases": []
   },
-  "drowzee": {
+  "pokemon-drowzee": {
     "name": "Drowzee",
     "aliases": []
   },
-  "dugtrio": {
+  "pokemon-dugtrio": {
     "name": "Dugtrio",
     "aliases": []
   },
-  "eevee": {
+  "pokemon-eevee": {
     "name": "Eevee",
     "aliases": []
   },
-  "ekans": {
+  "pokemon-ekans": {
     "name": "Ekans",
     "aliases": []
   },
-  "electabuzz": {
+  "pokemon-electabuzz": {
     "name": "Electabuzz",
     "aliases": []
   },
-  "electrode": {
+  "pokemon-electrode": {
     "name": "Electrode",
     "aliases": []
   },
-  "exeggcute": {
+  "pokemon-exeggcute": {
     "name": "Exeggcute",
     "aliases": []
   },
-  "exeggutor": {
+  "pokemon-exeggutor": {
     "name": "Exeggutor",
     "aliases": []
   },
-  "farfetchd": {
+  "pokemon-farfetchd": {
     "name": "Farfetch’d",
     "aliases": []
   },
-  "fearow": {
+  "pokemon-fearow": {
     "name": "Fearow",
     "aliases": []
   },
-  "flareon": {
+  "pokemon-flareon": {
     "name": "Flareon",
     "aliases": []
   },
-  "friede": {
+  "pokemon-friede": {
     "name": "Friede",
     "aliases": []
   },
-  "gary-oak": {
+  "pokemon-gary-oak": {
     "name": "Gary Oak",
     "aliases": []
   },
-  "gastly": {
+  "pokemon-gastly": {
     "name": "Gastly",
     "aliases": []
   },
-  "geeta": {
+  "pokemon-geeta": {
     "name": "Geeta",
     "aliases": []
   },
-  "gengar": {
+  "pokemon-gengar": {
     "name": "Gengar",
     "aliases": []
   },
-  "geodude": {
+  "pokemon-geodude": {
     "name": "Geodude",
     "aliases": []
   },
-  "ghetsis": {
+  "pokemon-ghetsis": {
     "name": "Ghetsis",
     "aliases": []
   },
-  "giovanni": {
+  "pokemon-giovanni": {
     "name": "Giovanni",
     "aliases": []
   },
-  "gladion": {
+  "pokemon-gladion": {
     "name": "Gladion",
     "aliases": []
   },
-  "gloom": {
+  "pokemon-gloom": {
     "name": "Gloom",
     "aliases": []
   },
-  "goh": {
+  "pokemon-goh": {
     "name": "Goh",
     "aliases": []
   },
-  "golbat": {
+  "pokemon-golbat": {
     "name": "Golbat",
     "aliases": []
   },
-  "goldeen": {
+  "pokemon-goldeen": {
     "name": "Goldeen",
     "aliases": []
   },
-  "golduck": {
+  "pokemon-golduck": {
     "name": "Golduck",
     "aliases": []
   },
-  "golem": {
+  "pokemon-golem": {
     "name": "Golem",
     "aliases": []
   },
-  "graveler": {
+  "pokemon-graveler": {
     "name": "Graveler",
     "aliases": []
   },
-  "grimer": {
+  "pokemon-grimer": {
     "name": "Grimer",
     "aliases": []
   },
-  "growlithe": {
+  "pokemon-growlithe": {
     "name": "Growlithe",
     "aliases": []
   },
-  "gyarados": {
+  "pokemon-gyarados": {
     "name": "Gyarados",
     "aliases": []
   },
-  "haunter": {
+  "pokemon-haunter": {
     "name": "Haunter",
     "aliases": []
   },
-  "hitmonchan": {
+  "pokemon-hitmonchan": {
     "name": "Hitmonchan",
     "aliases": []
   },
-  "hitmonlee": {
+  "pokemon-hitmonlee": {
     "name": "Hitmonlee",
     "aliases": []
   },
-  "hop": {
+  "pokemon-hop": {
     "name": "Hop",
     "aliases": []
   },
-  "horsea": {
+  "pokemon-horsea": {
     "name": "Horsea",
     "aliases": []
   },
-  "hypno": {
+  "pokemon-hypno": {
     "name": "Hypno",
     "aliases": []
   },
-  "iris": {
+  "pokemon-iris": {
     "name": "Iris",
     "aliases": []
   },
-  "ivysaur": {
+  "pokemon-ivysaur": {
     "name": "Ivysaur",
     "aliases": []
   },
@@ -319,515 +319,515 @@
     "name": "James",
     "aliases": []
   },
-  "jessie": {
+  "pokemon-jessie": {
     "name": "Jessie",
     "aliases": []
   },
-  "jigglypuff": {
+  "pokemon-jigglypuff": {
     "name": "Jigglypuff",
     "aliases": []
   },
-  "jolteon": {
+  "pokemon-jolteon": {
     "name": "Jolteon",
     "aliases": []
   },
-  "jynx": {
+  "pokemon-jynx": {
     "name": "Jynx",
     "aliases": []
   },
-  "kabuto": {
+  "pokemon-kabuto": {
     "name": "Kabuto",
     "aliases": []
   },
-  "kabutops": {
+  "pokemon-kabutops": {
     "name": "Kabutops",
     "aliases": []
   },
-  "kadabra": {
+  "pokemon-kadabra": {
     "name": "Kadabra",
     "aliases": []
   },
-  "kakuna": {
+  "pokemon-kakuna": {
     "name": "Kakuna",
     "aliases": []
   },
-  "kangaskhan": {
+  "pokemon-kangaskhan": {
     "name": "Kangaskhan",
     "aliases": []
   },
-  "kiawe": {
+  "pokemon-kiawe": {
     "name": "Kiawe",
     "aliases": []
   },
-  "kingler": {
+  "pokemon-kingler": {
     "name": "Kingler",
     "aliases": []
   },
-  "koffing": {
+  "pokemon-koffing": {
     "name": "Koffing",
     "aliases": []
   },
-  "korrina": {
+  "pokemon-korrina": {
     "name": "Korrina",
     "aliases": []
   },
-  "krabby": {
+  "pokemon-krabby": {
     "name": "Krabby",
     "aliases": []
   },
-  "lana": {
+  "pokemon-lana": {
     "name": "Lana",
     "aliases": []
   },
-  "lance": {
+  "pokemon-lance": {
     "name": "Lance",
     "aliases": []
   },
-  "lapras": {
+  "pokemon-lapras": {
     "name": "Lapras",
     "aliases": []
   },
-  "leon": {
+  "pokemon-leon": {
     "name": "Leon",
     "aliases": []
   },
-  "lickitung": {
+  "pokemon-lickitung": {
     "name": "Lickitung",
     "aliases": []
   },
-  "liko": {
+  "pokemon-liko": {
     "name": "Liko",
     "aliases": []
   },
-  "lillie": {
+  "pokemon-lillie": {
     "name": "Lillie",
     "aliases": []
   },
-  "lusamine": {
+  "pokemon-lusamine": {
     "name": "Lusamine",
     "aliases": []
   },
-  "machamp": {
+  "pokemon-machamp": {
     "name": "Machamp",
     "aliases": []
   },
-  "machoke": {
+  "pokemon-machoke": {
     "name": "Machoke",
     "aliases": []
   },
-  "machop": {
+  "pokemon-machop": {
     "name": "Machop",
     "aliases": []
   },
-  "magikarp": {
+  "pokemon-magikarp": {
     "name": "Magikarp",
     "aliases": []
   },
-  "magmar": {
+  "pokemon-magmar": {
     "name": "Magmar",
     "aliases": []
   },
-  "magnemite": {
+  "pokemon-magnemite": {
     "name": "Magnemite",
     "aliases": []
   },
-  "magneton": {
+  "pokemon-magneton": {
     "name": "Magneton",
     "aliases": []
   },
-  "mallow": {
+  "pokemon-mallow": {
     "name": "Mallow",
     "aliases": []
   },
-  "mankey": {
+  "pokemon-mankey": {
     "name": "Mankey",
     "aliases": []
   },
-  "marnie": {
+  "pokemon-marnie": {
     "name": "Marnie",
     "aliases": []
   },
-  "marowak": {
+  "pokemon-marowak": {
     "name": "Marowak",
     "aliases": []
   },
-  "max": {
+  "pokemon-max": {
     "name": "Max",
     "aliases": []
   },
-  "may": {
+  "pokemon-may": {
     "name": "May",
     "aliases": []
   },
-  "meowth": {
+  "pokemon-meowth": {
     "name": "Meowth",
     "aliases": []
   },
-  "metapod": {
+  "pokemon-metapod": {
     "name": "Metapod",
     "aliases": []
   },
-  "mew": {
+  "pokemon-mew": {
     "name": "Mew",
     "aliases": []
   },
-  "mewtwo": {
+  "pokemon-mewtwo": {
     "name": "Mewtwo",
     "aliases": []
   },
-  "misty": {
+  "pokemon-misty": {
     "name": "Misty",
     "aliases": []
   },
-  "moltres": {
+  "pokemon-moltres": {
     "name": "Moltres",
     "aliases": []
   },
-  "mr-mime": {
+  "pokemon-mr-mime": {
     "name": "Mr. Mime",
     "aliases": []
   },
-  "muk": {
+  "pokemon-muk": {
     "name": "Muk",
     "aliases": []
   },
-  "n-pokemon": {
+  "pokemon-n-pokemon": {
     "name": "N",
     "aliases": []
   },
-  "nemona": {
+  "pokemon-nemona": {
     "name": "Nemona",
     "aliases": []
   },
-  "nidoking": {
+  "pokemon-nidoking": {
     "name": "Nidoking",
     "aliases": []
   },
-  "nidoqueen": {
+  "pokemon-nidoqueen": {
     "name": "Nidoqueen",
     "aliases": []
   },
-  "nidoran-female": {
+  "pokemon-nidoran-female": {
     "name": "Nidoran Female",
     "aliases": [
       "Nidoran F"
     ]
   },
-  "nidoran-male": {
+  "pokemon-nidoran-male": {
     "name": "Nidoran Male",
     "aliases": [
       "Nidoran M"
     ]
   },
-  "nidorina": {
+  "pokemon-nidorina": {
     "name": "Nidorina",
     "aliases": []
   },
-  "nidorino": {
+  "pokemon-nidorino": {
     "name": "Nidorino",
     "aliases": []
   },
-  "ninetales": {
+  "pokemon-ninetales": {
     "name": "Ninetales",
     "aliases": []
   },
-  "nurse-joy": {
+  "pokemon-nurse-joy": {
     "name": "Nurse Joy",
     "aliases": []
   },
-  "oddish": {
+  "pokemon-oddish": {
     "name": "Oddish",
     "aliases": []
   },
-  "officer-jenny": {
+  "pokemon-officer-jenny": {
     "name": "Officer Jenny",
     "aliases": []
   },
-  "omanyte": {
+  "pokemon-omanyte": {
     "name": "Omanyte",
     "aliases": []
   },
-  "omastar": {
+  "pokemon-omastar": {
     "name": "Omastar",
     "aliases": []
   },
-  "onix": {
+  "pokemon-onix": {
     "name": "Onix",
     "aliases": []
   },
-  "paras": {
+  "pokemon-paras": {
     "name": "Paras",
     "aliases": []
   },
-  "parasect": {
+  "pokemon-parasect": {
     "name": "Parasect",
     "aliases": []
   },
-  "paul": {
+  "pokemon-paul": {
     "name": "Paul",
     "aliases": []
   },
-  "penny": {
+  "pokemon-penny": {
     "name": "Penny",
     "aliases": []
   },
-  "persian": {
+  "pokemon-persian": {
     "name": "Persian",
     "aliases": []
   },
-  "pidgeot": {
+  "pokemon-pidgeot": {
     "name": "Pidgeot",
     "aliases": []
   },
-  "pidgeotto": {
+  "pokemon-pidgeotto": {
     "name": "Pidgeotto",
     "aliases": []
   },
-  "pidgey": {
+  "pokemon-pidgey": {
     "name": "Pidgey",
     "aliases": []
   },
-  "pikachu": {
+  "pokemon-pikachu": {
     "name": "Pikachu",
     "aliases": []
   },
-  "pinsir": {
+  "pokemon-pinsir": {
     "name": "Pinsir",
     "aliases": []
   },
-  "poliwag": {
+  "pokemon-poliwag": {
     "name": "Poliwag",
     "aliases": []
   },
-  "poliwhirl": {
+  "pokemon-poliwhirl": {
     "name": "Poliwhirl",
     "aliases": []
   },
-  "poliwrath": {
+  "pokemon-poliwrath": {
     "name": "Poliwrath",
     "aliases": []
   },
-  "ponyta": {
+  "pokemon-ponyta": {
     "name": "Ponyta",
     "aliases": []
   },
-  "porygon": {
+  "pokemon-porygon": {
     "name": "Porygon",
     "aliases": []
   },
-  "primeape": {
+  "pokemon-primeape": {
     "name": "Primeape",
     "aliases": []
   },
-  "professor-juniper": {
+  "pokemon-professor-juniper": {
     "name": "Professor Juniper",
     "aliases": []
   },
-  "professor-kukui": {
+  "pokemon-professor-kukui": {
     "name": "Professor Kukui",
     "aliases": []
   },
-  "professor-oak": {
+  "pokemon-professor-oak": {
     "name": "Professor Oak",
     "aliases": []
   },
-  "professor-sada": {
+  "pokemon-professor-sada": {
     "name": "Professor Sada",
     "aliases": []
   },
-  "professor-sycamore": {
+  "pokemon-professor-sycamore": {
     "name": "Professor Sycamore",
     "aliases": []
   },
-  "professor-turo": {
+  "pokemon-professor-turo": {
     "name": "Professor Turo",
     "aliases": []
   },
-  "psyduck": {
+  "pokemon-psyduck": {
     "name": "Psyduck",
     "aliases": []
   },
-  "raichu": {
+  "pokemon-raichu": {
     "name": "Raichu",
     "aliases": []
   },
-  "rapidash": {
+  "pokemon-rapidash": {
     "name": "Rapidash",
     "aliases": []
   },
-  "raticate": {
+  "pokemon-raticate": {
     "name": "Raticate",
     "aliases": []
   },
-  "rattata": {
+  "pokemon-rattata": {
     "name": "Rattata",
     "aliases": []
   },
-  "red": {
+  "pokemon-red": {
     "name": "Red",
     "aliases": []
   },
-  "rhydon": {
+  "pokemon-rhydon": {
     "name": "Rhydon",
     "aliases": []
   },
-  "rhyhorn": {
+  "pokemon-rhyhorn": {
     "name": "Rhyhorn",
     "aliases": []
   },
-  "roy": {
+  "pokemon-roy": {
     "name": "Roy",
     "aliases": []
   },
-  "sandshrew": {
+  "pokemon-sandshrew": {
     "name": "Sandshrew",
     "aliases": []
   },
-  "sandslash": {
+  "pokemon-sandslash": {
     "name": "Sandslash",
     "aliases": []
   },
-  "scyther": {
+  "pokemon-scyther": {
     "name": "Scyther",
     "aliases": []
   },
-  "seadra": {
+  "pokemon-seadra": {
     "name": "Seadra",
     "aliases": []
   },
-  "seaking": {
+  "pokemon-seaking": {
     "name": "Seaking",
     "aliases": []
   },
-  "seel": {
+  "pokemon-seel": {
     "name": "Seel",
     "aliases": []
   },
-  "serena": {
+  "pokemon-serena": {
     "name": "Serena",
     "aliases": []
   },
-  "shellder": {
+  "pokemon-shellder": {
     "name": "Shellder",
     "aliases": []
   },
-  "silver": {
+  "pokemon-silver": {
     "name": "Silver",
     "aliases": []
   },
-  "slowbro": {
+  "pokemon-slowbro": {
     "name": "Slowbro",
     "aliases": []
   },
-  "slowpoke": {
+  "pokemon-slowpoke": {
     "name": "Slowpoke",
     "aliases": []
   },
-  "snorlax": {
+  "pokemon-snorlax": {
     "name": "Snorlax",
     "aliases": []
   },
-  "spearow": {
+  "pokemon-spearow": {
     "name": "Spearow",
     "aliases": []
   },
-  "squirtle": {
+  "pokemon-squirtle": {
     "name": "Squirtle",
     "aliases": []
   },
-  "starmie": {
+  "pokemon-starmie": {
     "name": "Starmie",
     "aliases": []
   },
-  "staryu": {
+  "pokemon-staryu": {
     "name": "Staryu",
     "aliases": []
   },
-  "steven-stone": {
+  "pokemon-steven-stone": {
     "name": "Steven Stone",
     "aliases": []
   },
-  "tangela": {
+  "pokemon-tangela": {
     "name": "Tangela",
     "aliases": []
   },
-  "tauros": {
+  "pokemon-tauros": {
     "name": "Tauros",
     "aliases": []
   },
-  "tentacool": {
+  "pokemon-tentacool": {
     "name": "Tentacool",
     "aliases": []
   },
-  "tentacruel": {
+  "pokemon-tentacruel": {
     "name": "Tentacruel",
     "aliases": []
   },
-  "tracey-sketchit": {
+  "pokemon-tracey-sketchit": {
     "name": "Tracey Sketchit",
     "aliases": []
   },
-  "vaporeon": {
+  "pokemon-vaporeon": {
     "name": "Vaporeon",
     "aliases": []
   },
-  "venomoth": {
+  "pokemon-venomoth": {
     "name": "Venomoth",
     "aliases": []
   },
-  "venonat": {
+  "pokemon-venonat": {
     "name": "Venonat",
     "aliases": []
   },
-  "venusaur": {
+  "pokemon-venusaur": {
     "name": "Venusaur",
     "aliases": []
   },
-  "victreebel": {
+  "pokemon-victreebel": {
     "name": "Victreebel",
     "aliases": []
   },
-  "vileplume": {
+  "pokemon-vileplume": {
     "name": "Vileplume",
     "aliases": []
   },
-  "voltorb": {
+  "pokemon-voltorb": {
     "name": "Voltorb",
     "aliases": []
   },
-  "vulpix": {
+  "pokemon-vulpix": {
     "name": "Vulpix",
     "aliases": []
   },
-  "wallace": {
+  "pokemon-wallace": {
     "name": "Wallace",
     "aliases": []
   },
-  "wartortle": {
+  "pokemon-wartortle": {
     "name": "Wartortle",
     "aliases": []
   },
-  "weedle": {
+  "pokemon-weedle": {
     "name": "Weedle",
     "aliases": []
   },
-  "weepinbell": {
+  "pokemon-weepinbell": {
     "name": "Weepinbell",
     "aliases": []
   },
-  "weezing": {
+  "pokemon-weezing": {
     "name": "Weezing",
     "aliases": []
   },
-  "wigglytuff": {
+  "pokemon-wigglytuff": {
     "name": "Wigglytuff",
     "aliases": []
   },
-  "zapdos": {
+  "pokemon-zapdos": {
     "name": "Zapdos",
     "aliases": []
   },
-  "zubat": {
+  "pokemon-zubat": {
     "name": "Zubat",
     "aliases": []
   }

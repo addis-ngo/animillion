@@ -119,12 +119,12 @@
     "name": "Sauruko Terano",
     "aliases": []
   },
-  "one-hundred-girlfriends-shizuka-yoshimoto": {
-    "name": "Shizuka Yoshimoto",
-    "aliases": []
-  },
   "one-hundred-girlfriends-shizuka-s-mother": {
     "name": "Shizuka's Mother",
+    "aliases": []
+  },
+  "one-hundred-girlfriends-shizuka-yoshimoto": {
+    "name": "Shizuka Yoshimoto",
     "aliases": []
   },
   "one-hundred-girlfriends-supiko-kiganto": {
@@ -143,12 +143,12 @@
     "name": "Uruko Ankirosa",
     "aliases": []
   },
-  "one-hundred-girlfriends-yuu-s-girlfriend": {
-    "name": "Yuu's Girlfriend",
-    "aliases": []
-  },
   "one-hundred-girlfriends-yuu-kun": {
     "name": "Yuu-kun",
+    "aliases": []
+  },
+  "one-hundred-girlfriends-yuu-s-girlfriend": {
+    "name": "Yuu's Girlfriend",
     "aliases": []
   }
 }

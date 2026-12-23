@@ -23,10 +23,6 @@
     "name": "Absalom",
     "aliases": []
   },
-  "one-piece-ace-portgas-d": {
-    "name": "Ace Portgas D.",
-    "aliases": []
-  },
   "one-piece-achino-arbell": {
     "name": "Achino Arbell",
     "aliases": []
@@ -111,7 +107,7 @@
     "name": "Akumai",
     "aliases": []
   },
-  "alabasta": {
+  "one-piece-alabasta": {
     "name": "Alabasta",
     "aliases": [
       "Arabasta"
@@ -217,12 +213,12 @@
     "name": "Arlong",
     "aliases": []
   },
-  "arlong-park": {
+  "one-piece-arlong-park": {
     "name": "Arlong Park",
     "aliases": []
   },
   "one-piece-arlong-pirate-monkfish": {
-    "name": "Arlong Pirate (Monkfish)",
+    "name": "Arlong Pirate",
     "aliases": []
   },
   "one-piece-arrow": {
@@ -335,7 +331,9 @@
   },
   "one-piece-bartholomew-kuma": {
     "name": "Bartholomew Kuma",
-    "aliases": []
+    "aliases": [
+      "Kuma Bartholomew"
+    ]
   },
   "one-piece-bartolomeo": {
     "name": "Bartolomeo",
@@ -498,7 +496,7 @@
     "aliases": []
   },
   "one-piece-black-cat-pirate-hammer": {
-    "name": "Black Cat Pirate (Hammer)",
+    "name": "Black Cat Pirate",
     "aliases": []
   },
   "one-piece-black-maria": {
@@ -509,10 +507,11 @@
     "name": "Blackback",
     "aliases": []
   },
-  "blackbeard": {
+  "one-piece-blackbeard": {
     "name": "Blackbeard",
     "aliases": [
-      "Marshall D Teach"
+      "Marshall D Teach",
+      "Teach Marshall D."
     ]
   },
   "one-piece-blamenco": {
@@ -547,7 +546,7 @@
     "name": "Blueno",
     "aliases": []
   },
-  "boa-hancock": {
+  "one-piece-boa-hancock": {
     "name": "Boa Hancock",
     "aliases": [
       "Boa",
@@ -601,10 +600,6 @@
   },
   "one-piece-bonney": {
     "name": "Bonney",
-    "aliases": []
-  },
-  "one-piece-bonney-jewelry": {
-    "name": "Bonney Jewelry",
     "aliases": []
   },
   "one-piece-boo": {
@@ -683,7 +678,7 @@
     "name": "Brogy",
     "aliases": []
   },
-  "brook": {
+  "one-piece-brook": {
     "name": "Brook",
     "aliases": []
   },
@@ -716,7 +711,7 @@
     "aliases": []
   },
   "one-piece-buggy-pirate-victim": {
-    "name": "Buggy Pirate (Victim)",
+    "name": "Buggy Pirate",
     "aliases": []
   },
   "one-piece-buhichuck": {
@@ -883,12 +878,12 @@
     "name": "Charlotte Bavarois",
     "aliases": []
   },
-  "one-piece-charlotte-brownie": {
-    "name": "Charlotte Brownie",
-    "aliases": []
-  },
   "one-piece-charlotte-br-l-e": {
     "name": "Charlotte Brûlée",
+    "aliases": []
+  },
+  "one-piece-charlotte-brownie": {
+    "name": "Charlotte Brownie",
     "aliases": []
   },
   "one-piece-charlotte-cabaletta": {
@@ -1001,7 +996,9 @@
   },
   "one-piece-charlotte-katakuri": {
     "name": "Charlotte Katakuri",
-    "aliases": []
+    "aliases": [
+      "Katakuri Charlotte"
+    ]
   },
   "one-piece-charlotte-kato": {
     "name": "Charlotte Kato",
@@ -1219,15 +1216,11 @@
     "name": "Chome",
     "aliases": []
   },
-  "one-piece-chopper-tony-tony": {
-    "name": "Chopper Tony Tony",
-    "aliases": []
-  },
   "one-piece-chou": {
     "name": "Chou",
     "aliases": []
   },
-  "chouchou": {
+  "one-piece-chouchou": {
     "name": "Chouchou",
     "aliases": [
       "Shushu"
@@ -1401,7 +1394,7 @@
     "name": "Danny",
     "aliases": []
   },
-  "dark-dark-fruit": {
+  "one-piece-dark-dark-fruit": {
     "name": "Dark-Dark Fruit",
     "aliases": [
       "Dark-Dark",
@@ -1512,10 +1505,6 @@
     "name": "Doc Q",
     "aliases": []
   },
-  "one-piece-doflamingo-donquixote": {
-    "name": "Doflamingo Donquixote",
-    "aliases": []
-  },
   "one-piece-dogra": {
     "name": "Dogra",
     "aliases": []
@@ -1550,7 +1539,9 @@
   },
   "one-piece-donquixote-doflamingo": {
     "name": "Donquixote Doflamingo",
-    "aliases": []
+    "aliases": [
+      "Doflamingo Donquixote"
+    ]
   },
   "one-piece-donquixote-homing": {
     "name": "Donquixote Homing",
@@ -1562,13 +1553,15 @@
   },
   "one-piece-donquixote-rosinante": {
     "name": "Donquixote Rosinante",
-    "aliases": []
+    "aliases": [
+      "Rosinante Donquixote"
+    ]
   },
   "one-piece-donquixote-shivercalero": {
     "name": "Donquixote Shivercalero",
     "aliases": []
   },
-  "door-door-fruit": {
+  "one-piece-door-door-fruit": {
     "name": "Door-Door Fruit",
     "aliases": [
       "Doa Doa no Mi",
@@ -1609,11 +1602,9 @@
   },
   "one-piece-dracule-mihawk": {
     "name": "Dracule Mihawk",
-    "aliases": []
-  },
-  "one-piece-dragon-monkey-d": {
-    "name": "Dragon Monkey D.",
-    "aliases": []
+    "aliases": [
+      "Mihawk Dracule"
+    ]
   },
   "one-piece-drake": {
     "name": "Drake",
@@ -1623,7 +1614,7 @@
     "name": "Dream",
     "aliases": []
   },
-  "dressrosa": {
+  "one-piece-dressrosa": {
     "name": "Dressrosa",
     "aliases": []
   },
@@ -1631,7 +1622,7 @@
     "name": "Drip",
     "aliases": []
   },
-  "drum-island": {
+  "one-piece-drum-island": {
     "name": "Drum Island",
     "aliases": []
   },
@@ -1663,10 +1654,6 @@
     "name": "Edison",
     "aliases": []
   },
-  "one-piece-edward-newgate": {
-    "name": "Edward Newgate",
-    "aliases": []
-  },
   "one-piece-edward-weevil": {
     "name": "Edward Weevil",
     "aliases": []
@@ -1675,7 +1662,7 @@
     "name": "Egana",
     "aliases": []
   },
-  "egghead": {
+  "one-piece-egghead": {
     "name": "Egghead",
     "aliases": []
   },
@@ -1699,7 +1686,7 @@
     "name": "Enel",
     "aliases": []
   },
-  "enies-lobby": {
+  "one-piece-enies-lobby": {
     "name": "Enies Lobby",
     "aliases": []
   },
@@ -1733,7 +1720,9 @@
   },
   "one-piece-eustass-kid": {
     "name": "Eustass Kid",
-    "aliases": []
+    "aliases": [
+      "Kid Eustass"
+    ]
   },
   "one-piece-ever": {
     "name": "Ever",
@@ -1775,7 +1764,7 @@
     "name": "Finamore",
     "aliases": []
   },
-  "fish-man-island": {
+  "one-piece-fish-man-island": {
     "name": "Fish-Man Island",
     "aliases": []
   },
@@ -1783,7 +1772,7 @@
     "name": "Fisher Tiger",
     "aliases": []
   },
-  "flame-flame-fruit": {
+  "one-piece-flame-flame-fruit": {
     "name": "Flame-Flame Fruit",
     "aliases": [
       "Flame-Flame",
@@ -1794,7 +1783,7 @@
     "name": "Flapper",
     "aliases": []
   },
-  "flower-flower-fruit": {
+  "one-piece-flower-flower-fruit": {
     "name": "Flower-Flower Fruit",
     "aliases": [
       "Flower-Flower",
@@ -1821,7 +1810,7 @@
     "name": "Francois",
     "aliases": []
   },
-  "franky": {
+  "one-piece-franky": {
     "name": "Franky",
     "aliases": [
       "Cutty Flam"
@@ -1871,7 +1860,7 @@
     "name": "Gaban Scopper",
     "aliases": []
   },
-  "gaimon": {
+  "one-piece-gaimon": {
     "name": "Gaimon",
     "aliases": []
   },
@@ -1929,10 +1918,6 @@
   },
   "one-piece-gari": {
     "name": "Gari",
-    "aliases": []
-  },
-  "one-piece-garp-monkey-d": {
-    "name": "Garp Monkey D.",
     "aliases": []
   },
   "one-piece-gasparde": {
@@ -2051,10 +2036,11 @@
     "name": "Glove",
     "aliases": []
   },
-  "gol-d-roger": {
+  "one-piece-gol-d-roger": {
     "name": "Gol D. Roger",
     "aliases": [
-      "Roger"
+      "Roger",
+      "Roger Gol D."
     ]
   },
   "one-piece-golass": {
@@ -2129,7 +2115,7 @@
     "name": "Guillotine",
     "aliases": []
   },
-  "gum-gum-fruit": {
+  "one-piece-gum-gum-fruit": {
     "name": "Gum-Gum Fruit",
     "aliases": [
       "Gomu Gomu no Mi",
@@ -2190,10 +2176,6 @@
   },
   "one-piece-hanagasa": {
     "name": "Hanagasa",
-    "aliases": []
-  },
-  "one-piece-hancock-boa": {
-    "name": "Hancock Boa",
     "aliases": []
   },
   "one-piece-hangan": {
@@ -2424,7 +2406,7 @@
     "name": "Ibusu",
     "aliases": []
   },
-  "ice-ice-fruit": {
+  "one-piece-ice-ice-fruit": {
     "name": "Ice-Ice Fruit",
     "aliases": [
       "Hie Hie no Mi",
@@ -2563,7 +2545,7 @@
     "name": "Jarul",
     "aliases": []
   },
-  "jaya": {
+  "one-piece-jaya": {
     "name": "Jaya",
     "aliases": []
   },
@@ -2601,7 +2583,9 @@
   },
   "one-piece-jewelry-bonney": {
     "name": "Jewelry Bonney",
-    "aliases": []
+    "aliases": [
+      "Bonney Jewelry"
+    ]
   },
   "one-piece-jibuemon": {
     "name": "Jibuemon",
@@ -2619,7 +2603,7 @@
     "name": "Jigra",
     "aliases": []
   },
-  "jinbe": {
+  "one-piece-jinbe": {
     "name": "Jinbe",
     "aliases": [
       "Jimbei",
@@ -2810,10 +2794,6 @@
     "name": "Kashii",
     "aliases": []
   },
-  "one-piece-katakuri-charlotte": {
-    "name": "Katakuri Charlotte",
-    "aliases": []
-  },
   "one-piece-kawamatsu": {
     "name": "Kawamatsu",
     "aliases": []
@@ -2872,10 +2852,6 @@
   },
   "one-piece-kibin": {
     "name": "Kibin",
-    "aliases": []
-  },
-  "one-piece-kid-eustass": {
-    "name": "Kid Eustass",
     "aliases": []
   },
   "one-piece-kiev": {
@@ -2958,7 +2934,7 @@
     "name": "Kobe",
     "aliases": []
   },
-  "koby": {
+  "one-piece-koby": {
     "name": "Koby",
     "aliases": [
       "Coby"
@@ -3026,7 +3002,9 @@
   },
   "one-piece-kozuki-oden": {
     "name": "Kozuki Oden",
-    "aliases": []
+    "aliases": [
+      "Oden Kozuki"
+    ]
   },
   "one-piece-kozuki-sukiyaki": {
     "name": "Kozuki Sukiyaki",
@@ -3050,10 +3028,6 @@
   },
   "one-piece-kukai": {
     "name": "Kukai",
-    "aliases": []
-  },
-  "one-piece-kuma-bartholomew": {
-    "name": "Kuma Bartholomew",
     "aliases": []
   },
   "one-piece-kumadori": {
@@ -3172,10 +3146,6 @@
     "name": "Laskey",
     "aliases": []
   },
-  "one-piece-law-trafalgar": {
-    "name": "Law Trafalgar",
-    "aliases": []
-  },
   "one-piece-lemoncheese": {
     "name": "Lemoncheese",
     "aliases": []
@@ -3228,7 +3198,7 @@
     "name": "Lip Doughty",
     "aliases": []
   },
-  "little-garden": {
+  "one-piece-little-garden": {
     "name": "Little Garden",
     "aliases": []
   },
@@ -3240,7 +3210,7 @@
     "name": "Livia",
     "aliases": []
   },
-  "loguetown": {
+  "one-piece-loguetown": {
     "name": "Loguetown",
     "aliases": []
   },
@@ -3256,7 +3226,7 @@
     "name": "Long Long",
     "aliases": []
   },
-  "long-ring-long-land": {
+  "one-piece-long-ring-long-land": {
     "name": "Long Ring Long Land",
     "aliases": []
   },
@@ -3272,16 +3242,8 @@
     "name": "Luca",
     "aliases": []
   },
-  "one-piece-lucci-rob": {
-    "name": "Lucci Rob",
-    "aliases": []
-  },
   "one-piece-lucky-roux": {
     "name": "Lucky Roux",
-    "aliases": []
-  },
-  "one-piece-luffy-monkey-d": {
-    "name": "Luffy Monkey D.",
     "aliases": []
   },
   "one-piece-luigia": {
@@ -3396,13 +3358,11 @@
     "name": "Mars Marcus",
     "aliases": []
   },
-  "one-piece-marshall-d-teach": {
-    "name": "Marshall D. Teach",
-    "aliases": []
-  },
   "one-piece-mashikaku": {
     "name": "Mashikaku",
-    "aliases": []
+    "aliases": [
+      "Masshikaku"
+    ]
   },
   "one-piece-masira": {
     "name": "Masira",
@@ -3410,10 +3370,6 @@
   },
   "one-piece-masked-deuce": {
     "name": "Masked Deuce",
-    "aliases": []
-  },
-  "one-piece-masshikaku": {
-    "name": "Masshikaku",
     "aliases": []
   },
   "one-piece-master": {
@@ -3494,10 +3450,6 @@
   },
   "one-piece-mihar": {
     "name": "Mihar",
-    "aliases": []
-  },
-  "one-piece-mihawk-dracule": {
-    "name": "Mihawk Dracule",
     "aliases": []
   },
   "one-piece-mikazuki": {
@@ -3654,17 +3606,22 @@
   },
   "one-piece-monkey-d-dragon": {
     "name": "Monkey D. Dragon",
-    "aliases": []
+    "aliases": [
+      "Dragon Monkey D."
+    ]
   },
   "one-piece-monkey-d-garp": {
     "name": "Monkey D. Garp",
-    "aliases": []
+    "aliases": [
+      "Garp Monkey D."
+    ]
   },
-  "monkey-d-luffy": {
+  "one-piece-monkey-d-luffy": {
     "name": "Monkey D. Luffy",
     "aliases": [
       "Luffy",
-      "Monkey Luffy"
+      "Monkey Luffy",
+      "Luffy Monkey D."
     ]
   },
   "one-piece-montblanc-cricket": {
@@ -3799,7 +3756,7 @@
     "name": "Nako",
     "aliases": []
   },
-  "nami": {
+  "one-piece-nami": {
     "name": "Nami",
     "aliases": []
   },
@@ -3841,7 +3798,9 @@
   },
   "one-piece-nefertari-vivi": {
     "name": "Nefertari Vivi",
-    "aliases": []
+    "aliases": [
+      "Vivi Nefertari"
+    ]
   },
   "one-piece-negikuma-maria": {
     "name": "Negikuma Maria",
@@ -3863,10 +3822,6 @@
     "name": "Nero",
     "aliases": []
   },
-  "one-piece-newgate-edward": {
-    "name": "Newgate Edward",
-    "aliases": []
-  },
   "one-piece-nezumi": {
     "name": "Nezumi",
     "aliases": []
@@ -3875,7 +3830,7 @@
     "name": "Nico Olvia",
     "aliases": []
   },
-  "nico-robin": {
+  "one-piece-nico-robin": {
     "name": "Nico Robin",
     "aliases": [
       "Nico",
@@ -3967,10 +3922,6 @@
     "name": "Odama",
     "aliases": []
   },
-  "one-piece-oden-kozuki": {
-    "name": "Oden Kozuki",
-    "aliases": []
-  },
   "one-piece-ohm": {
     "name": "Ohm",
     "aliases": []
@@ -4011,7 +3962,7 @@
     "name": "Onigumo",
     "aliases": []
   },
-  "op-op-fruit": {
+  "one-piece-op-op-fruit": {
     "name": "Op-Op Fruit",
     "aliases": [
       "Op-Op",
@@ -4186,7 +4137,7 @@
     "name": "Peppoko",
     "aliases": []
   },
-  "perona": {
+  "one-piece-perona": {
     "name": "Perona",
     "aliases": []
   },
@@ -4266,10 +4217,11 @@
     "name": "Poro",
     "aliases": []
   },
-  "portgas-d-ace": {
+  "one-piece-portgas-d-ace": {
     "name": "Portgas D. Ace",
     "aliases": [
-      "Ace"
+      "Ace",
+      "Ace Portgas D."
     ]
   },
   "one-piece-portgas-d-rouge": {
@@ -4384,16 +4336,12 @@
     "name": "Rasa",
     "aliases": []
   },
-  "one-piece-rayleigh-silvers": {
-    "name": "Rayleigh Silvers",
-    "aliases": []
-  },
   "one-piece-rebecca": {
     "name": "Rebecca",
     "aliases": []
   },
   "one-piece-red-hair-pirate-chain": {
-    "name": "Red Hair Pirate (Chain)",
+    "name": "Red Hair Pirate",
     "aliases": []
   },
   "one-piece-red-king": {
@@ -4402,10 +4350,6 @@
   },
   "one-piece-regis": {
     "name": "Regis",
-    "aliases": []
-  },
-  "one-piece-reiju-vinsmoke": {
-    "name": "Reiju Vinsmoke",
     "aliases": []
   },
   "one-piece-reik": {
@@ -4478,11 +4422,9 @@
   },
   "one-piece-rob-lucci": {
     "name": "Rob Lucci",
-    "aliases": []
-  },
-  "one-piece-robin-nico": {
-    "name": "Robin Nico",
-    "aliases": []
+    "aliases": [
+      "Lucci Rob"
+    ]
   },
   "one-piece-roche": {
     "name": "Roche",
@@ -4506,10 +4448,6 @@
   },
   "one-piece-rodo": {
     "name": "Rodo",
-    "aliases": []
-  },
-  "one-piece-roger-gol-d": {
-    "name": "Roger Gol D.",
     "aliases": []
   },
   "one-piece-rohba": {
@@ -4548,7 +4486,7 @@
     "name": "Ronse",
     "aliases": []
   },
-  "roronoa-zoro": {
+  "one-piece-roronoa-zoro": {
     "name": "Roronoa Zoro",
     "aliases": [
       "Roronoa",
@@ -4562,10 +4500,6 @@
   },
   "one-piece-roshio": {
     "name": "Roshio",
-    "aliases": []
-  },
-  "one-piece-rosinante-donquixote": {
-    "name": "Rosinante Donquixote",
     "aliases": []
   },
   "one-piece-ross": {
@@ -4628,7 +4562,7 @@
     "name": "S-Snake",
     "aliases": []
   },
-  "sabaody-archipelago": {
+  "one-piece-sabaody-archipelago": {
     "name": "Sabaody Archipelago",
     "aliases": []
   },
@@ -4672,14 +4606,14 @@
     "name": "Sancrin",
     "aliases": []
   },
-  "sand-sand-fruit": {
+  "one-piece-sand-sand-fruit": {
     "name": "Sand-Sand Fruit",
     "aliases": [
       "Sand-Sand",
       "Suna Suna no Mi"
     ]
   },
-  "sanji": {
+  "one-piece-sanji": {
     "name": "Sanji",
     "aliases": []
   },
@@ -4799,7 +4733,7 @@
     "name": "Shandorian Chief",
     "aliases": []
   },
-  "shanks": {
+  "one-piece-shanks": {
     "name": "Shanks",
     "aliases": []
   },
@@ -4917,7 +4851,9 @@
   },
   "one-piece-silvers-rayleigh": {
     "name": "Silvers Rayleigh",
-    "aliases": []
+    "aliases": [
+      "Rayleigh Silvers"
+    ]
   },
   "one-piece-sind": {
     "name": "Sind",
@@ -4931,7 +4867,7 @@
     "name": "Skunk One",
     "aliases": []
   },
-  "skypiea": {
+  "one-piece-skypiea": {
     "name": "Skypiea",
     "aliases": []
   },
@@ -4947,7 +4883,7 @@
     "name": "Snake Building",
     "aliases": []
   },
-  "soap-soap-fruit": {
+  "one-piece-soap-soap-fruit": {
     "name": "Soap-Soap Fruit",
     "aliases": [
       "Awa Awa no Mi",
@@ -5146,10 +5082,6 @@
     "name": "Tate",
     "aliases": []
   },
-  "one-piece-teach-marshall-d": {
-    "name": "Teach Marshall D.",
-    "aliases": []
-  },
   "one-piece-tempo": {
     "name": "Tempo",
     "aliases": []
@@ -5182,7 +5114,7 @@
     "name": "Thatch",
     "aliases": []
   },
-  "thriller-bark": {
+  "one-piece-thriller-bark": {
     "name": "Thriller Bark",
     "aliases": []
   },
@@ -5234,10 +5166,11 @@
     "name": "Tonoyasu",
     "aliases": []
   },
-  "tony-tony-chopper": {
+  "one-piece-tony-tony-chopper": {
     "name": "Tony Tony Chopper",
     "aliases": [
-      "Chopper"
+      "Chopper",
+      "Chopper Tony Tony"
     ]
   },
   "one-piece-tooyama-tsujigirou": {
@@ -5268,11 +5201,12 @@
     "name": "Trafalgar Lami",
     "aliases": []
   },
-  "trafalgar-law": {
+  "one-piece-trafalgar-law": {
     "name": "Trafalgar Law",
     "aliases": [
       "Law",
-      "Trafalgar D Water Law"
+      "Trafalgar D Water Law",
+      "Law Trafalgar"
     ]
   },
   "one-piece-treasure-mad": {
@@ -5283,7 +5217,7 @@
     "name": "Trebol",
     "aliases": []
   },
-  "tremor-tremor-fruit": {
+  "one-piece-tremor-tremor-fruit": {
     "name": "Tremor-Tremor Fruit",
     "aliases": [
       "Gura Gura no Mi",
@@ -5346,7 +5280,7 @@
     "name": "Ushiano",
     "aliases": []
   },
-  "usopp": {
+  "one-piece-usopp": {
     "name": "Usopp",
     "aliases": []
   },
@@ -5400,7 +5334,9 @@
   },
   "one-piece-vinsmoke-reiju": {
     "name": "Vinsmoke Reiju",
-    "aliases": []
+    "aliases": [
+      "Reiju Vinsmoke"
+    ]
   },
   "one-piece-vinsmoke-sora": {
     "name": "Vinsmoke Sora",
@@ -5422,10 +5358,6 @@
     "name": "Vito",
     "aliases": []
   },
-  "one-piece-vivi-nefertari": {
-    "name": "Vivi Nefertari",
-    "aliases": []
-  },
   "one-piece-wadatsumi": {
     "name": "Wadatsumi",
     "aliases": []
@@ -5442,7 +5374,7 @@
     "name": "Wanda",
     "aliases": []
   },
-  "wano": {
+  "one-piece-wano": {
     "name": "Wano",
     "aliases": [
       "Wano Country"
@@ -5464,7 +5396,7 @@
     "name": "Warcury Topman",
     "aliases": []
   },
-  "water-7": {
+  "one-piece-water-7": {
     "name": "Water 7",
     "aliases": [
       "Water Seven"
@@ -5474,10 +5406,11 @@
     "name": "Whetton",
     "aliases": []
   },
-  "whitebeard": {
+  "one-piece-whitebeard": {
     "name": "Whitebeard",
     "aliases": [
-      "Edward Newgate"
+      "Edward Newgate",
+      "Newgate Edward"
     ]
   },
   "one-piece-whitey-bay": {
@@ -5488,7 +5421,7 @@
     "name": "Who's Who",
     "aliases": []
   },
-  "whole-cake-island": {
+  "one-piece-whole-cake-island": {
     "name": "Whole Cake Island",
     "aliases": []
   },
@@ -5664,11 +5597,7 @@
     "name": "Zombie Lola",
     "aliases": []
   },
-  "one-piece-zoro-roronoa": {
-    "name": "Zoro Roronoa",
-    "aliases": []
-  },
-  "zou": {
+  "one-piece-zou": {
     "name": "Zou",
     "aliases": []
   },

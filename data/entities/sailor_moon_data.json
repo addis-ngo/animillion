@@ -35,7 +35,7 @@
     "name": "Amanju",
     "aliases": []
   },
-  "ami-mizuno": {
+  "sailor-moon-ami-mizuno": {
     "name": "Ami Mizuno",
     "aliases": [
       "Ami",
@@ -52,7 +52,7 @@
     "name": "Ann",
     "aliases": []
   },
-  "artemis": {
+  "sailor-moon-artemis": {
     "name": "Artemis",
     "aliases": []
   },
@@ -354,7 +354,11 @@
   },
   "sailor-moon-gurio-umino": {
     "name": "Gurio Umino",
-    "aliases": []
+    "aliases": [
+      "Umino Gurio",
+      "Gurio",
+      "Umino"
+    ]
   },
   "sailor-moon-haikyun": {
     "name": "Haikyun",
@@ -596,7 +600,7 @@
     "name": "Lilika Hubert",
     "aliases": []
   },
-  "luna": {
+  "sailor-moon-luna": {
     "name": "Luna",
     "aliases": []
   },
@@ -608,7 +612,7 @@
     "name": "Makaiju",
     "aliases": []
   },
-  "makoto-kino": {
+  "sailor-moon-makoto-kino": {
     "name": "Makoto Kino",
     "aliases": [
       "Kino",
@@ -617,7 +621,7 @@
       "Sailor Jupiter"
     ]
   },
-  "mamoru-chiba": {
+  "sailor-moon-mamoru-chiba": {
     "name": "Mamoru Chiba",
     "aliases": [
       "Chiba",
@@ -690,7 +694,7 @@
     "name": "Mimete",
     "aliases": []
   },
-  "minako-aino": {
+  "sailor-moon-minako-aino": {
     "name": "Minako Aino",
     "aliases": [
       "Aino",
@@ -751,7 +755,7 @@
     "name": "Nanako",
     "aliases": []
   },
-  "naru-osaka": {
+  "sailor-moon-naru-osaka": {
     "name": "Naru Osaka",
     "aliases": [
       "Naru",
@@ -907,7 +911,7 @@
     "name": "Redman",
     "aliases": []
   },
-  "rei-hino": {
+  "sailor-moon-rei-hino": {
     "name": "Rei Hino",
     "aliases": [
       "Hino",
@@ -1208,19 +1212,15 @@
     "name": "Ukon Katakuri",
     "aliases": []
   },
-  "umino-gurio": {
-    "name": "Umino Gurio",
-    "aliases": [
-      "Gurio",
-      "Gurio Umino",
-      "Umino"
-    ]
-  },
   "sailor-moon-unazuki-furuhata": {
     "name": "Unazuki Furuhata",
     "aliases": []
   },
-  "usagi-tsukino": {
+  "sailor-moon-usagi-s-friend": {
+    "name": "Usagi's Friend",
+    "aliases": []
+  },
+  "sailor-moon-usagi-tsukino": {
     "name": "Usagi Tsukino",
     "aliases": [
       "Sailor Moon",
@@ -1229,10 +1229,6 @@
       "Tsukino Usagi",
       "Usagi"
     ]
-  },
-  "sailor-moon-usagi-s-friend": {
-    "name": "Usagi's Friend",
-    "aliases": []
   },
   "sailor-moon-utonberino": {
     "name": "Utonberino",

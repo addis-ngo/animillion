@@ -177,7 +177,9 @@
   },
   "konosuba-kyouya-mitsurugi": {
     "name": "Kyouya Mitsurugi",
-    "aliases": []
+    "aliases": [
+      "Mitsurugi Kyouya"
+    ]
   },
   "konosuba-laina": {
     "name": "Laina",
@@ -209,10 +211,6 @@
   },
   "konosuba-megumin": {
     "name": "Megumin",
-    "aliases": []
-  },
-  "konosuba-mitsurugi-kyouya": {
-    "name": "Mitsurugi Kyouya",
     "aliases": []
   },
   "konosuba-morgan": {

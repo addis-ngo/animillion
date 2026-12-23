@@ -39,7 +39,7 @@
     "name": "Angel",
     "aliases": []
   },
-  "annie": {
+  "cowboy-bebop-annie": {
     "name": "Annie",
     "aliases": []
   },
@@ -151,17 +151,13 @@
     "name": "Dr. Londes",
     "aliases": []
   },
-  "ed": {
+  "cowboy-bebop-ed": {
     "name": "Ed",
     "aliases": [
       "Edward Wong Hau Pepelu Tivrusky IV"
     ]
   },
-  "cowboy-bebop-edward-wong-hau-pepelu-tivrusky-iv": {
-    "name": "Edward Wong Hau Pepelu Tivrusky IV",
-    "aliases": []
-  },
-  "ein": {
+  "cowboy-bebop-ein": {
     "name": "Ein",
     "aliases": []
   },
@@ -181,7 +177,7 @@
     "name": "Fatty River",
     "aliases": []
   },
-  "faye-valentine": {
+  "cowboy-bebop-faye-valentine": {
     "name": "Faye Valentine",
     "aliases": [
       "Faye",
@@ -209,7 +205,7 @@
     "name": "Gordon",
     "aliases": []
   },
-  "grencia-mars-elijah-guo-eckener": {
+  "cowboy-bebop-grencia-mars-elijah-guo-eckener": {
     "name": "Grencia Mars Elijah Guo Eckener",
     "aliases": [
       "Gren"
@@ -247,7 +243,7 @@
     "name": "Jeffly Frank",
     "aliases": []
   },
-  "jet-black": {
+  "cowboy-bebop-jet-black": {
     "name": "Jet Black",
     "aliases": [
       "Black Jet",
@@ -266,7 +262,7 @@
     "name": "Judy",
     "aliases": []
   },
-  "julia": {
+  "cowboy-bebop-julia": {
     "name": "Julia",
     "aliases": []
   },
@@ -286,7 +282,7 @@
     "name": "Lee Samson",
     "aliases": []
   },
-  "lin": {
+  "cowboy-bebop-lin": {
     "name": "Lin",
     "aliases": []
   },
@@ -422,12 +418,12 @@
     "name": "Ruth",
     "aliases": []
   },
-  "cowboy-bebop-sally-yung": {
-    "name": "Sally Yung",
-    "aliases": []
-  },
   "cowboy-bebop-sally-s-granddaughter": {
     "name": "Sally's Granddaughter",
+    "aliases": []
+  },
+  "cowboy-bebop-sally-yung": {
+    "name": "Sally Yung",
     "aliases": []
   },
   "cowboy-bebop-scratch-hostess": {
@@ -470,7 +466,7 @@
     "name": "Spider Mike",
     "aliases": []
   },
-  "spike-spiegel": {
+  "cowboy-bebop-spike-spiegel": {
     "name": "Spike Spiegel",
     "aliases": [
       "Spiegel",
@@ -538,7 +534,7 @@
     "name": "Van Damme",
     "aliases": []
   },
-  "vicious": {
+  "cowboy-bebop-vicious": {
     "name": "Vicious",
     "aliases": []
   },

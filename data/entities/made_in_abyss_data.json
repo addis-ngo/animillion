@@ -159,13 +159,11 @@
     "name": "Tankutsuka",
     "aliases": []
   },
-  "made-in-abyss-vuelo-eluko": {
-    "name": "Vuelo Eluko",
-    "aliases": []
-  },
   "made-in-abyss-vueroeruko": {
     "name": "Vueroeruko",
-    "aliases": []
+    "aliases": [
+      "Vuelo Eluko"
+    ]
   },
   "made-in-abyss-wazukyan": {
     "name": "Wazukyan",

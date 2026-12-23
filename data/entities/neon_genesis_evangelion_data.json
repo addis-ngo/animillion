@@ -1,18 +1,18 @@
 {
-  "asuka-langley-soryu": {
+  "neon-genesis-evangelion-asuka-langley-soryu": {
     "name": "Asuka Langley Soryu",
     "aliases": [
       "Asuka"
     ]
   },
-  "gendo-ikari": {
+  "neon-genesis-evangelion-gendo-ikari": {
     "name": "Gendo Ikari",
     "aliases": [
       "Gendo",
       "Ikari Gendo"
     ]
   },
-  "kaworu-nagisa": {
+  "neon-genesis-evangelion-kaworu-nagisa": {
     "name": "Kaworu Nagisa",
     "aliases": [
       "Kaworu",
@@ -28,14 +28,14 @@
     "name": "Kyouko Zeppelin Souryuu",
     "aliases": []
   },
-  "makoto-hyuga": {
+  "neon-genesis-evangelion-makoto-hyuga": {
     "name": "Makoto Hyuga",
     "aliases": [
       "Hyuga Makoto",
       "Makoto"
     ]
   },
-  "maya-ibuki": {
+  "neon-genesis-evangelion-maya-ibuki": {
     "name": "Maya Ibuki",
     "aliases": [
       "Ibuki",
@@ -43,7 +43,7 @@
       "Maya"
     ]
   },
-  "misato-katsuragi": {
+  "neon-genesis-evangelion-misato-katsuragi": {
     "name": "Misato Katsuragi",
     "aliases": [
       "Katsuragi",
@@ -59,7 +59,7 @@
     "name": "Pen Pen",
     "aliases": []
   },
-  "rei-ayanami": {
+  "neon-genesis-evangelion-rei-ayanami": {
     "name": "Rei Ayanami",
     "aliases": [
       "Ayanami",
@@ -67,7 +67,7 @@
       "Rei"
     ]
   },
-  "ritsuko-akagi": {
+  "neon-genesis-evangelion-ritsuko-akagi": {
     "name": "Ritsuko Akagi",
     "aliases": [
       "Akagi",
@@ -75,7 +75,7 @@
       "Ritsuko"
     ]
   },
-  "ryoji-kaji": {
+  "neon-genesis-evangelion-ryoji-kaji": {
     "name": "Ryoji Kaji",
     "aliases": [
       "Kaji",
@@ -85,17 +85,13 @@
   },
   "neon-genesis-evangelion-shinji-ikari": {
     "name": "Shinji Ikari",
-    "aliases": []
-  },
-  "neon-genesis-evangelion-shiro-tokita": {
-    "name": "Shiro Tokita",
-    "aliases": []
-  },
-  "shinji-ikari": {
-    "name": "Shinji Ikari",
     "aliases": [
       "Ikari Shinji",
       "Shinji"
     ]
+  },
+  "neon-genesis-evangelion-shiro-tokita": {
+    "name": "Shiro Tokita",
+    "aliases": []
   }
 }

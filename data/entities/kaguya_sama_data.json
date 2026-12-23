@@ -3,7 +3,7 @@
     "name": "Adolphe Pescarolo",
     "aliases": []
   },
-  "ai-hayasaka": {
+  "kaguya-sama-ai-hayasaka": {
     "name": "Ai Hayasaka",
     "aliases": [
       "Ai",
@@ -15,7 +15,7 @@
     "name": "Betsy Beltoise",
     "aliases": []
   },
-  "chika-fujiwara": {
+  "kaguya-sama-chika-fujiwara": {
     "name": "Chika Fujiwara",
     "aliases": [
       "Chika",
@@ -75,17 +75,17 @@
     "name": "J. Suzuki",
     "aliases": []
   },
-  "kaguya-shinomiya": {
+  "kaguya-sama-kaguya-s-driver": {
+    "name": "Kaguya's Driver",
+    "aliases": []
+  },
+  "kaguya-sama-kaguya-shinomiya": {
     "name": "Kaguya Shinomiya",
     "aliases": [
       "Kaguya",
       "Shinomiya",
       "Shinomiya Kaguya"
     ]
-  },
-  "kaguya-sama-kaguya-s-driver": {
-    "name": "Kaguya's Driver",
-    "aliases": []
   },
   "kaguya-sama-karen-kino": {
     "name": "Karen Kino",
@@ -95,14 +95,14 @@
     "name": "Kazeno",
     "aliases": []
   },
-  "kei-shirogane": {
+  "kaguya-sama-kei-shirogane": {
     "name": "Kei Shirogane",
     "aliases": [
       "Kei",
       "Shirogane Kei"
     ]
   },
-  "kobachi-osaragi": {
+  "kaguya-sama-kobachi-osaragi": {
     "name": "Kobachi Osaragi",
     "aliases": [
       "Kobachi",
@@ -134,7 +134,7 @@
     "name": "Mikiti",
     "aliases": []
   },
-  "miko-iino": {
+  "kaguya-sama-miko-iino": {
     "name": "Miko Iino",
     "aliases": [
       "Iino",
@@ -146,7 +146,7 @@
     "name": "Mirin Hinokuchi",
     "aliases": []
   },
-  "miyuki-shirogane": {
+  "kaguya-sama-miyuki-shirogane": {
     "name": "Miyuki Shirogane",
     "aliases": [
       "Miyuki",
@@ -161,7 +161,7 @@
     "name": "Momo Ryuuju",
     "aliases": []
   },
-  "nagisa-kashiwagi": {
+  "kaguya-sama-nagisa-kashiwagi": {
     "name": "Nagisa Kashiwagi",
     "aliases": [
       "Kashiwagi",
@@ -221,7 +221,7 @@
     "name": "Toyomi Fujiwara",
     "aliases": []
   },
-  "tsubame-koyasu": {
+  "kaguya-sama-tsubame-koyasu": {
     "name": "Tsubame Koyasu",
     "aliases": [
       "Koyasu",
@@ -233,7 +233,7 @@
     "name": "Tsubasa Tanuma",
     "aliases": []
   },
-  "yu-ishigami": {
+  "kaguya-sama-yu-ishigami": {
     "name": "Yu Ishigami",
     "aliases": [
       "Ishigami",

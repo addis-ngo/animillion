@@ -15,7 +15,7 @@
     "name": "Anka Rheinberger",
     "aliases": []
   },
-  "annie-leonhart": {
+  "attack-on-titan-annie-leonhart": {
     "name": "Annie Leonhart",
     "aliases": [
       "Annie",
@@ -27,7 +27,7 @@
     "name": "Armada Captain",
     "aliases": []
   },
-  "armin-arlert": {
+  "attack-on-titan-armin-arlert": {
     "name": "Armin Arlert",
     "aliases": [
       "Arlert",
@@ -167,7 +167,7 @@
     "name": "Eren Kruger",
     "aliases": []
   },
-  "eren-yeager": {
+  "attack-on-titan-eren-yeager": {
     "name": "Eren Yeager",
     "aliases": [
       "Eren",
@@ -175,7 +175,7 @@
       "Yeager Eren"
     ]
   },
-  "erwin-smith": {
+  "attack-on-titan-erwin-smith": {
     "name": "Erwin Smith",
     "aliases": [
       "Erwin",
@@ -271,7 +271,7 @@
     "name": "Halil",
     "aliases": []
   },
-  "hange-zoe": {
+  "attack-on-titan-hange-zoe": {
     "name": "Hange Zoe",
     "aliases": [
       "Hange",
@@ -295,7 +295,7 @@
     "name": "Henning",
     "aliases": []
   },
-  "historia-reiss": {
+  "attack-on-titan-historia-reiss": {
     "name": "Historia Reiss",
     "aliases": [
       "Historia",
@@ -303,7 +303,7 @@
       "Reiss Historia"
     ]
   },
-  "hitch-dreyse": {
+  "attack-on-titan-hitch-dreyse": {
     "name": "Hitch Dreyse",
     "aliases": [
       "Dreyse",
@@ -327,7 +327,7 @@
     "name": "Isabel Magnolia",
     "aliases": []
   },
-  "jean-kirstein": {
+  "attack-on-titan-jean-kirstein": {
     "name": "Jean Kirstein",
     "aliases": [
       "Jean",
@@ -399,11 +399,7 @@
     "name": "Lauda",
     "aliases": []
   },
-  "attack-on-titan-levi": {
-    "name": "Levi",
-    "aliases": []
-  },
-  "levi-ackerman": {
+  "attack-on-titan-levi-ackerman": {
     "name": "Levi Ackerman",
     "aliases": [
       "Ackerman Levi",
@@ -434,7 +430,7 @@
     "name": "Marcel Galliard",
     "aliases": []
   },
-  "marco-bott": {
+  "attack-on-titan-marco-bott": {
     "name": "Marco Bott",
     "aliases": [
       "Bott",
@@ -462,7 +458,7 @@
     "name": "Marlo Freudenberg",
     "aliases": []
   },
-  "mikasa-ackerman": {
+  "attack-on-titan-mikasa-ackerman": {
     "name": "Mikasa Ackerman",
     "aliases": [
       "Ackerman Mikasa",
@@ -485,7 +481,7 @@
     "name": "Mitabi Jarnach",
     "aliases": []
   },
-  "moblit-berner": {
+  "attack-on-titan-moblit-berner": {
     "name": "Moblit Berner",
     "aliases": [
       "Berner",
@@ -585,7 +581,7 @@
     "name": "Rashad",
     "aliases": []
   },
-  "reiner-braun": {
+  "attack-on-titan-reiner-braun": {
     "name": "Reiner Braun",
     "aliases": [
       "Braun",
@@ -597,17 +593,14 @@
     "name": "Rene",
     "aliases": []
   },
-  "rico-brzenska": {
+  "attack-on-titan-rico-brzenska": {
     "name": "Rico Brzenska",
     "aliases": [
       "Brzenska",
       "Brzenska Rico",
-      "Rico"
+      "Rico",
+      "Riko Brzenska"
     ]
-  },
-  "attack-on-titan-riko-brzenska": {
-    "name": "Riko Brzenska",
-    "aliases": []
   },
   "attack-on-titan-rodd-reiss": {
     "name": "Rodd Reiss",
@@ -641,7 +634,7 @@
     "name": "Sandra",
     "aliases": []
   },
-  "sasha-blouse": {
+  "attack-on-titan-sasha-blouse": {
     "name": "Sasha Blouse",
     "aliases": [
       "Blouse",
@@ -726,11 +719,7 @@
     "name": "Ymir Fritz",
     "aliases": []
   },
-  "attack-on-titan-zeke": {
-    "name": "Zeke",
-    "aliases": []
-  },
-  "zeke-yeager": {
+  "attack-on-titan-zeke-yeager": {
     "name": "Zeke Yeager",
     "aliases": [
       "Yeager Zeke",

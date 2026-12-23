@@ -7,7 +7,7 @@
     "name": "Agency President",
     "aliases": []
   },
-  "ai-hoshino": {
+  "oshi-no-ko-ai-hoshino": {
     "name": "Ai Hoshino",
     "aliases": [
       "Ai",
@@ -18,7 +18,7 @@
     "name": "Airi Himekawa",
     "aliases": []
   },
-  "akane-kurokawa": {
+  "oshi-no-ko-akane-kurokawa": {
     "name": "Akane Kurokawa",
     "aliases": [
       "Akane",
@@ -32,19 +32,17 @@
   },
   "oshi-no-ko-anemone-monemone": {
     "name": "Anemone Monemone",
-    "aliases": []
+    "aliases": [
+      "Monemone Anemone"
+    ]
   },
-  "aqua-hoshino": {
+  "oshi-no-ko-aqua-hoshino": {
     "name": "Aqua Hoshino",
     "aliases": [
       "Aqua",
       "Aquamarine Hoshino",
       "Hoshino Aqua"
     ]
-  },
-  "oshi-no-ko-aquamarine-hoshino": {
-    "name": "Aquamarine Hoshino",
-    "aliases": []
   },
   "oshi-no-ko-bartender": {
     "name": "Bartender",
@@ -62,7 +60,7 @@
     "name": "Editor",
     "aliases": []
   },
-  "frill-shiranui": {
+  "oshi-no-ko-frill-shiranui": {
     "name": "Frill Shiranui",
     "aliases": [
       "Frill",
@@ -76,10 +74,6 @@
   },
   "oshi-no-ko-gorou-amamiya": {
     "name": "Gorou Amamiya",
-    "aliases": []
-  },
-  "oshi-no-ko-gotanda-taishi": {
-    "name": "Gotanda Taishi",
     "aliases": []
   },
   "oshi-no-ko-hikaru-kamiki": {
@@ -106,7 +100,7 @@
     "name": "Ichigo Saito",
     "aliases": []
   },
-  "kana-arima": {
+  "oshi-no-ko-kana-arima": {
     "name": "Kana Arima",
     "aliases": [
       "Arima",
@@ -170,11 +164,11 @@
     "name": "Melt Narushima",
     "aliases": []
   },
-  "mem-cho": {
+  "oshi-no-ko-mem-cho": {
     "name": "Mem-Cho",
     "aliases": []
   },
-  "minami-kotobuki": {
+  "oshi-no-ko-minami-kotobuki": {
     "name": "Minami Kotobuki",
     "aliases": [
       "Kotobuki",
@@ -182,17 +176,13 @@
       "Minami"
     ]
   },
-  "miyako-saito": {
+  "oshi-no-ko-miyako-saito": {
     "name": "Miyako Saito",
     "aliases": [
       "Miyako",
       "Saito",
       "Saito Miyako"
     ]
-  },
-  "oshi-no-ko-monemone-anemone": {
-    "name": "Monemone Anemone",
-    "aliases": []
   },
   "oshi-no-ko-nobu-yuki": {
     "name": "Nobu Yuki",
@@ -218,7 +208,7 @@
     "name": "Rights Manager",
     "aliases": []
   },
-  "ruby-hoshino": {
+  "oshi-no-ko-ruby-hoshino": {
     "name": "Ruby Hoshino",
     "aliases": [
       "Hoshino Ruby",
@@ -257,7 +247,7 @@
     "name": "Taiki Himekawa",
     "aliases": []
   },
-  "taishi-gotanda": {
+  "oshi-no-ko-taishi-gotanda": {
     "name": "Taishi Gotanda",
     "aliases": [
       "Gotanda",

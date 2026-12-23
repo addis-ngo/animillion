@@ -19,19 +19,19 @@
     "name": "Asura",
     "aliases": []
   },
-  "black-star": {
+  "soul-eater-black-star": {
     "name": "Black Star",
     "aliases": []
   },
-  "blair": {
+  "soul-eater-blair": {
     "name": "Blair",
     "aliases": []
   },
-  "crona": {
+  "soul-eater-crona": {
     "name": "Crona",
     "aliases": []
   },
-  "death-the-kid": {
+  "soul-eater-death-the-kid": {
     "name": "Death the Kid",
     "aliases": [
       "Kid"
@@ -39,10 +39,6 @@
   },
   "soul-eater-eibon": {
     "name": "Eibon",
-    "aliases": []
-  },
-  "soul-eater-elizabeth-thompson": {
-    "name": "Elizabeth Thompson",
     "aliases": []
   },
   "soul-eater-eruka-frog": {
@@ -109,7 +105,7 @@
     "name": "Little Demon",
     "aliases": []
   },
-  "liz-thompson": {
+  "soul-eater-liz-thompson": {
     "name": "Liz Thompson",
     "aliases": [
       "Elizabeth Thompson",
@@ -125,7 +121,7 @@
     "name": "Mabaa",
     "aliases": []
   },
-  "maka-albarn": {
+  "soul-eater-maka-albarn": {
     "name": "Maka Albarn",
     "aliases": [
       "Albarn Maka",
@@ -164,11 +160,7 @@
     "name": "Ox Ford",
     "aliases": []
   },
-  "soul-eater-patricia-thompson": {
-    "name": "Patricia Thompson",
-    "aliases": []
-  },
-  "patty-thompson": {
+  "soul-eater-patty-thompson": {
     "name": "Patty Thompson",
     "aliases": [
       "Patricia Thompson",
@@ -224,7 +216,7 @@
     "name": "Soul Eater Evans",
     "aliases": []
   },
-  "soul-evans": {
+  "soul-eater-soul-evans": {
     "name": "Soul Evans",
     "aliases": [
       "Evans",
@@ -232,7 +224,7 @@
       "Soul Eater"
     ]
   },
-  "spirit-albarn": {
+  "soul-eater-spirit-albarn": {
     "name": "Spirit Albarn",
     "aliases": [
       "Albarn Spirit"
@@ -242,7 +234,7 @@
     "name": "Tadpole Jackson",
     "aliases": []
   },
-  "tsubaki-nakatsukasa": {
+  "soul-eater-tsubaki-nakatsukasa": {
     "name": "Tsubaki Nakatsukasa",
     "aliases": [
       "Nakatsukasa",

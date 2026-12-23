@@ -1,11 +1,11 @@
 {
-  "aaroniero-arruruerie": {
+  "bleach-aaroniero-arruruerie": {
     "name": "Aaroniero Arruruerie",
     "aliases": [
       "Aaroniero"
     ]
   },
-  "abirama-redder": {
+  "bleach-abirama-redder": {
     "name": "Abirama Redder",
     "aliases": [
       "Abirama"
@@ -13,6 +13,10 @@
   },
   "bleach-adnyeus": {
     "name": "Adnyeus",
+    "aliases": []
+  },
+  "bleach-aguila": {
+    "name": "Águila",
     "aliases": []
   },
   "bleach-aida": {
@@ -27,45 +31,52 @@
     "name": "Akon",
     "aliases": []
   },
-  "akon": {
-    "name": "Akon (Bleach)",
-    "aliases": []
-  },
   "bleach-aldegor": {
     "name": "Aldegor",
     "aliases": []
   },
-  "anaconda": {
-    "name": "Anaconda (Bleach)",
+  "bleach-anaconda": {
+    "name": "Anaconda",
     "aliases": []
   },
   "bleach-aoga": {
     "name": "Aoga",
     "aliases": []
   },
+  "bleach-arbol": {
+    "name": "Árbol",
+    "aliases": []
+  },
   "bleach-argola-lallau": {
     "name": "Argola Lallau",
     "aliases": []
   },
-  "arrogante": {
-    "name": "Arrogante (Bleach)",
+  "bleach-arrogante": {
+    "name": "Arrogante",
+    "aliases": []
+  },
+  "bleach-as-nodt": {
+    "name": "Äs Nödt",
     "aliases": []
   },
   "bleach-asguiaro-ebern": {
     "name": "Asguiaro Ebern",
-    "aliases": []
+    "aliases": [
+      "Ebern Asguiaro",
+      "Ebern"
+    ]
   },
   "bleach-ashido-kanou": {
     "name": "Ashido Kanou",
     "aliases": []
   },
-  "ashisogi-jizo": {
+  "bleach-ashisogi-jizo": {
     "name": "Ashisogi Jizo",
     "aliases": [
       "Konjiki Ashisogi Jizo"
     ]
   },
-  "askin-nakk-le-vaar": {
+  "bleach-askin-nakk-le-vaar": {
     "name": "Askin Nakk Le Vaar",
     "aliases": [
       "Askin",
@@ -84,19 +95,15 @@
     "name": "Ayon",
     "aliases": []
   },
-  "ayon": {
-    "name": "Ayon (Bleach)",
-    "aliases": []
-  },
   "bleach-baigon": {
     "name": "Baigon",
     "aliases": []
   },
-  "ballena": {
-    "name": "Ballena (Bleach)",
+  "bleach-ballena": {
+    "name": "Ballena",
     "aliases": []
   },
-  "bambietta-basterbine": {
+  "bleach-bambietta-basterbine": {
     "name": "Bambietta Basterbine",
     "aliases": [
       "Bambi",
@@ -107,7 +114,7 @@
     "name": "Ban",
     "aliases": []
   },
-  "baraggan-louisenbairn": {
+  "bleach-baraggan-louisenbairn": {
     "name": "Baraggan Louisenbairn",
     "aliases": [
       "Baraggan",
@@ -133,22 +140,14 @@
     "name": "Bawabawa",
     "aliases": []
   },
-  "bawabawa": {
-    "name": "Bawabawa (Bleach)",
-    "aliases": []
-  },
-  "bazz-b": {
-    "name": "Bazz-B (Bleach)",
+  "bleach-bazz-b": {
+    "name": "Bazz-B",
     "aliases": [
       "Bazzard Black"
     ]
   },
-  "bleach-bazzard-black": {
-    "name": "Bazzard Black",
-    "aliases": []
-  },
-  "benihime": {
-    "name": "Benihime (Bleach)",
+  "bleach-benihime": {
+    "name": "Benihime",
     "aliases": [
       "Kannonbiraki Benihime Aratame"
     ]
@@ -157,25 +156,23 @@
     "name": "Benin",
     "aliases": []
   },
-  "berenice-gabrielli": {
+  "bleach-berenice-gabrielli": {
     "name": "Berenice Gabrielli",
     "aliases": [
       "Berenice"
     ]
   },
-  "bg9": {
-    "name": "BG9 (Bleach)",
+  "bleach-bg9": {
+    "name": "BG9",
     "aliases": []
   },
   "bleach-boomerang-toujuu": {
     "name": "Boomerang Toujuu",
     "aliases": []
   },
-  "brujeria": {
-    "name": "Brujería (Bleach)",
-    "aliases": [
-      "Brujeria"
-    ]
+  "bleach-brujeria": {
+    "name": "Brujería",
+    "aliases": []
   },
   "bleach-bulbous-g": {
     "name": "Bulbous G",
@@ -185,7 +182,7 @@
     "name": "Bungarou",
     "aliases": []
   },
-  "byakuya-kuchiki": {
+  "bleach-byakuya-kuchiki": {
     "name": "Byakuya Kuchiki",
     "aliases": [
       "Byakuya",
@@ -197,18 +194,18 @@
     "name": "Cain",
     "aliases": []
   },
-  "candice-catnipp": {
+  "bleach-candice-catnipp": {
     "name": "Candice Catnipp",
     "aliases": [
       "Candice",
       "Candy"
     ]
   },
-  "cang-du": {
+  "bleach-cang-du": {
     "name": "Cang Du",
     "aliases": []
   },
-  "charlotte-chuhlhourne": {
+  "bleach-charlotte-chuhlhourne": {
     "name": "Charlotte Chuhlhourne",
     "aliases": [
       "Charlotte"
@@ -222,31 +219,31 @@
     "name": "Chika Shihouin",
     "aliases": []
   },
-  "chizuru-honsho": {
+  "bleach-chizuru-honsho": {
     "name": "Chizuru Honsho",
     "aliases": [
       "Chizuru",
       "Honsho Chizuru"
     ]
   },
-  "choe-neng-poww": {
+  "bleach-choe-neng-poww": {
     "name": "Choe Neng Poww",
     "aliases": [
       "Poww"
     ]
   },
-  "chojiro-sasakibe": {
+  "bleach-chojiro-sasakibe": {
     "name": "Chojiro Sasakibe",
     "aliases": [
       "Chojiro",
       "Sasakibe Chojiro"
     ]
   },
-  "cierva": {
-    "name": "Cierva (Bleach)",
+  "bleach-cierva": {
+    "name": "Cierva",
     "aliases": []
   },
-  "cirucci-sanderwicci": {
+  "bleach-cirucci-sanderwicci": {
     "name": "Cirucci Sanderwicci",
     "aliases": [
       "Cirucci"
@@ -256,7 +253,7 @@
     "name": "Cirucci Thunderwitch",
     "aliases": []
   },
-  "coyote-starrk": {
+  "bleach-coyote-starrk": {
     "name": "Coyote Starrk",
     "aliases": [
       "Coyote Stark",
@@ -265,7 +262,7 @@
       "Starrk Coyote"
     ]
   },
-  "cyan-sung-sun": {
+  "bleach-cyan-sung-sun": {
     "name": "Cyan Sung-Sun",
     "aliases": [
       "Sung-Sun"
@@ -291,7 +288,7 @@
     "name": "Danzoumaru",
     "aliases": []
   },
-  "del-toro": {
+  "bleach-del-toro": {
     "name": "Del Toro",
     "aliases": []
   },
@@ -299,19 +296,19 @@
     "name": "Demora",
     "aliases": []
   },
-  "di-roy-rinker": {
+  "bleach-di-roy-rinker": {
     "name": "Di Roy Rinker",
     "aliases": [
       "Di Roy"
     ]
   },
-  "don-kanonji": {
+  "bleach-don-kanonji": {
     "name": "Don Kanonji",
     "aliases": [
       "Kanonji"
     ]
   },
-  "dondochakka-bilstin": {
+  "bleach-dondochakka-bilstin": {
     "name": "Dondochakka Bilstin",
     "aliases": [
       "Dondochakka"
@@ -321,7 +318,7 @@
     "name": "Dondochakka Birstanne",
     "aliases": []
   },
-  "dordoni-alessandro-del-socaccio": {
+  "bleach-dordoni-alessandro-del-socaccio": {
     "name": "Dordoni Alessandro Del Socaccio",
     "aliases": [
       "Dordoni"
@@ -331,23 +328,17 @@
     "name": "Dordonii Alessandro Del Socacchio",
     "aliases": []
   },
-  "dragra": {
-    "name": "Dragra (Bleach)",
+  "bleach-dragra": {
+    "name": "Dragra",
     "aliases": []
   },
-  "driscoll-berci": {
+  "bleach-driscoll-berci": {
     "name": "Driscoll Berci",
     "aliases": [
       "Driscoll"
     ]
   },
-  "ebern-asguiaro": {
-    "name": "Ebern Asguiaro",
-    "aliases": [
-      "Ebern"
-    ]
-  },
-  "edrad-liones": {
+  "bleach-edrad-liones": {
     "name": "Edrad Liones",
     "aliases": [
       "Edrad"
@@ -357,29 +348,29 @@
     "name": "Eikichirou Saidou",
     "aliases": []
   },
-  "emilou-apacci": {
+  "bleach-emilou-apacci": {
     "name": "Emilou Apacci",
     "aliases": [
       "Apacci"
     ]
   },
-  "engetsu": {
-    "name": "Engetsu (Bleach)",
+  "bleach-engetsu": {
+    "name": "Engetsu",
     "aliases": []
   },
   "bleach-entetsu-kumoi": {
     "name": "Entetsu Kumoi",
     "aliases": []
   },
-  "escolopendra": {
-    "name": "Escolopendra (Bleach)",
+  "bleach-escolopendra": {
+    "name": "Escolopendra",
     "aliases": []
   },
-  "extinguir": {
-    "name": "Extinguir (Bleach)",
+  "bleach-extinguir": {
+    "name": "Extinguir",
     "aliases": []
   },
-  "findorr-calius": {
+  "bleach-findorr-calius": {
     "name": "Findorr Calius",
     "aliases": [
       "Findorr"
@@ -389,13 +380,11 @@
     "name": "Fishbone D",
     "aliases": []
   },
-  "fornicaras": {
-    "name": "Fornicarás (Bleach)",
-    "aliases": [
-      "Fornicaras"
-    ]
+  "bleach-fornicaras": {
+    "name": "Fornicarás",
+    "aliases": []
   },
-  "franceska-mila-rose": {
+  "bleach-franceska-mila-rose": {
     "name": "Franceska Mila Rose",
     "aliases": [
       "Mila Rose"
@@ -405,12 +394,6 @@
     "name": "Fried",
     "aliases": []
   },
-  "fuji-kujaku": {
-    "name": "Fuji Kujaku",
-    "aliases": [
-      "Ruri'iro Kujaku"
-    ]
-  },
   "bleach-furoufushi-saitou": {
     "name": "Furoufushi Saitou",
     "aliases": []
@@ -419,11 +402,11 @@
     "name": "Furuoki Outogawa",
     "aliases": []
   },
-  "gamuza": {
-    "name": "Gamuza (Bleach)",
+  "bleach-gamuza": {
+    "name": "Gamuza",
     "aliases": []
   },
-  "ganju-shiba": {
+  "bleach-ganju-shiba": {
     "name": "Ganju Shiba",
     "aliases": [
       "Ganju",
@@ -434,7 +417,7 @@
     "name": "Ganryu",
     "aliases": []
   },
-  "gantenbainne-mosqueda": {
+  "bleach-gantenbainne-mosqueda": {
     "name": "Gantenbainne Mosqueda",
     "aliases": [
       "Gantenbainne"
@@ -448,10 +431,6 @@
     "name": "Gegetsuburi",
     "aliases": []
   },
-  "gegetsuburi": {
-    "name": "Gegetsuburi (Bleach)",
-    "aliases": []
-  },
   "bleach-genga": {
     "name": "Genga",
     "aliases": []
@@ -460,7 +439,7 @@
     "name": "Gengorou Onabara",
     "aliases": []
   },
-  "genryusai-shigekuni-yamamoto": {
+  "bleach-genryusai-shigekuni-yamamoto": {
     "name": "Genryusai Shigekuni Yamamoto",
     "aliases": [
       "Genryusai Shigekuni",
@@ -470,80 +449,75 @@
       "Yamamoto Genryusai Shigekuni"
     ]
   },
-  "genshiro-okikiba": {
+  "bleach-genshiro-okikiba": {
     "name": "Genshiro Okikiba",
     "aliases": [
       "Genshiro",
       "Okikiba Genshiro"
     ]
   },
-  "gerard-valkyrie": {
+  "bleach-gerard-valkyrie": {
     "name": "Gerard Valkyrie",
     "aliases": [
       "Gerard"
     ]
   },
-  "ggio-vega": {
+  "bleach-ggio-vega": {
     "name": "Ggio Vega",
     "aliases": [
       "Ggio"
     ]
   },
-  "gin-ichimaru": {
+  "bleach-gin-ichimaru": {
     "name": "Gin Ichimaru",
     "aliases": [
       "Gin",
       "Ichimaru Gin"
     ]
   },
-  "ginrei-kuchiki": {
+  "bleach-ginrei-kuchiki": {
     "name": "Ginrei Kuchiki",
     "aliases": [
       "Ginrei",
       "Kuchiki Ginrei"
     ]
   },
-  "giralda": {
-    "name": "Giralda (Bleach)",
+  "bleach-giralda": {
+    "name": "Giralda",
     "aliases": []
   },
-  "giriko-kutsuzawa": {
+  "bleach-giriko-kutsuzawa": {
     "name": "Giriko Kutsuzawa",
     "aliases": [
       "Giriko",
       "Kutsuzawa Giriko"
     ]
   },
-  "giselle-gewelle": {
+  "bleach-giselle-gewelle": {
     "name": "Giselle Gewelle",
     "aliases": [
       "Gigi",
       "Giselle"
     ]
   },
-  "glotoneria": {
-    "name": "Glotonería (Bleach)",
-    "aliases": [
-      "Glotoneria"
-    ]
+  "bleach-glotoneria": {
+    "name": "Glotonería",
+    "aliases": []
   },
   "bleach-goethe": {
     "name": "Goethe",
     "aliases": []
   },
-  "golondrina": {
-    "name": "Golondrina (Bleach)",
+  "bleach-golondrina": {
+    "name": "Golondrina",
     "aliases": []
-  },
-  "gonryomaru": {
-    "name": "Gonryomaru (Bleach)",
-    "aliases": [
-      "Koko Gonryo Rikyu"
-    ]
   },
   "bleach-gonryoumaru": {
     "name": "Gonryoumaru",
-    "aliases": []
+    "aliases": [
+      "Gonryomaru",
+      "Koko Gonryo Rikyu"
+    ]
   },
   "bleach-goteitaishi": {
     "name": "Goteitaishi",
@@ -553,17 +527,17 @@
     "name": "Gou Koga",
     "aliases": []
   },
-  "grand-fisher": {
+  "bleach-grand-fisher": {
     "name": "Grand Fisher",
     "aliases": []
   },
-  "gremmy-thoumeaux": {
+  "bleach-gremmy-thoumeaux": {
     "name": "Gremmy Thoumeaux",
     "aliases": [
       "Gremmy"
     ]
   },
-  "grimmjow-jaegerjaquez": {
+  "bleach-grimmjow-jaegerjaquez": {
     "name": "Grimmjow Jaegerjaquez",
     "aliases": [
       "Grimmjow"
@@ -581,7 +555,7 @@
     "name": "Gyoukaku Kumoi",
     "aliases": []
   },
-  "hachigen-ushoda": {
+  "bleach-hachigen-ushoda": {
     "name": "Hachigen Ushoda",
     "aliases": [
       "Hachi",
@@ -593,7 +567,7 @@
     "name": "Hagimichi Ukitake",
     "aliases": []
   },
-  "haguro-tonbo": {
+  "bleach-haguro-tonbo": {
     "name": "Haguro Tonbo",
     "aliases": []
   },
@@ -601,15 +575,11 @@
     "name": "Haineko",
     "aliases": []
   },
-  "haineko": {
-    "name": "Haineko (Bleach)",
-    "aliases": []
-  },
   "bleach-hana-ukitake": {
     "name": "Hana Ukitake",
     "aliases": []
   },
-  "hanataro-yamada": {
+  "bleach-hanataro-yamada": {
     "name": "Hanataro Yamada",
     "aliases": [
       "Hanataro",
@@ -628,7 +598,7 @@
     "name": "Haruko",
     "aliases": []
   },
-  "harunobu-ogido": {
+  "bleach-harunobu-ogido": {
     "name": "Harunobu Ogido",
     "aliases": [
       "Harunobu",
@@ -679,18 +649,14 @@
     "name": "Hisagomaru",
     "aliases": []
   },
-  "hisagomaru": {
-    "name": "Hisagomaru (Bleach)",
-    "aliases": []
-  },
-  "hisana-kuchiki": {
+  "bleach-hisana-kuchiki": {
     "name": "Hisana Kuchiki",
     "aliases": [
       "Hisana",
       "Kuchiki Hisana"
     ]
   },
-  "hiyori-sarugaki": {
+  "bleach-hiyori-sarugaki": {
     "name": "Hiyori Sarugaki",
     "aliases": [
       "Hiyori",
@@ -701,7 +667,7 @@
     "name": "Hiyosu",
     "aliases": []
   },
-  "hollow-ichigo": {
+  "bleach-hollow-ichigo": {
     "name": "Hollow Ichigo",
     "aliases": [
       "Inner Hollow",
@@ -722,11 +688,8 @@
   },
   "bleach-houzukimaru": {
     "name": "Houzukimaru",
-    "aliases": []
-  },
-  "hozukimaru": {
-    "name": "Hozukimaru (Bleach)",
     "aliases": [
+      "Hozukimaru",
       "Ryumon Hozukimaru"
     ]
   },
@@ -734,17 +697,14 @@
     "name": "Hubert Alexander Kleich",
     "aliases": []
   },
-  "hyorinmaru": {
-    "name": "Hyorinmaru (Bleach)",
+  "bleach-hyourinmaru": {
+    "name": "Hyourinmaru",
     "aliases": [
+      "Hyorinmaru",
       "Daiguren Hyorinmaru"
     ]
   },
-  "bleach-hyourinmaru": {
-    "name": "Hyourinmaru",
-    "aliases": []
-  },
-  "ichibe-hyosube": {
+  "bleach-ichibe-hyosube": {
     "name": "Ichibe Hyosube",
     "aliases": [
       "Hyosube Ichibe",
@@ -755,34 +715,34 @@
     "name": "Ichibei Hyousube",
     "aliases": []
   },
-  "ichigo-kurosaki": {
+  "bleach-ichigo-kurosaki": {
     "name": "Ichigo Kurosaki",
     "aliases": [
       "Ichigo",
       "Kurosaki Ichigo"
     ]
   },
-  "ichika-abarai": {
+  "bleach-ichika-abarai": {
     "name": "Ichika Abarai",
     "aliases": [
       "Abarai Ichika",
       "Ichika"
     ]
   },
-  "ichimonji": {
-    "name": "Ichimonji (Bleach)",
+  "bleach-ichimonji": {
+    "name": "Ichimonji",
     "aliases": [
       "Shirafude Ichimonji"
     ]
   },
-  "ikkaku-madarame": {
+  "bleach-ikkaku-madarame": {
     "name": "Ikkaku Madarame",
     "aliases": [
       "Ikkaku",
       "Madarame Ikkaku"
     ]
   },
-  "ikumi-unagiya": {
+  "bleach-ikumi-unagiya": {
     "name": "Ikumi Unagiya",
     "aliases": [
       "Ikumi",
@@ -801,18 +761,18 @@
     "name": "Inose",
     "aliases": []
   },
-  "ira": {
-    "name": "Ira (Bleach)",
+  "bleach-ira": {
+    "name": "Ira",
     "aliases": []
   },
-  "isane-kotetsu": {
+  "bleach-isane-kotetsu": {
     "name": "Isane Kotetsu",
     "aliases": [
       "Isane",
       "Kotetsu Isane"
     ]
   },
-  "isshin-kurosaki": {
+  "bleach-isshin-kurosaki": {
     "name": "Isshin Kurosaki",
     "aliases": [
       "Isshin",
@@ -825,8 +785,8 @@
     "name": "Isuzu Ise",
     "aliases": []
   },
-  "itegumo": {
-    "name": "Itegumo (Bleach)",
+  "bleach-itegumo": {
+    "name": "Itegumo",
     "aliases": []
   },
   "bleach-izaemon-toudou": {
@@ -837,14 +797,14 @@
     "name": "Izumi Ishida",
     "aliases": []
   },
-  "izuru-kira": {
+  "bleach-izuru-kira": {
     "name": "Izuru Kira",
     "aliases": [
       "Izuru",
       "Kira Izuru"
     ]
   },
-  "jackie-tristan": {
+  "bleach-jackie-tristan": {
     "name": "Jackie Tristan",
     "aliases": [
       "Jackie"
@@ -856,15 +816,11 @@
   },
   "bleach-james": {
     "name": "James",
-    "aliases": []
-  },
-  "james": {
-    "name": "James (Bleach)",
     "aliases": [
       "Mr. James"
     ]
   },
-  "jerome-guizbatt": {
+  "bleach-jerome-guizbatt": {
     "name": "Jerome Guizbatt",
     "aliases": [
       "Jerome"
@@ -874,7 +830,7 @@
     "name": "Jibakurai",
     "aliases": []
   },
-  "jidanbo-ikkanzaka": {
+  "bleach-jidanbo-ikkanzaka": {
     "name": "Jidanbo Ikkanzaka",
     "aliases": [
       "Ikkanzaka Jidanbo",
@@ -889,7 +845,7 @@
     "name": "Jinnai Douko",
     "aliases": []
   },
-  "jinta-hanakari": {
+  "bleach-jinta-hanakari": {
     "name": "Jinta Hanakari",
     "aliases": [
       "Hanakari Jinta",
@@ -904,7 +860,7 @@
     "name": "Johann Zeidritz",
     "aliases": []
   },
-  "jugram-haschwalth": {
+  "bleach-jugram-haschwalth": {
     "name": "Jugram Haschwalth",
     "aliases": [
       "Haschwalth",
@@ -912,7 +868,7 @@
       "Jugram"
     ]
   },
-  "jushiro-ukitake": {
+  "bleach-jushiro-ukitake": {
     "name": "Jushiro Ukitake",
     "aliases": [
       "Jushiro",
@@ -931,7 +887,7 @@
     "name": "Kagine",
     "aliases": []
   },
-  "kaien-shiba": {
+  "bleach-kaien-shiba": {
     "name": "Kaien Shiba",
     "aliases": [
       "Kaien",
@@ -942,14 +898,14 @@
     "name": "Kakyou",
     "aliases": []
   },
-  "kanae-katagiri": {
+  "bleach-kanae-katagiri": {
     "name": "Kanae Katagiri",
     "aliases": [
       "Kanae",
       "Katagiri Kanae"
     ]
   },
-  "kaname-tosen": {
+  "bleach-kaname-tosen": {
     "name": "Kaname Tosen",
     "aliases": [
       "Kaname",
@@ -968,21 +924,21 @@
     "name": "Kanou",
     "aliases": []
   },
-  "kaoru-unagiya": {
+  "bleach-kaoru-unagiya": {
     "name": "Kaoru Unagiya",
     "aliases": [
       "Kaoru",
       "Unagiya Kaoru"
     ]
   },
-  "karin-kurosaki": {
+  "bleach-karin-kurosaki": {
     "name": "Karin Kurosaki",
     "aliases": [
       "Karin",
       "Kurosaki Karin"
     ]
   },
-  "katen-kyokotsu": {
+  "bleach-katen-kyokotsu": {
     "name": "Katen Kyokotsu",
     "aliases": [
       "Katen Kyokotsu: Karamatsu Shinju"
@@ -992,15 +948,11 @@
     "name": "Kazeshini",
     "aliases": []
   },
-  "kazeshini": {
-    "name": "Kazeshini (Bleach)",
-    "aliases": []
-  },
   "bleach-kazuhiro": {
     "name": "Kazuhiro",
     "aliases": []
   },
-  "kazui-kurosaki": {
+  "bleach-kazui-kurosaki": {
     "name": "Kazui Kurosaki",
     "aliases": [
       "Kazui",
@@ -1015,7 +967,7 @@
     "name": "Kei Uehara",
     "aliases": []
   },
-  "keigo-asano": {
+  "bleach-keigo-asano": {
     "name": "Keigo Asano",
     "aliases": [
       "Asano Keigo",
@@ -1034,49 +986,49 @@
     "name": "Kenpachi Kiganjou",
     "aliases": []
   },
-  "kenpachi-zaraki": {
+  "bleach-kenpachi-zaraki": {
     "name": "Kenpachi Zaraki",
     "aliases": [
       "Kenpachi",
       "Zaraki Kenpachi"
     ]
   },
-  "kensei-muguruma": {
+  "bleach-kensei-muguruma": {
     "name": "Kensei Muguruma",
     "aliases": [
       "Kensei",
       "Muguruma Kensei"
     ]
   },
-  "kinpika": {
-    "name": "Kinpika (Bleach)",
+  "bleach-kinpika": {
+    "name": "Kinpika",
     "aliases": []
   },
   "bleach-kinroku-izuhara": {
     "name": "Kinroku Izuhara",
     "aliases": []
   },
-  "kinshara": {
-    "name": "Kinshara (Bleach)",
+  "bleach-kinshara": {
+    "name": "Kinshara",
     "aliases": [
       "Kinshara Butodan"
     ]
   },
-  "kirio-hikifune": {
+  "bleach-kirio-hikifune": {
     "name": "Kirio Hikifune",
     "aliases": [
       "Hikifune Kirio",
       "Kirio"
     ]
   },
-  "kisuke-urahara": {
+  "bleach-kisuke-urahara": {
     "name": "Kisuke Urahara",
     "aliases": [
       "Kisuke",
       "Urahara Kisuke"
     ]
   },
-  "kiyone-kotetsu": {
+  "bleach-kiyone-kotetsu": {
     "name": "Kiyone Kotetsu",
     "aliases": [
       "Kiyone",
@@ -1095,10 +1047,6 @@
     "name": "Kon",
     "aliases": []
   },
-  "kon": {
-    "name": "Kon (Bleach)",
-    "aliases": []
-  },
   "bleach-kouga-kuchiki": {
     "name": "Kouga Kuchiki",
     "aliases": []
@@ -1111,18 +1059,18 @@
     "name": "Kouma Ukitake",
     "aliases": []
   },
-  "kubikiri-orochi": {
+  "bleach-kubikiri-orochi": {
     "name": "Kubikiri Orochi",
     "aliases": []
   },
-  "kugo-ginjo": {
+  "bleach-kugo-ginjo": {
     "name": "Kugo Ginjo",
     "aliases": [
       "Ginjo Kugo",
       "Kugo"
     ]
   },
-  "kukaku-shiba": {
+  "bleach-kukaku-shiba": {
     "name": "Kukaku Shiba",
     "aliases": [
       "Kukaku",
@@ -1137,7 +1085,7 @@
     "name": "Kuzuryuu",
     "aliases": []
   },
-  "kyoka-suigetsu": {
+  "bleach-kyoka-suigetsu": {
     "name": "Kyoka Suigetsu",
     "aliases": []
   },
@@ -1145,17 +1093,17 @@
     "name": "Kyouko Haida",
     "aliases": []
   },
-  "leona": {
-    "name": "Leona (Bleach)",
+  "bleach-leona": {
+    "name": "Leona",
     "aliases": []
   },
-  "lille-barro": {
+  "bleach-lille-barro": {
     "name": "Lille Barro",
     "aliases": [
       "Lille"
     ]
   },
-  "liltotto-lamperd": {
+  "bleach-liltotto-lamperd": {
     "name": "Liltotto Lamperd",
     "aliases": [
       "Liltotto"
@@ -1167,45 +1115,42 @@
   },
   "bleach-lilynette-gingerback": {
     "name": "Lilynette Gingerback",
-    "aliases": []
-  },
-  "lilynette-gingerbuck": {
-    "name": "Lilynette Gingerbuck",
     "aliases": [
+      "Lilynette Gingerbuck",
       "Lilynette"
     ]
   },
-  "lisa-yadomaru": {
+  "bleach-lisa-yadomaru": {
     "name": "Lisa Yadomaru",
     "aliases": [
       "Lisa",
       "Yadomaru Lisa"
     ]
   },
-  "loly-aivirrne": {
+  "bleach-loly-aivirrne": {
     "name": "Loly Aivirrne",
     "aliases": [
       "Loly"
     ]
   },
-  "los-lobos": {
+  "bleach-los-lobos": {
     "name": "Los Lobos",
     "aliases": []
   },
-  "love-aikawa": {
+  "bleach-love-aikawa": {
     "name": "Love Aikawa",
     "aliases": [
       "Aikawa Love",
       "Love"
     ]
   },
-  "loyd-lloyd": {
+  "bleach-loyd-lloyd": {
     "name": "Loyd Lloyd",
     "aliases": [
       "Loyd"
     ]
   },
-  "luders-friegen": {
+  "bleach-luders-friegen": {
     "name": "Luders Friegen",
     "aliases": []
   },
@@ -1217,7 +1162,7 @@
     "name": "Lunuganga",
     "aliases": []
   },
-  "luppi-antenor": {
+  "bleach-luppi-antenor": {
     "name": "Luppi Antenor",
     "aliases": [
       "Luppi"
@@ -1227,26 +1172,26 @@
     "name": "Mabashi",
     "aliases": []
   },
-  "mahana-natsui": {
+  "bleach-mahana-natsui": {
     "name": "Mahana Natsui",
     "aliases": [
       "Mahana",
       "Natsui Mahana"
     ]
   },
-  "bleach-mai-suzuki": {
-    "name": "Mai Suzuki",
-    "aliases": []
-  },
   "bleach-mai-s-boyfriend": {
     "name": "Mai's Boyfriend",
+    "aliases": []
+  },
+  "bleach-mai-suzuki": {
+    "name": "Mai Suzuki",
     "aliases": []
   },
   "bleach-maki-ichinose": {
     "name": "Maki Ichinose",
     "aliases": []
   },
-  "makizo-aramaki": {
+  "bleach-makizo-aramaki": {
     "name": "Makizo Aramaki",
     "aliases": [
       "Aramaki Makizo",
@@ -1257,11 +1202,11 @@
     "name": "Makoto Kibune",
     "aliases": []
   },
-  "mamut": {
-    "name": "Mamut (Bleach)",
+  "bleach-mamut": {
+    "name": "Mamut",
     "aliases": []
   },
-  "marechiyo-omaeda": {
+  "bleach-marechiyo-omaeda": {
     "name": "Marechiyo Omaeda",
     "aliases": [
       "Marechiyo",
@@ -1272,7 +1217,7 @@
     "name": "Mareyo Oomaeda",
     "aliases": []
   },
-  "masaki-kurosaki": {
+  "bleach-masaki-kurosaki": {
     "name": "Masaki Kurosaki",
     "aliases": [
       "Kurosaki Masaki",
@@ -1283,14 +1228,14 @@
     "name": "Masayoshi",
     "aliases": []
   },
-  "mashiro-kuna": {
+  "bleach-mashiro-kuna": {
     "name": "Mashiro Kuna",
     "aliases": [
       "Kuna Mashiro",
       "Mashiro"
     ]
   },
-  "mask-de-masculine": {
+  "bleach-mask-de-masculine": {
     "name": "Mask De Masculine",
     "aliases": [
       "Mask"
@@ -1300,7 +1245,7 @@
     "name": "Mayu",
     "aliases": []
   },
-  "mayuri-kurotsuchi": {
+  "bleach-mayuri-kurotsuchi": {
     "name": "Mayuri Kurotsuchi",
     "aliases": [
       "Kurotsuchi Mayuri",
@@ -1311,7 +1256,7 @@
     "name": "Medazeppi",
     "aliases": []
   },
-  "meninas-mcallon": {
+  "bleach-meninas-mcallon": {
     "name": "Meninas McAllon",
     "aliases": [
       "Meninas"
@@ -1321,7 +1266,7 @@
     "name": "Menis",
     "aliases": []
   },
-  "menoly-mallia": {
+  "bleach-menoly-mallia": {
     "name": "Menoly Mallia",
     "aliases": [
       "Menoly"
@@ -1335,15 +1280,11 @@
     "name": "Metastacia",
     "aliases": []
   },
-  "metastacia": {
-    "name": "Metastacia (Bleach)",
-    "aliases": []
-  },
   "bleach-michel": {
     "name": "Michel",
     "aliases": []
   },
-  "michiru-ogawa": {
+  "bleach-michiru-ogawa": {
     "name": "Michiru Ogawa",
     "aliases": [
       "Michiru",
@@ -1354,23 +1295,19 @@
     "name": "Miharu Ukitake",
     "aliases": []
   },
-  "mimihagi": {
-    "name": "Mimihagi (Bleach)",
+  "bleach-mimihagi": {
+    "name": "Mimihagi",
     "aliases": []
   },
   "bleach-minazuki": {
     "name": "Minazuki",
     "aliases": []
   },
-  "minazuki": {
-    "name": "Minazuki (Bleach)",
-    "aliases": []
-  },
   "bleach-misaomaru-kanonji": {
     "name": "Misaomaru Kanonji",
     "aliases": []
   },
-  "misato-ochi": {
+  "bleach-misato-ochi": {
     "name": "Misato Ochi",
     "aliases": [
       "Misato",
@@ -1382,7 +1319,7 @@
     "name": "Mitsuru Ishino",
     "aliases": []
   },
-  "miyako-shiba": {
+  "bleach-miyako-shiba": {
     "name": "Miyako Shiba",
     "aliases": [
       "Miyako",
@@ -1393,28 +1330,28 @@
     "name": "Miyuki",
     "aliases": []
   },
-  "mizuho-asano": {
+  "bleach-mizuho-asano": {
     "name": "Mizuho Asano",
     "aliases": [
       "Asano Mizuho",
       "Mizuho"
     ]
   },
-  "mizuiro-kojima": {
+  "bleach-mizuiro-kojima": {
     "name": "Mizuiro Kojima",
     "aliases": [
       "Kojima Mizuiro",
       "Mizuiro"
     ]
   },
-  "moe-shishigawara": {
+  "bleach-moe-shishigawara": {
     "name": "Moe Shishigawara",
     "aliases": [
       "Moe",
       "Shishigawara Moe"
     ]
   },
-  "momo-hinamori": {
+  "bleach-momo-hinamori": {
     "name": "Momo Hinamori",
     "aliases": [
       "Hinamori Momo",
@@ -1433,29 +1370,27 @@
     "name": "Muramasa",
     "aliases": []
   },
-  "murcielago": {
-    "name": "Murciélago (Bleach)",
-    "aliases": [
-      "Murcielago"
-    ]
+  "bleach-murcielago": {
+    "name": "Murciélago",
+    "aliases": []
   },
   "bleach-nakeem-greendina": {
     "name": "Nakeem Greendina",
     "aliases": []
   },
-  "nakeem-grindina": {
+  "bleach-nakeem-grindina": {
     "name": "Nakeem Grindina",
     "aliases": [
       "Nakeem"
     ]
   },
-  "nanana-najahkoop": {
+  "bleach-nanana-najahkoop": {
     "name": "NaNaNa Najahkoop",
     "aliases": [
       "NaNaNa"
     ]
   },
-  "nanao-ise": {
+  "bleach-nanao-ise": {
     "name": "Nanao Ise",
     "aliases": [
       "Ise Nanao",
@@ -1466,11 +1401,11 @@
     "name": "Narunosuke",
     "aliases": []
   },
-  "nejibana": {
-    "name": "Nejibana (Bleach)",
+  "bleach-nejibana": {
+    "name": "Nejibana",
     "aliases": []
   },
-  "nelliel-tu-odelschwanck": {
+  "bleach-nelliel-tu-odelschwanck": {
     "name": "Nelliel Tu Odelschwanck",
     "aliases": [
       "Nel",
@@ -1482,14 +1417,14 @@
     "name": "Nelliel Tu Oderschvank",
     "aliases": []
   },
-  "nemu-kurotsuchi": {
+  "bleach-nemu-kurotsuchi": {
     "name": "Nemu Kurotsuchi",
     "aliases": [
       "Kurotsuchi Nemu",
       "Nemu"
     ]
   },
-  "nianzol-weizol": {
+  "bleach-nianzol-weizol": {
     "name": "Nianzol Weizol",
     "aliases": [
       "Nianzol"
@@ -1503,13 +1438,13 @@
     "name": "Niko Kuna",
     "aliases": []
   },
-  "nirgge-parduoc": {
+  "bleach-nirgge-parduoc": {
     "name": "Nirgge Parduoc",
     "aliases": [
       "Nirgge"
     ]
   },
-  "nnoitra-gilga": {
+  "bleach-nnoitra-gilga": {
     "name": "Nnoitra Gilga",
     "aliases": [
       "Nnoitora Gilga",
@@ -1536,10 +1471,6 @@
     "name": "Nozarashi",
     "aliases": []
   },
-  "nozarashi": {
-    "name": "Nozarashi (Bleach)",
-    "aliases": []
-  },
   "bleach-nozomi-kujo": {
     "name": "Nozomi Kujo",
     "aliases": []
@@ -1552,14 +1483,14 @@
     "name": "Obuta",
     "aliases": []
   },
-  "oetsu-nimaiya": {
+  "bleach-oetsu-nimaiya": {
     "name": "Oetsu Nimaiya",
     "aliases": [
       "Nimaiya Oetsu",
       "Oetsu"
     ]
   },
-  "orihime-inoue": {
+  "bleach-orihime-inoue": {
     "name": "Orihime Inoue",
     "aliases": [
       "Inoue Orihime",
@@ -1574,37 +1505,37 @@
     "name": "Ouko Yushima",
     "aliases": []
   },
-  "pantera": {
-    "name": "Pantera (Bleach)",
+  "bleach-pantera": {
+    "name": "Pantera",
     "aliases": []
   },
   "bleach-patros": {
     "name": "Patros",
     "aliases": []
   },
-  "pepe-waccabrada": {
+  "bleach-pepe-waccabrada": {
     "name": "PePe Waccabrada",
     "aliases": [
       "PePe"
     ]
   },
-  "pernida-parnkgjas": {
+  "bleach-pernida-parnkgjas": {
     "name": "Pernida Parnkgjas",
     "aliases": [
       "Pernida"
     ]
   },
-  "pesche-guatiche": {
+  "bleach-pesche-guatiche": {
     "name": "Pesche Guatiche",
     "aliases": [
       "Pesche"
     ]
   },
-  "pinza-aguda": {
+  "bleach-pinza-aguda": {
     "name": "Pinza Aguda",
     "aliases": []
   },
-  "quilge-opie": {
+  "bleach-quilge-opie": {
     "name": "Quilge Opie",
     "aliases": [
       "Quilge"
@@ -1614,7 +1545,7 @@
     "name": "Ran'Tao",
     "aliases": []
   },
-  "rangiku-matsumoto": {
+  "bleach-rangiku-matsumoto": {
     "name": "Rangiku Matsumoto",
     "aliases": [
       "Matsumoto Rangiku",
@@ -1625,18 +1556,18 @@
     "name": "Reiichi Oshima",
     "aliases": []
   },
-  "reina-de-rosas": {
+  "bleach-reina-de-rosas": {
     "name": "Reina de Rosas",
     "aliases": []
   },
-  "renji-abarai": {
+  "bleach-renji-abarai": {
     "name": "Renji Abarai",
     "aliases": [
       "Abarai Renji",
       "Renji"
     ]
   },
-  "retsu-unohana": {
+  "bleach-retsu-unohana": {
     "name": "Retsu Unohana",
     "aliases": [
       "Retsu",
@@ -1644,19 +1575,17 @@
       "Yachiru Unohana"
     ]
   },
-  "rikichi": {
-    "name": "Rikichi (Bleach)",
-    "aliases": []
-  },
   "bleach-rikichi-yuuki": {
     "name": "Rikichi Yuuki",
-    "aliases": []
+    "aliases": [
+      "Rikichi"
+    ]
   },
   "bleach-rikuu-togakushi": {
     "name": "Rikuu Togakushi",
     "aliases": []
   },
-  "rin-tsubokura": {
+  "bleach-rin-tsubokura": {
     "name": "Rin Tsubokura",
     "aliases": [
       "Rin",
@@ -1667,7 +1596,7 @@
     "name": "Ririn",
     "aliases": []
   },
-  "riruka-dokugamine": {
+  "bleach-riruka-dokugamine": {
     "name": "Riruka Dokugamine",
     "aliases": [
       "Dokugamine Riruka",
@@ -1682,13 +1611,13 @@
     "name": "Riyan",
     "aliases": []
   },
-  "robert-accutrone": {
+  "bleach-robert-accutrone": {
     "name": "Robert Accutrone",
     "aliases": [
       "Robert"
     ]
   },
-  "rojuro-otoribashi": {
+  "bleach-rojuro-otoribashi": {
     "name": "Rojuro Otoribashi",
     "aliases": [
       "Otoribashi Rojuro",
@@ -1700,19 +1629,19 @@
     "name": "Roka Paramia",
     "aliases": []
   },
-  "royd-lloyd": {
+  "bleach-royd-lloyd": {
     "name": "Royd Lloyd",
     "aliases": [
       "Royd"
     ]
   },
-  "rudbornn-chelute": {
+  "bleach-rudbornn-chelute": {
     "name": "Rudbornn Chelute",
     "aliases": [
       "Rudbornn"
     ]
   },
-  "rukia-kuchiki": {
+  "bleach-rukia-kuchiki": {
     "name": "Rukia Kuchiki",
     "aliases": [
       "Kuchiki Rukia",
@@ -1721,7 +1650,9 @@
   },
   "bleach-ruri-iro-kujaku": {
     "name": "Ruri'iro Kujaku",
-    "aliases": []
+    "aliases": [
+      "Fuji Kujaku"
+    ]
   },
   "bleach-rurichiyo-kasumiouji": {
     "name": "Rurichiyo Kasumiouji",
@@ -1731,7 +1662,7 @@
     "name": "Ruzaburou Enkougawa",
     "aliases": []
   },
-  "ryo-kunieda": {
+  "bleach-ryo-kunieda": {
     "name": "Ryo Kunieda",
     "aliases": [
       "Kunieda Ryo",
@@ -1742,20 +1673,20 @@
     "name": "Ryou Utagawa",
     "aliases": []
   },
-  "ryujin-jakka": {
+  "bleach-ryujin-jakka": {
     "name": "Ryujin Jakka",
     "aliases": [
       "Zanka no Tachi"
     ]
   },
-  "ryuken-ishida": {
+  "bleach-ryuken-ishida": {
     "name": "Ryuken Ishida",
     "aliases": [
       "Ishida Ryuken",
       "Ryuken"
     ]
   },
-  "ryunosuke-yuki": {
+  "bleach-ryunosuke-yuki": {
     "name": "Ryunosuke Yuki",
     "aliases": [
       "Ryunosuke",
@@ -1774,26 +1705,26 @@
     "name": "Saizou Sakahone",
     "aliases": []
   },
-  "sajin-komamura": {
+  "bleach-sajin-komamura": {
     "name": "Sajin Komamura",
     "aliases": [
       "Komamura Sajin",
       "Sajin"
     ]
   },
-  "sakanade": {
-    "name": "Sakanade (Bleach)",
+  "bleach-sakanade": {
+    "name": "Sakanade",
     "aliases": []
   },
   "bleach-saneatsu-ukitake": {
     "name": "Saneatsu Ukitake",
     "aliases": []
   },
-  "sanpo-kenju": {
+  "bleach-sanpo-kenju": {
     "name": "Sanpo Kenju",
     "aliases": []
   },
-  "santa-teresa": {
+  "bleach-santa-teresa": {
     "name": "Santa Teresa",
     "aliases": []
   },
@@ -1805,8 +1736,8 @@
     "name": "Sawatari",
     "aliases": []
   },
-  "sayafushi": {
-    "name": "Sayafushi (Bleach)",
+  "bleach-sayafushi": {
+    "name": "Sayafushi",
     "aliases": []
   },
   "bleach-sayori": {
@@ -1823,15 +1754,11 @@
   },
   "bleach-senbonzakura": {
     "name": "Senbonzakura",
-    "aliases": []
-  },
-  "senbonzakura": {
-    "name": "Senbonzakura (Bleach)",
     "aliases": [
       "Senbonzakura Kageyoshi"
     ]
   },
-  "senjumaru-shutara": {
+  "bleach-senjumaru-shutara": {
     "name": "Senjumaru Shutara",
     "aliases": [
       "Senjumaru",
@@ -1842,14 +1769,14 @@
     "name": "Senna",
     "aliases": []
   },
-  "sentaro-kotsubaki": {
+  "bleach-sentaro-kotsubaki": {
     "name": "Sentaro Kotsubaki",
     "aliases": [
       "Kotsubaki Sentaro",
       "Sentaro"
     ]
   },
-  "shawlong-koufang": {
+  "bleach-shawlong-koufang": {
     "name": "Shawlong Koufang",
     "aliases": [
       "Shawlong"
@@ -1879,7 +1806,7 @@
     "name": "Shin'etsu Kisaragi",
     "aliases": []
   },
-  "shinji-hirako": {
+  "bleach-shinji-hirako": {
     "name": "Shinji Hirako",
     "aliases": [
       "Hirako Shinji",
@@ -1890,7 +1817,7 @@
     "name": "Shinji Iijima",
     "aliases": []
   },
-  "shinken-hakkyoken": {
+  "bleach-shinken-hakkyoken": {
     "name": "Shinken Hakkyoken",
     "aliases": []
   },
@@ -1902,8 +1829,8 @@
     "name": "Shinobu Eishima",
     "aliases": []
   },
-  "shinso": {
-    "name": "Shinso (Bleach)",
+  "bleach-shinso": {
+    "name": "Shinso",
     "aliases": [
       "Kamishini no Yari"
     ]
@@ -1928,18 +1855,14 @@
     "name": "Shrieker",
     "aliases": []
   },
-  "shrieker": {
-    "name": "Shrieker (Bleach)",
-    "aliases": []
-  },
-  "shuhei-hisagi": {
+  "bleach-shuhei-hisagi": {
     "name": "Shuhei Hisagi",
     "aliases": [
       "Hisagi Shuhei",
       "Shuhei"
     ]
   },
-  "shukuro-tsukishima": {
+  "bleach-shukuro-tsukishima": {
     "name": "Shukuro Tsukishima",
     "aliases": [
       "Shukuro",
@@ -1954,7 +1877,7 @@
     "name": "Shunsui Jirou Sakuranosuke Kyouraku",
     "aliases": []
   },
-  "shunsui-kyoraku": {
+  "bleach-shunsui-kyoraku": {
     "name": "Shunsui Kyoraku",
     "aliases": [
       "Kyoraku Shunsui",
@@ -1977,28 +1900,23 @@
     "name": "Shuusuke Amagai",
     "aliases": []
   },
-  "sode-no-shirayuki": {
+  "bleach-sode-no-shirayuki": {
     "name": "Sode no Shirayuki",
     "aliases": [
       "Hakka no Togame"
     ]
   },
-  "sogyo-no-kotowari": {
+  "bleach-sogyo-no-kotowari": {
     "name": "Sogyo no Kotowari",
     "aliases": []
   },
   "bleach-soi-fon": {
     "name": "Soi Fon",
-    "aliases": []
-  },
-  "soifon": {
-    "name": "Soifon (Bleach)",
     "aliases": [
       "Fon",
       "Fon Soi",
       "Shaolin Fon",
       "Soi",
-      "Soi Fon",
       "Sui-Feng"
     ]
   },
@@ -2006,28 +1924,28 @@
     "name": "Sojiro Kusaka",
     "aliases": []
   },
-  "sojun-kuchiki": {
+  "bleach-sojun-kuchiki": {
     "name": "Sojun Kuchiki",
     "aliases": [
       "Kuchiki Sojun",
       "Sojun"
     ]
   },
-  "soken-ishida": {
+  "bleach-soken-ishida": {
     "name": "Soken Ishida",
     "aliases": [
       "Ishida Soken",
       "Soken"
     ]
   },
-  "sora-inoue": {
+  "bleach-sora-inoue": {
     "name": "Sora Inoue",
     "aliases": [
       "Inoue Sora",
       "Sora"
     ]
   },
-  "sosuke-aizen": {
+  "bleach-sosuke-aizen": {
     "name": "Sosuke Aizen",
     "aliases": [
       "Aizen",
@@ -2035,13 +1953,13 @@
       "Sosuke"
     ]
   },
-  "soul-king": {
+  "bleach-soul-king": {
     "name": "Soul King",
     "aliases": [
       "Reiō"
     ]
   },
-  "squad-1": {
+  "bleach-squad-1": {
     "name": "Squad 1",
     "aliases": [
       "1st Division",
@@ -2050,7 +1968,7 @@
       "First Division"
     ]
   },
-  "squad-10": {
+  "bleach-squad-10": {
     "name": "Squad 10",
     "aliases": [
       "10th Division",
@@ -2059,7 +1977,7 @@
       "Tenth Division"
     ]
   },
-  "squad-11": {
+  "bleach-squad-11": {
     "name": "Squad 11",
     "aliases": [
       "11th Division",
@@ -2068,7 +1986,7 @@
       "Eleventh Division"
     ]
   },
-  "squad-12": {
+  "bleach-squad-12": {
     "name": "Squad 12",
     "aliases": [
       "12th Division",
@@ -2077,7 +1995,7 @@
       "Twelfth Division"
     ]
   },
-  "squad-13": {
+  "bleach-squad-13": {
     "name": "Squad 13",
     "aliases": [
       "13th Division",
@@ -2086,7 +2004,7 @@
       "Thirteenth Division"
     ]
   },
-  "squad-2": {
+  "bleach-squad-2": {
     "name": "Squad 2",
     "aliases": [
       "2nd Division",
@@ -2095,7 +2013,7 @@
       "Second Division"
     ]
   },
-  "squad-3": {
+  "bleach-squad-3": {
     "name": "Squad 3",
     "aliases": [
       "3rd Division",
@@ -2104,7 +2022,7 @@
       "Third Division"
     ]
   },
-  "squad-4": {
+  "bleach-squad-4": {
     "name": "Squad 4",
     "aliases": [
       "4th Division",
@@ -2113,7 +2031,7 @@
       "Fourth Division"
     ]
   },
-  "squad-5": {
+  "bleach-squad-5": {
     "name": "Squad 5",
     "aliases": [
       "5th Division",
@@ -2122,7 +2040,7 @@
       "Fifth Division"
     ]
   },
-  "squad-6": {
+  "bleach-squad-6": {
     "name": "Squad 6",
     "aliases": [
       "6th Division",
@@ -2131,7 +2049,7 @@
       "Sixth Division"
     ]
   },
-  "squad-7": {
+  "bleach-squad-7": {
     "name": "Squad 7",
     "aliases": [
       "7th Division",
@@ -2140,7 +2058,7 @@
       "Seventh Division"
     ]
   },
-  "squad-8": {
+  "bleach-squad-8": {
     "name": "Squad 8",
     "aliases": [
       "8th Division",
@@ -2149,7 +2067,7 @@
       "Eighth Division"
     ]
   },
-  "squad-9": {
+  "bleach-squad-9": {
     "name": "Squad 9",
     "aliases": [
       "9th Division",
@@ -2176,32 +2094,25 @@
   },
   "bleach-suzumebachi": {
     "name": "Suzumebachi",
-    "aliases": []
-  },
-  "suzumebachi": {
-    "name": "Suzumebachi (Bleach)",
     "aliases": [
       "Jakuho Raikoben"
     ]
   },
-  "suzumushi": {
-    "name": "Suzumushi (Bleach)",
+  "bleach-suzumushi": {
+    "name": "Suzumushi",
     "aliases": [
       "Suzumushi Tsuishiki: Enma Korogi"
     ]
   },
   "bleach-szayel-aporro-grantz": {
     "name": "Szayel Aporro Grantz",
-    "aliases": []
-  },
-  "szayelaporro-granz": {
-    "name": "Szayelaporro Granz",
     "aliases": [
+      "Szayelaporro Granz",
       "Szayelaporro"
     ]
   },
-  "tachikaze": {
-    "name": "Tachikaze (Bleach)",
+  "bleach-tachikaze": {
+    "name": "Tachikaze",
     "aliases": [
       "Tekken Tachikaze"
     ]
@@ -2230,18 +2141,18 @@
     "name": "Tatsufusa Enjouji",
     "aliases": []
   },
-  "tatsuki-arisawa": {
+  "bleach-tatsuki-arisawa": {
     "name": "Tatsuki Arisawa",
     "aliases": [
       "Arisawa Tatsuki",
       "Tatsuki"
     ]
   },
-  "tengumaru": {
-    "name": "Tengumaru (Bleach)",
+  "bleach-tengumaru": {
+    "name": "Tengumaru",
     "aliases": []
   },
-  "tenjiro-kirinji": {
+  "bleach-tenjiro-kirinji": {
     "name": "Tenjiro Kirinji",
     "aliases": [
       "Kirinji Tenjiro",
@@ -2250,45 +2161,36 @@
   },
   "bleach-tenken": {
     "name": "Tenken",
-    "aliases": []
-  },
-  "tenken": {
-    "name": "Tenken (Bleach)",
     "aliases": [
       "Kokujo Tengen Myo'o"
     ]
   },
   "bleach-tesla-lindocruz": {
     "name": "Tesla Lindocruz",
-    "aliases": []
-  },
-  "tesra-lindocruz": {
-    "name": "Tesra Lindocruz",
     "aliases": [
+      "Tesra Lindocruz",
       "Tesra"
     ]
   },
-  "tessai-tsukabishi": {
+  "bleach-tessai-tsukabishi": {
     "name": "Tessai Tsukabishi",
     "aliases": [
       "Tessai",
       "Tsukabishi Tessai"
     ]
   },
-  "tetsuzaemon-iba": {
+  "bleach-tetsuzaemon-iba": {
     "name": "Tetsuzaemon Iba",
     "aliases": [
       "Iba Tetsuzaemon",
       "Tetsuzaemon"
     ]
   },
-  "tiburon": {
-    "name": "Tiburon (Bleach)",
-    "aliases": [
-      "Tiburón"
-    ]
+  "bleach-tiburon": {
+    "name": "Tiburon",
+    "aliases": []
   },
-  "tier-harribel": {
+  "bleach-tier-harribel": {
     "name": "Tier Harribel",
     "aliases": [
       "Halibel",
@@ -2296,20 +2198,16 @@
       "Tia Halibel"
     ]
   },
-  "tigre-estoque": {
+  "bleach-tigre-estoque": {
     "name": "Tigre Estoque",
     "aliases": []
   },
-  "tijereta": {
-    "name": "Tijereta (Bleach)",
+  "bleach-tijereta": {
+    "name": "Tijereta",
     "aliases": []
   },
   "bleach-tobiume": {
     "name": "Tobiume",
-    "aliases": []
-  },
-  "tobiume": {
-    "name": "Tobiume (Bleach)",
     "aliases": []
   },
   "bleach-tokie-tonokawa": {
@@ -2324,7 +2222,7 @@
     "name": "Toshimori Umesada",
     "aliases": []
   },
-  "toshiro-hitsugaya": {
+  "bleach-toshiro-hitsugaya": {
     "name": "Toshiro Hitsugaya",
     "aliases": [
       "Hitsugaya Toshiro",
@@ -2336,8 +2234,8 @@
     "name": "Touba",
     "aliases": []
   },
-  "trepadora": {
-    "name": "Trepadora (Bleach)",
+  "bleach-trepadora": {
+    "name": "Trepadora",
     "aliases": []
   },
   "bleach-tsubaki": {
@@ -2356,7 +2254,7 @@
     "name": "Uhin Zenjouji",
     "aliases": []
   },
-  "ulquiorra-cifer": {
+  "bleach-ulquiorra-cifer": {
     "name": "Ulquiorra Cifer",
     "aliases": [
       "Cifer",
@@ -2373,14 +2271,14 @@
     "name": "Unnamed Kuchiki",
     "aliases": []
   },
-  "ururu-tsumugiya": {
+  "bleach-ururu-tsumugiya": {
     "name": "Ururu Tsumugiya",
     "aliases": [
       "Tsumugiya Ururu",
       "Ururu"
     ]
   },
-  "uryu-ishida": {
+  "bleach-uryu-ishida": {
     "name": "Uryu Ishida",
     "aliases": [
       "Ishida Uryu",
@@ -2391,22 +2289,16 @@
     "name": "Verona",
     "aliases": []
   },
-  "verruga": {
-    "name": "Verruga (Bleach)",
+  "bleach-verruga": {
+    "name": "Verruga",
     "aliases": []
   },
-  "volcanica": {
-    "name": "Volcánica (Bleach)",
-    "aliases": [
-      "Volcanica"
-    ]
+  "bleach-volcanica": {
+    "name": "Volcánica",
+    "aliases": []
   },
   "bleach-wabisuke": {
     "name": "Wabisuke",
-    "aliases": []
-  },
-  "wabisuke": {
-    "name": "Wabisuke (Bleach)",
     "aliases": []
   },
   "bleach-white": {
@@ -2417,20 +2309,20 @@
     "name": "Wolfman Clan Elder",
     "aliases": []
   },
-  "wonderweiss-margela": {
+  "bleach-wonderweiss-margela": {
     "name": "Wonderweiss Margela",
     "aliases": [
       "Wonderweiss"
     ]
   },
-  "yachiru-kusajishi": {
+  "bleach-yachiru-kusajishi": {
     "name": "Yachiru Kusajishi",
     "aliases": [
       "Kusajishi Yachiru",
       "Yachiru"
     ]
   },
-  "yammy-llargo": {
+  "bleach-yammy-llargo": {
     "name": "Yammy Llargo",
     "aliases": [
       "Yammy",
@@ -2441,14 +2333,14 @@
     "name": "Yang",
     "aliases": []
   },
-  "yasochika-iemura": {
+  "bleach-yasochika-iemura": {
     "name": "Yasochika Iemura",
     "aliases": [
       "Iemura Yasochika",
       "Yasochika"
     ]
   },
-  "yasutora-sado": {
+  "bleach-yasutora-sado": {
     "name": "Yasutora Sado",
     "aliases": [
       "Chad",
@@ -2458,10 +2350,6 @@
   },
   "bleach-yhwach": {
     "name": "Yhwach",
-    "aliases": []
-  },
-  "yhwach": {
-    "name": "Yhwach (Bleach)",
     "aliases": [
       "Juha Bach"
     ]
@@ -2474,7 +2362,7 @@
     "name": "Yokochini",
     "aliases": []
   },
-  "yoruichi-shihoin": {
+  "bleach-yoruichi-shihoin": {
     "name": "Yoruichi Shihoin",
     "aliases": [
       "Shihoin Yoruichi",
@@ -2493,20 +2381,20 @@
     "name": "Yui Toyokawa",
     "aliases": []
   },
-  "yuichi-shibata": {
+  "bleach-yuichi-shibata": {
     "name": "Yuichi Shibata",
     "aliases": [
       "Shibata Yuichi",
       "Yuichi"
     ]
   },
-  "yukio-hans-vorarlberna": {
+  "bleach-yukio-hans-vorarlberna": {
     "name": "Yukio Hans Vorarlberna",
     "aliases": [
       "Yukio"
     ]
   },
-  "yumichika-ayasegawa": {
+  "bleach-yumichika-ayasegawa": {
     "name": "Yumichika Ayasegawa",
     "aliases": [
       "Ayasegawa Yumichika",
@@ -2517,21 +2405,21 @@
     "name": "Yuushirou Sakimune Shihouin",
     "aliases": []
   },
-  "yuzu-kurosaki": {
+  "bleach-yuzu-kurosaki": {
     "name": "Yuzu Kurosaki",
     "aliases": [
       "Kurosaki Yuzu",
       "Yuzu"
     ]
   },
-  "yylfordt-granz": {
+  "bleach-yylfordt-granz": {
     "name": "Yylfordt Granz",
     "aliases": [
       "Yylfordt"
     ]
   },
-  "zabimaru": {
-    "name": "Zabimaru (Bleach)",
+  "bleach-zabimaru": {
+    "name": "Zabimaru",
     "aliases": [
       "Hihio Zabimaru",
       "Soo Zabimaru"
@@ -2547,16 +2435,12 @@
   },
   "bleach-zangetsu": {
     "name": "Zangetsu",
-    "aliases": []
-  },
-  "zangetsu": {
-    "name": "Zangetsu (Bleach)",
     "aliases": [
       "Old Man Zangetsu",
       "Tensa Zangetsu"
     ]
   },
-  "zennosuke-kurumadani": {
+  "bleach-zennosuke-kurumadani": {
     "name": "Zennosuke Kurumadani",
     "aliases": [
       "Imoyama-san",
@@ -2568,7 +2452,7 @@
     "name": "Zommari Leroux",
     "aliases": []
   },
-  "zommari-rureaux": {
+  "bleach-zommari-rureaux": {
     "name": "Zommari Rureaux",
     "aliases": [
       "Zommari"
@@ -2576,22 +2460,6 @@
   },
   "bleach-zonzain": {
     "name": "Zonzain",
-    "aliases": []
-  },
-  "aguila": {
-    "name": "Águila (Bleach)",
-    "aliases": [
-      "Aguila"
-    ]
-  },
-  "arbol": {
-    "name": "Árbol (Bleach)",
-    "aliases": [
-      "Arbol"
-    ]
-  },
-  "as-nodt": {
-    "name": "Äs Nödt",
     "aliases": []
   }
 }

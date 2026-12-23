@@ -231,6 +231,10 @@
     "name": "Fritz Verdemann",
     "aliases": []
   },
+  "monster-g-nther-goedelitz": {
+    "name": "Günther Goedelitz",
+    "aliases": []
+  },
   "monster-giebel": {
     "name": "Giebel",
     "aliases": []
@@ -247,8 +251,8 @@
     "name": "Gustav Milch",
     "aliases": []
   },
-  "monster-g-nther-goedelitz": {
-    "name": "Günther Goedelitz",
+  "monster-h-l-ne": {
+    "name": "Hélène",
     "aliases": []
   },
   "monster-hans-georg-schuwald": {
@@ -293,10 +297,6 @@
   },
   "monster-hugo-bernhardt": {
     "name": "Hugo Bernhardt",
-    "aliases": []
-  },
-  "monster-h-l-ne": {
-    "name": "Hélène",
     "aliases": []
   },
   "monster-ilsa-verdemann": {
@@ -479,12 +479,12 @@
     "name": "Peter",
     "aliases": []
   },
-  "monster-peter-j-rgens": {
-    "name": "Peter Jürgens",
-    "aliases": []
-  },
   "monster-peter-apek": {
     "name": "Peter Čapek",
+    "aliases": []
+  },
+  "monster-peter-j-rgens": {
+    "name": "Peter Jürgens",
     "aliases": []
   },
   "monster-petra": {

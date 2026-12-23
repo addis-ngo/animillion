@@ -17,11 +17,9 @@
   },
   "violet-evergarden-ann-magnolia": {
     "name": "Ann Magnolia",
-    "aliases": []
-  },
-  "violet-evergarden-anne-magnolia": {
-    "name": "Anne Magnolia",
-    "aliases": []
+    "aliases": [
+      "Anne Magnolia"
+    ]
   },
   "violet-evergarden-aunt-cannary": {
     "name": "Aunt Cannary",

@@ -139,7 +139,7 @@
     "name": "Frank",
     "aliases": []
   },
-  "fubuki": {
+  "one-punch-man-fubuki": {
     "name": "Fubuki",
     "aliases": [
       "Hellish Blizzard"
@@ -149,7 +149,7 @@
     "name": "Gale Wind",
     "aliases": []
   },
-  "garou": {
+  "one-punch-man-garou": {
     "name": "Garou",
     "aliases": [
       "Garo"
@@ -159,7 +159,7 @@
     "name": "Gatlin",
     "aliases": []
   },
-  "genos": {
+  "one-punch-man-genos": {
     "name": "Genos",
     "aliases": []
   },
@@ -247,7 +247,7 @@
     "name": "Kamakyuri",
     "aliases": []
   },
-  "king": {
+  "one-punch-man-king": {
     "name": "King",
     "aliases": []
   },
@@ -267,7 +267,7 @@
     "name": "Lightning Genji",
     "aliases": []
   },
-  "lightning-max": {
+  "one-punch-man-lightning-max": {
     "name": "Lightning Max",
     "aliases": [
       "Lightning",
@@ -319,7 +319,7 @@
     "name": "Mountain Ape",
     "aliases": []
   },
-  "mumen-rider": {
+  "one-punch-man-mumen-rider": {
     "name": "Mumen Rider",
     "aliases": [
       "Mumen",
@@ -363,7 +363,7 @@
     "name": "Rosie",
     "aliases": []
   },
-  "saitama": {
+  "one-punch-man-saitama": {
     "name": "Saitama",
     "aliases": []
   },
@@ -407,7 +407,7 @@
     "name": "Sour Face",
     "aliases": []
   },
-  "speed-o-sound-sonic": {
+  "one-punch-man-speed-o-sound-sonic": {
     "name": "Speed-o'-Sound Sonic",
     "aliases": [
       "Sonic",
@@ -423,7 +423,7 @@
     "name": "Spring Mustachio",
     "aliases": []
   },
-  "stinger": {
+  "one-punch-man-stinger": {
     "name": "Stinger",
     "aliases": []
   },
@@ -479,7 +479,7 @@
     "name": "Tareo",
     "aliases": []
   },
-  "tatsumaki": {
+  "one-punch-man-tatsumaki": {
     "name": "Tatsumaki",
     "aliases": [
       "Terrible Tornado"

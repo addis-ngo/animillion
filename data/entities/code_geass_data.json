@@ -83,8 +83,12 @@
     "name": "Bradow von Breisgau",
     "aliases": []
   },
-  "c-c": {
+  "code-geass-c-c": {
     "name": "C.C.",
+    "aliases": []
+  },
+  "code-geass-c-cile-croomy": {
+    "name": "Cécile Croomy",
     "aliases": []
   },
   "code-geass-carales": {
@@ -123,12 +127,8 @@
     "name": "Clovis la Britannia",
     "aliases": []
   },
-  "cornelia-li-britannia": {
+  "code-geass-cornelia-li-britannia": {
     "name": "Cornelia li Britannia",
-    "aliases": []
-  },
-  "code-geass-c-cile-croomy": {
-    "name": "Cécile Croomy",
     "aliases": []
   },
   "code-geass-daniel-malcal": {
@@ -155,7 +155,7 @@
     "name": "Edgar N. Darlton",
     "aliases": []
   },
-  "euphemia-li-britannia": {
+  "code-geass-euphemia-li-britannia": {
     "name": "Euphemia li Britannia",
     "aliases": []
   },
@@ -219,7 +219,7 @@
     "name": "Jean Rowe",
     "aliases": []
   },
-  "jeremiah-gottwald": {
+  "code-geass-jeremiah-gottwald": {
     "name": "Jeremiah Gottwald",
     "aliases": [
       "Gottwald",
@@ -247,7 +247,11 @@
     "name": "Kaguya Sumeragi",
     "aliases": []
   },
-  "kallen-stadtfeld": {
+  "code-geass-kallen-s-stepmother": {
+    "name": "Kallen's Stepmother",
+    "aliases": []
+  },
+  "code-geass-kallen-stadtfeld": {
     "name": "Kallen Stadtfeld",
     "aliases": [
       "Kallen",
@@ -255,10 +259,6 @@
       "Stadtfeld",
       "Stadtfeld Kallen"
     ]
-  },
-  "code-geass-kallen-s-stepmother": {
-    "name": "Kallen's Stepmother",
-    "aliases": []
   },
   "code-geass-kaname-ougi": {
     "name": "Kaname Ougi",
@@ -304,7 +304,7 @@
     "name": "Leila Malcal",
     "aliases": []
   },
-  "lelouch-lamperouge": {
+  "code-geass-lelouch-lamperouge": {
     "name": "Lelouch Lamperouge",
     "aliases": [
       "Lamperouge Lelouch",
@@ -353,7 +353,7 @@
     "name": "Michele Manfredi",
     "aliases": []
   },
-  "milly-ashford": {
+  "code-geass-milly-ashford": {
     "name": "Milly Ashford",
     "aliases": [
       "Ashford",
@@ -397,7 +397,7 @@
     "name": "Nonette Enneagram",
     "aliases": []
   },
-  "nunnally-lamperouge": {
+  "code-geass-nunnally-lamperouge": {
     "name": "Nunnally Lamperouge",
     "aliases": [
       "Lamperouge Nunnally",
@@ -484,7 +484,7 @@
     "name": "Shinichirou Tamaki",
     "aliases": []
   },
-  "shirley-fenette": {
+  "code-geass-shirley-fenette": {
     "name": "Shirley Fenette",
     "aliases": [
       "Fenette",
@@ -516,7 +516,7 @@
     "name": "Stéphane Malcal",
     "aliases": []
   },
-  "suzaku-kururugi": {
+  "code-geass-suzaku-kururugi": {
     "name": "Suzaku Kururugi",
     "aliases": [
       "Kururugi",

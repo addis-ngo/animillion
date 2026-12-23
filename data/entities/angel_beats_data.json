@@ -1,7 +1,9 @@
 {
   "angel-beats-ayato-naoi": {
     "name": "Ayato Naoi",
-    "aliases": []
+    "aliases": [
+      "Naoi Ayato"
+    ]
   },
   "angel-beats-chaa": {
     "name": "Chaa",
@@ -61,10 +63,6 @@
   },
   "angel-beats-miyuki-irie": {
     "name": "Miyuki Irie",
-    "aliases": []
-  },
-  "angel-beats-naoi-ayato": {
-    "name": "Naoi Ayato",
     "aliases": []
   },
   "angel-beats-noda": {

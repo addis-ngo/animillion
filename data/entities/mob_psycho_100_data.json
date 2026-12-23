@@ -3,7 +3,7 @@
     "name": "Akagi",
     "aliases": []
   },
-  "arataka-reigen": {
+  "mob-psycho-100-arataka-reigen": {
     "name": "Arataka Reigen",
     "aliases": [
       "Arataka",
@@ -43,15 +43,11 @@
     "name": "Dash Granny",
     "aliases": []
   },
-  "dimple": {
+  "mob-psycho-100-dimple": {
     "name": "Dimple",
     "aliases": [
       "Ekubo"
     ]
-  },
-  "mob-psycho-100-ekubo": {
-    "name": "Ekubo",
-    "aliases": []
   },
   "mob-psycho-100-emi": {
     "name": "Emi",
@@ -129,7 +125,7 @@
     "name": "Hosokawa",
     "aliases": []
   },
-  "ichi-mezato": {
+  "mob-psycho-100-ichi-mezato": {
     "name": "Ichi Mezato",
     "aliases": [
       "Ichi",
@@ -157,7 +153,7 @@
     "name": "Kaito Shiratori",
     "aliases": []
   },
-  "katsuya-serizawa": {
+  "mob-psycho-100-katsuya-serizawa": {
     "name": "Katsuya Serizawa",
     "aliases": [
       "Katsuya",
@@ -253,7 +249,7 @@
     "name": "Muraki",
     "aliases": []
   },
-  "musashi-goda": {
+  "mob-psycho-100-musashi-goda": {
     "name": "Musashi Goda",
     "aliases": [
       "Goda",
@@ -289,7 +285,7 @@
     "name": "Rei Kurosaki",
     "aliases": []
   },
-  "ritsu-kageyama": {
+  "mob-psycho-100-ritsu-kageyama": {
     "name": "Ritsu Kageyama",
     "aliases": [
       "Kageyama Ritsu",
@@ -316,7 +312,7 @@
     "name": "Scent-Ghoul",
     "aliases": []
   },
-  "shigeo-kageyama": {
+  "mob-psycho-100-shigeo-kageyama": {
     "name": "Shigeo Kageyama",
     "aliases": [
       "Kageyama Shigeo",
@@ -380,7 +376,7 @@
     "name": "Tatsuya Mogi",
     "aliases": []
   },
-  "tenga-onigawara": {
+  "mob-psycho-100-tenga-onigawara": {
     "name": "Tenga Onigawara",
     "aliases": [
       "Onigawara",
@@ -392,7 +388,7 @@
     "name": "Terada",
     "aliases": []
   },
-  "teruki-hanazawa": {
+  "mob-psycho-100-teruki-hanazawa": {
     "name": "Teruki Hanazawa",
     "aliases": [
       "Hanazawa",
@@ -405,7 +401,7 @@
     "name": "The Dragger",
     "aliases": []
   },
-  "tome-kurata": {
+  "mob-psycho-100-tome-kurata": {
     "name": "Tome Kurata",
     "aliases": [
       "Kurata",

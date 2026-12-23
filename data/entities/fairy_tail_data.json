@@ -23,12 +23,12 @@
     "name": "Alta Face",
     "aliases": []
   },
-  "fairy-tail-alzack-edolas": {
-    "name": "Alzack (Edolas)",
-    "aliases": []
-  },
   "fairy-tail-alzack-connell": {
     "name": "Alzack Connell",
+    "aliases": []
+  },
+  "fairy-tail-alzack-edolas": {
+    "name": "Alzack",
     "aliases": []
   },
   "fairy-tail-angel": {
@@ -120,7 +120,7 @@
     "aliases": []
   },
   "fairy-tail-bisca-edolas": {
-    "name": "Bisca (Edolas)",
+    "name": "Bisca",
     "aliases": []
   },
   "fairy-tail-bisca-mulan": {
@@ -175,12 +175,12 @@
     "name": "Byro Cracy",
     "aliases": []
   },
-  "fairy-tail-cana-edolas": {
-    "name": "Cana (Edolas)",
-    "aliases": []
-  },
   "fairy-tail-cana-alberona": {
     "name": "Cana Alberona",
+    "aliases": []
+  },
+  "fairy-tail-cana-edolas": {
+    "name": "Cana",
     "aliases": []
   },
   "fairy-tail-cancer": {
@@ -221,6 +221,10 @@
   },
   "fairy-tail-chief-of-the-white-shrine-maidens": {
     "name": "Chief of the White Shrine Maidens",
+    "aliases": []
+  },
+  "fairy-tail-clair": {
+    "name": "Éclair",
     "aliases": []
   },
   "fairy-tail-clap": {
@@ -340,7 +344,7 @@
     "aliases": []
   },
   "fairy-tail-elfman-edolas": {
-    "name": "Elfman (Edolas)",
+    "name": "Elfman",
     "aliases": []
   },
   "fairy-tail-elfman-strauss": {
@@ -355,7 +359,7 @@
     "name": "Erza Knightwalker",
     "aliases": []
   },
-  "erza-scarlet": {
+  "fairy-tail-erza-scarlet": {
     "name": "Erza Scarlet",
     "aliases": [
       "Erza",
@@ -411,7 +415,7 @@
     "name": "Gajeel (Edolas)",
     "aliases": []
   },
-  "gajeel-redfox": {
+  "fairy-tail-gajeel-redfox": {
     "name": "Gajeel Redfox",
     "aliases": [
       "Gajeel",
@@ -475,7 +479,7 @@
     "name": "Grandeeney",
     "aliases": []
   },
-  "gray-fullbuster": {
+  "fairy-tail-gray-fullbuster": {
     "name": "Gray Fullbuster",
     "aliases": [
       "Fullbuster",
@@ -499,7 +503,7 @@
     "name": "Hakune",
     "aliases": []
   },
-  "happy": {
+  "fairy-tail-happy": {
     "name": "Happy",
     "aliases": []
   },
@@ -639,7 +643,7 @@
     "name": "Juvia (Edolas)",
     "aliases": []
   },
-  "juvia-lockser": {
+  "fairy-tail-juvia-lockser": {
     "name": "Juvia Lockser",
     "aliases": [
       "Juvia",
@@ -776,7 +780,7 @@
     "aliases": []
   },
   "fairy-tail-levy-edolas": {
-    "name": "Levy (Edolas)",
+    "name": "Levy",
     "aliases": []
   },
   "fairy-tail-levy-mcgarden": {
@@ -803,7 +807,7 @@
     "name": "Lucy Ashley",
     "aliases": []
   },
-  "lucy-heartfilia": {
+  "fairy-tail-lucy-heartfilia": {
     "name": "Lucy Heartfilia",
     "aliases": [
       "Heartfilia",
@@ -827,12 +831,12 @@
     "name": "Lyra",
     "aliases": []
   },
-  "fairy-tail-macao-edolas": {
-    "name": "Macao (Edolas)",
-    "aliases": []
-  },
   "fairy-tail-macao-conbolt": {
     "name": "Macao Conbolt",
+    "aliases": []
+  },
+  "fairy-tail-macao-edolas": {
+    "name": "Macao",
     "aliases": []
   },
   "fairy-tail-madmole": {
@@ -887,17 +891,17 @@
     "name": "Mavis Vermillion",
     "aliases": []
   },
-  "fairy-tail-max-edolas": {
-    "name": "Max (Edolas)",
-    "aliases": []
-  },
-  "max-alors": {
+  "fairy-tail-max-alors": {
     "name": "Max Alors",
     "aliases": [
       "Alors",
       "Alors Max",
       "Max"
     ]
+  },
+  "fairy-tail-max-edolas": {
+    "name": "Max (Edolas)",
+    "aliases": []
   },
   "fairy-tail-mejeer": {
     "name": "Mejeer",
@@ -952,7 +956,7 @@
     "aliases": []
   },
   "fairy-tail-mirajane-edolas": {
-    "name": "Mirajane (Edolas)",
+    "name": "Mirajane",
     "aliases": []
   },
   "fairy-tail-mirajane-strauss": {
@@ -984,7 +988,7 @@
     "aliases": []
   },
   "fairy-tail-nab-edolas": {
-    "name": "Nab (Edolas)",
+    "name": "Nab",
     "aliases": []
   },
   "fairy-tail-nab-lasaro": {
@@ -1015,7 +1019,7 @@
     "name": "Natsu Dragion",
     "aliases": []
   },
-  "natsu-dragneel": {
+  "fairy-tail-natsu-dragneel": {
     "name": "Natsu Dragneel",
     "aliases": [
       "Dragneel",
@@ -1108,7 +1112,7 @@
     "aliases": []
   },
   "fairy-tail-reedus-edolas": {
-    "name": "Reedus (Edolas)",
+    "name": "Reedus",
     "aliases": []
   },
   "fairy-tail-reedus-jonah": {
@@ -1332,7 +1336,7 @@
     "aliases": []
   },
   "fairy-tail-wakaba-edolas": {
-    "name": "Wakaba (Edolas)",
+    "name": "Wakaba",
     "aliases": []
   },
   "fairy-tail-wakaba-mine": {
@@ -1355,7 +1359,7 @@
     "name": "Warren (Edolas)",
     "aliases": []
   },
-  "warren-rocko": {
+  "fairy-tail-warren-rocko": {
     "name": "Warren Rocko",
     "aliases": [
       "Rocko",
@@ -1375,7 +1379,7 @@
     "name": "Wendy (Edolas)",
     "aliases": []
   },
-  "wendy-marvell": {
+  "fairy-tail-wendy-marvell": {
     "name": "Wendy Marvell",
     "aliases": [
       "Marvell",
@@ -1469,10 +1473,6 @@
   },
   "fairy-tail-zoldeo": {
     "name": "Zoldeo",
-    "aliases": []
-  },
-  "fairy-tail-clair": {
-    "name": "Éclair",
     "aliases": []
   }
 }

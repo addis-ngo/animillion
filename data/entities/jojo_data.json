@@ -103,7 +103,7 @@
     "name": "Coco Jumbo",
     "aliases": []
   },
-  "crazy-diamond": {
+  "jojo-crazy-diamond": {
     "name": "Crazy Diamond",
     "aliases": [
       "Shining Diamond"
@@ -129,7 +129,7 @@
     "name": "Diavolo",
     "aliases": []
   },
-  "dio-brando": {
+  "jojo-dio-brando": {
     "name": "Dio Brando",
     "aliases": [
       "Brando",
@@ -209,7 +209,7 @@
     "name": "Ghiaccio",
     "aliases": []
   },
-  "giorno-giovanna": {
+  "jojo-giorno-giovanna": {
     "name": "Giorno Giovanna",
     "aliases": [
       "Giorno",
@@ -229,7 +229,7 @@
     "name": "Gloria Costello",
     "aliases": []
   },
-  "gold-experience": {
+  "jojo-gold-experience": {
     "name": "Gold Experience",
     "aliases": [
       "Golden Wind"
@@ -263,7 +263,7 @@
     "name": "Hayato Kawajiri",
     "aliases": []
   },
-  "hierophant-green": {
+  "jojo-hierophant-green": {
     "name": "Hierophant Green",
     "aliases": []
   },
@@ -291,7 +291,7 @@
     "name": "Jack",
     "aliases": []
   },
-  "jean-pierre-polnareff": {
+  "jojo-jean-pierre-polnareff": {
     "name": "Jean Pierre Polnareff",
     "aliases": [
       "Polnareff"
@@ -309,21 +309,21 @@
     "name": "Jolyne Kuujou",
     "aliases": []
   },
-  "jonathan-joestar": {
+  "jojo-jonathan-joestar": {
     "name": "Jonathan Joestar",
     "aliases": [
       "Joestar Jonathan",
       "Jonathan"
     ]
   },
-  "joseph-joestar": {
+  "jojo-joseph-joestar": {
     "name": "Joseph Joestar",
     "aliases": [
       "Joestar Joseph",
       "Joseph"
     ]
   },
-  "josuke-higashikata": {
+  "jojo-josuke-higashikata": {
     "name": "Josuke Higashikata",
     "aliases": [
       "Higashikata",
@@ -335,7 +335,7 @@
     "name": "Josuke's Saviour",
     "aliases": []
   },
-  "jotaro-kujo": {
+  "jojo-jotaro-kujo": {
     "name": "Jotaro Kujo",
     "aliases": [
       "Jotaro",
@@ -375,13 +375,13 @@
     "name": "Khan",
     "aliases": []
   },
-  "killer-queen": {
+  "jojo-killer-queen": {
     "name": "Killer Queen",
     "aliases": [
       "Deadly Queen"
     ]
   },
-  "king-crimson": {
+  "jojo-king-crimson": {
     "name": "King Crimson",
     "aliases": [
       "Emperor Crimson"
@@ -479,7 +479,7 @@
     "name": "Monica Ultello",
     "aliases": []
   },
-  "moody-blues": {
+  "jojo-moody-blues": {
     "name": "Moody Blues",
     "aliases": [
       "Moody Jazz"
@@ -509,7 +509,7 @@
     "name": "Nena",
     "aliases": []
   },
-  "noriaki-kakyoin": {
+  "jojo-noriaki-kakyoin": {
     "name": "Noriaki Kakyoin",
     "aliases": [
       "Kakyoin",
@@ -593,7 +593,7 @@
     "name": "Risotto Nero",
     "aliases": []
   },
-  "robert-e-o-speedwagon": {
+  "jojo-robert-e-o-speedwagon": {
     "name": "Robert E. O. Speedwagon",
     "aliases": [
       "Speedwagon"
@@ -659,7 +659,7 @@
     "name": "Shizuka Joestar",
     "aliases": []
   },
-  "silver-chariot": {
+  "jojo-silver-chariot": {
     "name": "Silver Chariot",
     "aliases": []
   },
@@ -687,7 +687,7 @@
     "name": "Squalo",
     "aliases": []
   },
-  "star-platinum": {
+  "jojo-star-platinum": {
     "name": "Star Platinum",
     "aliases": []
   },
@@ -699,7 +699,7 @@
     "name": "Straizo",
     "aliases": []
   },
-  "super-fly": {
+  "jojo-super-fly": {
     "name": "Super Fly",
     "aliases": []
   },
@@ -731,7 +731,7 @@
     "name": "Terunosuke Miyamoto",
     "aliases": []
   },
-  "the-world": {
+  "jojo-the-world": {
     "name": "The World",
     "aliases": [
       "Za Warudo"
@@ -749,7 +749,7 @@
     "name": "Tomoko Higashikata",
     "aliases": []
   },
-  "tonio-trussardi": {
+  "jojo-tonio-trussardi": {
     "name": "Tonio Trussardi",
     "aliases": [
       "Tonio",

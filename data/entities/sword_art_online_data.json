@@ -1,5 +1,5 @@
 {
-  "agil": {
+  "sword-art-online-agil": {
     "name": "Agil",
     "aliases": []
   },
@@ -35,15 +35,11 @@
     "name": "Argo",
     "aliases": []
   },
-  "asuna": {
+  "sword-art-online-asuna": {
     "name": "Asuna",
     "aliases": [
       "Asuna Yuuki"
     ]
-  },
-  "sword-art-online-asuna-yuuki": {
-    "name": "Asuna Yuuki",
-    "aliases": []
   },
   "sword-art-online-atsushi-kanamoto": {
     "name": "Atsushi Kanamoto",
@@ -269,10 +265,6 @@
     "name": "Karen Kohiruimaki",
     "aliases": []
   },
-  "sword-art-online-kazuto-kirigaya": {
-    "name": "Kazuto Kirigaya",
-    "aliases": []
-  },
   "sword-art-online-keiko-ayano": {
     "name": "Keiko Ayano",
     "aliases": []
@@ -289,13 +281,13 @@
     "name": "Kibaou",
     "aliases": []
   },
-  "kirito": {
+  "sword-art-online-kirito": {
     "name": "Kirito",
     "aliases": [
       "Kazuto Kirigaya"
     ]
   },
-  "klein": {
+  "sword-art-online-klein": {
     "name": "Klein",
     "aliases": []
   },
@@ -335,7 +327,7 @@
     "name": "Lax",
     "aliases": []
   },
-  "leafa": {
+  "sword-art-online-leafa": {
     "name": "Leafa",
     "aliases": [
       "Suguha Kirigaya"
@@ -361,7 +353,7 @@
     "name": "Lipia Zankale",
     "aliases": []
   },
-  "lisbeth": {
+  "sword-art-online-lisbeth": {
     "name": "Lisbeth",
     "aliases": []
   },
@@ -485,12 +477,12 @@
     "name": "Rengil Gila Scobo",
     "aliases": []
   },
-  "sword-art-online-renly-synthesis-twenty-seven": {
-    "name": "Renly Synthesis Twenty-Seven",
-    "aliases": []
-  },
   "sword-art-online-renly-s-best-friend": {
     "name": "Renly's Best Friend",
+    "aliases": []
+  },
+  "sword-art-online-renly-synthesis-twenty-seven": {
+    "name": "Renly Synthesis Twenty-Seven",
     "aliases": []
   },
   "sword-art-online-rika-shinozaki": {
@@ -529,7 +521,7 @@
     "name": "Ryoutarou Tsuboi",
     "aliases": []
   },
-  "sachi": {
+  "sword-art-online-sachi": {
     "name": "Sachi",
     "aliases": []
   },
@@ -541,7 +533,7 @@
     "name": "Saki Nitobe",
     "aliases": []
   },
-  "sakuya": {
+  "sword-art-online-sakuya": {
     "name": "Sakuya",
     "aliases": []
   },
@@ -585,10 +577,6 @@
     "name": "Shinichi Nagata",
     "aliases": []
   },
-  "sword-art-online-shino-asada": {
-    "name": "Shino Asada",
-    "aliases": []
-  },
   "sword-art-online-shinohara": {
     "name": "Shinohara",
     "aliases": []
@@ -621,7 +609,7 @@
     "name": "Sigurosig",
     "aliases": []
   },
-  "sinon": {
+  "sword-art-online-sinon": {
     "name": "Sinon",
     "aliases": [
       "Shino Asada"
@@ -633,10 +621,6 @@
   },
   "sword-art-online-sortiliena-serlut": {
     "name": "Sortiliena Serlut",
-    "aliases": []
-  },
-  "sword-art-online-suguha-kirigaya": {
-    "name": "Suguha Kirigaya",
     "aliases": []
   },
   "sword-art-online-summon": {
@@ -719,7 +703,7 @@
     "name": "Yotte",
     "aliases": []
   },
-  "yui": {
+  "sword-art-online-yui": {
     "name": "Yui",
     "aliases": []
   },

@@ -63,6 +63,10 @@
     "name": "Byakuya",
     "aliases": []
   },
+  "inuyasha-character": {
+    "name": "Inuyasha",
+    "aliases": []
+  },
   "inuyasha-chief-of-hajiri-village": {
     "name": "Chief of Hajiri Village",
     "aliases": []
@@ -243,10 +247,6 @@
     "name": "Inu no Taishou",
     "aliases": []
   },
-  "inuyasha-character": {
-    "name": "Inuyasha",
-    "aliases": []
-  },
   "inuyasha-ipoh": {
     "name": "Ipoh",
     "aliases": []
@@ -259,7 +259,7 @@
     "name": "Izumo",
     "aliases": []
   },
-  "jaken": {
+  "inuyasha-jaken": {
     "name": "Jaken",
     "aliases": []
   },
@@ -295,7 +295,7 @@
     "name": "Kagewaki Hitomi",
     "aliases": []
   },
-  "kagome-higurashi": {
+  "inuyasha-kagome-higurashi": {
     "name": "Kagome Higurashi",
     "aliases": [
       "Higurashi",
@@ -351,7 +351,7 @@
     "name": "Ken",
     "aliases": []
   },
-  "kikyo": {
+  "inuyasha-kikyo": {
     "name": "Kikyo",
     "aliases": []
   },
@@ -475,7 +475,7 @@
     "name": "Mimisenri",
     "aliases": []
   },
-  "miroku": {
+  "inuyasha-miroku": {
     "name": "Miroku",
     "aliases": []
   },
@@ -519,7 +519,7 @@
     "name": "Muso",
     "aliases": []
   },
-  "myoga": {
+  "inuyasha-myoga": {
     "name": "Myoga",
     "aliases": []
   },
@@ -527,7 +527,7 @@
     "name": "Nagasaki Hitomi",
     "aliases": []
   },
-  "naraku": {
+  "inuyasha-naraku": {
     "name": "Naraku",
     "aliases": []
   },
@@ -635,7 +635,7 @@
     "name": "Salamander",
     "aliases": []
   },
-  "sango": {
+  "inuyasha-sango": {
     "name": "Sango",
     "aliases": []
   },
@@ -695,7 +695,7 @@
     "name": "Serina",
     "aliases": []
   },
-  "sesshomaru": {
+  "inuyasha-sesshomaru": {
     "name": "Sesshomaru",
     "aliases": []
   },

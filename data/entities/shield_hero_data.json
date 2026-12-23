@@ -135,13 +135,11 @@
     "name": "Milkie",
     "aliases": []
   },
-  "shield-hero-mirelia-q-melromarc": {
-    "name": "Mirelia Q Melromarc",
-    "aliases": []
-  },
   "shield-hero-mirellia-q-melromarc": {
     "name": "Mirellia Q Melromarc",
-    "aliases": []
+    "aliases": [
+      "Mirelia Q Melromarc"
+    ]
   },
   "shield-hero-motoyasu-kitamura": {
     "name": "Motoyasu Kitamura",

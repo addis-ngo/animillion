@@ -1953,20 +1953,20 @@
     "prompt": "Name an anime character whose name starts with A.",
     "answers": {
       "common": [
-        "arataka-reigen",
-        "askeladd",
-        "asuka-langley-soryu",
-        "aki-hayakawa",
-        "anya-forger",
-        "asuna",
-        "asta",
+        "mob-psycho-100-arataka-reigen",
+        "vinland-saga-askeladd",
+        "neon-genesis-evangelion-asuka-langley-soryu",
+        "chainsaw-man-aki-hayakawa",
+        "spy-x-family-anya-forger",
+        "sword-art-online-asuna",
+        "black-clover-asta",
         "konosuba-aqua"
       ],
       "uncommon": [
-        "alphonse-elric",
-        "all-might",
+        "fullmetal-alchemist-alphonse-elric",
+        "my-hero-academia-all-might",
         "akame-ga-kill-akame",
-        "aqua-hoshino",
+        "oshi-no-ko-aqua-hoshino",
         "high-school-dxd-akeno-himejima",
         "fire-force-arthur-boyle",
         "devilman-crybaby-akira-fudou",
@@ -1992,14 +1992,14 @@
         "anohana-atsumu-matsuyuki",
         "to-be-hero-x-ahu",
         "highschool-of-the-dead-alice-maresato",
-        "ai-hayasaka",
-        "akane-kurokawa",
-        "ai-hoshino",
+        "kaguya-sama-ai-hayasaka",
+        "oshi-no-ko-akane-kurokawa",
+        "oshi-no-ko-ai-hoshino",
         "overlord-albedo",
         "danmachi-ais-wallenstein",
         "food-wars-alice-nakiri",
         "bungo-stray-dogs-akiko-yosano",
-        "alex-louis-armstrong",
+        "fullmetal-alchemist-alex-louis-armstrong",
         "tokyo-ghoul-ayato-kirishima",
         "saiki-k-aren-kuboyasu",
         "classroom-of-the-elite-arisu-sakayanagi",
@@ -2013,14 +2013,14 @@
         "food-wars-akira-hayama",
         "the-eminence-in-shadow-alexia-midgar",
         "mushoku-tensei-aisha-greyrat",
-        "fruits-basket-akito-souma",
+        "fruits-basket-akito-sohma",
         "the-eminence-in-shadow-aurora",
         "re-zero-aldebaran",
         "tokyo-ghoul-akira-mado",
         "overlord-aura-bella-fiora",
         "the-fragrant-flower-blooms-with-dignity-ayato-yorita",
         "seraph-of-the-end-ashuramaru",
-        "atsushi-sendo",
+        "tokyo-revengers-atsushi-sendo",
         "gintama-ayame-sarutobi",
         "re-zero-anastasia-hoshin",
         "fire-force-arrow",
@@ -2111,29 +2111,28 @@
         "oregairu-atsugi",
         "oshi-no-ko-abiko-samejima",
         "no-game-no-life-azriel",
-        "aaroniero-arruruerie",
-        "agil",
-        "akito-sohma",
-        "abirama-redder",
-        "ah-duo",
-        "akari-nitta",
-        "akaza",
-        "akon",
-        "alain",
-        "amethio",
-        "ami-mizuno",
-        "anko-mitarashi",
-        "annie",
-        "annie-leonhart",
-        "aoi-todo",
-        "armin-arlert",
-        "arnheid",
-        "artemis",
-        "arven",
-        "asahi-azumane",
-        "ash-ketchum",
-        "askin-nakk-le-vaar",
-        "ayon",
+        "bleach-aaroniero-arruruerie",
+        "sword-art-online-agil",
+        "bleach-abirama-redder",
+        "the-apothecary-diaries-ah-duo",
+        "jujutsu-kaisen-akari-nitta",
+        "demon-slayer-akaza",
+        "bleach-akon",
+        "pokemon-alain",
+        "pokemon-amethio",
+        "sailor-moon-ami-mizuno",
+        "naruto-anko-mitarashi",
+        "cowboy-bebop-annie",
+        "attack-on-titan-annie-leonhart",
+        "jujutsu-kaisen-aoi-todo",
+        "attack-on-titan-armin-arlert",
+        "vinland-saga-arnheid",
+        "sailor-moon-artemis",
+        "pokemon-arven",
+        "haikyu-asahi-azumane",
+        "pokemon-ash-ketchum",
+        "bleach-askin-nakk-le-vaar",
+        "bleach-ayon",
         "akame-ga-kill-air",
         "attack-on-titan-abel",
         "attack-on-titan-alma",
@@ -2444,7 +2443,6 @@
         "naruto-a-second-raikage",
         "naruto-agira-ryuudouin",
         "naruto-ajisai",
-        "naruto-akaboshi",
         "naruto-akahoshi",
         "naruto-akamaru",
         "naruto-akatsuchi",
@@ -2466,7 +2464,7 @@
         "one-piece-abdullah",
         "one-piece-abellon",
         "one-piece-absalom",
-        "one-piece-ace-portgas-d",
+        "one-piece-portgas-d-ace",
         "one-piece-achino-arbell",
         "one-piece-achino-brindo",
         "one-piece-achino-campacino",
@@ -2600,7 +2598,6 @@
         "vinland-saga-asser",
         "violet-evergarden-aiden-field",
         "violet-evergarden-alberta",
-        "violet-evergarden-anne-magnolia",
         "violet-evergarden-aunt-cannary",
         "your-lie-in-april-akira-takayanagi",
         "yu-yu-hakusho-akarenja",
@@ -2654,42 +2651,45 @@
       ]
     },
     "aliasOverrides": {
-      "asuka-langley-soryu": [],
-      "aki-hayakawa": [
+      "neon-genesis-evangelion-asuka-langley-soryu": [],
+      "chainsaw-man-aki-hayakawa": [
         "Hayakawa",
         "Hayakawa Aki"
       ],
-      "alphonse-elric": [
+      "fullmetal-alchemist-alphonse-elric": [
         "Al",
         "Elric Alphonse"
       ],
-      "aqua-hoshino": [
+      "oshi-no-ko-aqua-hoshino": [
         "Aquamarine Hoshino",
         "Hoshino Aqua"
       ],
-      "ai-hayasaka": [
+      "kaguya-sama-ai-hayasaka": [
         "Hayasaka",
         "Hayasaka Ai"
       ],
-      "akane-kurokawa": [
+      "oshi-no-ko-akane-kurokawa": [
         "Kurokawa",
         "Kurokawa Akane"
       ],
-      "ai-hoshino": [
+      "oshi-no-ko-ai-hoshino": [
         "Hoshino Ai"
       ],
-      "ami-mizuno": [
+      "sailor-moon-ami-mizuno": [
         "Mizuno",
         "Mizuno Ami",
         "Sailor Mercury"
       ],
-      "annie-leonhart": [
+      "attack-on-titan-annie-leonhart": [
         "Leonhart",
         "Leonhart Annie"
       ],
-      "aoi-todo": [
+      "jujutsu-kaisen-aoi-todo": [
         "Todo",
         "Todo Aoi"
+      ],
+      "one-piece-portgas-d-ace": [
+        "Ace Portgas D."
       ]
     },
     "nameOverrides": {
@@ -2745,16 +2745,16 @@
     "answers": {
       "common": [
         "seven-deadly-sins-ban",
-        "brook",
+        "one-piece-brook",
         "danmachi-bell-cranel",
-        "black-star",
+        "soul-eater-black-star",
         "danganronpa-byakuya-togami",
         "the-eminence-in-shadow-beta",
-        "blue",
+        "pokemon-blue",
         "fire-force-benimaru-shinmon"
       ],
       "uncommon": [
-        "beatrice",
+        "re-zero-beatrice",
         "made-in-abyss-bondrewd",
         "noragami-bishamon",
         "chainsaw-man-beam",
@@ -2762,13 +2762,13 @@
         "violet-evergarden-benedict-blue",
         "one-punch-man-bang",
         "akame-ga-kill-bulat",
-        "botan",
-        "blair",
+        "yu-yu-hakusho-botan",
+        "soul-eater-blair",
         "attack-on-titan-bertolt-hoover",
         "dr-stone-byakuya-ishigami",
-        "becky-blackbell",
+        "spy-x-family-becky-blackbell",
         "gurren-lagann-boota",
-        "bjorn",
+        "vinland-saga-bjorn",
         "the-eminence-in-shadow-beatrix"
       ],
       "rare": [
@@ -2798,22 +2798,22 @@
         "kaguya-sama-betsy-beltoise",
         "devilman-crybaby-babo",
         "samurai-champloo-budoukiba",
-        "bond-forger",
-        "byakuya-kuchiki",
-        "best-jeanist",
-        "bonolenov-ndongo",
-        "baraggan-louisenbairn",
-        "bambietta-basterbine",
-        "bawabawa",
-        "bazz-b",
-        "berenice-gabrielli",
-        "bg9",
-        "biscuit-krueger",
-        "blackbeard",
-        "boa-hancock",
-        "bonnie",
-        "brock",
-        "bulma",
+        "spy-x-family-bond-forger",
+        "bleach-byakuya-kuchiki",
+        "my-hero-academia-best-jeanist",
+        "hunter-x-hunter-bonolenov-ndongo",
+        "bleach-baraggan-louisenbairn",
+        "bleach-bambietta-basterbine",
+        "bleach-bawabawa",
+        "bleach-bazz-b",
+        "bleach-berenice-gabrielli",
+        "bleach-bg9",
+        "hunter-x-hunter-biscuit-krueger",
+        "one-piece-blackbeard",
+        "one-piece-boa-hancock",
+        "pokemon-bonnie",
+        "pokemon-brock",
+        "dragon-ball-bulma",
         "attack-on-titan-balto",
         "black-clover-baro",
         "fairy-tail-bakel",
@@ -3139,7 +3139,7 @@
         "one-piece-bon-chari-seller",
         "one-piece-bongou",
         "one-piece-bonney",
-        "one-piece-bonney-jewelry",
+        "one-piece-jewelry-bonney",
         "one-piece-boodle",
         "one-piece-boogie",
         "one-piece-bookstore-part-timer",
@@ -3208,7 +3208,6 @@
         "samurai-champloo-bunta-ogura",
         "seven-deadly-sins-bandit",
         "seven-deadly-sins-bellion",
-        "seven-deadly-sins-berlion",
         "seven-deadly-sins-brackla",
         "seven-deadly-sins-burgie",
         "shield-hero-biscas-t-balmus",
@@ -3252,7 +3251,7 @@
       ]
     },
     "aliasOverrides": {
-      "byakuya-kuchiki": [
+      "bleach-byakuya-kuchiki": [
         "Kuchiki",
         "Kuchiki Byakuya"
       ]
@@ -3284,14 +3283,14 @@
     "prompt": "Name an anime character whose name starts with C.",
     "answers": {
       "common": [
-        "chika-fujiwara",
-        "c-c",
+        "kaguya-sama-chika-fujiwara",
+        "code-geass-c-c",
         "the-eminence-in-shadow-cid-kagenou",
         "rent-a-girlfriend-chizuru-ichinose",
         "black-butler-ciel-phantomhive",
         "nisekoi-chitoge-kirisaki",
         "durarara-celty-sturluson",
-        "chrome"
+        "dr-stone-chrome"
       ],
       "uncommon": [
         "danganronpa-celestia-ludenberg",
@@ -3300,22 +3299,22 @@
         "devil-is-a-part-timer-chiho-sasaki",
         "devil-is-a-part-timer-crestia-bell",
         "anohana-chiriko-tsurumi",
-        "chifuyu-matsuno",
+        "tokyo-revengers-chifuyu-matsuno",
         "bungo-stray-dogs-chuuya-nakahara",
-        "crona",
+        "soul-eater-crona",
         "howls-moving-castle-calcifer",
         "attack-on-titan-connie-springer",
         "akame-ga-kill-chelsea",
         "black-clover-charmy-pappitson",
         "re-zero-crusch-karsten",
         "black-clover-charlotte-roselei",
-        "cell"
+        "dragon-ball-cell"
       ],
       "rare": [
         "violet-evergarden-cattleya-baudelaire",
         "violet-evergarden-claudia-hodgins",
         "the-eminence-in-shadow-claire-kagenou",
-        "cornelia-li-britannia",
+        "code-geass-cornelia-li-britannia",
         "fire-force-charon",
         "overlord-cocytus",
         "seraph-of-the-end-crowley-eusford",
@@ -3352,25 +3351,25 @@
         "psycho-pass-chika-shimazu",
         "terror-in-resonance-clarence",
         "cowboy-bebop-carlos",
-        "coyote-starrk",
-        "chrollo-lucilfer",
-        "chu",
-        "choso",
-        "cyan-sung-sun",
-        "candice-catnipp",
-        "cang-du",
-        "canute",
-        "charlotte-chuhlhourne",
-        "chizuru-honsho",
-        "chloe-cerise",
-        "choe-neng-poww",
-        "choji-akimichi",
-        "chojiro-sasakibe",
-        "chouchou",
-        "cirucci-sanderwicci",
-        "clemont",
-        "cynthia",
-        "cyrus",
+        "bleach-coyote-starrk",
+        "hunter-x-hunter-chrollo-lucilfer",
+        "yu-yu-hakusho-chu",
+        "jujutsu-kaisen-choso",
+        "bleach-cyan-sung-sun",
+        "bleach-candice-catnipp",
+        "bleach-cang-du",
+        "vinland-saga-canute",
+        "bleach-charlotte-chuhlhourne",
+        "bleach-chizuru-honsho",
+        "pokemon-chloe-cerise",
+        "bleach-choe-neng-poww",
+        "naruto-choji-akimichi",
+        "bleach-chojiro-sasakibe",
+        "one-piece-chouchou",
+        "bleach-cirucci-sanderwicci",
+        "pokemon-clemont",
+        "pokemon-cynthia",
+        "pokemon-cyrus",
         "attack-on-titan-calvi",
         "attack-on-titan-carlo",
         "bleach-cain",
@@ -3778,7 +3777,7 @@
         "one-piece-chinjao",
         "one-piece-chinode-iyan-eno",
         "one-piece-chocolat",
-        "one-piece-chopper-tony-tony",
+        "one-piece-tony-tony-chopper",
         "one-piece-chuchun",
         "one-piece-clione",
         "one-piece-coburn",
@@ -3878,7 +3877,7 @@
         "spy-x-family-conrad",
         "sword-art-online-charlotte",
         "sword-art-online-clarence",
-        "to-be-hero-x-cyan",
+        "to-be-hero-x-lucky-cyan",
         "tokyo-revengers-chome",
         "yu-yu-hakusho-captain"
       ],
@@ -3887,14 +3886,14 @@
       ]
     },
     "aliasOverrides": {
-      "chika-fujiwara": [
+      "kaguya-sama-chika-fujiwara": [
         "Fujiwara",
         "Fujiwara Chika"
       ],
-      "candice-catnipp": [
+      "bleach-candice-catnipp": [
         "Candice"
       ],
-      "charlotte-chuhlhourne": []
+      "bleach-charlotte-chuhlhourne": []
     },
     "nameOverrides": {
       "dragon-ball-chao": "Chao (Dragon Ball)",
@@ -3927,12 +3926,12 @@
     "prompt": "Name an anime character whose name starts with D.",
     "answers": {
       "common": [
-        "denji",
-        "dio-brando",
-        "death-the-kid",
+        "chainsaw-man-denji",
+        "jojo-dio-brando",
+        "soul-eater-death-the-kid",
         "konosuba-darkness",
         "death-parade-decim",
-        "dimple",
+        "mob-psycho-100-dimple",
         "seven-deadly-sins-diane",
         "bungo-stray-dogs-doppo-kunikida"
       ],
@@ -3944,11 +3943,11 @@
         "reincarnated-as-a-slime-diablo",
         "haikyu-daichi-sawamura",
         "overlord-demiurge",
-        "damian-desmond",
+        "spy-x-family-damian-desmond",
         "attack-on-titan-dot-pixis",
         "reincarnated-as-a-slime-daikenja",
         "black-clover-dorothy-unsworth",
-        "denken",
+        "frieren-denken",
         "promised-neverland-don",
         "violet-evergarden-dietfried-bougainvillea",
         "noragami-daikoku",
@@ -3975,18 +3974,18 @@
         "guilty-crown-dan-eagleman",
         "sakurasou-daichi-miyahara",
         "samurai-champloo-denkibo",
-        "deidara",
-        "denki-kaminari",
-        "daki",
-        "dende",
-        "don-kanonji",
-        "dawn",
-        "del-toro",
-        "di-roy-rinker",
-        "dondochakka-bilstin",
-        "dordoni-alessandro-del-socaccio",
-        "dot",
-        "driscoll-berci",
+        "naruto-deidara",
+        "my-hero-academia-denki-kaminari",
+        "demon-slayer-daki",
+        "dragon-ball-dende",
+        "bleach-don-kanonji",
+        "pokemon-dawn",
+        "bleach-del-toro",
+        "bleach-di-roy-rinker",
+        "bleach-dondochakka-bilstin",
+        "bleach-dordoni-alessandro-del-socaccio",
+        "pokemon-dot",
+        "bleach-driscoll-berci",
         "bleach-dalk",
         "dragon-ball-damon",
         "fullmetal-alchemist-dante",
@@ -4290,11 +4289,10 @@
         "one-piece-diez-barrels",
         "one-piece-dj-gappa",
         "one-piece-doberman",
-        "one-piece-doflamingo-donquixote",
+        "one-piece-donquixote-doflamingo",
         "one-piece-doha-ittanka-ii",
         "one-piece-dojaku",
         "one-piece-domino",
-        "one-piece-donquixote-doflamingo",
         "one-piece-donquixote-homing",
         "one-piece-donquixote-mjosgard",
         "one-piece-donquixote-rosinante",
@@ -4304,7 +4302,7 @@
         "one-piece-dosun",
         "one-piece-dr-fishbonen",
         "one-piece-dracule-mihawk",
-        "one-piece-dragon-monkey-d",
+        "one-piece-monkey-d-dragon",
         "one-piece-dream",
         "one-piece-duval",
         "one-punch-man-darkness-blade",
@@ -4361,7 +4359,7 @@
         "sword-art-online-diabel",
         "sword-art-online-ducker",
         "the-eminence-in-shadow-doem-ketsuhat",
-        "to-be-hero-x-da-qiang",
+        "to-be-hero-x-big-johnny",
         "to-be-hero-x-da-xiong",
         "tokyo-ghoul-donato-porpora",
         "vinland-saga-drott",
@@ -4388,7 +4386,7 @@
       ]
     },
     "aliasOverrides": {
-      "damian-desmond": [
+      "spy-x-family-damian-desmond": [
         "Desmond",
         "Desmond Damian"
       ]
@@ -4418,29 +4416,29 @@
     "prompt": "Name an anime character whose name starts with E.",
     "answers": {
       "common": [
-        "eren-yeager",
-        "emilia",
-        "edward-elric",
+        "attack-on-titan-eren-yeager",
+        "re-zero-emilia",
+        "fullmetal-alchemist-edward-elric",
         "mushoku-tensei-eris-boreas-greyrat",
         "promised-neverland-emma",
         "hyouka-eru-chitanda",
         "food-wars-erina-nakiri",
-        "ed"
+        "cowboy-bebop-ed"
       ],
       "uncommon": [
         "monster-eva-heinemann",
         "akame-ga-kill-esdeath",
-        "ein",
-        "envy",
+        "cowboy-bebop-ein",
+        "fullmetal-alchemist-envy",
         "dragon-maid-elma",
-        "eisen",
+        "frieren-eisen",
         "soul-eater-excalibur",
         "the-eminence-in-shadow-epsilon",
         "konosuba-eris",
         "re-zero-elsa-granhiert",
         "tokyo-revengers-emma-sano",
         "mushoku-tensei-elinalise-dragonroad",
-        "euphemia-li-britannia",
+        "code-geass-euphemia-li-britannia",
         "seven-deadly-sins-elaine",
         "demon-slayer-enmu",
         "your-lie-in-april-emi-igawa"
@@ -4465,17 +4463,17 @@
         "sword-art-online-eugene",
         "ouran-host-club-eclair-tonnerre",
         "steins-gate-eisuke-urushibara",
-        "endeavor",
-        "eraser-head",
-        "eijiro-kirishima",
-        "edgeshot",
-        "ebern-asguiaro",
-        "einar",
-        "edrad-liones",
-        "emilou-apacci",
-        "erwin-smith",
-        "erza-scarlet",
-        "echidna",
+        "my-hero-academia-endeavor",
+        "my-hero-academia-eraser-head",
+        "my-hero-academia-eijiro-kirishima",
+        "my-hero-academia-edgeshot",
+        "bleach-asguiaro-ebern",
+        "vinland-saga-einar",
+        "bleach-edrad-liones",
+        "bleach-emilou-apacci",
+        "attack-on-titan-erwin-smith",
+        "fairy-tail-erza-scarlet",
+        "re-zero-echidna",
         "black-clover-eclat",
         "dragon-ball-eclair",
         "gintama-ebina",
@@ -4710,17 +4708,17 @@
       ]
     },
     "aliasOverrides": {
-      "eren-yeager": [
+      "attack-on-titan-eren-yeager": [
         "Eren Jaeger",
         "Yeager Eren"
       ],
-      "edward-elric": [
+      "fullmetal-alchemist-edward-elric": [
         "Edward",
         "Elric",
         "Elric Edward",
         "Fullmetal Alchemist"
       ],
-      "eijiro-kirishima": [
+      "my-hero-academia-eijiro-kirishima": [
         "Kirishima",
         "Kirishima Eijiro",
         "Red Riot"
@@ -4748,10 +4746,10 @@
     "prompt": "Name an anime character whose name starts with F.",
     "answers": {
       "common": [
-        "frieren",
-        "fern",
-        "faye-valentine",
-        "franky",
+        "frieren-frieren",
+        "frieren-fern",
+        "cowboy-bebop-faye-valentine",
+        "one-piece-franky",
         "shield-hero-filo",
         "clannad-fuuko-ibuki",
         "the-quintessential-quintuplets-fuutarou-uesugi",
@@ -4759,20 +4757,20 @@
       ],
       "uncommon": [
         "darling-in-the-franxx-futoshi",
-        "fubuki",
+        "one-punch-man-fubuki",
         "soul-eater-franken-stein",
-        "felix-argyle",
-        "finral-roulacase",
+        "re-zero-felix-argyle",
+        "black-clover-finral-roulacase",
         "dragon-maid-fafnir",
         "re-zero-felt",
-        "faris-nyannyan",
+        "steins-gate-faris-nyannyan",
         "danmachi-freya",
         "seraph-of-the-end-ferid-bathory",
-        "flamme",
+        "frieren-flamme",
         "black-butler-finnian",
-        "franky-franklin",
+        "spy-x-family-franky-franklin",
         "shield-hero-fitoria",
-        "frill-shiranui",
+        "oshi-no-ko-frill-shiranui",
         "hyouka-fuyumi-irisu"
       ],
       "rare": [
@@ -4795,15 +4793,15 @@
         "re-zero-frederica-baumann",
         "reincarnated-as-a-slime-frey",
         "bunny-girl-senpai-fumika-nanjou",
-        "feitan-portor",
-        "fat-gum",
-        "franklin-bordeau",
-        "fumikage-tokoyami",
-        "findorr-calius",
-        "fiona-frost",
-        "franceska-mila-rose",
-        "friede",
-        "frieza",
+        "hunter-x-hunter-feitan-portor",
+        "my-hero-academia-fat-gum",
+        "hunter-x-hunter-franklin-bordeau",
+        "my-hero-academia-fumikage-tokoyami",
+        "bleach-findorr-calius",
+        "spy-x-family-fiona-frost",
+        "bleach-franceska-mila-rose",
+        "pokemon-friede",
+        "dragon-ball-frieza",
         "akame-ga-kill-fal",
         "cowboy-bebop-fad",
         "fire-force-fairy",
@@ -4933,7 +4931,7 @@
         "bleach-furoufushi-saitou",
         "bleach-furuoki-outogawa",
         "blue-exorcist-fujimoto",
-        "blue-exorcist-fujimoto-shirou",
+        "blue-exorcist-shirou-fujimoto",
         "bungo-stray-dogs-francis-scott-key-fitzgerald",
         "bungo-stray-dogs-fyodor-dostoyevsky",
         "chainsaw-man-fox-devil",
@@ -4957,7 +4955,6 @@
         "fullmetal-alchemist-fritz-lang",
         "future-diary-funatsu",
         "hunter-x-hunter-flutter",
-        "hunter-x-hunter-franklin-bordeaux",
         "jojo-forever",
         "jojo-formaggio",
         "jujutsu-kaisen-fujinuma",
@@ -5047,14 +5044,14 @@
       ]
     },
     "aliasOverrides": {
-      "franky-franklin": [
+      "spy-x-family-franky-franklin": [
         "Franklin Franky"
       ],
-      "franklin-bordeau": [
+      "hunter-x-hunter-franklin-bordeau": [
         "Bordeau",
         "Bordeau Franklin"
       ],
-      "fiona-frost": [
+      "spy-x-family-fiona-frost": [
         "Fiona",
         "Frost Fiona",
         "Nightfall"
@@ -5081,9 +5078,9 @@
     "answers": {
       "common": [
         "gintama-gintoki-sakata",
-        "gon-freecss",
+        "hunter-x-hunter-gon-freecss",
         "fate-zero-gilgamesh",
-        "genos",
+        "one-punch-man-genos",
         "goblin-slayer-goblin-slayer",
         "seraph-of-the-end-guren-ichinose",
         "seven-deadly-sins-gowther",
@@ -5092,30 +5089,30 @@
       "uncommon": [
         "death-parade-ginti",
         "deadman-wonderland-ganta-igarashi",
-        "giyu-tomioka",
-        "gen-asagiri",
-        "greed",
+        "demon-slayer-giyu-tomioka",
+        "dr-stone-gen-asagiri",
+        "fullmetal-alchemist-greed",
         "black-butler-grell-sutcliff",
-        "genya-shinazugawa",
-        "gyomei-himejima",
+        "demon-slayer-genya-shinazugawa",
+        "demon-slayer-gyomei-himejima",
         "violet-evergarden-gilbert-bougainvillea",
         "hunter-x-hunter-ging-freecss",
         "mushoku-tensei-ghislaine-dedoldia",
-        "gyokuyou",
+        "the-apothecary-diaries-gyokuyou",
         "reincarnated-as-a-slime-gobta",
-        "gendo-ikari",
+        "neon-genesis-evangelion-gendo-ikari",
         "the-eminence-in-shadow-gamma",
         "attack-on-titan-grisha-yeager"
       ],
       "rare": [
         "seven-deadly-sins-gilthunder",
-        "gaoshun",
-        "gordon-agrippa",
-        "gin-gagamaru",
+        "the-apothecary-diaries-gaoshun",
+        "black-clover-gordon-agrippa",
+        "blue-lock-gin-gagamaru",
         "black-clover-grey",
         "erased-gaku-yashiro",
         "shield-hero-glass",
-        "genkai",
+        "yu-yu-hakusho-genkai",
         "black-clover-gauche-adlai",
         "promised-neverland-gilda",
         "assassination-classroom-gakushuu-asano",
@@ -5125,7 +5122,7 @@
         "overlord-gazef-stronoff",
         "food-wars-gin-doujima",
         "reincarnated-as-a-slime-geld",
-        "grencia-mars-elijah-guo-eckener",
+        "cowboy-bebop-grencia-mars-elijah-guo-eckener",
         "guilty-crown-gai-tsutsugami",
         "assassination-classroom-gakuhou-asano",
         "frieren-genau",
@@ -5147,39 +5144,39 @@
         "vinland-saga-gratianus",
         "nisekoi-gen-tachibana",
         "princess-mononoke-gonza",
-        "garou",
+        "one-punch-man-garou",
         "oshi-no-ko-goa",
-        "grimmjow-jaegerjaquez",
-        "gin-ichimaru",
-        "genryusai-shigekuni-yamamoto",
-        "gran-torino",
-        "gluttony",
-        "gaara",
-        "goku",
-        "ganju-shiba",
-        "ggio-vega",
-        "gaimon",
-        "gajeel-redfox",
-        "gantenbainne-mosqueda",
-        "gary-oak",
-        "geeta",
-        "genma-shiranui",
-        "genshiro-okikiba",
-        "gerard-valkyrie",
-        "ghetsis",
-        "ginrei-kuchiki",
-        "ginro",
-        "giorno-giovanna",
-        "giovanni",
-        "giriko-kutsuzawa",
-        "giselle-gewelle",
-        "gladion",
-        "goh",
-        "gohan",
-        "gol-d-roger",
-        "grand-fisher",
-        "gray-fullbuster",
-        "gremmy-thoumeaux",
+        "bleach-grimmjow-jaegerjaquez",
+        "bleach-gin-ichimaru",
+        "bleach-genryusai-shigekuni-yamamoto",
+        "my-hero-academia-gran-torino",
+        "fullmetal-alchemist-gluttony",
+        "naruto-gaara",
+        "dragon-ball-goku",
+        "bleach-ganju-shiba",
+        "bleach-ggio-vega",
+        "one-piece-gaimon",
+        "fairy-tail-gajeel-redfox",
+        "bleach-gantenbainne-mosqueda",
+        "pokemon-gary-oak",
+        "pokemon-geeta",
+        "naruto-genma-shiranui",
+        "bleach-genshiro-okikiba",
+        "bleach-gerard-valkyrie",
+        "pokemon-ghetsis",
+        "bleach-ginrei-kuchiki",
+        "dr-stone-ginro",
+        "jojo-giorno-giovanna",
+        "pokemon-giovanni",
+        "bleach-giriko-kutsuzawa",
+        "bleach-giselle-gewelle",
+        "pokemon-gladion",
+        "pokemon-goh",
+        "dragon-ball-gohan",
+        "one-piece-gol-d-roger",
+        "bleach-grand-fisher",
+        "fairy-tail-gray-fullbuster",
+        "bleach-gremmy-thoumeaux",
         "black-clover-gaja",
         "dragon-ball-galbi",
         "frieren-gabel",
@@ -5256,7 +5253,6 @@
         "danmachi-ged-laysh",
         "demon-slayer-gyuutarou",
         "dragon-ball-gamisaras",
-        "dragon-ball-gohan-son",
         "dragon-ball-gokuu-son",
         "dragon-ball-goten-son",
         "fairy-tail-god-serena",
@@ -5333,7 +5329,6 @@
         "bleach-gyoukaku-kumoi",
         "blue-exorcist-ghost",
         "blue-exorcist-gouzou-shima",
-        "blue-exorcist-gunnan-lundstr-m",
         "blue-exorcist-gunnar-lundstr-m",
         "blue-lock-giroland-dabadi",
         "blue-lock-gurimu-igarashi",
@@ -5511,7 +5506,7 @@
         "one-piece-ganryu-roger-pirates",
         "one-piece-ganryu-spade-pirates",
         "one-piece-gardoa",
-        "one-piece-garp-monkey-d",
+        "one-piece-monkey-d-garp",
         "one-piece-gasparde",
         "one-piece-gedatsu",
         "one-piece-gekko-moriah",
@@ -5655,7 +5650,7 @@
         "one-piece-giovanni",
         "one-piece-gordon",
         "one-piece-granny",
-        "oshi-no-ko-gotanda-taishi",
+        "oshi-no-ko-taishi-gotanda",
         "reincarnated-as-a-slime-gaston",
         "reincarnated-as-a-slime-gustav",
         "saiki-k-gintoki-sakata",
@@ -5669,26 +5664,26 @@
       ]
     },
     "aliasOverrides": {
-      "gon-freecss": [
+      "hunter-x-hunter-gon-freecss": [
         "Freecss",
         "Freecss Gon"
       ],
-      "gen-asagiri": [
+      "dr-stone-gen-asagiri": [
         "Asagiri",
         "Asagiri Gen"
       ],
-      "gordon-agrippa": [
+      "black-clover-gordon-agrippa": [
         "Agrippa",
         "Agrippa Gordon"
       ],
-      "gin-gagamaru": [
+      "blue-lock-gin-gagamaru": [
         "Gagamaru",
         "Gagamaru Gin"
       ],
-      "gin-ichimaru": [
+      "bleach-gin-ichimaru": [
         "Ichimaru Gin"
       ],
-      "giriko-kutsuzawa": [
+      "bleach-giriko-kutsuzawa": [
         "Kutsuzawa Giriko"
       ]
     },
@@ -5741,14 +5736,14 @@
       "uncommon": [
         "danmachi-hestia",
         "spirited-away-haku",
-        "hiei",
-        "hyoma-chigiri",
+        "yu-yu-hakusho-hiei",
+        "blue-lock-hyoma-chigiri",
         "ouran-host-club-hikaru-hitachiin",
         "darling-in-the-franxx-hiro",
         "monster-heinrich-lunge",
         "my-little-monster-haru-yoshida",
-        "happy",
-        "hinata-tachibana",
+        "fairy-tail-happy",
+        "tokyo-revengers-hinata-tachibana",
         "seven-deadly-sins-hawk",
         "one-hundred-girlfriends-hakari-hanazono",
         "angel-beats-hideki-hinata",
@@ -5758,35 +5753,35 @@
       ],
       "rare": [
         "danganronpa-hifumi-yamada",
-        "hange-zoe",
-        "himmel",
+        "attack-on-titan-hange-zoe",
+        "frieren-himmel",
         "solo-leveling-hae-in-cha",
-        "himeno",
-        "fruits-basket-hatsuharu-souma",
-        "hideyoshi-nagachika",
-        "fruits-basket-hatori-souma",
+        "chainsaw-man-himeno",
+        "fruits-basket-hatsuharu-sohma",
+        "tokyo-ghoul-hideyoshi-nagachika",
+        "fruits-basket-hatori-sohma",
         "classroom-of-the-elite-honami-ichinose",
         "haikyu-hajime-iwaizumi",
-        "hinami-fueguchi",
-        "hanta-sero",
-        "hotaru-haganezuka",
-        "heiter",
+        "tokyo-ghoul-hinami-fueguchi",
+        "my-hero-academia-hanta-sero",
+        "demon-slayer-hotaru-haganezuka",
+        "frieren-heiter",
         "horimiya-honoka-sawada",
         "tokyo-revengers-hakkai-shiba",
         "my-hero-academia-hizashi-yamada",
-        "hitch-dreyse",
+        "attack-on-titan-hitch-dreyse",
         "oregairu-haruno-yukinoshita",
         "tokyo-revengers-hajime-kokonoi",
         "dr-stone-hyouga",
         "attack-on-titan-hannes",
         "fire-force-haumea",
-        "henry-henderson",
+        "spy-x-family-henry-henderson",
         "reincarnated-as-a-slime-hakurou",
         "your-lie-in-april-hiroko-seto",
         "danmachi-hermes",
         "fruits-basket-hiro-souma",
         "food-wars-hisako-arato",
-        "hiroto-maehara",
+        "assassination-classroom-hiroto-maehara",
         "howls-moving-castle-heen",
         "maid-sama-hinata-shintani",
         "food-wars-hinako-inui",
@@ -5804,7 +5799,7 @@
         "vinland-saga-helga",
         "future-diary-hinata-hino",
         "fire-force-hikage",
-        "hisashi-kinoshita",
+        "haikyu-hisashi-kinoshita",
         "fire-force-hinata",
         "seven-deadly-sins-hawk-mama",
         "mushoku-tensei-hitogami",
@@ -5822,9 +5817,9 @@
         "seraph-of-the-end-horn-skuld",
         "madoka-magica-hitomi-shizuki",
         "toradora-hisamitsu-noto",
-        "hop",
+        "pokemon-hop",
         "durarara-haruna-niekawa",
-        "hirokazu-arai",
+        "chainsaw-man-hirokazu-arai",
         "parasyte-hideo-shimada",
         "the-detective-is-already-dead-hel",
         "death-parade-harada",
@@ -5851,22 +5846,20 @@
         "tokyo-revengers-haruchiyo-sanzu",
         "vinland-saga-hordaland",
         "takopis-original-sin-happy-mama",
-        "hisoka-morow",
-        "hidan",
-        "hawks",
-        "haguro-tonbo",
-        "hatori-sohma",
-        "hayate-gekko",
-        "hachigen-ushoda",
-        "hanataro-yamada",
-        "harunobu-ogido",
-        "hatsuharu-sohma",
-        "heymans-breda",
-        "hinata-hyuga",
-        "hisana-kuchiki",
-        "historia-reiss",
-        "hiyori-sarugaki",
-        "hollow-ichigo",
+        "hunter-x-hunter-hisoka-morow",
+        "naruto-hidan",
+        "my-hero-academia-hawks",
+        "bleach-haguro-tonbo",
+        "naruto-hayate-gekko",
+        "bleach-hachigen-ushoda",
+        "bleach-hanataro-yamada",
+        "bleach-harunobu-ogido",
+        "fullmetal-alchemist-heymans-breda",
+        "naruto-hinata-hyuga",
+        "bleach-hisana-kuchiki",
+        "attack-on-titan-historia-reiss",
+        "bleach-hiyori-sarugaki",
+        "bleach-hollow-ichigo",
         "dr-stone-hagane",
         "made-in-abyss-habolg",
         "naruto-han",
@@ -6357,27 +6350,27 @@
       ]
     },
     "aliasOverrides": {
-      "hinata-tachibana": [
+      "tokyo-revengers-hinata-tachibana": [
         "Tachibana Hinata"
       ],
-      "hideyoshi-nagachika": [
+      "tokyo-ghoul-hideyoshi-nagachika": [
         "Hideyoshi",
         "Nagachika",
         "Nagachika Hideyoshi"
       ],
-      "hotaru-haganezuka": [
+      "demon-slayer-hotaru-haganezuka": [
         "Haganezuka",
         "Haganezuka Hotaru"
       ],
-      "hachigen-ushoda": [
+      "bleach-hachigen-ushoda": [
         "Hachigen",
         "Ushoda Hachigen"
       ],
-      "hatsuharu-sohma": [
+      "fruits-basket-hatsuharu-sohma": [
         "Hatsuharu",
         "Sohma Hatsuharu"
       ],
-      "hinata-hyuga": [
+      "naruto-hinata-hyuga": [
         "Hyuga Hinata"
       ]
     },
@@ -6428,8 +6421,8 @@
       "common": [
         "the-quintessential-quintuplets-itsuki-nakano",
         "darling-in-the-franxx-ichigo",
-        "izuku-midoriya",
-        "ichigo-kurosaki",
+        "my-hero-academia-izuku-midoriya",
+        "bleach-ichigo-kurosaki",
         "horimiya-izumi-miyamura",
         "fire-force-iris",
         "durarara-izaya-orihara",
@@ -6439,9 +6432,9 @@
         "inuyasha-character",
         "guilty-crown-inori-yuzuriha",
         "high-school-dxd-issei-hyoudou",
-        "irina-jelavic",
+        "assassination-classroom-irina-jelavic",
         "jojo-iggy",
-        "itaru-hashida",
+        "steins-gate-itaru-hashida",
         "fate-zero-irisviel-von-einzbern",
         "tune-in-to-the-midnight-heart-iko-kirino",
         "darling-in-the-franxx-ikuno",
@@ -6460,13 +6453,13 @@
         "kakegurui-itsuki-sumeragi",
         "another-izumi-akazawa",
         "violet-evergarden-iris-cannary",
-        "ikki-niko",
+        "blue-lock-ikki-niko",
         "food-wars-isami-aldini",
         "bungo-stray-dogs-ichiyou-higuchi",
         "the-eminence-in-shadow-iris-midgar",
         "beyond-the-boundary-izumi-nase",
         "tokyo-ghoul-itori",
-        "ichi-mezato",
+        "mob-psycho-100-ichi-mezato",
         "maid-sama-ikuto-sarashina",
         "a-silent-voice-ito-nishimiya",
         "the-quintessential-quintuplets-isanari-uesugi",
@@ -6492,17 +6485,17 @@
         "terror-in-resonance-ichirou-fujikawa",
         "durarara-isaac-dian",
         "one-hundred-girlfriends-iku-sutou",
-        "itachi-uchiha",
-        "ikumi-unagiya",
-        "isaac-netero",
-        "isane-kotetsu",
-        "ichibe-hyosube",
-        "ichika-abarai",
-        "ikkaku-madarame",
-        "ino-yamanaka",
-        "inosuke-hashibira",
-        "isshin-kurosaki",
-        "izuru-kira",
+        "naruto-itachi-uchiha",
+        "bleach-ikumi-unagiya",
+        "hunter-x-hunter-isaac-netero",
+        "bleach-isane-kotetsu",
+        "bleach-ichibe-hyosube",
+        "bleach-ichika-abarai",
+        "bleach-ikkaku-madarame",
+        "naruto-ino-yamanaka",
+        "demon-slayer-inosuke-hashibira",
+        "bleach-isshin-kurosaki",
+        "bleach-izuru-kira",
         "one-hundred-girlfriends-io",
         "akame-ga-kill-iokal",
         "angel-beats-irie",
@@ -6754,27 +6747,27 @@
       ]
     },
     "aliasOverrides": {
-      "ichigo-kurosaki": [
+      "bleach-ichigo-kurosaki": [
         "Kurosaki Ichigo"
       ],
-      "ichi-mezato": [
+      "mob-psycho-100-ichi-mezato": [
         "Mezato",
         "Mezato Ichi"
       ],
-      "itachi-uchiha": [
+      "naruto-itachi-uchiha": [
         "Uchiha Itachi"
       ],
-      "isaac-netero": [
+      "hunter-x-hunter-isaac-netero": [
         "Netero",
         "Netero Isaac"
       ],
-      "ichika-abarai": [
+      "bleach-ichika-abarai": [
         "Abarai Ichika"
       ],
-      "ikkaku-madarame": [
+      "bleach-ikkaku-madarame": [
         "Madarame Ikkaku"
       ],
-      "ino-yamanaka": [
+      "naruto-ino-yamanaka": [
         "Yamanaka",
         "Yamanaka Ino"
       ]
@@ -6797,12 +6790,12 @@
     "answers": {
       "common": [
         "monster-johan-liebert",
-        "jinshi",
+        "the-apothecary-diaries-jinshi",
         "samurai-champloo-jin",
-        "jinbe",
+        "one-piece-jinbe",
         "no-game-no-life-jibril",
         "danganronpa-junko-enoshima",
-        "jet-black",
+        "cowboy-bebop-jet-black",
         "anohana-jinta-yadomi"
       ],
       "uncommon": [
@@ -6811,14 +6804,14 @@
         "more-than-a-married-couple-jirou-yakuin",
         "sakurasou-jin-mitaka",
         "monster-julius-reichwein",
-        "juuzou-suzuya",
+        "tokyo-ghoul-juuzou-suzuya",
         "fire-force-joker",
         "re-zero-julius-euclius",
         "jujutsu-kaisen-junpei-yoshino",
         "food-wars-joichiro-yukihira",
         "blue-lock-jinpachi-ego",
         "bungo-stray-dogs-junichirou-tanizaki",
-        "jeremiah-gottwald",
+        "code-geass-jeremiah-gottwald",
         "seven-deadly-sins-jericho",
         "soul-eater-justin-law",
         "jujutsu-kaisen-jougo"
@@ -6826,15 +6819,15 @@
       "rare": [
         "solo-leveling-jong-in-choi",
         "fullmetal-alchemist-jean-havoc",
-        "jingo-raichi",
+        "blue-lock-jingo-raichi",
         "dororo-jukai",
         "made-in-abyss-jiruo",
         "takopis-original-sin-junya-azuma",
-        "julia",
+        "cowboy-bebop-julia",
         "the-apothecary-diaries-joka",
         "blue-lock-julian-loki",
         "cowboy-bebop-judy",
-        "jaken",
+        "inuyasha-jaken",
         "psycho-pass-jouji-saiga",
         "erased-jun-shiratori",
         "madoka-magica-junko-kaname",
@@ -6855,24 +6848,24 @@
         "devilman-crybaby-jinmen",
         "future-diary-john-bacchus",
         "kakegurui-jun-kiwatari",
-        "jigoro-kuwajima",
-        "jushiro-ukitake",
-        "jotaro-kujo",
-        "jackie-tristan",
-        "james",
-        "jean-kirstein",
-        "jean-pierre-polnareff",
-        "jerome-guizbatt",
-        "jessie",
-        "jidanbo-ikkanzaka",
-        "jinta-hanakari",
-        "jiraiya",
-        "jonathan-joestar",
-        "joseph-joestar",
-        "josuke-higashikata",
-        "jugram-haschwalth",
-        "julius-novachrono",
-        "juvia-lockser",
+        "demon-slayer-jigoro-kuwajima",
+        "bleach-jushiro-ukitake",
+        "jojo-jotaro-kujo",
+        "bleach-jackie-tristan",
+        "bleach-james",
+        "attack-on-titan-jean-kirstein",
+        "jojo-jean-pierre-polnareff",
+        "bleach-jerome-guizbatt",
+        "pokemon-jessie",
+        "bleach-jidanbo-ikkanzaka",
+        "bleach-jinta-hanakari",
+        "naruto-jiraiya",
+        "jojo-jonathan-joestar",
+        "jojo-joseph-joestar",
+        "jojo-josuke-higashikata",
+        "bleach-jugram-haschwalth",
+        "black-clover-julius-novachrono",
+        "fairy-tail-juvia-lockser",
         "bleach-jai",
         "one-piece-jabra",
         "one-piece-jack",
@@ -7120,7 +7113,7 @@
         "black-butler-joker",
         "death-note-jose",
         "fullmetal-alchemist-jude",
-        "jin",
+        "yu-yu-hakusho-jin",
         "jojo-jack",
         "one-piece-jonathan",
         "one-piece-joseph",
@@ -7136,21 +7129,21 @@
       ]
     },
     "aliasOverrides": {
-      "jet-black": [
+      "cowboy-bebop-jet-black": [
         "Black Jet"
       ],
-      "jean-kirstein": [
+      "attack-on-titan-jean-kirstein": [
         "Kirstein",
         "Kirstein Jean"
       ],
-      "jerome-guizbatt": [],
-      "jonathan-joestar": [
+      "bleach-jerome-guizbatt": [],
+      "jojo-jonathan-joestar": [
         "Joestar Jonathan"
       ],
-      "joseph-joestar": [
+      "jojo-joseph-joestar": [
         "Joestar Joseph"
       ],
-      "julius-novachrono": [
+      "black-clover-julius-novachrono": [
         "Novachrono",
         "Novachrono Julius"
       ]
@@ -7159,7 +7152,7 @@
       "black-butler-joker": "Joker (Black Butler)",
       "death-note-jose": "Jose (Death Note)",
       "fullmetal-alchemist-jude": "Jude (Fullmetal Alchemist)",
-      "jin": "Jin (Yu Yu Hakusho)",
+      "yu-yu-hakusho-jin": "Jin (Yu Yu Hakusho)",
       "jojo-jack": "Jack (JoJo's Bizarre Adventure)",
       "one-piece-jonathan": "Jonathan (One Piece)",
       "one-piece-joseph": "Joseph (One Piece)",
@@ -7168,7 +7161,9 @@
       "solo-leveling-james": "James (Solo Leveling)",
       "soul-eater-jack-the-ripper": "Jack the Ripper (Soul Eater)",
       "the-apothecary-diaries-jin": "Jin (The Apothecary Diaries)",
-      "tokyo-ghoul-jiro": "Jiro (Tokyo Ghoul)"
+      "tokyo-ghoul-jiro": "Jiro (Tokyo Ghoul)",
+      "bleach-james": "James (Bleach)",
+      "black-butler-james": "James (Black Butler)"
     }
   },
   {
@@ -7177,27 +7172,27 @@
     "prompt": "Name an anime character whose name starts with K.",
     "answers": {
       "common": [
-        "killua-zoldyck",
-        "ken-kaneki",
-        "kurisu-makise",
-        "kaguya-shinomiya",
-        "katsuki-bakugo",
+        "hunter-x-hunter-killua-zoldyck",
+        "tokyo-ghoul-ken-kaneki",
+        "steins-gate-kurisu-makise",
+        "kaguya-sama-kaguya-shinomiya",
+        "my-hero-academia-katsuki-bakugo",
         "classroom-of-the-elite-kiyotaka-ayanokoji",
         "saiki-k-kusuo-saiki",
         "bakemonogatari-koyomi-araragi"
       ],
       "uncommon": [
         "horimiya-kyouko-hori",
-        "kana-arima",
-        "karma-akabane",
-        "fruits-basket-kyou-souma",
-        "koro-sensei",
+        "oshi-no-ko-kana-arima",
+        "assassination-classroom-karma-akabane",
+        "fruits-basket-kyo-sohma",
+        "assassination-classroom-koro-sensei",
         "your-lie-in-april-kaori-miyazono",
         "konosuba-kazuma-satou",
         "gurren-lagann-kamina",
-        "kirito",
+        "sword-art-online-kirito",
         "monster-kenzou-tenma",
-        "ken-ryuguji",
+        "tokyo-revengers-ken-ryuguji",
         "fate-zero-kiritsugu-emiya",
         "gintama-kagura",
         "the-fragrant-flower-blooms-with-dignity-kaoruko-waguri",
@@ -7208,14 +7203,14 @@
         "your-lie-in-april-kousei-arima",
         "danganronpa-kyoko-kirigiri",
         "angel-beats-kanade-tachibana",
-        "kallen-stadtfeld",
+        "code-geass-kallen-stadtfeld",
         "fate-zero-kirei-kotomine",
         "bunny-girl-senpai-kaede-azusagawa",
-        "kohaku",
+        "dr-stone-kohaku",
         "dragon-maid-kobayashi",
         "madoka-magica-kyouko-sakura",
         "haikyu-kiyoko-shimizu",
-        "kurama",
+        "yu-yu-hakusho-kurama",
         "ouran-host-club-kyouya-ootori",
         "high-school-dxd-koneko-toujou",
         "erased-kayo-hinazuki",
@@ -7224,10 +7219,10 @@
         "one-hundred-girlfriends-karane-inda",
         "death-parade-kurokami-no-onna",
         "ouran-host-club-kaoru-hitachiin",
-        "kazuma-kuwabara",
-        "kagome-higurashi",
+        "yu-yu-hakusho-kazuma-kuwabara",
+        "inuyasha-kagome-higurashi",
         "clannad-kyou-fujibayashi",
-        "kaede-kayano",
+        "assassination-classroom-kaede-kayano",
         "clannad-kotomi-ichinose",
         "chunibyo-kumin-tsuyuri",
         "madoka-magica-kyuubey",
@@ -7244,19 +7239,19 @@
         "the-detective-is-already-dead-kimihiko-kimizuka",
         "elfen-lied-kouta",
         "fate-zero-kayneth-el-melloi-archibald",
-        "kento-nanami",
-        "kyojuro-rengoku",
-        "kenma-kozume",
+        "jujutsu-kaisen-kento-nanami",
+        "demon-slayer-kyojuro-rengoku",
+        "haikyu-kenma-kozume",
         "haikyu-koushi-sugawara",
-        "kaworu-nagisa",
-        "kobeni-higashiyama",
-        "kanao-tsuyuri",
-        "keisuke-baji",
+        "neon-genesis-evangelion-kaworu-nagisa",
+        "chainsaw-man-kobeni-higashiyama",
+        "demon-slayer-kanao-tsuyuri",
+        "tokyo-revengers-keisuke-baji",
         "gintama-kotaro-katsura",
         "attack-on-titan-krista-lenz",
         "classroom-of-the-elite-kei-karuizawa",
-        "kishibe",
-        "kasumi-miwa",
+        "chainsaw-man-kishibe",
+        "jujutsu-kaisen-kasumi-miwa",
         "tokyo-ghoul-kishou-arima",
         "kakegurui-kirari-momobami",
         "hunter-x-hunter-kite",
@@ -7265,14 +7260,14 @@
         "seraph-of-the-end-krul-tepes",
         "bungo-stray-dogs-kyouka-izumi",
         "tokyo-revengers-kazutora-hanemiya",
-        "kei-shirogane",
+        "kaguya-sama-kei-shirogane",
         "bakemonogatari-karen-araragi",
         "tokyo-ghoul-koutarou-amon",
         "erased-kenya-kobayashi",
         "horimiya-kyousuke-hori",
         "oregairu-komachi-hikigaya",
         "gintama-kamui",
-        "kaseki",
+        "dr-stone-kaseki",
         "noragami-kazuma",
         "blue-exorcist-kuro",
         "bungo-stray-dogs-kenji-miyazawa",
@@ -7284,13 +7279,13 @@
         "classroom-of-the-elite-kakeru-ryuen",
         "demon-slayer-kagaya-ubuyashiki",
         "sword-art-online-keiko-ayano",
-        "fruits-basket-kisa-souma",
+        "fruits-basket-kisa-sohma",
         "saiki-k-kineshi-hairo",
         "gintama-kyuubei-yagyu",
         "the-fragrant-flower-blooms-with-dignity-kyoko-tsumugi",
         "kuroko-basket-kazunari-takao",
         "jujutsu-kaisen-koukichi-muta",
-        "promised-neverland-krone",
+        "promised-neverland-sister-krone",
         "marriage-toxin-kimie-arashiyama",
         "darling-in-the-franxx-kyouryuu-no-hime",
         "mushoku-tensei-kishirika-kishirisu",
@@ -7309,10 +7304,10 @@
         "the-fragrant-flower-blooms-with-dignity-keiichiro-tsumugi",
         "attack-on-titan-keith-shadis",
         "saiki-k-kuusuke-saiki",
-        "koenma",
+        "yu-yu-hakusho-koenma",
         "princess-mononoke-kodama",
         "saiki-k-kuniharu-saiki",
-        "kanne",
+        "frieren-kanne",
         "deadman-wonderland-kiwako-makina-fl-gel",
         "my-dress-up-darling-kaoru-gojou",
         "devilman-crybaby-kukun",
@@ -7338,7 +7333,7 @@
         "gurren-lagann-kiyal-bachika",
         "blue-exorcist-konekomaru-miwa",
         "durarara-kasuka-heiwajima",
-        "kimi-nishino",
+        "tokyo-ghoul-kimi-nishino",
         "kaguya-sama-karen-kino",
         "chunibyo-kuzuha-togashi",
         "inuyasha-kanna",
@@ -7355,7 +7350,7 @@
         "cowboy-bebop-katerina-solensan",
         "yu-yu-hakusho-karasu",
         "high-school-dxd-katase",
-        "kanzo-mogi",
+        "death-note-kanzo-mogi",
         "erased-kazu",
         "classroom-of-the-elite-kohei-katsuragi",
         "mob-psycho-100-kaito-shiratori",
@@ -7442,51 +7437,49 @@
         "jujutsu-kaisen-kenjaku",
         "danganronpa-komaru-naegi",
         "your-lie-in-april-koharu-seto",
-        "kobachi-osaragi",
+        "kaguya-sama-kobachi-osaragi",
         "solo-leveling-kyung-hye-park",
         "bunny-girl-senpai-kotomi-kano",
         "my-dress-up-darling-kaname",
-        "kenpachi-zaraki",
-        "kakuzu",
-        "kisame-hoshigaki",
-        "konan",
-        "kyoka-jiro",
-        "kalluto-zoldyck",
-        "kamui-woods",
-        "kaname-tosen",
-        "koji-koda",
-        "kanae-kocho",
-        "kortopi",
-        "koby",
-        "kaien-shiba",
-        "kakashi-hatake",
-        "kanae-katagiri",
-        "kaoru-unagiya",
-        "karin-kurosaki",
-        "katsuya-serizawa",
-        "kazuhito-narita",
-        "kazui-kurosaki",
-        "kei-tsukishima",
-        "keigo-asano",
-        "kensei-muguruma",
-        "kiawe",
-        "kiba-inuzuka",
-        "kikyo",
-        "kinoko-komori",
-        "kinro",
-        "kirio-hikifune",
-        "kisa-sohma",
-        "kisuke-urahara",
-        "kiyone-kotetsu",
-        "klein",
-        "kon",
-        "korrina",
-        "krillin",
-        "kubikiri-orochi",
-        "kugo-ginjo",
-        "kukaku-shiba",
-        "kurapika",
-        "kyo-sohma",
+        "bleach-kenpachi-zaraki",
+        "naruto-kakuzu",
+        "naruto-kisame-hoshigaki",
+        "naruto-konan",
+        "my-hero-academia-kyoka-jiro",
+        "hunter-x-hunter-kalluto-zoldyck",
+        "my-hero-academia-kamui-woods",
+        "bleach-kaname-tosen",
+        "my-hero-academia-koji-koda",
+        "demon-slayer-kanae-kocho",
+        "hunter-x-hunter-kortopi",
+        "one-piece-koby",
+        "bleach-kaien-shiba",
+        "naruto-kakashi-hatake",
+        "bleach-kanae-katagiri",
+        "bleach-kaoru-unagiya",
+        "bleach-karin-kurosaki",
+        "mob-psycho-100-katsuya-serizawa",
+        "haikyu-kazuhito-narita",
+        "bleach-kazui-kurosaki",
+        "haikyu-kei-tsukishima",
+        "bleach-keigo-asano",
+        "bleach-kensei-muguruma",
+        "pokemon-kiawe",
+        "naruto-kiba-inuzuka",
+        "inuyasha-kikyo",
+        "my-hero-academia-kinoko-komori",
+        "dr-stone-kinro",
+        "bleach-kirio-hikifune",
+        "bleach-kisuke-urahara",
+        "bleach-kiyone-kotetsu",
+        "sword-art-online-klein",
+        "bleach-kon",
+        "pokemon-korrina",
+        "dragon-ball-krillin",
+        "bleach-kubikiri-orochi",
+        "bleach-kugo-ginjo",
+        "bleach-kukaku-shiba",
+        "hunter-x-hunter-kurapika",
         "akame-ga-kill-kalbi",
         "bleach-kanou",
         "death-parade-kana",
@@ -7509,7 +7502,7 @@
         "naruto-kaiza",
         "naruto-karai",
         "naruto-kayo",
-        "naruto-kiri",
+        "naruto-kirigakure",
         "noragami-kiun",
         "one-piece-kabu",
         "one-piece-kadar",
@@ -8105,7 +8098,7 @@
         "one-piece-karoo",
         "one-piece-kasagoba",
         "one-piece-kashii",
-        "one-piece-katakuri-charlotte",
+        "one-piece-charlotte-katakuri",
         "one-piece-kawamatsu",
         "one-piece-kazenbo",
         "one-piece-kazeno-minoru",
@@ -8117,7 +8110,7 @@
         "one-piece-keroshot",
         "one-piece-kerville",
         "one-piece-kibin",
-        "one-piece-kid-eustass",
+        "one-piece-eustass-kid",
         "one-piece-kikyou",
         "one-piece-killer",
         "one-piece-kimel",
@@ -8144,7 +8137,7 @@
         "one-piece-krieg",
         "one-piece-kuina",
         "one-piece-kukai",
-        "one-piece-kuma-bartholomew",
+        "one-piece-bartholomew-kuma",
         "one-piece-kumadori",
         "one-piece-kumagoro",
         "one-piece-kumashi",
@@ -8367,7 +8360,7 @@
         "inuyasha-kohaku",
         "inuyasha-kujaku",
         "jojo-kenzou",
-        "king",
+        "one-punch-man-king",
         "konosuba-king",
         "log-horizon-kanako",
         "naruto-kanna",
@@ -8413,80 +8406,80 @@
       ]
     },
     "aliasOverrides": {
-      "ken-kaneki": [
+      "tokyo-ghoul-ken-kaneki": [
         "Kaneki",
         "Kaneki Ken"
       ],
-      "kurisu-makise": [
+      "steins-gate-kurisu-makise": [
         "Christina",
         "Makise",
         "Makise Kurisu"
       ],
-      "kaguya-shinomiya": [
+      "kaguya-sama-kaguya-shinomiya": [
         "Shinomiya",
         "Shinomiya Kaguya"
       ],
-      "kana-arima": [
+      "oshi-no-ko-kana-arima": [
         "Arima",
         "Arima Kana"
       ],
-      "karma-akabane": [
+      "assassination-classroom-karma-akabane": [
         "Akabane",
         "Akabane Karma"
       ],
-      "ken-ryuguji": [
+      "tokyo-revengers-ken-ryuguji": [
         "Draken",
         "Ryuguji",
         "Ryuguji Ken"
       ],
-      "kazuma-kuwabara": [
+      "yu-yu-hakusho-kazuma-kuwabara": [
         "Kuwabara",
         "Kuwabara Kazuma"
       ],
-      "kaede-kayano": [
+      "assassination-classroom-kaede-kayano": [
         "Kayano",
         "Kayano Kaede"
       ],
-      "kei-shirogane": [
+      "kaguya-sama-kei-shirogane": [
         "Shirogane Kei"
       ],
-      "kamui-woods": [
+      "my-hero-academia-kamui-woods": [
         "Woods",
         "Woods Kamui"
       ],
-      "kaname-tosen": [
+      "bleach-kaname-tosen": [
         "Tosen Kaname"
       ],
-      "koji-koda": [
+      "my-hero-academia-koji-koda": [
         "Anima",
         "Koda Koji",
         "Koji"
       ],
-      "kanae-kocho": [
+      "demon-slayer-kanae-kocho": [
         "Kocho Kanae"
       ],
-      "kanae-katagiri": [
+      "bleach-kanae-katagiri": [
         "Katagiri Kanae"
       ],
-      "karin-kurosaki": [
+      "bleach-karin-kurosaki": [
         "Kurosaki Karin"
       ],
-      "kei-tsukishima": [
+      "haikyu-kei-tsukishima": [
         "Tsukishima",
         "Tsukishima Kei"
       ],
-      "kensei-muguruma": [
+      "bleach-kensei-muguruma": [
         "Muguruma Kensei"
       ],
-      "kiba-inuzuka": [
+      "naruto-kiba-inuzuka": [
         "Inuzuka",
         "Inuzuka Kiba"
       ],
-      "kinoko-komori": [
+      "my-hero-academia-kinoko-komori": [
         "Komori",
         "Komori Kinoko"
       ],
-      "kisuke-urahara": [
+      "bleach-kisuke-urahara": [
         "Urahara Kisuke"
       ],
       "the-detective-is-already-dead-kimihiko-kimizuka": [
@@ -8494,7 +8487,7 @@
         "Kimmy",
         "Sidekick"
       ],
-      "kimi-nishino": [
+      "tokyo-ghoul-kimi-nishino": [
         "Nishino",
         "Nishino Kimi"
       ]
@@ -8528,7 +8521,7 @@
       "inuyasha-kohaku": "Kohaku (Inuyasha)",
       "inuyasha-kujaku": "Kujaku (Inuyasha)",
       "jojo-kenzou": "Kenzou (JoJo's Bizarre Adventure)",
-      "king": "King (One-Punch Man)",
+      "one-punch-man-king": "King (One-Punch Man)",
       "konosuba-king": "King (KonoSuba)",
       "log-horizon-kanako": "Kanako (Log Horizon)",
       "naruto-kanna": "Kanna (Naruto)",
@@ -8576,39 +8569,39 @@
     "prompt": "Name an anime character whose name starts with L.",
     "answers": {
       "common": [
-        "lelouch-lamperouge",
-        "l",
-        "light-yagami",
-        "loid-forger",
-        "lucy-heartfilia",
+        "code-geass-lelouch-lamperouge",
+        "death-note-l",
+        "death-note-light-yagami",
+        "spy-x-family-loid-forger",
+        "fairy-tail-lucy-heartfilia",
         "elfen-lied-lucy",
         "akame-ga-kill-leone",
         "akame-ga-kill-lubbock"
       ],
       "uncommon": [
-        "leafa",
+        "sword-art-online-leafa",
         "danmachi-liliruca-arde",
-        "to-be-hero-x-liu-yuwei",
-        "liz-thompson",
+        "to-be-hero-x-queen",
+        "soul-eater-liz-thompson",
         "to-be-hero-x-lin-ling",
-        "luna",
-        "lillie",
+        "sailor-moon-luna",
+        "pokemon-lillie",
         "terror-in-resonance-lisa-mishima",
         "danganronpa-leon-kuwata",
-        "levi-ackerman",
-        "ling-yao",
+        "attack-on-titan-levi-ackerman",
+        "fullmetal-alchemist-ling-yao",
         "black-clover-luck-voltia",
-        "luka-urushibara",
+        "steins-gate-luka-urushibara",
         "black-clover-liebe",
         "fullmetal-alchemist-lan-fan",
-        "lust"
+        "fullmetal-alchemist-lust"
       ],
       "rare": [
         "overlord-lupusregina-beta",
         "code-geass-lloyd-asplund",
         "fire-force-leonardo-burns",
-        "leif-erikson",
-        "lakan",
+        "vinland-saga-leif-erikson",
+        "the-apothecary-diaries-lakan",
         "frieren-lawine",
         "violet-evergarden-luculia-marlborough",
         "frieren-land",
@@ -8623,7 +8616,7 @@
         "dr-stone-lillian-weinberg",
         "frieren-linie",
         "danmachi-loki",
-        "lusamine",
+        "pokemon-lusamine",
         "danmachi-lefiya-viridis",
         "the-eminence-in-shadow-lambda",
         "seven-deadly-sins-liz",
@@ -8641,26 +8634,26 @@
         "death-parade-lisa",
         "vinland-saga-lydia",
         "made-in-abyss-laffi",
-        "luppi-antenor",
-        "lihua",
-        "lille-barro",
-        "los-lobos",
-        "love-aikawa",
-        "loyd-lloyd",
-        "lana",
-        "lance",
-        "leon",
-        "leorio-paradinight",
-        "lightning-max",
-        "liko",
-        "liltotto-lamperd",
-        "lilynette-gingerbuck",
-        "lin",
-        "lisa-yadomaru",
-        "lisbeth",
-        "loly-aivirrne",
-        "luders-friegen",
-        "luomen",
+        "bleach-luppi-antenor",
+        "the-apothecary-diaries-lihua",
+        "bleach-lille-barro",
+        "bleach-los-lobos",
+        "bleach-love-aikawa",
+        "bleach-loyd-lloyd",
+        "pokemon-lana",
+        "pokemon-lance",
+        "pokemon-leon",
+        "hunter-x-hunter-leorio-paradinight",
+        "one-punch-man-lightning-max",
+        "pokemon-liko",
+        "bleach-liltotto-lamperd",
+        "bleach-lilynette-gingerback",
+        "cowboy-bebop-lin",
+        "bleach-lisa-yadomaru",
+        "sword-art-online-lisbeth",
+        "bleach-loly-aivirrne",
+        "bleach-luders-friegen",
+        "the-apothecary-diaries-luomen",
         "one-piece-lacos",
         "reincarnated-as-a-slime-lacua",
         "akame-ga-kill-liver",
@@ -8765,7 +8758,7 @@
         "one-piece-lindbergh",
         "one-piece-lip-doughty",
         "one-piece-long-long",
-        "one-piece-lucci-rob",
+        "one-piece-rob-lucci",
         "one-piece-lucky-roux",
         "overlord-lockmeier",
         "seraph-of-the-end-lucal-weskar",
@@ -8787,7 +8780,6 @@
         "black-clover-licita",
         "black-clover-lotus-whomalt",
         "black-clover-lucifero",
-        "bleach-lilynette-gingerback",
         "bleach-lumina",
         "blue-exorcist-lucifer",
         "blue-lock-leonardo-luna",
@@ -8867,7 +8859,7 @@
         "one-piece-lady-tree",
         "one-piece-lafitte",
         "one-piece-laskey",
-        "one-piece-law-trafalgar",
+        "one-piece-trafalgar-law",
         "one-piece-leonero",
         "one-piece-lilith",
         "one-piece-lily-carnation",
@@ -8875,7 +8867,7 @@
         "one-piece-little-oars-jr",
         "one-piece-look-out-of-the-lady-mary",
         "one-piece-lord-of-the-coast",
-        "one-piece-luffy-monkey-d",
+        "one-piece-monkey-d-luffy",
         "one-piece-luigia",
         "one-piece-lulis",
         "one-punch-man-landlady",
@@ -8946,20 +8938,20 @@
       ]
     },
     "aliasOverrides": {
-      "lucy-heartfilia": [
+      "fairy-tail-lucy-heartfilia": [
         "Heartfilia",
         "Heartfilia Lucy"
       ],
-      "liz-thompson": [
+      "soul-eater-liz-thompson": [
         "Elizabeth Thompson",
         "Thompson Liz"
       ],
-      "luka-urushibara": [
+      "steins-gate-luka-urushibara": [
         "Ruka",
         "Urushibara",
         "Urushibara Luka"
       ],
-      "lisa-yadomaru": [
+      "bleach-lisa-yadomaru": [
         "Yadomaru Lisa"
       ]
     },
@@ -8998,25 +8990,25 @@
     "prompt": "Name an anime character whose name starts with M.",
     "answers": {
       "common": [
-        "monkey-d-luffy",
-        "maomao",
-        "makima",
+        "one-piece-monkey-d-luffy",
+        "the-apothecary-diaries-maomao",
+        "chainsaw-man-makima",
         "bunny-girl-senpai-mai-sakurajima",
-        "megumi-fushiguro",
+        "jujutsu-kaisen-megumi-fushiguro",
         "my-dress-up-darling-marin-kitagawa",
         "konosuba-megumin",
         "the-quintessential-quintuplets-miku-nakano"
       ],
       "uncommon": [
-        "misato-katsuragi",
-        "manjiro-sano",
-        "miyuki-shirogane",
-        "misa-amane",
-        "meguru-bachira",
-        "mayuri-shiina",
+        "neon-genesis-evangelion-misato-katsuragi",
+        "tokyo-revengers-manjiro-sano",
+        "kaguya-sama-miyuki-shirogane",
+        "death-note-misa-amane",
+        "blue-lock-meguru-bachira",
+        "steins-gate-mayuri-shiina",
         "madoka-magica-madoka-kaname",
         "overlord-momonga",
-        "maka-albarn",
+        "soul-eater-maka-albarn",
         "samurai-champloo-mugen",
         "seraph-of-the-end-mikaela-hyakuya",
         "your-name-mitsuha-miyamizu",
@@ -9033,7 +9025,7 @@
         "akame-ga-kill-mine",
         "beyond-the-boundary-mirai-kuriyama",
         "parasyte-migi",
-        "mello",
+        "death-note-mello",
         "food-wars-megumi-tadokoro",
         "anohana-meiko-honma",
         "toradora-minori-kushieda",
@@ -9045,7 +9037,7 @@
         "devilman-crybaby-miki-makimura",
         "beyond-the-boundary-mitsuki-nase",
         "durarara-masaomi-kida",
-        "mamoru-chiba",
+        "sailor-moon-mamoru-chiba",
         "marriage-toxin-mei-kinosaki",
         "hyouka-mayaka-ibara",
         "sakurasou-misaki-kamiigusa",
@@ -9060,26 +9052,26 @@
         "death-parade-mayu-arita",
         "elfen-lied-mayu",
         "more-than-a-married-couple-minami-tenjin",
-        "maki-zenin",
+        "jujutsu-kaisen-maki-zenin",
         "rent-a-girlfriend-mami-nanami",
-        "mitsuri-kanroji",
+        "demon-slayer-mitsuri-kanroji",
         "reincarnated-as-a-slime-milim-nava",
-        "mahito",
-        "maes-hughes",
+        "jujutsu-kaisen-mahito",
+        "fullmetal-alchemist-maes-hughes",
         "bakemonogatari-meme-oshino",
         "kakegurui-midari-ikishima",
-        "fruits-basket-momiji-souma",
+        "fruits-basket-momiji-sohma",
         "future-diary-minene-uryuu",
-        "mem-cho",
+        "oshi-no-ko-mem-cho",
         "jujutsu-kaisen-mei-mei",
-        "magna-swing",
+        "black-clover-magna-swing",
         "blue-exorcist-mephisto-pheles",
         "jujutsu-kaisen-mai-zenin",
         "black-butler-mey-rin",
         "kaguya-sama-maki-shijou",
         "nisekoi-marika-tachibana",
-        "musashi-goda",
-        "miyako-saito",
+        "mob-psycho-100-musashi-goda",
+        "oshi-no-ko-miyako-saito",
         "soul-eater-medusa-gorgon",
         "shield-hero-melty-q-melromarc",
         "my-neighbor-totoro-makkuro-kurosuke",
@@ -9087,10 +9079,10 @@
         "danmachi-mikoto-yamato",
         "charlotte-misa-kurobane",
         "angel-beats-masami-iwasawa",
-        "moeka-kiryu",
-        "marco-bott",
+        "steins-gate-moeka-kiryu",
+        "attack-on-titan-marco-bott",
         "demon-slayer-makomo",
-        "minoru-mineta",
+        "my-hero-academia-minoru-mineta",
         "shield-hero-mirellia-q-melromarc",
         "a-silent-voice-miyako-ishida",
         "bungo-stray-dogs-michizou-tachihara",
@@ -9105,7 +9097,7 @@
         "dororo-mio",
         "fairy-tail-mystogan",
         "made-in-abyss-mitty",
-        "mashirao-ojiro",
+        "my-hero-academia-mashirao-ojiro",
         "monster-martin-reest",
         "devilman-crybaby-miki-kuroda",
         "re-zero-meili-portroute",
@@ -9113,19 +9105,19 @@
         "classroom-of-the-elite-manabu-horikita",
         "chainsaw-man-michiko-tendou",
         "dragon-maid-makoto-takiya",
-        "milly-ashford",
-        "melody",
+        "code-geass-milly-ashford",
+        "hunter-x-hunter-melody",
         "a-silent-voice-miyoko-sahara",
         "fullmetal-alchemist-maria-ross",
-        "manami-okuda",
+        "assassination-classroom-manami-okuda",
         "attack-on-titan-mike-zacharias",
-        "minami-kotobuki",
+        "oshi-no-ko-minami-kotobuki",
         "saiki-k-metori-saiko",
         "oshi-no-ko-melt-narushima",
         "classroom-of-the-elite-maya-satou",
         "future-diary-mur-mur",
         "soul-eater-marie-mjolnir",
-        "maya-ibuki",
+        "neon-genesis-evangelion-maya-ibuki",
         "deadman-wonderland-minatsuki-takami",
         "seven-deadly-sins-margaret-liones",
         "clannad-misae-sagara",
@@ -9159,14 +9151,14 @@
         "kill-la-kill-matarou-mankanshoku",
         "death-note-mary-kenwood",
         "classroom-of-the-elite-mei-yu-wang",
-        "myoga",
+        "inuyasha-myoga",
         "food-wars-miyoko-houjou",
         "code-geass-mao",
         "horimiya-makio-tanihara",
         "saiki-k-makoto-teruhashi",
         "sakurasou-maid-chan",
         "seraph-of-the-end-mito-juujou",
-        "makoto-hyuga",
+        "neon-genesis-evangelion-makoto-hyuga",
         "fruits-basket-mine-kuramae",
         "mob-psycho-100-megumu-koyama",
         "fruits-basket-momo-souma",
@@ -9225,7 +9217,7 @@
         "the-quintessential-quintuplets-maeda",
         "death-parade-misaki-tachibana",
         "highschool-of-the-dead-misuzu-ichijou",
-        "madoka",
+        "chainsaw-man-madoka",
         "my-dress-up-darling-miori-gojou",
         "oshi-no-ko-mana-suzushiro",
         "bungo-stray-dogs-minoura",
@@ -9249,61 +9241,60 @@
         "samurai-champloo-matsunosuke-shibui",
         "my-little-monster-murakami",
         "toradora-murase",
-        "miko-iino",
+        "kaguya-sama-miko-iino",
         "durarara-miria-harvent",
         "one-hundred-girlfriends-mimimi-utsukushisugi",
         "one-hundred-girlfriends-meme-kakure",
         "danganronpa-monomi",
         "mob-psycho-100-momozou-takenaka",
         "kaguya-sama-mirin-hinokuchi",
-        "machi-komacine",
-        "mina-ashido",
-        "momo-yaoyorozu",
-        "mt-lady",
-        "muichiro-tokito",
-        "mayuri-kurotsuchi",
-        "mezo-shoji",
-        "midnight",
-        "mirko",
-        "minako-aino",
-        "misato-ochi",
-        "mumen-rider",
-        "madara-uchiha",
-        "mahana-natsui",
-        "majin-buu",
-        "makizo-aramaki",
-        "makoto-kino",
-        "mallow",
-        "marechiyo-omaeda",
-        "marnie",
-        "masaki-kurosaki",
-        "mashiro-kuna",
-        "mask-de-masculine",
-        "master-roshi",
-        "max",
-        "max-alors",
-        "may",
-        "mei-hatsume",
-        "meninas-mcallon",
-        "menoly-mallia",
-        "meruem",
-        "metastacia",
-        "michiru-ogawa",
-        "mikasa-ackerman",
-        "mimihagi",
-        "mimosa-vermillion",
-        "minato-namikaze",
-        "miroku",
-        "misty",
-        "miyako-shiba",
-        "mizuho-asano",
-        "mizuiro-kojima",
-        "moblit-berner",
-        "moe-shishigawara",
-        "momiji-sohma",
-        "momo-hinamori",
-        "murata",
-        "muzan-kibutsuji",
+        "hunter-x-hunter-machi-komacine",
+        "my-hero-academia-mina-ashido",
+        "my-hero-academia-momo-yaoyorozu",
+        "my-hero-academia-mt-lady",
+        "demon-slayer-muichiro-tokito",
+        "bleach-mayuri-kurotsuchi",
+        "my-hero-academia-mezo-shoji",
+        "my-hero-academia-midnight",
+        "my-hero-academia-mirko",
+        "sailor-moon-minako-aino",
+        "bleach-misato-ochi",
+        "one-punch-man-mumen-rider",
+        "naruto-madara-uchiha",
+        "bleach-mahana-natsui",
+        "dragon-ball-majin-buu",
+        "bleach-makizo-aramaki",
+        "sailor-moon-makoto-kino",
+        "pokemon-mallow",
+        "bleach-marechiyo-omaeda",
+        "pokemon-marnie",
+        "bleach-masaki-kurosaki",
+        "bleach-mashiro-kuna",
+        "bleach-mask-de-masculine",
+        "dragon-ball-master-roshi",
+        "pokemon-max",
+        "fairy-tail-max-alors",
+        "pokemon-may",
+        "my-hero-academia-mei-hatsume",
+        "bleach-meninas-mcallon",
+        "bleach-menoly-mallia",
+        "hunter-x-hunter-meruem",
+        "bleach-metastacia",
+        "bleach-michiru-ogawa",
+        "attack-on-titan-mikasa-ackerman",
+        "bleach-mimihagi",
+        "black-clover-mimosa-vermillion",
+        "naruto-minato-namikaze",
+        "inuyasha-miroku",
+        "pokemon-misty",
+        "bleach-miyako-shiba",
+        "bleach-mizuho-asano",
+        "bleach-mizuiro-kojima",
+        "attack-on-titan-moblit-berner",
+        "bleach-moe-shishigawara",
+        "bleach-momo-hinamori",
+        "demon-slayer-murata",
+        "demon-slayer-muzan-kibutsuji",
         "cowboy-bebop-mpu",
         "made-in-abyss-maaa",
         "soul-eater-mabaa",
@@ -9707,7 +9698,6 @@
         "highschool-of-the-dead-miura",
         "horimiya-masamune-sasaki",
         "horimiya-maya-nogami",
-        "hunter-x-hunter-machi-komachine",
         "hunter-x-hunter-majitani",
         "hunter-x-hunter-marcos",
         "hunter-x-hunter-matthew",
@@ -9768,7 +9758,7 @@
         "konosuba-makaromi",
         "konosuba-maxwell",
         "konosuba-megumi",
-        "konosuba-mitsurugi-kyouya",
+        "konosuba-kyouya-mitsurugi",
         "kuroko-basket-mai-izuki",
         "kuroko-basket-makoto-hanamiya",
         "kuroko-basket-masaaki-nakatani",
@@ -9902,7 +9892,6 @@
         "one-piece-mashikaku",
         "one-piece-masira",
         "one-piece-masked-deuce",
-        "one-piece-masshikaku",
         "one-piece-master",
         "one-piece-masterson-carol",
         "one-piece-masterson-daddy",
@@ -9920,7 +9909,7 @@
         "one-piece-meroie",
         "one-piece-merry",
         "one-piece-mihar",
-        "one-piece-mihawk-dracule",
+        "one-piece-dracule-mihawk",
         "one-piece-mikazuki",
         "one-piece-milia",
         "one-piece-milky",
@@ -9994,7 +9983,7 @@
         "oshi-no-ko-marina-tendouji",
         "oshi-no-ko-mei-adashino",
         "oshi-no-ko-meiya",
-        "oshi-no-ko-monemone-anemone",
+        "oshi-no-ko-anemone-monemone",
         "overlord-malmvist",
         "overlord-maximilian-oreio-lagier",
         "overlord-messenger-monster",
@@ -10082,7 +10071,6 @@
         "seven-deadly-sins-monspeet",
         "seven-deadly-sins-mortlach",
         "shield-hero-milkie",
-        "shield-hero-mirelia-q-melromarc",
         "solo-leveling-mari-ishida",
         "solo-leveling-michael-connor",
         "solo-leveling-min-sung-lee",
@@ -10143,7 +10131,6 @@
         "akame-ga-kill-mimi",
         "assassination-classroom-mori",
         "bleach-mayu",
-        "bleach-metastacia",
         "cowboy-bebop-murata",
         "demon-slayer-maid",
         "dr-stone-mozu",
@@ -10204,92 +10191,92 @@
       ]
     },
     "aliasOverrides": {
-      "megumi-fushiguro": [
+      "jujutsu-kaisen-megumi-fushiguro": [
         "Fushiguro Megumi"
       ],
-      "misato-katsuragi": [
+      "neon-genesis-evangelion-misato-katsuragi": [
         "Katsuragi",
         "Katsuragi Misato"
       ],
-      "miyuki-shirogane": [
+      "kaguya-sama-miyuki-shirogane": [
         "Shirogane Miyuki"
       ],
-      "misa-amane": [
+      "death-note-misa-amane": [
         "Amane",
         "Amane Misa"
       ],
-      "mayuri-shiina": [
+      "steins-gate-mayuri-shiina": [
         "Shiina",
         "Shiina Mayuri"
       ],
-      "maki-zenin": [
+      "jujutsu-kaisen-maki-zenin": [
         "Zenin Maki"
       ],
-      "musashi-goda": [
+      "mob-psycho-100-musashi-goda": [
         "Goda",
         "Goda Musashi"
       ],
-      "miyako-saito": [
+      "oshi-no-ko-miyako-saito": [
         "Saito",
         "Saito Miyako"
       ],
-      "marco-bott": [
+      "attack-on-titan-marco-bott": [
         "Bott",
         "Bott Marco"
       ],
-      "manami-okuda": [
+      "assassination-classroom-manami-okuda": [
         "Okuda",
         "Okuda Manami"
       ],
-      "maya-ibuki": [
+      "neon-genesis-evangelion-maya-ibuki": [
         "Ibuki",
         "Ibuki Maya"
       ],
-      "makoto-hyuga": [
+      "neon-genesis-evangelion-makoto-hyuga": [
         "Hyuga Makoto"
       ],
-      "miko-iino": [
+      "kaguya-sama-miko-iino": [
         "Iino",
         "Iino Miko"
       ],
-      "mina-ashido": [
+      "my-hero-academia-mina-ashido": [
         "Ashido",
         "Ashido Mina",
         "Pinky"
       ],
-      "momo-yaoyorozu": [
+      "my-hero-academia-momo-yaoyorozu": [
         "Creati",
         "Yaoyorozu",
         "Yaoyorozu Momo"
       ],
-      "mayuri-kurotsuchi": [
+      "bleach-mayuri-kurotsuchi": [
         "Kurotsuchi Mayuri"
       ],
-      "minako-aino": [
+      "sailor-moon-minako-aino": [
         "Aino",
         "Aino Minako",
         "Sailor Venus"
       ],
-      "misato-ochi": [
+      "bleach-misato-ochi": [
         "Ochi Misato",
         "Ochi-sensei"
       ],
-      "makoto-kino": [
+      "sailor-moon-makoto-kino": [
         "Kino",
         "Kino Makoto",
         "Sailor Jupiter"
       ],
-      "max-alors": [
+      "fairy-tail-max-alors": [
         "Alors",
         "Alors Max"
       ],
-      "miyako-shiba": [
+      "bleach-miyako-shiba": [
         "Shiba Miyako"
       ],
-      "momiji-sohma": [
+      "fruits-basket-momiji-sohma": [
         "Sohma Momiji"
       ],
-      "momo-hinamori": [
+      "bleach-momo-hinamori": [
         "Hinamori Momo"
       ]
     },
@@ -10360,21 +10347,21 @@
     "answers": {
       "common": [
         "naruto-uzumaki",
-        "nezuko-kamado",
-        "nobara-kugisaki",
+        "demon-slayer-nezuko-kamado",
+        "jujutsu-kaisen-nobara-kugisaki",
         "the-quintessential-quintuplets-nino-nakano",
         "promised-neverland-norman",
-        "nagisa-shiota",
+        "assassination-classroom-nagisa-shiota",
         "charlotte-nao-tomori",
-        "natsu-dragneel"
+        "fairy-tail-natsu-dragneel"
       ],
       "uncommon": [
         "shield-hero-naofumi-iwatani",
-        "noriaki-kakyoin",
+        "jojo-noriaki-kakyoin",
         "bakemonogatari-nadeko-sengoku",
         "a-silent-voice-naoka-ueno",
         "clannad-nagisa-furukawa",
-        "near",
+        "death-note-near",
         "gurren-lagann-nia-teppelin",
         "sakurasou-nanami-aoyama",
         "terror-in-resonance-nine",
@@ -10382,7 +10369,7 @@
         "death-parade-nona",
         "anohana-naruko-anjou",
         "bunny-girl-senpai-nodoka-toyohama",
-        "naoto-tachibana",
+        "tokyo-revengers-naoto-tachibana",
         "takopis-original-sin-naoki-azuma",
         "elfen-lied-nana"
       ],
@@ -10395,14 +10382,14 @@
         "kill-la-kill-nonon-jakuzure",
         "overlord-narberal-gamma",
         "my-hero-academia-nemuri-kayama",
-        "nishiki-nishio",
+        "tokyo-ghoul-nishiki-nishio",
         "psycho-pass-nobuchika-ginoza",
         "tokyo-revengers-nahoya-kawata",
         "black-clover-nozel-silva",
-        "naomi-misora",
+        "death-note-naomi-misora",
         "kill-la-kill-nui-harime",
         "mushoku-tensei-norn-greyrat",
-        "nunnally-lamperouge",
+        "code-geass-nunnally-lamperouge",
         "my-dress-up-darling-nowa-sugaya",
         "akame-ga-kill-najenda",
         "log-horizon-nyanta",
@@ -10416,13 +10403,13 @@
         "rent-a-girlfriend-nagomi-kinoshita",
         "maid-sama-naoya-shirokawa",
         "fate-zero-natalia-kami-ski",
-        "nagisa-kashiwagi",
+        "kaguya-sama-nagisa-kashiwagi",
         "angel-beats-noda",
         "your-lie-in-april-nagi-aiza",
         "your-lie-in-april-nao-kashiwagi",
         "deadman-wonderland-nagi-kengamine",
         "dororo-nuinokata",
-        "nae-tennouji",
+        "steins-gate-nae-tennouji",
         "food-wars-nao-sadatsuka",
         "jojo-n-doul",
         "blue-exorcist-nemu-takara",
@@ -10434,7 +10421,7 @@
         "overlord-nfirea-bareare",
         "made-in-abyss-nat",
         "log-horizon-nureha",
-        "naru-osaka",
+        "sailor-moon-naru-osaka",
         "seraph-of-the-end-norito-goshi",
         "parasyte-nobuko-izumi",
         "clannad-naoyuki-okazaki",
@@ -10459,25 +10446,25 @@
         "sakurasou-noriko",
         "dr-stone-niki-hanada",
         "bunny-girl-senpai-nana-yoneyama",
-        "nelliel-tu-odelschwanck",
-        "nico-robin",
-        "nnoitra-gilga",
-        "nobunaga-hazama",
-        "nami",
-        "neito-monoma",
-        "noelle-silva",
-        "n-pokemon",
-        "nakeem-grindina",
-        "nanana-najahkoop",
-        "nanao-ise",
-        "naraku",
-        "neferpitou",
-        "neji-hyuga",
-        "nemona",
-        "nemu-kurotsuchi",
-        "nianzol-weizol",
-        "nirgge-parduoc",
-        "nurse-joy",
+        "bleach-nelliel-tu-odelschwanck",
+        "one-piece-nico-robin",
+        "bleach-nnoitra-gilga",
+        "hunter-x-hunter-nobunaga-hazama",
+        "one-piece-nami",
+        "my-hero-academia-neito-monoma",
+        "black-clover-noelle-silva",
+        "pokemon-n-pokemon",
+        "bleach-nakeem-grindina",
+        "bleach-nanana-najahkoop",
+        "bleach-nanao-ise",
+        "inuyasha-naraku",
+        "hunter-x-hunter-neferpitou",
+        "naruto-neji-hyuga",
+        "pokemon-nemona",
+        "bleach-nemu-kurotsuchi",
+        "bleach-nianzol-weizol",
+        "bleach-nirgge-parduoc",
+        "pokemon-nurse-joy",
         "attack-on-titan-nifa",
         "black-clover-nash",
         "black-clover-neige",
@@ -10590,7 +10577,7 @@
         "the-quintessential-quintuplets-nakano-sisters-grandfather",
         "akame-ga-kill-natala",
         "akame-ga-kill-numa-seika",
-        "angel-beats-naoi-ayato",
+        "angel-beats-ayato-naoi",
         "another-naomi-fujimaki",
         "another-noboru-saruta",
         "assassination-classroom-natsuhiko-koyama",
@@ -10694,7 +10681,7 @@
         "maid-sama-nijita-hayase",
         "mob-psycho-100-neighbour",
         "mob-psycho-100-nozomu-hatori",
-        "mushoku-tensei-nanahoshi-shizuka",
+        "mushoku-tensei-shizuka-nanahoshi",
         "mushoku-tensei-nights-eye-crow",
         "mushoku-tensei-nokopara",
         "my-hero-academia-nagamasa-moura",
@@ -10726,7 +10713,7 @@
         "one-piece-nefertari-vivi",
         "one-piece-negikuma-maria",
         "one-piece-neptune",
-        "one-piece-newgate-edward",
+        "one-piece-whitebeard",
         "one-piece-nezumi",
         "one-piece-nico-olvia",
         "one-piece-nigeratta",
@@ -10805,31 +10792,31 @@
       ]
     },
     "aliasOverrides": {
-      "nobara-kugisaki": [
+      "jujutsu-kaisen-nobara-kugisaki": [
         "Kugisaki",
         "Kugisaki Nobara"
       ],
-      "nagisa-shiota": [
+      "assassination-classroom-nagisa-shiota": [
         "Shiota",
         "Shiota Nagisa"
       ],
-      "natsu-dragneel": [
+      "fairy-tail-natsu-dragneel": [
         "Dragneel",
         "Dragneel Natsu"
       ],
-      "naomi-misora": [
+      "death-note-naomi-misora": [
         "Misora",
         "Misora Naomi"
       ],
-      "nagisa-kashiwagi": [
+      "kaguya-sama-nagisa-kashiwagi": [
         "Kashiwagi",
         "Kashiwagi Nagisa"
       ],
-      "nelliel-tu-odelschwanck": [
+      "bleach-nelliel-tu-odelschwanck": [
         "Nel Tu",
         "Nelliel"
       ],
-      "nico-robin": [
+      "one-piece-nico-robin": [
         "Robin",
         "Robin Nico"
       ]
@@ -10863,11 +10850,11 @@
     "answers": {
       "common": [
         "bungo-stray-dogs-osamu-dazai",
-        "my-hero-academia-ochako-uraraka",
+        "my-hero-academia-ochaco-uraraka",
         "goblin-slayer-onna-shinkan",
-        "obanai-iguro",
+        "demon-slayer-obanai-iguro",
         "made-in-abyss-ouzen",
-        "otto-suwen",
+        "re-zero-otto-suwen",
         "mushoku-tensei-orsted",
         "bungo-stray-dogs-ougai-mori"
       ],
@@ -10903,13 +10890,12 @@
         "oregairu-oooka",
         "terror-in-resonance-okano",
         "fire-force-ogun-montgomery",
-        "obito-uchiha",
-        "ochaco-uraraka",
-        "orochimaru",
-        "oetsu-nimaiya",
-        "old-man-rom",
-        "orihime-inoue",
-        "officer-jenny",
+        "naruto-obito-uchiha",
+        "naruto-orochimaru",
+        "bleach-oetsu-nimaiya",
+        "re-zero-old-man-rom",
+        "bleach-orihime-inoue",
+        "pokemon-officer-jenny",
         "blue-exorcist-obaba",
         "fairy-tail-org",
         "one-piece-oars",
@@ -11009,7 +10995,7 @@
         "noragami-ookuninushi",
         "one-hundred-girlfriends-oko-buraki",
         "one-piece-oda-eiichiro",
-        "one-piece-oden-kozuki",
+        "one-piece-kozuki-oden",
         "one-piece-omatsuri",
         "one-piece-orlumbus",
         "one-piece-ossamondo",
@@ -11098,7 +11084,7 @@
       ]
     },
     "aliasOverrides": {
-      "otto-suwen": [
+      "re-zero-otto-suwen": [
         "Suwen",
         "Suwen Otto"
       ]
@@ -11119,22 +11105,22 @@
     "prompt": "Name an anime character whose name starts with P.",
     "answers": {
       "common": [
-        "power",
-        "patty-thompson",
-        "pain",
-        "pochita",
-        "panda",
+        "chainsaw-man-power",
+        "soul-eater-patty-thompson",
+        "naruto-pain",
+        "chainsaw-man-pochita",
+        "jujutsu-kaisen-panda",
         "promised-neverland-phil",
-        "puck",
+        "re-zero-puck",
         "mushoku-tensei-paul-greyrat"
       ],
       "uncommon": [
-        "pakunoda",
+        "hunter-x-hunter-pakunoda",
         "re-zero-petelgeuse-roman-e-conti",
         "re-zero-priscilla-barielle",
         "attack-on-titan-petra-ral",
         "overlord-pandoras-actor",
-        "petra-leyte",
+        "re-zero-petra-leyte",
         "one-punch-man-puri-puri-prisoner",
         "dragon-ball-pan",
         "hunter-x-hunter-ponzu",
@@ -11153,25 +11139,25 @@
         "mushoku-tensei-philip-boreas-greyrat",
         "black-butler-paula",
         "monster-peter-apek",
-        "phinks-magcub",
-        "pride",
-        "present-mic",
-        "pinza-aguda",
-        "paul",
-        "penny",
-        "pepe-waccabrada",
-        "pernida-parnkgjas",
-        "perona",
-        "pesche-guatiche",
-        "piccolo",
-        "portgas-d-ace",
-        "professor-juniper",
-        "professor-kukui",
-        "professor-oak",
-        "professor-sada",
-        "professor-sycamore",
-        "professor-turo",
-        "pui-pui",
+        "hunter-x-hunter-phinks-magcub",
+        "fullmetal-alchemist-pride",
+        "my-hero-academia-present-mic",
+        "bleach-pinza-aguda",
+        "pokemon-paul",
+        "pokemon-penny",
+        "bleach-pepe-waccabrada",
+        "bleach-pernida-parnkgjas",
+        "one-piece-perona",
+        "bleach-pesche-guatiche",
+        "dragon-ball-piccolo",
+        "one-piece-portgas-d-ace",
+        "pokemon-professor-juniper",
+        "pokemon-professor-kukui",
+        "pokemon-professor-oak",
+        "pokemon-professor-sada",
+        "pokemon-professor-sycamore",
+        "pokemon-professor-turo",
+        "dragon-ball-pui-pui",
         "dragon-ball-pagos",
         "dragon-ball-panzy",
         "hunter-x-hunter-pig",
@@ -11459,11 +11445,11 @@
       ]
     },
     "aliasOverrides": {
-      "patty-thompson": [
+      "soul-eater-patty-thompson": [
         "Patricia Thompson",
         "Thompson Patty"
       ],
-      "petra-leyte": [
+      "re-zero-petra-leyte": [
         "Leyte",
         "Leyte Petra"
       ]
@@ -11497,10 +11483,10 @@
     "prompt": "Name an anime character whose name starts with R.",
     "answers": {
       "common": [
-        "roronoa-zoro",
-        "rem-re-zero",
+        "one-piece-roronoa-zoro",
+        "re-zero-rem-re-zero",
         "reincarnated-as-a-slime-rimuru-tempest",
-        "rei-ayanami",
+        "neon-genesis-evangelion-rei-ayanami",
         "mushoku-tensei-roxy-migurdia",
         "promised-neverland-ray",
         "mushoku-tensei-rudeus-greyrat",
@@ -11508,15 +11494,15 @@
       ],
       "uncommon": [
         "chunibyo-rikka-takanashi",
-        "rukia-kuchiki",
-        "ryuk",
+        "bleach-rukia-kuchiki",
+        "death-note-ryuk",
         "shield-hero-raphtalia",
         "high-school-dxd-rias-gremory",
         "blue-exorcist-rin-okumura",
         "bunny-girl-senpai-rio-futaba",
         "bungo-stray-dogs-ryuunosuke-akutagawa",
-        "ram",
-        "ruby-hoshino",
+        "re-zero-ram",
+        "oshi-no-ko-ruby-hoshino",
         "devilman-crybaby-ryou-asuka",
         "the-fragrant-flower-blooms-with-dignity-rintaro-tsumugi",
         "toradora-ryuji-takasu",
@@ -11526,7 +11512,7 @@
       ],
       "rare": [
         "mushoku-tensei-ruijerd-superdia",
-        "ritsu-kageyama",
+        "mob-psycho-100-ritsu-kageyama",
         "made-in-abyss-riko",
         "blue-lock-rensuke-kunigami",
         "one-hundred-girlfriends-rentarou-aijou",
@@ -11539,38 +11525,38 @@
         "clannad-ryou-fujibayashi",
         "fate-zero-ryuunosuke-uryuu",
         "fate-zero-rin-toosaka",
-        "ryomen-sukuna",
+        "jujutsu-kaisen-ryomen-sukuna",
         "bungo-stray-dogs-ranpo-edogawa",
         "rent-a-girlfriend-ruka-sarashina",
         "danmachi-ryuu-lion",
         "kuroko-basket-ryouta-kise",
-        "rin-itoshi",
-        "reinhard-van-astrea",
+        "blue-lock-rin-itoshi",
+        "re-zero-reinhard-van-astrea",
         "kakegurui-runa-yomozuki",
         "horimiya-remi-ayasaki",
         "kakegurui-ririka-momobami",
-        "rize-kamishiro",
-        "reo-mikage",
+        "tokyo-ghoul-rize-kamishiro",
+        "blue-lock-reo-mikage",
         "reincarnated-as-a-slime-ranga",
         "blue-lock-ryuusei-shidou",
         "food-wars-ryo-kurokiba",
-        "ryoji-kaji",
-        "roswaal-l-mathers",
-        "ritsuko-akagi",
+        "neon-genesis-evangelion-ryoji-kaji",
+        "re-zero-roswaal-l-mathers",
+        "neon-genesis-evangelion-ritsuko-akagi",
         "sword-art-online-ryoutarou-tsuboi",
         "assassination-classroom-rio-nakamura",
         "parasyte-ryoko-tamiya",
-        "rui",
+        "demon-slayer-rui",
         "saiki-k-reita-toritsuka",
         "sword-art-online-rika-shinozaki",
-        "renji-yomo",
+        "tokyo-ghoul-renji-yomo",
         "blue-exorcist-ryuuji-suguro",
         "the-eminence-in-shadow-rose-oriana",
         "classroom-of-the-elite-rokusuke-kouenji",
         "blue-exorcist-renzou-shima",
         "reincarnated-as-a-slime-ramiris",
         "dragon-maid-riko-saikawa",
-        "ritsu",
+        "assassination-classroom-ritsu",
         "food-wars-ryouko-sakaki",
         "dr-stone-ruri",
         "tokyo-revengers-rindou-haitani",
@@ -11585,14 +11571,14 @@
         "ouran-host-club-renge-houshakuji",
         "black-butler-ran-mao",
         "code-geass-rakshata-chawla",
-        "ryunosuke-chiba",
+        "assassination-classroom-ryunosuke-chiba",
         "ouran-host-club-ryouji-fujioka",
         "assassination-classroom-rinka-hayami",
         "reincarnated-as-a-slime-rigurd",
-        "fruits-basket-ritsu-souma",
+        "fruits-basket-ritsu-sohma",
         "shield-hero-ren-amaki",
         "kill-la-kill-ragyou-kiryuuin",
-        "rico-brzenska",
+        "attack-on-titan-rico-brzenska",
         "sakurasou-rita-ainsworth",
         "high-school-dxd-raynare",
         "assassination-classroom-ryouma-terasaka",
@@ -11655,32 +11641,31 @@
         "chainsaw-man-reze",
         "blue-lock-ranze-kurona",
         "bunny-girl-senpai-rena-kashiba",
-        "retsu-unohana",
-        "roy-mustang",
-        "rikido-sato",
-        "reiner-braun",
-        "riza-hawkeye",
-        "ryo-kunieda",
-        "rangiku-matsumoto",
-        "red",
-        "rei-hino",
-        "reina-de-rosas",
-        "renji-abarai",
-        "richter",
-        "rikichi",
-        "rin-tsubokura",
-        "rintaro-okabe",
-        "riruka-dokugamine",
-        "ritsu-sohma",
-        "robert-accutrone",
-        "robert-e-o-speedwagon",
-        "rock-lee",
-        "rojuro-otoribashi",
-        "roy",
-        "royd-lloyd",
-        "rudbornn-chelute",
-        "ryuken-ishida",
-        "ryunosuke-yuki",
+        "bleach-retsu-unohana",
+        "fullmetal-alchemist-roy-mustang",
+        "my-hero-academia-rikido-sato",
+        "attack-on-titan-reiner-braun",
+        "fullmetal-alchemist-riza-hawkeye",
+        "bleach-ryo-kunieda",
+        "bleach-rangiku-matsumoto",
+        "pokemon-red",
+        "sailor-moon-rei-hino",
+        "bleach-reina-de-rosas",
+        "bleach-renji-abarai",
+        "frieren-richter",
+        "bleach-rikichi-yuuki",
+        "bleach-rin-tsubokura",
+        "steins-gate-rintaro-okabe",
+        "bleach-riruka-dokugamine",
+        "bleach-robert-accutrone",
+        "jojo-robert-e-o-speedwagon",
+        "naruto-rock-lee",
+        "bleach-rojuro-otoribashi",
+        "pokemon-roy",
+        "bleach-royd-lloyd",
+        "bleach-rudbornn-chelute",
+        "bleach-ryuken-ishida",
+        "bleach-ryunosuke-yuki",
         "attack-on-titan-ralph",
         "attack-on-titan-rene",
         "attack-on-titan-roeg",
@@ -11774,7 +11759,7 @@
         "my-hero-academia-rei-todoroki",
         "my-hero-academia-reiko-yanagi",
         "one-hundred-girlfriends-rapuko-beroki",
-        "one-piece-roger-gol-d",
+        "one-piece-gol-d-roger",
         "one-piece-royal-nelson",
         "oshi-no-ko-runa",
         "parasyte-reiko-tamura",
@@ -11797,7 +11782,6 @@
         "attack-on-titan-ramsey",
         "attack-on-titan-ramsey-grandfather",
         "attack-on-titan-rashad",
-        "attack-on-titan-riko-brzenska",
         "attack-on-titan-rodd-reiss",
         "attack-on-titan-rodd-s-wife",
         "attack-on-titan-roger",
@@ -11815,7 +11799,6 @@
         "black-clover-roxanne-agrippa",
         "bleach-ran-tao",
         "bleach-reiichi-oshima",
-        "bleach-rikichi-yuuki",
         "bleach-rikuu-togakushi",
         "bleach-ririn",
         "bleach-riyan",
@@ -11979,7 +11962,7 @@
         "monster-rudy-gillen",
         "monster-ruhenheim-police-chief",
         "mushoku-tensei-rakrana",
-        "mushoku-tensei-rinia-dedoldia",
+        "mushoku-tensei-linia-dedoldia",
         "mushoku-tensei-rocks-migurdia",
         "mushoku-tensei-roman",
         "my-hero-academia-rikiya-katsukame",
@@ -12017,12 +12000,12 @@
         "one-piece-rakuda",
         "one-piece-rakuyou",
         "one-piece-randolph",
-        "one-piece-rayleigh-silvers",
+        "one-piece-silvers-rayleigh",
         "one-piece-rebecca",
         "one-piece-red-hair-pirate-chain",
         "one-piece-red-king",
         "one-piece-regis",
-        "one-piece-reiju-vinsmoke",
+        "one-piece-vinsmoke-reiju",
         "one-piece-repre",
         "one-piece-reuder",
         "one-piece-ricca",
@@ -12049,7 +12032,7 @@
         "one-piece-rongo",
         "one-piece-ronse",
         "one-piece-roshio",
-        "one-piece-rosinante-donquixote",
+        "one-piece-donquixote-rosinante",
         "one-piece-roswald",
         "one-piece-rosy-life-rider-blond",
         "one-piece-rosy-life-rider-headband",
@@ -12118,7 +12101,7 @@
         "spy-x-family-real-estate-agent",
         "spy-x-family-rehab-patient-a",
         "steins-gate-ramen-shop-worker",
-        "steins-gate-ruka-urushibara",
+        "steins-gate-luka-urushibara",
         "sword-art-online-raios-antinous",
         "sword-art-online-rengil-gila-scobo",
         "sword-art-online-renly-s-best-friend",
@@ -12157,8 +12140,8 @@
         "no-game-no-life-robber",
         "one-piece-raijin",
         "one-piece-run",
-        "re-zero-rom",
-        "rem-death-note",
+        "re-zero-old-man-rom",
+        "death-note-rem-death-note",
         "sailor-moon-renji",
         "seraph-of-the-end-riko",
         "seven-deadly-sins-rosa",
@@ -12174,55 +12157,71 @@
       ]
     },
     "aliasOverrides": {
-      "rei-ayanami": [
+      "neon-genesis-evangelion-rei-ayanami": [
         "Ayanami",
         "Ayanami Rei"
       ],
-      "ruby-hoshino": [
+      "oshi-no-ko-ruby-hoshino": [
         "Hoshino Ruby"
       ],
-      "ritsu-kageyama": [
+      "mob-psycho-100-ritsu-kageyama": [
         "Kageyama Ritsu"
       ],
-      "rin-itoshi": [
+      "blue-lock-rin-itoshi": [
         "Itoshi",
         "Itoshi Rin"
       ],
-      "renji-yomo": [
+      "tokyo-ghoul-renji-yomo": [
         "Yomo",
         "Yomo Renji"
       ],
-      "ryunosuke-chiba": [
+      "assassination-classroom-ryunosuke-chiba": [
         "Chiba",
         "Chiba Ryunosuke"
       ],
-      "roy-mustang": [
+      "fullmetal-alchemist-roy-mustang": [
         "Flame Alchemist",
         "Mustang",
         "Mustang Roy"
       ],
-      "rei-hino": [
+      "sailor-moon-rei-hino": [
         "Hino",
         "Hino Rei",
         "Sailor Mars"
       ],
-      "renji-abarai": [
+      "bleach-renji-abarai": [
         "Abarai Renji"
       ],
-      "rin-tsubokura": [
+      "bleach-rin-tsubokura": [
         "Tsubokura Rin"
       ],
-      "ritsu-sohma": [
+      "fruits-basket-ritsu-sohma": [
         "Sohma Ritsu"
       ],
-      "robert-accutrone": [],
-      "rock-lee": [
+      "bleach-robert-accutrone": [],
+      "naruto-rock-lee": [
         "Lee",
         "Lee Rock"
       ],
-      "ryunosuke-yuki": [
+      "bleach-ryunosuke-yuki": [
         "Yuki Ryunosuke"
-      ]
+      ],
+      "one-piece-gol-d-roger": [
+        "Roger Gol D."
+      ],
+      "attack-on-titan-rico-brzenska": [
+        "Brzenska",
+        "Brzenska Rico",
+        "Riko Brzenska"
+      ],
+      "bleach-rikichi-yuuki": [],
+      "steins-gate-luka-urushibara": [
+        "Luka",
+        "Urushibara",
+        "Urushibara Luka",
+        "Ruka Urushibara"
+      ],
+      "re-zero-old-man-rom": []
     },
     "nameOverrides": {
       "attack-on-titan-roy": "Roy (Attack on Titan)",
@@ -12241,8 +12240,8 @@
       "no-game-no-life-robber": "Robber (No Game No Life)",
       "one-piece-raijin": "Raijin (One Piece)",
       "one-piece-run": "Run (One Piece)",
-      "re-zero-rom": "Rom (Re:Zero)",
-      "rem-death-note": "Rem (Death Note)",
+      "re-zero-old-man-rom": "Old Man Rom",
+      "death-note-rem-death-note": "Rem (Death Note)",
       "sailor-moon-renji": "Renji (Sailor Moon)",
       "seraph-of-the-end-riko": "Riko (Seraph of the End)",
       "seven-deadly-sins-rosa": "Rosa (Seven Deadly Sins)",
@@ -12260,22 +12259,22 @@
     "prompt": "Name an anime character whose name starts with S.",
     "answers": {
       "common": [
-        "satoru-gojo",
-        "shigeo-kageyama",
-        "subaru-natsuki",
-        "senku-ishigami",
-        "saitama",
-        "spike-spiegel",
-        "sasuke-uchiha",
+        "jujutsu-kaisen-satoru-gojo",
+        "mob-psycho-100-shigeo-kageyama",
+        "re-zero-subaru-natsuki",
+        "dr-stone-senku-ishigami",
+        "one-punch-man-saitama",
+        "cowboy-bebop-spike-spiegel",
+        "naruto-sasuke-uchiha",
         "a-silent-voice-shoko-nishimiya"
       ],
       "uncommon": [
-        "shinji-ikari",
+        "neon-genesis-evangelion-shinji-ikari",
         "a-silent-voice-shouya-ishida",
         "bunny-girl-senpai-sakuta-azusagawa",
         "gurren-lagann-simon",
         "food-wars-soma-yukihira",
-        "stark",
+        "frieren-stark",
         "no-game-no-life-shiro",
         "saiki-k-shun-kaidou",
         "fire-force-shinra-kusakabe",
@@ -12293,22 +12292,22 @@
         "durarara-shizuo-heiwajima",
         "kill-la-kill-satsuki-kiryuuin",
         "more-than-a-married-couple-shiori-sakurazaka",
-        "suzuha-amane",
+        "steins-gate-suzuha-amane",
         "psycho-pass-shougo-makishima",
         "erased-satoru-fujinuma",
         "madoka-magica-sayaka-miki",
         "princess-mononoke-san",
-        "suzaku-kururugi",
-        "suika",
+        "code-geass-suzaku-kururugi",
+        "dr-stone-suika",
         "highschool-of-the-dead-saeko-busujima",
-        "fruits-basket-shigure-souma",
+        "fruits-basket-shigure-sohma",
         "howls-moving-castle-sophie-hatter",
         "the-detective-is-already-dead-siesta",
         "one-hundred-girlfriends-shizuka-yoshimoto",
         "my-little-monster-shizuku-mizutani",
         "chunibyo-sanae-dekomori",
         "log-horizon-shiroe",
-        "sango",
+        "inuyasha-sango",
         "chunibyo-shinka-nibutani",
         "no-game-no-life-stephanie-dola",
         "kill-la-kill-senketsu",
@@ -12326,22 +12325,22 @@
         "inuyasha-shippou",
         "kuroko-basket-shun-izuki",
         "my-neighbor-totoro-satsuki-kusakabe",
-        "soichiro-yagami",
-        "shuichi-aizawa",
+        "death-note-soichiro-yagami",
+        "death-note-shuichi-aizawa",
         "more-than-a-married-couple-sadaharu-kamo",
         "fate-zero-sakura-matou",
         "bakemonogatari-shinobu-oshino",
-        "shinobu-kocho",
+        "demon-slayer-shinobu-kocho",
         "my-hero-academia-shouta-aizawa",
-        "suguru-geto",
-        "seishiro-nagi",
-        "shirley-fenette",
+        "jujutsu-kaisen-suguru-geto",
+        "blue-lock-seishiro-nagi",
+        "code-geass-shirley-fenette",
         "rent-a-girlfriend-sumi-sakurasawa",
         "gintama-sougo-okita",
         "overlord-shalltear-bloodfallen",
         "kuroko-basket-seijuurou-akashi",
         "reincarnated-as-a-slime-shion",
-        "scar",
+        "fullmetal-alchemist-scar",
         "the-fragrant-flower-blooms-with-dignity-subaru-hoshina",
         "demon-slayer-sabito",
         "reincarnated-as-a-slime-shuna",
@@ -12350,7 +12349,7 @@
         "blue-lock-shouei-barou",
         "the-fragrant-flower-blooms-with-dignity-saku-natsusawa",
         "jujutsu-kaisen-shouko-ieiri",
-        "shu-tsukiyama",
+        "tokyo-ghoul-shu-tsukiyama",
         "bunny-girl-senpai-shoko-makinohara",
         "erased-sachiko-fujinuma",
         "nisekoi-seishirou-tsugumi",
@@ -12364,35 +12363,35 @@
         "my-dress-up-darling-sajuna-inui",
         "blue-exorcist-shura-kirigakure",
         "oregairu-saki-kawasaki",
-        "shuhei-hisagi",
+        "bleach-shuhei-hisagi",
         "fire-force-shou-kusakabe",
         "horimiya-shuu-iura",
         "soul-eater-shinigami",
         "re-zero-satella",
         "horimiya-sakura-kouno",
-        "serena",
+        "pokemon-serena",
         "blue-exorcist-shirou-fujimoto",
         "tokyo-revengers-souya-kawata",
         "tokyo-revengers-seishuu-inui",
-        "sakonji-urokodaki",
+        "demon-slayer-sakonji-urokodaki",
         "tokyo-revengers-shuuji-hanma",
         "kuroko-basket-satsuki-momoi",
         "the-fragrant-flower-blooms-with-dignity-shohei-usami",
         "classroom-of-the-elite-sae-chabashira",
-        "sein",
+        "frieren-sein",
         "blue-exorcist-shiemi-moriyama",
         "mushoku-tensei-shizuka-nanahoshi",
-        "spirit-albarn",
+        "soul-eater-spirit-albarn",
         "my-dress-up-darling-shinju-inui",
-        "serie",
+        "frieren-serie",
         "psycho-pass-shuusei-kagari",
-        "solf-j-kimblee",
+        "fullmetal-alchemist-solf-j-kimblee",
         "parasyte-satomi-murano",
         "horimiya-souta-hori",
         "tokyo-ghoul-seidou-takizawa",
         "gintama-shouyou-yoshida",
         "clannad-sanae-furukawa",
-        "sylvia-sherwood",
+        "spy-x-family-sylvia-sherwood",
         "yu-yu-hakusho-shinobu-sensui",
         "akame-ga-kill-susanoo",
         "black-butler-soma-asman-kadar",
@@ -12410,7 +12409,7 @@
         "jojo-suzie-q",
         "durarara-semyon-brezhnev",
         "psycho-pass-shion-karanomori",
-        "sachi",
+        "sword-art-online-sachi",
         "gintama-sagaru-yamazaki",
         "maid-sama-shouichirou-yukimura",
         "the-eminence-in-shadow-sherry-barnett",
@@ -12438,7 +12437,7 @@
         "code-geass-sayoko-shinozaki",
         "beyond-the-boundary-sakura-inami",
         "maid-sama-satsuki-hyoudou",
-        "sakuya",
+        "sword-art-online-sakuya",
         "toradora-sumire-kano",
         "death-note-sayu-yagami",
         "more-than-a-married-couple-sachi-takamiya",
@@ -12538,65 +12537,64 @@
         "terror-in-resonance-souta-aoki",
         "one-punch-man-suiryu",
         "oshi-no-ko-sakuya-kamoshida",
-        "shizuku-murasaki",
-        "shunsui-kyoraku",
-        "sir-nighteye",
-        "sosuke-aizen",
-        "sanji",
-        "sanemi-shinazugawa",
-        "sasori",
-        "shalnark",
-        "shinjuro-rengoku",
-        "shoto-todoroki",
-        "shou-tucker",
-        "sloth",
-        "soifon",
-        "szayelaporro-granz",
-        "sajin-komamura",
-        "santa-teresa",
-        "sakura-haruno",
-        "sanpo-kenju",
-        "sasha-blouse",
-        "sekke-bronzazza",
-        "sen-kaibara",
-        "senjumaru-shutara",
-        "sentaro-kotsubaki",
-        "sesshomaru",
-        "shanks",
-        "shawlong-koufang",
-        "shigure-sohma",
-        "shikamaru-nara",
-        "shinji-hirako",
-        "shinken-hakkyoken",
-        "shino-aburame",
-        "shoyo-hinata",
-        "shrieker",
-        "shukuro-tsukishima",
-        "silver",
-        "sinon",
-        "snake",
-        "sogyo-no-kotowari",
-        "sojun-kuchiki",
-        "soken-ishida",
-        "sora-inoue",
-        "soul-evans",
-        "soul-king",
-        "speed-o-sound-sonic",
-        "squad-1",
-        "squad-10",
-        "squad-11",
-        "squad-12",
-        "squad-13",
-        "squad-2",
-        "squad-3",
-        "squad-4",
-        "squad-5",
-        "squad-6",
-        "squad-7",
-        "squad-8",
-        "squad-9",
-        "steven-stone",
-        "stinger",
+        "hunter-x-hunter-shizuku-murasaki",
+        "bleach-shunsui-kyoraku",
+        "my-hero-academia-sir-nighteye",
+        "bleach-sosuke-aizen",
+        "one-piece-sanji",
+        "demon-slayer-sanemi-shinazugawa",
+        "naruto-sasori",
+        "hunter-x-hunter-shalnark",
+        "demon-slayer-shinjuro-rengoku",
+        "my-hero-academia-shoto-todoroki",
+        "fullmetal-alchemist-shou-tucker",
+        "fullmetal-alchemist-sloth",
+        "bleach-soi-fon",
+        "bleach-szayel-aporro-grantz",
+        "bleach-sajin-komamura",
+        "bleach-santa-teresa",
+        "naruto-sakura-haruno",
+        "bleach-sanpo-kenju",
+        "attack-on-titan-sasha-blouse",
+        "black-clover-sekke-bronzazza",
+        "my-hero-academia-sen-kaibara",
+        "bleach-senjumaru-shutara",
+        "bleach-sentaro-kotsubaki",
+        "inuyasha-sesshomaru",
+        "one-piece-shanks",
+        "bleach-shawlong-koufang",
+        "naruto-shikamaru-nara",
+        "bleach-shinji-hirako",
+        "bleach-shinken-hakkyoken",
+        "naruto-shino-aburame",
+        "haikyu-shoyo-hinata",
+        "bleach-shrieker",
+        "bleach-shukuro-tsukishima",
+        "pokemon-silver",
+        "sword-art-online-sinon",
+        "vinland-saga-snake",
+        "bleach-sogyo-no-kotowari",
+        "bleach-sojun-kuchiki",
+        "bleach-soken-ishida",
+        "bleach-sora-inoue",
+        "soul-eater-soul-evans",
+        "bleach-soul-king",
+        "one-punch-man-speed-o-sound-sonic",
+        "bleach-squad-1",
+        "bleach-squad-10",
+        "bleach-squad-11",
+        "bleach-squad-12",
+        "bleach-squad-13",
+        "bleach-squad-2",
+        "bleach-squad-3",
+        "bleach-squad-4",
+        "bleach-squad-5",
+        "bleach-squad-6",
+        "bleach-squad-7",
+        "bleach-squad-8",
+        "bleach-squad-9",
+        "pokemon-steven-stone",
+        "one-punch-man-stinger",
         "naruto-saara",
         "akame-ga-kill-sten",
         "assassination-classroom-smog",
@@ -12763,7 +12761,6 @@
         "bleach-staff-b",
         "bleach-staff-c",
         "bleach-sugama",
-        "bleach-szayel-aporro-grantz",
         "blue-exorcist-saburouta-toudou",
         "blue-exorcist-satoru",
         "blue-exorcist-sei-godaiin",
@@ -13557,7 +13554,6 @@
         "assassination-classroom-shinigami",
         "assassination-classroom-shiro",
         "black-butler-snake",
-        "bleach-shrieker",
         "chainsaw-man-shiina",
         "charlotte-saitou",
         "charlotte-sugimoto",
@@ -13633,73 +13629,73 @@
       ]
     },
     "aliasOverrides": {
-      "satoru-gojo": [
+      "jujutsu-kaisen-satoru-gojo": [
         "Gojo",
         "Gojo Satoru",
         "Gojou"
       ],
-      "shigeo-kageyama": [
+      "mob-psycho-100-shigeo-kageyama": [
         "Kageyama Shigeo",
         "Mob"
       ],
-      "shinji-ikari": [
+      "neon-genesis-evangelion-shinji-ikari": [
         "Ikari Shinji"
       ],
-      "suzuha-amane": [
+      "steins-gate-suzuha-amane": [
         "Amane",
         "Amane Suzuha"
       ],
-      "suzaku-kururugi": [
+      "code-geass-suzaku-kururugi": [
         "Kururugi",
         "Kururugi Suzaku"
       ],
-      "shinobu-kocho": [
+      "demon-slayer-shinobu-kocho": [
         "Kocho Shinobu"
       ],
-      "shirley-fenette": [
+      "code-geass-shirley-fenette": [
         "Fenette",
         "Fenette Shirley"
       ],
-      "shu-tsukiyama": [
+      "tokyo-ghoul-shu-tsukiyama": [
         "Tsukiyama",
         "Tsukiyama Shu"
       ],
-      "sylvia-sherwood": [
+      "spy-x-family-sylvia-sherwood": [
         "Sherwood",
         "Sherwood Sylvia"
       ],
-      "shizuku-murasaki": [
+      "hunter-x-hunter-shizuku-murasaki": [
         "Murasaki",
         "Murasaki Shizuku"
       ],
-      "shou-tucker": [
+      "fullmetal-alchemist-shou-tucker": [
         "Tucker",
         "Tucker Shou"
       ],
-      "sakura-haruno": [
+      "naruto-sakura-haruno": [
         "Haruno",
         "Haruno Sakura"
       ],
-      "sasha-blouse": [
+      "attack-on-titan-sasha-blouse": [
         "Blouse",
         "Blouse Sasha",
         "Sasha Braus"
       ],
-      "sen-kaibara": [
+      "my-hero-academia-sen-kaibara": [
         "Kaibara",
         "Kaibara Sen"
       ],
-      "shigure-sohma": [
+      "fruits-basket-shigure-sohma": [
         "Sohma Shigure"
       ],
-      "shinji-hirako": [
+      "bleach-shinji-hirako": [
         "Hirako Shinji"
       ],
-      "shino-aburame": [
+      "naruto-shino-aburame": [
         "Aburame",
         "Aburame Shino"
       ],
-      "sora-inoue": [
+      "bleach-sora-inoue": [
         "Inoue Sora"
       ]
     },
@@ -13786,11 +13782,11 @@
     "prompt": "Name an anime character whose name starts with T.",
     "answers": {
       "common": [
-        "tanjiro-kamado",
-        "tobio-kageyama",
-        "fruits-basket-tooru-honda",
+        "demon-slayer-tanjiro-kamado",
+        "haikyu-tobio-kageyama",
+        "fruits-basket-tohru-honda",
         "toradora-taiga-aisaka",
-        "touka-kirishima",
+        "tokyo-ghoul-touka-kirishima",
         "bakemonogatari-tsubasa-hanekawa",
         "maid-sama-takumi-usui",
         "ouran-host-club-tamaki-suou"
@@ -13801,13 +13797,13 @@
         "fire-force-tamaki-kotatsu",
         "bunny-girl-senpai-tomoe-koga",
         "your-name-taki-tachibana",
-        "takemichi-hanagaki",
+        "tokyo-revengers-takemichi-hanagaki",
         "my-neighbor-totoro-totoro",
-        "teruki-hanazawa",
+        "mob-psycho-100-teruki-hanazawa",
         "kuroko-basket-taiga-kagami",
         "akame-ga-kill-tatsumi",
-        "tsukasa-shishio",
-        "tadaomi-karasuma",
+        "dr-stone-tsukasa-shishio",
+        "assassination-classroom-tadaomi-karasuma",
         "terror-in-resonance-twelve",
         "clannad-tomoyo-sakagami",
         "ouran-host-club-takashi-morinozuka",
@@ -13815,21 +13811,21 @@
       ],
       "rare": [
         "danganronpa-toko-fukawa",
-        "touta-matsuda",
-        "tsubaki-nakatsukasa",
+        "death-note-touta-matsuda",
+        "soul-eater-tsubaki-nakatsukasa",
         "fire-force-takehisa-hinawa",
-        "taiju-oki",
+        "dr-stone-taiju-oki",
         "kuroko-basket-teppei-kiyoshi",
         "highschool-of-the-dead-takashi-komuro",
         "anohana-tetsudou-hisakawa",
         "your-lie-in-april-tsubaki-sawabe",
         "fate-zero-tokiomi-toosaka",
-        "toge-inumaki",
-        "toru-oikawa",
-        "tatsumaki",
+        "jujutsu-kaisen-toge-inumaki",
+        "haikyu-toru-oikawa",
+        "one-punch-man-tatsumaki",
         "haikyu-tetsurou-kuroo",
-        "thorkell",
-        "takashi-mitsuya",
+        "vinland-saga-thorkell",
+        "tokyo-revengers-takashi-mitsuya",
         "bakemonogatari-tsukihi-araragi",
         "gintama-taizou-hasegawa",
         "horimiya-tooru-ishikawa",
@@ -13837,16 +13833,16 @@
         "chunibyo-touka-takanashi",
         "food-wars-takumi-aldini",
         "a-silent-voice-tomohiro-nagatsuka",
-        "teru-mikami",
-        "toru-hagakure",
+        "death-note-teru-mikami",
+        "my-hero-academia-toru-hagakure",
         "angel-beats-tk",
         "gintama-tama",
-        "tome-kurata",
+        "mob-psycho-100-tome-kurata",
         "goblin-slayer-tsurugi-no-otome",
         "no-game-no-life-tet",
         "gintama-tae-shimura",
         "re-zero-theresia-van-astrea",
-        "tenga-onigawara",
+        "mob-psycho-100-tenga-onigawara",
         "blue-lock-tabito-karasu",
         "danmachi-tiona-hiryute",
         "tokyo-revengers-tetta-kisaki",
@@ -13856,13 +13852,13 @@
         "danmachi-tione-hiryute",
         "charlotte-takehito-kumagami",
         "black-butler-tanaka",
-        "taishi-gotanda",
+        "oshi-no-ko-taishi-gotanda",
         "fire-force-takeru-noto",
         "guilty-crown-tsugumi",
         "assassination-classroom-tomohito-sugino",
         "deadman-wonderland-toto-sakigami",
         "tokyo-ghoul-tatara",
-        "takuya-yamamoto",
+        "tokyo-revengers-takuya-yamamoto",
         "a-silent-voice-takeuchi",
         "shield-hero-therese-alexanderite",
         "future-diary-tsubaki-kasugano",
@@ -13936,31 +13932,30 @@
         "konosuba-taylor",
         "dragon-maid-tatsuta",
         "dragon-maid-toda",
-        "toshiro-hitsugaya",
-        "tier-harribel",
-        "tengen-uzui",
-        "tenya-iida",
-        "tony-tony-chopper",
-        "tsuyu-asui",
-        "thors",
-        "tigre-estoque",
-        "trafalgar-law",
-        "tadashi-yamaguchi",
-        "takuma-ino",
-        "tatsuki-arisawa",
-        "tenjiro-kirinji",
-        "tesra-lindocruz",
-        "tessai-tsukabishi",
-        "tetsuzaemon-iba",
-        "thorfinn",
-        "tien-shinhan",
-        "tohru-honda",
-        "toji-fushiguro",
-        "tonio-trussardi",
-        "tracey-sketchit",
-        "trunks",
-        "tsubame-koyasu",
-        "tsunade",
+        "bleach-toshiro-hitsugaya",
+        "bleach-tier-harribel",
+        "demon-slayer-tengen-uzui",
+        "my-hero-academia-tenya-iida",
+        "one-piece-tony-tony-chopper",
+        "my-hero-academia-tsuyu-asui",
+        "vinland-saga-thors",
+        "bleach-tigre-estoque",
+        "one-piece-trafalgar-law",
+        "haikyu-tadashi-yamaguchi",
+        "jujutsu-kaisen-takuma-ino",
+        "bleach-tatsuki-arisawa",
+        "bleach-tenjiro-kirinji",
+        "bleach-tesla-lindocruz",
+        "bleach-tessai-tsukabishi",
+        "bleach-tetsuzaemon-iba",
+        "vinland-saga-thorfinn",
+        "dragon-ball-tien-shinhan",
+        "jujutsu-kaisen-toji-fushiguro",
+        "jojo-tonio-trussardi",
+        "pokemon-tracey-sketchit",
+        "dragon-ball-trunks",
+        "kaguya-sama-tsubame-koyasu",
+        "naruto-tsunade",
         "dororo-take",
         "gintama-taki",
         "naruto-taji",
@@ -14099,7 +14094,6 @@
         "bleach-taketsuna-gori",
         "bleach-tama-ukitake",
         "bleach-tatsufusa-enjouji",
-        "bleach-tesla-lindocruz",
         "bleach-tokie-tonokawa",
         "bleach-torue",
         "bleach-toshimori-umesada",
@@ -14194,7 +14188,6 @@
         "dragon-ball-tarou-soramame",
         "dragon-ball-ten-long-hyoga",
         "dragon-ball-tenkaichi-budokai-announcer",
-        "dragon-ball-tenshinhan",
         "dragon-ball-the-preecho",
         "dragon-ball-third-eye-narration",
         "dragon-ball-tights",
@@ -14431,7 +14424,7 @@
         "one-piece-tararan",
         "one-piece-taroimo",
         "one-piece-tashigi",
-        "one-piece-teach-marshall-d",
+        "one-piece-blackbeard",
         "one-piece-tequila-wolf-prison-chief",
         "one-piece-terracotta",
         "one-piece-terry-gilteo",
@@ -14604,45 +14597,45 @@
       ]
     },
     "aliasOverrides": {
-      "tobio-kageyama": [
+      "haikyu-tobio-kageyama": [
         "Kageyama",
         "Kageyama Tobio"
       ],
-      "touka-kirishima": [
+      "tokyo-ghoul-touka-kirishima": [
         "Kirishima",
         "Kirishima Touka"
       ],
-      "teruki-hanazawa": [
+      "mob-psycho-100-teruki-hanazawa": [
         "Hanazawa",
         "Hanazawa Teruki",
         "Teruki"
       ],
-      "tsubaki-nakatsukasa": [
+      "soul-eater-tsubaki-nakatsukasa": [
         "Nakatsukasa",
         "Nakatsukasa Tsubaki"
       ],
-      "toru-oikawa": [
+      "haikyu-toru-oikawa": [
         "Oikawa",
         "Oikawa Toru"
       ],
-      "takashi-mitsuya": [
+      "tokyo-revengers-takashi-mitsuya": [
         "Mitsuya",
         "Mitsuya Takashi"
       ],
-      "teru-mikami": [
+      "death-note-teru-mikami": [
         "Mikami",
         "Mikami Teru"
       ],
-      "toru-hagakure": [
+      "my-hero-academia-toru-hagakure": [
         "Hagakure",
         "Hagakure Toru",
         "Invisible Girl"
       ],
-      "tenga-onigawara": [
+      "mob-psycho-100-tenga-onigawara": [
         "Onigawara",
         "Onigawara Tenga"
       ],
-      "tsuyu-asui": [
+      "my-hero-academia-tsuyu-asui": [
         "Asui",
         "Asui Tsuyu",
         "Froppy"
@@ -14701,11 +14694,11 @@
         "fate-zero-waver-velvet",
         "danmachi-welf-crozzo",
         "konosuba-wiz",
-        "wrath",
+        "fullmetal-alchemist-wrath",
         "re-zero-wilhelm-van-astrea"
       ],
       "uncommon": [
-        "wing",
+        "hunter-x-hunter-wing",
         "black-clover-william-vangeance",
         "akame-ga-kill-wave",
         "frieren-wirbel",
@@ -14724,12 +14717,12 @@
       "rare": [
         "devil-is-a-part-timer-watanabe",
         "terror-in-resonance-wife-shibazaki",
-        "warren-rocko",
-        "whitebeard",
-        "winry-rockbell",
-        "wallace",
-        "wendy-marvell",
-        "wonderweiss-margela",
+        "fairy-tail-warren-rocko",
+        "one-piece-whitebeard",
+        "fullmetal-alchemist-winry-rockbell",
+        "pokemon-wallace",
+        "fairy-tail-wendy-marvell",
+        "bleach-wonderweiss-margela",
         "black-clover-wainsley",
         "bungo-stray-dogs-waitress",
         "cowboy-bebop-waiter",
@@ -14790,7 +14783,7 @@
       ],
       "mythic": [
         "terror-in-resonance-wakamoto",
-        "to-be-hero-x-wang-yi",
+        "to-be-hero-x-ghostblade",
         "to-be-hero-x-wreck",
         "vinland-saga-wulf",
         "attack-on-titan-wald-richter",
@@ -14863,7 +14856,7 @@
       ]
     },
     "aliasOverrides": {
-      "wendy-marvell": [
+      "fairy-tail-wendy-marvell": [
         "Marvell",
         "Marvell Wendy"
       ]

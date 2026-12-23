@@ -15,7 +15,7 @@
     "name": "Eisuke Urushibara",
     "aliases": []
   },
-  "faris-nyannyan": {
+  "steins-gate-faris-nyannyan": {
     "name": "Faris NyanNyan",
     "aliases": [
       "Faris",
@@ -28,7 +28,7 @@
     "name": "Immigration Official",
     "aliases": []
   },
-  "itaru-hashida": {
+  "steins-gate-itaru-hashida": {
     "name": "Itaru Hashida",
     "aliases": [
       "Daru",
@@ -57,7 +57,7 @@
     "name": "Katsumi Nakase",
     "aliases": []
   },
-  "kurisu-makise": {
+  "steins-gate-kurisu-makise": {
     "name": "Kurisu Makise",
     "aliases": [
       "Christina",
@@ -70,13 +70,14 @@
     "name": "Kuroki",
     "aliases": []
   },
-  "luka-urushibara": {
+  "steins-gate-luka-urushibara": {
     "name": "Luka Urushibara",
     "aliases": [
       "Luka",
       "Ruka",
       "Urushibara",
-      "Urushibara Luka"
+      "Urushibara Luka",
+      "Ruka Urushibara"
     ]
   },
   "steins-gate-maho-hiyajou": {
@@ -91,7 +92,7 @@
     "name": "Maid B",
     "aliases": []
   },
-  "mayuri-shiina": {
+  "steins-gate-mayuri-shiina": {
     "name": "Mayuri Shiina",
     "aliases": [
       "Mayuri",
@@ -99,7 +100,7 @@
       "Shiina Mayuri"
     ]
   },
-  "moeka-kiryu": {
+  "steins-gate-moeka-kiryu": {
     "name": "Moeka Kiryu",
     "aliases": [
       "Kiryu",
@@ -107,7 +108,7 @@
       "Moeka"
     ]
   },
-  "nae-tennouji": {
+  "steins-gate-nae-tennouji": {
     "name": "Nae Tennouji",
     "aliases": [
       "Nae",
@@ -130,19 +131,18 @@
     "name": "Reporter",
     "aliases": []
   },
-  "steins-gate-rintarou-okabe": {
-    "name": "Rintarou Okabe",
-    "aliases": []
+  "steins-gate-rintaro-okabe": {
+    "name": "Rintaro Okabe",
+    "aliases": [
+      "Hououin Kyouma",
+      "Okabe",
+      "Okabe Rintaro",
+      "Okarin",
+      "Rintaro",
+      "Rintarou Okabe"
+    ]
   },
-  "steins-gate-ruka-urushibara": {
-    "name": "Ruka Urushibara",
-    "aliases": []
-  },
-  "steins-gate-rumiho-akiha": {
-    "name": "Rumiho Akiha",
-    "aliases": []
-  },
-  "suzuha-amane": {
+  "steins-gate-suzuha-amane": {
     "name": "Suzuha Amane",
     "aliases": [
       "Amane",
@@ -162,7 +162,7 @@
     "name": "Viral Attacker C",
     "aliases": []
   },
-  "yugo-tennouji": {
+  "steins-gate-yugo-tennouji": {
     "name": "Yugo Tennouji",
     "aliases": [
       "Mr Braun",
@@ -177,15 +177,5 @@
   "steins-gate-yukitaka-akiha": {
     "name": "Yukitaka Akiha",
     "aliases": []
-  },
-  "rintaro-okabe": {
-    "name": "Rintaro Okabe",
-    "aliases": [
-      "Hououin Kyouma",
-      "Okabe",
-      "Okabe Rintaro",
-      "Okarin",
-      "Rintaro"
-    ]
   }
 }

@@ -31,7 +31,7 @@
     "name": "Baldok",
     "aliases": []
   },
-  "botan": {
+  "yu-yu-hakusho-botan": {
     "name": "Botan",
     "aliases": []
   },
@@ -51,7 +51,7 @@
     "name": "Captain",
     "aliases": []
   },
-  "chu": {
+  "yu-yu-hakusho-chu": {
     "name": "Chu",
     "aliases": []
   },
@@ -83,7 +83,7 @@
     "name": "Genbu",
     "aliases": []
   },
-  "genkai": {
+  "yu-yu-hakusho-genkai": {
     "name": "Genkai",
     "aliases": []
   },
@@ -99,7 +99,7 @@
     "name": "Gouki",
     "aliases": []
   },
-  "hiei": {
+  "yu-yu-hakusho-hiei": {
     "name": "Hiei",
     "aliases": []
   },
@@ -131,7 +131,7 @@
     "name": "Iwamoto",
     "aliases": []
   },
-  "jin": {
+  "yu-yu-hakusho-jin": {
     "name": "Jin",
     "aliases": []
   },
@@ -163,7 +163,7 @@
     "name": "Kazemaru",
     "aliases": []
   },
-  "kazuma-kuwabara": {
+  "yu-yu-hakusho-kazuma-kuwabara": {
     "name": "Kazuma Kuwabara",
     "aliases": [
       "Kazuma",
@@ -195,7 +195,7 @@
     "name": "Kiyoshi Mitarai",
     "aliases": []
   },
-  "koenma": {
+  "yu-yu-hakusho-koenma": {
     "name": "Koenma",
     "aliases": []
   },
@@ -211,7 +211,7 @@
     "name": "Kujou",
     "aliases": []
   },
-  "kurama": {
+  "yu-yu-hakusho-kurama": {
     "name": "Kurama",
     "aliases": []
   },
@@ -459,11 +459,11 @@
     "name": "Younger Toguro",
     "aliases": []
   },
-  "yukina": {
+  "yu-yu-hakusho-yukina": {
     "name": "Yukina",
     "aliases": []
   },
-  "yusuke-urameshi": {
+  "yu-yu-hakusho-yusuke-urameshi": {
     "name": "Yusuke Urameshi",
     "aliases": [
       "Urameshi",

@@ -1,10 +1,10 @@
 {
   "berserk-casca": {
-    "name": "Casca (Berserk)",
+    "name": "Casca",
     "aliases": []
   },
   "berserk-griffith": {
-    "name": "Griffith (Berserk)",
+    "name": "Griffith",
     "aliases": []
   },
   "berserk-guts": {
@@ -28,27 +28,23 @@
     "aliases": []
   },
   "claymore-miria": {
-    "name": "Miria (Claymore)",
+    "name": "Miria",
     "aliases": []
   },
   "claymore-teresa": {
-    "name": "Teresa (Claymore)",
+    "name": "Teresa",
     "aliases": []
   },
   "cyberpunk-edgerunners-maine": {
-    "name": "Maine (Cyberpunk: Edgerunners)",
+    "name": "Maine",
     "aliases": []
   },
   "cyberpunk-edgerunners-rebecca": {
     "name": "Rebecca (Cyberpunk: Edgerunners)",
     "aliases": []
   },
-  "fairy-tail-panther-lily": {
-    "name": "Panther Lily",
-    "aliases": []
-  },
   "ghost-in-the-shell-batou": {
-    "name": "Batou (Ghost in the Shell)",
+    "name": "Batou",
     "aliases": []
   },
   "ghost-in-the-shell-motoko-kusanagi": {
@@ -64,7 +60,7 @@
     "aliases": []
   },
   "gunslinger-girl-rico": {
-    "name": "Rico (Gunslinger Girl)",
+    "name": "Rico",
     "aliases": []
   },
   "gunslinger-girl-triela": {
@@ -72,7 +68,7 @@
     "aliases": []
   },
   "hellsing-alucard": {
-    "name": "Alucard (Hellsing)",
+    "name": "Alucard",
     "aliases": []
   },
   "hellsing-seras-victoria": {
@@ -92,7 +88,7 @@
     "aliases": []
   },
   "naruto-chojuro": {
-    "name": "Chojuro (Naruto)",
+    "name": "Chojuro",
     "aliases": []
   },
   "naruto-hiruzen-sarutobi": {
@@ -112,11 +108,11 @@
     "aliases": []
   },
   "one-piece-ryuma": {
-    "name": "Ryuma (One Piece)",
+    "name": "Ryuma",
     "aliases": []
   },
   "one-piece-shiryu": {
-    "name": "Shiryu (One Piece)",
+    "name": "Shiryu",
     "aliases": []
   },
   "psycho-pass-shinya-kogami": {
@@ -124,7 +120,7 @@
     "aliases": []
   },
   "rurouni-kenshin-hajime-saito": {
-    "name": "Hajime Saito (Rurouni Kenshin)",
+    "name": "Hajime Saito",
     "aliases": []
   },
   "rurouni-kenshin-kenshin-himura": {

@@ -161,7 +161,9 @@
   },
   "mushoku-tensei-linia-dedoldia": {
     "name": "Linia Dedoldia",
-    "aliases": []
+    "aliases": [
+      "Rinia Dedoldia"
+    ]
   },
   "mushoku-tensei-luke-notos-greyrat": {
     "name": "Luke Notos Greyrat",
@@ -177,10 +179,6 @@
   },
   "mushoku-tensei-minitona-dedoldia": {
     "name": "Minitona Dedoldia",
-    "aliases": []
-  },
-  "mushoku-tensei-nanahoshi-shizuka": {
-    "name": "Nanahoshi Shizuka",
     "aliases": []
   },
   "mushoku-tensei-nights-eye-crow": {
@@ -243,10 +241,6 @@
     "name": "Receptionist",
     "aliases": []
   },
-  "mushoku-tensei-rinia-dedoldia": {
-    "name": "Rinia Dedoldia",
-    "aliases": []
-  },
   "mushoku-tensei-rocks-migurdia": {
     "name": "Rocks Migurdia",
     "aliases": []
@@ -289,7 +283,9 @@
   },
   "mushoku-tensei-shizuka-nanahoshi": {
     "name": "Shizuka Nanahoshi",
-    "aliases": []
+    "aliases": [
+      "Nanahoshi Shizuka"
+    ]
   },
   "mushoku-tensei-soldat-heckler": {
     "name": "Soldat Heckler",

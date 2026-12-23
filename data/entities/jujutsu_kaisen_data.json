@@ -3,7 +3,7 @@
     "name": "Aida",
     "aliases": []
   },
-  "akari-nitta": {
+  "jujutsu-kaisen-akari-nitta": {
     "name": "Akari Nitta",
     "aliases": [
       "Akari",
@@ -11,7 +11,7 @@
       "Nitta Akari"
     ]
   },
-  "aoi-todo": {
+  "jujutsu-kaisen-aoi-todo": {
     "name": "Aoi Todo",
     "aliases": [
       "Aoi",
@@ -35,7 +35,7 @@
     "name": "Chisaki Okazaki",
     "aliases": []
   },
-  "choso": {
+  "jujutsu-kaisen-choso": {
     "name": "Choso",
     "aliases": []
   },
@@ -99,7 +99,7 @@
     "name": "Kaichou Seito",
     "aliases": []
   },
-  "kasumi-miwa": {
+  "jujutsu-kaisen-kasumi-miwa": {
     "name": "Kasumi Miwa",
     "aliases": [
       "Kasumi",
@@ -115,7 +115,7 @@
     "name": "Kenjaku",
     "aliases": []
   },
-  "kento-nanami": {
+  "jujutsu-kaisen-kento-nanami": {
     "name": "Kento Nanami",
     "aliases": [
       "Kento",
@@ -147,7 +147,7 @@
     "name": "Larue",
     "aliases": []
   },
-  "mahito": {
+  "jujutsu-kaisen-mahito": {
     "name": "Mahito",
     "aliases": []
   },
@@ -159,7 +159,7 @@
     "name": "Mai Zenin",
     "aliases": []
   },
-  "maki-zenin": {
+  "jujutsu-kaisen-maki-zenin": {
     "name": "Maki Zenin",
     "aliases": [
       "Maki",
@@ -174,7 +174,7 @@
     "name": "Masamichi Yaga",
     "aliases": []
   },
-  "megumi-fushiguro": {
+  "jujutsu-kaisen-megumi-fushiguro": {
     "name": "Megumi Fushiguro",
     "aliases": [
       "Fushiguro Megumi",
@@ -217,7 +217,7 @@
     "name": "Niji Ebina",
     "aliases": []
   },
-  "nobara-kugisaki": {
+  "jujutsu-kaisen-nobara-kugisaki": {
     "name": "Nobara Kugisaki",
     "aliases": [
       "Kugisaki",
@@ -241,7 +241,7 @@
     "name": "Ogami's Grandson",
     "aliases": []
   },
-  "panda": {
+  "jujutsu-kaisen-panda": {
     "name": "Panda",
     "aliases": []
   },
@@ -253,7 +253,7 @@
     "name": "Riko Amanai",
     "aliases": []
   },
-  "ryomen-sukuna": {
+  "jujutsu-kaisen-ryomen-sukuna": {
     "name": "Ryomen Sukuna",
     "aliases": [
       "Sukuna"
@@ -271,7 +271,7 @@
     "name": "Saori",
     "aliases": []
   },
-  "satoru-gojo": {
+  "jujutsu-kaisen-satoru-gojo": {
     "name": "Satoru Gojo",
     "aliases": [
       "Gojo",
@@ -304,7 +304,7 @@
     "name": "Sotomura",
     "aliases": []
   },
-  "suguru-geto": {
+  "jujutsu-kaisen-suguru-geto": {
     "name": "Suguru Geto",
     "aliases": [
       "Geto",
@@ -336,7 +336,7 @@
     "name": "Takeshi Iguchi",
     "aliases": []
   },
-  "takuma-ino": {
+  "jujutsu-kaisen-takuma-ino": {
     "name": "Takuma Ino",
     "aliases": [
       "Ino",
@@ -344,7 +344,7 @@
       "Takuma"
     ]
   },
-  "toge-inumaki": {
+  "jujutsu-kaisen-toge-inumaki": {
     "name": "Toge Inumaki",
     "aliases": [
       "Inumaki",
@@ -352,7 +352,7 @@
       "Toge"
     ]
   },
-  "toji-fushiguro": {
+  "jujutsu-kaisen-toji-fushiguro": {
     "name": "Toji Fushiguro",
     "aliases": [
       "Fushiguro Toji",
@@ -379,7 +379,7 @@
     "name": "Uraume",
     "aliases": []
   },
-  "utahime-iori": {
+  "jujutsu-kaisen-utahime-iori": {
     "name": "Utahime Iori",
     "aliases": [
       "Iori",
@@ -395,7 +395,7 @@
     "name": "Yoshinobu Gakuganji",
     "aliases": []
   },
-  "yuji-itadori": {
+  "jujutsu-kaisen-yuji-itadori": {
     "name": "Yuji Itadori",
     "aliases": [
       "Itadori",
@@ -408,7 +408,7 @@
     "name": "Yuki Tsukumo",
     "aliases": []
   },
-  "yuta-okkotsu": {
+  "jujutsu-kaisen-yuta-okkotsu": {
     "name": "Yuta Okkotsu",
     "aliases": [
       "Okkotsu",

@@ -5,23 +5,13 @@
   },
   "to-be-hero-x-big-johnny": {
     "name": "Big Johnny",
-    "aliases": []
+    "aliases": [
+      "Da Qiang"
+    ]
   },
   "to-be-hero-x-bowa": {
     "name": "Bowa",
     "aliases": []
-  },
-  "to-be-hero-x-cyan": {
-    "name": "Cyan",
-    "aliases": [
-      "Lucky Cyan"
-    ]
-  },
-  "to-be-hero-x-da-qiang": {
-    "name": "Da Qiang",
-    "aliases": [
-      "Big Johnny"
-    ]
   },
   "to-be-hero-x-da-xiong": {
     "name": "Da Xiong",
@@ -55,7 +45,9 @@
   },
   "to-be-hero-x-ghostblade": {
     "name": "Ghostblade",
-    "aliases": []
+    "aliases": [
+      "Wang Yi"
+    ]
   },
   "to-be-hero-x-ken": {
     "name": "Ken",
@@ -67,12 +59,8 @@
   },
   "to-be-hero-x-little-johnny": {
     "name": "Little Johnny",
-    "aliases": []
-  },
-  "to-be-hero-x-liu-yuwei": {
-    "name": "Liu Yuwei",
     "aliases": [
-      "Queen"
+      "Xiao Qiang"
     ]
   },
   "to-be-hero-x-liu-zhen": {
@@ -85,7 +73,9 @@
   },
   "to-be-hero-x-lucky-cyan": {
     "name": "Lucky Cyan",
-    "aliases": []
+    "aliases": [
+      "Cyan"
+    ]
   },
   "to-be-hero-x-luo": {
     "name": "Luo",
@@ -117,7 +107,9 @@
   },
   "to-be-hero-x-queen": {
     "name": "Queen",
-    "aliases": []
+    "aliases": [
+      "Liu Yuwei"
+    ]
   },
   "to-be-hero-x-rock": {
     "name": "Rock",
@@ -139,12 +131,6 @@
     "name": "Wang Nuonuo",
     "aliases": []
   },
-  "to-be-hero-x-wang-yi": {
-    "name": "Wang Yi",
-    "aliases": [
-      "Ghostblade"
-    ]
-  },
   "to-be-hero-x-wolf-girl": {
     "name": "Wolf Girl",
     "aliases": []
@@ -160,12 +146,6 @@
   "to-be-hero-x-xia-qing": {
     "name": "Xia Qing",
     "aliases": []
-  },
-  "to-be-hero-x-xiao-qiang": {
-    "name": "Xiao Qiang",
-    "aliases": [
-      "Little Johnny"
-    ]
   },
   "to-be-hero-x-yang-cheng": {
     "name": "Yang Cheng",
