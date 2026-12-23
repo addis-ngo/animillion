@@ -1,5 +1,13 @@
 const assert=require('node:assert/strict'),{questions,play,norm,match}=require('./public/rules'),bank=require('./bank.json'),vm=require('node:vm'),fs=require('node:fs')
-assert.equal(new Set(bank.prompts.map(q=>q.id)).size,286)
+assert.equal(new Set(bank.prompts.map(q=>q.id)).size,450)
+const castData=JSON.parse(fs.readFileSync('data/questions/casts.json','utf8'))
+const castById=new Map(castData.map(q=>[q.id,q]))
+for(const q of castData.filter(q=>q.sourceCastIds)) {
+ const expected=new Set(q.sourceCastIds.flatMap(id=>Object.values(castById.get(id).answers).flat()))
+ const actual=new Set(Object.values(q.answers).flat())
+ assert.deepEqual([...actual].sort(),[...expected].sort(),`${q.id} must include every source cast answer`)
+}
+
 for (const q of bank.prompts.filter(q => Number(q.id.slice(1)) >= 1)) {
  const byTier = Object.fromEntries(['common', 'uncommon', 'rare', 'mythic', 'legendary'].map(tier => [tier, q.answers.filter(answer => answer.rarity === tier).length]))
  assert.equal(byTier.legendary, 1, `${q.id} must have exactly one legendary answer`)
