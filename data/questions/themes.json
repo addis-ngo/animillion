@@ -276,12 +276,16 @@
     "answers": {
       "common": [
         "horimiya",
-        "toradora"
+        "toradora",
+        "my-dress-up-darling",
       ],
       "uncommon": [
+        "alya-sometimes-hides-her-feelings-in-russian",
         "fruits-basket",
         "kaguya-sama-love-is-war",
-        "rascal-does-not-dream-of-bunny-girl-senpai"
+        "rascal-does-not-dream-of-bunny-girl-senpai",
+        "the-fragrant-flower-blooms-with-dignity"
+        
       ],
       "rare": [
         "a-couple-of-cuckoos",
@@ -291,8 +295,8 @@
         "blue-spring-ride",
         "citrus",
         "girlfriend-girlfriend",
+        "high-school-dxd",
         "kamisama-kiss",
-        "my-dress-up-darling",
         "my-happy-marriage",
         "rent-a-girlfriend",
         "the-angel-next-door-spoils-me-rotten",
@@ -305,18 +309,20 @@
       "mythic": [
         "a-condition-called-love",
         "a-lull-in-the-sea",
-        "alya-sometimes-hides-her-feelings-in-russian",
         "boarding-school-juliet",
         "clannad",
         "golden-time",
         "maid-sama",
+        "marriagetoxin",
         "more-than-a-married-couple-but-not-lovers",
         "my-little-monster",
         "my-love-story",
+        "my-teen-romantic-comedy-snafu",
+        "nisekoi",
         "pseudo-harem",
         "sasaki-and-miyano",
         "tamako-love-story",
-        "the-fragrant-flower-blooms-with-dignity",
+        "the-shiunji-family-children",
         "tsuki-ga-kirei",
         "tsuredure-children",
         "white-album-2"
@@ -655,8 +661,10 @@
       "mythic": [
         "d4dj-first-mix",
         "locodol",
+        "rascal-does-not-dream-of-bunny-girl-senpai",
         "senki-zesshou-symphogear",
         "show-by-rock",
+        "the-detective-is-already-dead",
         "waccha-primagi",
         "wake-up-girls",
         "zombie-land-saga-revenge"
@@ -704,7 +712,8 @@
         "haruhi-suzumiya",
         "hidamari-sketch",
         "keep-your-hands-off-eizouken",
-        "this-art-club-has-a-problem"
+        "this-art-club-has-a-problem",
+        "tune-in-to-the-midnight-heart"
       ],
       "legendary": [
         "laid-back-camp"
