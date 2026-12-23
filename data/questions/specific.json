@@ -117,7 +117,8 @@
         "kyoka-suigetsu",
         "minazuki",
         "nozarashi",
-        "ryujin-jakka"
+        "ryujin-jakka",
+        "sogyo-no-kotowari"
       ],
       "mythic": [
         "kinpika",
@@ -133,7 +134,9 @@
         "tengumaru",
         "tenken",
         "tobiume",
-        "zabimaru"
+        "zabimaru",
+        "haguro-tonbo",
+        "kubikiri-orochi"
       ],
       "legendary": [
         "wabisuke"
@@ -291,13 +294,19 @@
         "gran-torino",
         "hawks",
         "mt-lady",
-        "sir-nighteye"
+        "sir-nighteye",
+        "my-hero-academia-gunhead",
+        "my-hero-academia-thirteen"
       ],
       "mythic": [
         "kamui-woods",
         "midnight",
         "mirko",
-        "present-mic"
+        "present-mic",
+        "my-hero-academia-crust",
+        "my-hero-academia-ectoplasm",
+        "my-hero-academia-snipe",
+        "my-hero-academia-wash"
       ],
       "legendary": [
         "edgeshot"
@@ -499,31 +508,129 @@
     "answers": {
       "common": [
         "star-platinum",
+        "sticky-fingers",
+        "stone-free",
+        "the-hand",
         "the-world"
       ],
       "uncommon": [
+        "aerosmith",
+        "c-moon",
         "crazy-diamond",
-        "gold-experience"
+        "echoes",
+        "gold-experience",
+        "gold-experience-requiem",
+        "hermit-purple",
+        "made-in-heaven",
+        "purple-haze",
+        "sex-pistols",
+        "weather-report",
+        "whitesnake"
       ],
       "rare": [
+        "achtung-baby",
+        "anubis",
+        "aqua-necklace",
+        "atom-heart-father",
+        "atum",
+        "baby-face",
+        "bad-company",
+        "bastet",
+        "beach-boy",
+        "bohemian-rhapsody",
+        "burning-down-the-house",
+        "cheap-trick",
+        "clash",
+        "dark-blue-moon",
+        "diver-down",
+        "ebony-devil",
+        "empress",
+        "epitaph",
+        "geb",
+        "green-day",
+        "hanged-man",
+        "heaven-s-door",
         "hierophant-green",
+        "highway-star",
+        "horus",
+        "judgement",
+        "justice",
         "killer-queen",
         "king-crimson",
-        "sheer-heart-attack"
+        "kiss",
+        "limp-bizkit",
+        "love-deluxe",
+        "magician-s-red",
+        "manhattan-transfer",
+        "metallica",
+        "notorious-b-i-g",
+        "osiris",
+        "planet-waves",
+        "red-hot-chili-pepper",
+        "sethan",
+        "sheer-heart-attack",
+        "soft-machine",
+        "stray-cat",
+        "sun",
+        "survivor",
+        "tenore-sax",
+        "the-grateful-dead",
+        "tohth",
+        "under-world",
+        "white-album",
+        "yo-yo-ma"
       ],
       "mythic": [
+        "black-sabbath",
+        "boy-ii-man",
+        "chariot-requiem",
+        "cinderella",
+        "cream",
         "cream-starter",
+        "death-thirteen",
+        "dragon-s-dream",
+        "emperor",
+        "enigma",
+        "foo-fighters",
+        "goo-goo-dolls",
+        "green-green-grass-of-home",
+        "harvest",
         "hey-ya",
+        "high-priestess",
+        "highway-to-hell",
+        "jail-house-lock",
+        "jumpin-jack-flash",
+        "khnum",
+        "kraft-work",
+        "little-feet",
+        "lovers",
+        "man-in-the-mirror",
+        "marilyn-manson",
+        "mr-president",
+        "oasis",
         "oh-lonesome-me",
+        "pearl-jam",
+        "ratt",
+        "rolling-stones",
         "scan",
         "scary-monsters",
         "silver-chariot",
+        "sky-high",
+        "spice-girl",
+        "strength",
         "super-fly",
+        "surface",
+        "talking-head",
+        "the-fool",
+        "the-lock",
         "tomb-of-the-boom-1",
         "tomb-of-the-boom-2",
         "tomb-of-the-boom-3",
+        "tower-of-gray",
         "tusk-act1",
-        "wired"
+        "wheel-of-fortune",
+        "wired",
+        "yellow-temperance"
       ],
       "legendary": [
         "moody-blues"
@@ -774,12 +881,16 @@
         "lust",
         "roy-mustang",
         "solf-j-kimblee",
-        "wrath"
+        "wrath",
+        "fullmetal-alchemist-isaac-mcdougal",
+        "fullmetal-alchemist-tim-marcoh"
       ],
       "mythic": [
         "pride",
         "shou-tucker",
-        "sloth"
+        "sloth",
+        "fullmetal-alchemist-basque-grand",
+        "fullmetal-alchemist-giolio-comanche"
       ],
       "legendary": [
         "gluttony"
@@ -2123,6 +2234,7 @@
         "so-im-a-spider-so-what"
       ],
       "rare": [
+        "lord-of-mysteries",
         "the-beginning-after-the-end",
         "the-eminence-in-shadow",
         "the-most-heretical-last-boss-queen",

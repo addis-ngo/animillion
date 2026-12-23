@@ -22,6 +22,7 @@
         "prince-of-tennis",
         "sk8-the-infinity",
         "slam-dunk",
+        "the-first-slam-dunk",
         "umamusume-pretty-derby",
         "yuri-on-ice"
       ],
@@ -29,7 +30,9 @@
         "aoashi",
         "bamboo-blade",
         "chihayafuru",
+        "cinderella-nine",
         "cross-game",
+        "days",
         "free",
         "hanebado",
         "harukana-receive",
@@ -58,10 +61,14 @@
         "blue-giant",
         "girls-band-cry",
         "nana",
+        "oshi-no-ko",
+        "pripara",
         "show-by-rock",
         "sound-euphonium",
         "tari-tari",
-        "white-album-2"
+        "white-album-2",
+        "zombie-land-saga",
+        "zombie-land-saga-revenge"
       ],
       "mythic": [
         "carole-tuesday",
@@ -70,6 +77,7 @@
         "kids-on-the-slope",
         "macross-frontier",
         "nodame-cantabile",
+        "pretty-rhythm",
         "rock-is-a-lady-s-modesty",
         "senki-zesshou-symphogear",
         "those-snow-white-notes"
@@ -132,16 +140,26 @@
         "konosuba"
       ],
       "rare": [
+        "a-wild-last-boss-appeared",
+        "am-i-actually-the-strongest",
         "arifureta-from-commonplace-to-world-s-strongest",
         "grimgar-of-fantasy-and-ash",
+        "lord-of-mysteries",
         "mushoku-tensei-jobless-reincarnation",
         "no-game-no-life",
+        "no-longer-allowed-in-another-world",
         "overlord",
+        "reborn-as-a-vending-machine-i-now-wander-the-dungeon",
+        "the-beginning-after-the-end",
         "the-devil-is-a-part-timer",
-        "the-familiar-of-zero"
+        "the-familiar-of-zero",
+        "the-red-ranger-becomes-an-adventurer-in-another-world",
+        "villainess-level-99",
+        "wise-man-s-grandchild"
       ],
       "mythic": [
         "cautious-hero",
+        "chillin-in-another-world-with-level-2-super-cheat-powers",
         "gate",
         "log-horizon",
         "outbreak-company",
@@ -150,6 +168,7 @@
         "saga-of-tanya-the-evil",
         "so-im-a-spider-so-what",
         "suicide-squad-isekai",
+        "the-eminence-in-shadow",
         "the-rising-of-the-shield-hero",
         "the-vision-of-escaflowne",
         "trapped-in-a-dating-sim",
@@ -176,10 +195,15 @@
       "rare": [
         "86-eighty-six",
         "aldnoah-zero",
+        "aquarion-evol",
+        "buddy-complex",
         "eureka-seven",
+        "fafner-in-the-azure",
         "gunbuster",
         "gurren-lagann",
+        "knights-of-sidonia",
         "mobile-suit-gundam-wing",
+        "sakura-wars",
         "the-big-o",
         "zoids-chaotic-century"
       ],
@@ -189,6 +213,7 @@
         "bokurano",
         "cross-ange",
         "full-metal-panic",
+        "gargantia-on-the-verdurous-planet",
         "genesis-of-aquarion",
         "gravion",
         "mobile-suit-gundam-seed",
@@ -216,6 +241,10 @@
       ],
       "rare": [
         "7th-time-loop",
+        "charlotte",
+        "dragon-ball",
+        "haruhi-suzumiya",
+        "nobunaga-concerto",
         "orange",
         "re-zero-starting-life-in-another-world",
         "steins-gate-0",
@@ -259,9 +288,14 @@
         "a-sign-of-affection",
         "bloom-into-you",
         "blue-box",
+        "blue-spring-ride",
+        "citrus",
+        "girlfriend-girlfriend",
+        "kamisama-kiss",
         "my-dress-up-darling",
         "my-happy-marriage",
         "rent-a-girlfriend",
+        "the-angel-next-door-spoils-me-rotten",
         "the-dangers-in-my-heart",
         "the-quintessential-quintuplets",
         "tonikawa-over-the-moon-for-you",
@@ -274,9 +308,14 @@
         "alya-sometimes-hides-her-feelings-in-russian",
         "boarding-school-juliet",
         "clannad",
+        "golden-time",
+        "maid-sama",
         "more-than-a-married-couple-but-not-lovers",
+        "my-little-monster",
         "my-love-story",
+        "pseudo-harem",
         "sasaki-and-miyano",
+        "tamako-love-story",
         "the-fragrant-flower-blooms-with-dignity",
         "tsuki-ga-kirei",
         "tsuredure-children",
@@ -373,7 +412,9 @@
         "ben-to",
         "silver-spoon",
         "sweetness-and-lightning",
-        "toriko"
+        "the-cafe-terrace-and-its-goddesses",
+        "toriko",
+        "wagnaria"
       ],
       "mythic": [
         "bartender",
@@ -403,7 +444,9 @@
       ],
       "rare": [
         "ace-attorney",
+        "b-the-beginning",
         "beautiful-bones-sakurakos-investigation",
+        "erased",
         "moriarty-the-patriot",
         "pluto",
         "psycho-pass",
@@ -418,6 +461,8 @@
         "cuticle-detective-inaba",
         "ghost-hunt",
         "gosick",
+        "link-click",
+        "monster",
         "shoshimin-how-to-become-ordinary",
         "spiral-the-bonds-of-reasoning",
         "the-kindaichi-case-files",
@@ -447,13 +492,16 @@
         "dragon-ball-gt",
         "dragon-ball-super",
         "edens-zero",
+        "gargantia-on-the-verdurous-planet",
         "gintama",
+        "gurren-lagann",
         "knights-of-sidonia",
         "outlaw-star",
         "pokemon",
         "space-dandy",
         "space-patrol-luluco",
-        "trigun"
+        "trigun",
+        "valvrave-the-liberator"
       ],
       "mythic": [
         "banner-of-the-stars",
@@ -464,6 +512,7 @@
         "gunbuster",
         "legend-of-the-galactic-heroes",
         "macross-frontier",
+        "planet-with",
         "space-battleship-yamato",
         "space-brothers",
         "stellvia",
@@ -497,6 +546,7 @@
         "tokyo-mew-mew"
       ],
       "mythic": [
+        "little-witch-academia",
         "magical-girl-raising-project",
         "princess-tutu",
         "puella-magi-madoka-magica-rebellion",
@@ -559,9 +609,11 @@
       "rare": [
         "blade-of-the-immortal",
         "golden-kamuy",
+        "nobunaga-concerto",
         "rurouni-kenshin",
         "samurai-deeper-kyo",
         "sword-of-the-stranger",
+        "the-ambition-of-oda-nobuna",
         "yaiba-samurai-legend"
       ],
       "mythic": [
@@ -632,17 +684,23 @@
         "asobi-asobase",
         "blue-box",
         "blue-period",
+        "cinderella-nine",
+        "days",
         "hyouka",
+        "kuroko-s-basketball",
         "love-chunibyo-other-delusions",
         "ouran-high-school-host-club",
         "sket-dance",
         "sound-euphonium"
       ],
       "mythic": [
+        "ace-of-diamond",
         "asteroid-in-love",
         "bamboo-blade",
         "chihayafuru",
         "diary-of-our-days-at-the-breakwater",
+        "eyeshield-21",
+        "hanebado",
         "haruhi-suzumiya",
         "hidamari-sketch",
         "keep-your-hands-off-eizouken",
@@ -697,6 +755,7 @@
         "aggretsuko",
         "dorohedoro",
         "inuyasha",
+        "miss-kobayashi-s-dragon-maid",
         "overlord",
         "to-your-eternity"
       ],
@@ -736,6 +795,7 @@
       "mythic": [
         "genshiken",
         "otaku-no-video",
+        "re-creators",
         "the-comic-artist-and-his-assistants"
       ],
       "legendary": [

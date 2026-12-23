@@ -313829,6 +313829,11 @@
           "rarity": "rare"
         },
         {
+          "name": "The First Slam Dunk",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Umamusume: Pretty Derby",
           "aliases": [
             "Uma Musume"
@@ -313858,7 +313863,17 @@
           "rarity": "mythic"
         },
         {
+          "name": "Cinderella Nine",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Cross Game",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Days (Anime)",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -313941,6 +313956,16 @@
           "rarity": "rare"
         },
         {
+          "name": "Oshi no Ko",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "PriPara (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Show by Rock!!",
           "aliases": [],
           "rarity": "rare"
@@ -313959,6 +313984,16 @@
         },
         {
           "name": "White Album 2",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Zombie Land Saga",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Zombie Land Saga Revenge",
           "aliases": [],
           "rarity": "rare"
         },
@@ -313991,6 +314026,11 @@
         },
         {
           "name": "Nodame Cantabile",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pretty Rhythm",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -314216,6 +314256,16 @@
           "rarity": "uncommon"
         },
         {
+          "name": "A Wild Last Boss Appeared!",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Am I Actually the Strongest?",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Arifureta: From Commonplace to World's Strongest",
           "aliases": [
             "Arifureta",
@@ -314227,6 +314277,13 @@
           "name": "Grimgar of Fantasy and Ash",
           "aliases": [
             "Hai to Gensou no Grimgar"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Lord of Mysteries",
+          "aliases": [
+            "Guimi Zhi Zhu"
           ],
           "rarity": "rare"
         },
@@ -314243,7 +314300,22 @@
           "rarity": "rare"
         },
         {
+          "name": "No Longer Allowed in Another World",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Overlord (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Beginning After the End",
           "aliases": [],
           "rarity": "rare"
         },
@@ -314262,10 +314334,32 @@
           "rarity": "rare"
         },
         {
+          "name": "The Red Ranger Becomes an Adventurer in Another World",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Villainess Level 99",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Wise Man's Grandchild",
+          "aliases": [
+            "Kenja no Mago"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Cautious Hero",
           "aliases": [
             "Shinchou Yuusha"
           ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chillin' in Another World with Level 2 Super Cheat Powers",
+          "aliases": [],
           "rarity": "mythic"
         },
         {
@@ -314312,6 +314406,13 @@
         {
           "name": "Suicide Squad Isekai",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Eminence in Shadow",
+          "aliases": [
+            "Kage no Jitsuryokusha ni Naritakute!"
+          ],
           "rarity": "mythic"
         },
         {
@@ -314396,8 +314497,25 @@
           "rarity": "rare"
         },
         {
+          "name": "Aquarion Evol",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Buddy Complex",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Eureka Seven",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Fafner in the Azure",
+          "aliases": [
+            "Soukyuu no Fafner"
+          ],
           "rarity": "rare"
         },
         {
@@ -314415,10 +314533,20 @@
           "rarity": "rare"
         },
         {
+          "name": "Knights of Sidonia",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Mobile Suit Gundam Wing",
           "aliases": [
             "Gundam Wing"
           ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Sakura Wars",
+          "aliases": [],
           "rarity": "rare"
         },
         {
@@ -314456,6 +314584,13 @@
         {
           "name": "Full Metal Panic!",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gargantia on the Verdurous Planet",
+          "aliases": [
+            "Suisei no Gargantia"
+          ],
           "rarity": "mythic"
         },
         {
@@ -314532,6 +314667,29 @@
         },
         {
           "name": "7th Time Loop",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Charlotte (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dragon Ball",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Haruhi Suzumiya",
+          "aliases": [
+            "Suzumiya Haruhi no Yuuutsu",
+            "The Melancholy of Haruhi Suzumiya"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Nobunaga Concerto",
           "aliases": [],
           "rarity": "rare"
         },
@@ -314701,6 +314859,32 @@
           "rarity": "rare"
         },
         {
+          "name": "Blue Spring Ride",
+          "aliases": [
+            "Ao Haru Ride"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Citrus (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Girlfriend, Girlfriend",
+          "aliases": [
+            "Kanojo mo Kanojo"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kamisama Kiss",
+          "aliases": [
+            "Kamisama Hajimemashita"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "My Dress-Up Darling",
           "aliases": [
             "Sono Bisque Doll wa Koi wo Suru"
@@ -314718,6 +314902,13 @@
           "name": "Rent-a-Girlfriend (Anime)",
           "aliases": [
             "Kanojo, Okarishimasu"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Angel Next Door Spoils Me Rotten",
+          "aliases": [
+            "Otonari no Tenshi-sama"
           ],
           "rarity": "rare"
         },
@@ -314792,9 +314983,28 @@
           "rarity": "mythic"
         },
         {
+          "name": "Golden Time",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maid Sama!",
+          "aliases": [
+            "Kaichou wa Maid-sama!"
+          ],
+          "rarity": "mythic"
+        },
+        {
           "name": "More Than a Married Couple, but Not Lovers",
           "aliases": [
             "Fuufu Ijou, Koibito Miman"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "My Little Monster",
+          "aliases": [
+            "Tonari no Kaibutsu-kun"
           ],
           "rarity": "mythic"
         },
@@ -314806,10 +315016,22 @@
           "rarity": "mythic"
         },
         {
+          "name": "Pseudo Harem",
+          "aliases": [
+            "Giji Harem"
+          ],
+          "rarity": "mythic"
+        },
+        {
           "name": "Sasaki and Miyano",
           "aliases": [
             "Sasaki to Miyano"
           ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tamako Love Story",
+          "aliases": [],
           "rarity": "mythic"
         },
         {
@@ -315107,8 +315329,20 @@
           "rarity": "rare"
         },
         {
+          "name": "The Café Terrace and Its Goddesses",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Toriko (Anime)",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Wagnaria!! (Anime)",
+          "aliases": [
+            "Working!!"
+          ],
           "rarity": "rare"
         },
         {
@@ -315186,8 +315420,20 @@
           "rarity": "rare"
         },
         {
+          "name": "B: The Beginning",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Beautiful Bones Sakurako’s Investigation",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Erased (Anime)",
+          "aliases": [
+            "Boku dake ga Inai Machi"
+          ],
           "rarity": "rare"
         },
         {
@@ -315253,6 +315499,18 @@
         },
         {
           "name": "Gosick (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Link Click",
+          "aliases": [
+            "Shiguang Dailiren"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Monster (Anime)",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -315340,8 +315598,22 @@
           "rarity": "rare"
         },
         {
+          "name": "Gargantia on the Verdurous Planet",
+          "aliases": [
+            "Suisei no Gargantia"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Gintama",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Gurren Lagann",
+          "aliases": [
+            "Tengen Toppa Gurren Lagann"
+          ],
           "rarity": "rare"
         },
         {
@@ -315373,6 +315645,11 @@
         },
         {
           "name": "Trigun (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Valvrave the Liberator",
           "aliases": [],
           "rarity": "rare"
         },
@@ -315428,6 +315705,11 @@
         },
         {
           "name": "Macross Frontier",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Planet With",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -315535,6 +315817,11 @@
           "name": "Tokyo Mew Mew",
           "aliases": [],
           "rarity": "rare"
+        },
+        {
+          "name": "Little Witch Academia",
+          "aliases": [],
+          "rarity": "mythic"
         },
         {
           "name": "Magical Girl Raising Project",
@@ -315719,6 +316006,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Nobunaga Concerto",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Rurouni Kenshin",
           "aliases": [
             "Samurai X"
@@ -315735,6 +316027,11 @@
           "aliases": [
             "Stranja: Mukou Hadan"
           ],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Ambition of Oda Nobuna",
+          "aliases": [],
           "rarity": "rare"
         },
         {
@@ -315944,8 +316241,25 @@
           "rarity": "rare"
         },
         {
+          "name": "Cinderella Nine",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Days (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Hyouka (Anime)",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kuroko's Basketball",
+          "aliases": [
+            "Kuroko no Basket"
+          ],
           "rarity": "rare"
         },
         {
@@ -315975,6 +316289,14 @@
           "rarity": "rare"
         },
         {
+          "name": "Ace of Diamond",
+          "aliases": [
+            "Ace of the Diamond",
+            "Diamond no Ace"
+          ],
+          "rarity": "mythic"
+        },
+        {
           "name": "Asteroid in Love",
           "aliases": [
             "Koisuru Asteroid"
@@ -315993,6 +316315,16 @@
         },
         {
           "name": "Diary of Our Days at the Breakwater",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Eyeshield 21",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hanebado! (Anime)",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -316144,6 +316476,13 @@
           "rarity": "rare"
         },
         {
+          "name": "Miss Kobayashi's Dragon Maid",
+          "aliases": [
+            "Kobayashi-san Chi no Maid Dragon"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Overlord (Anime)",
           "aliases": [],
           "rarity": "rare"
@@ -316253,6 +316592,11 @@
         },
         {
           "name": "Otaku no Video",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Re:Creators (Anime)",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -316662,6 +317006,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Sogyo no Kotowari",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Kinpika (Bleach)",
           "aliases": [],
           "rarity": "mythic"
@@ -316746,6 +317095,16 @@
             "Hihio Zabimaru",
             "Soo Zabimaru"
           ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haguro Tonbo",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kubikiri Orochi",
+          "aliases": [],
           "rarity": "mythic"
         },
         {
@@ -317353,6 +317712,16 @@
           "rarity": "rare"
         },
         {
+          "name": "Gunhead",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Thirteen",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Kamui Woods",
           "aliases": [],
           "rarity": "mythic"
@@ -317371,6 +317740,26 @@
         },
         {
           "name": "Present Mic",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Crust",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ectoplasm",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Snipe",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wash",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -318031,6 +318420,21 @@
           "rarity": "common"
         },
         {
+          "name": "Sticky Fingers",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Stone Free",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "The Hand",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
           "name": "The World",
           "aliases": [
             "Za Warudo"
@@ -318038,10 +318442,25 @@
           "rarity": "common"
         },
         {
+          "name": "Aerosmith",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "C-Moon",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
           "name": "Crazy Diamond",
           "aliases": [
             "Shining Diamond"
           ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Echoes",
+          "aliases": [],
           "rarity": "uncommon"
         },
         {
@@ -318052,7 +318471,174 @@
           "rarity": "uncommon"
         },
         {
+          "name": "Gold Experience Requiem",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Hermit Purple",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Made in Heaven",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Purple Haze",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Sex Pistols",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Weather Report",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Whitesnake",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Achtung Baby",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Anubis",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Aqua Necklace",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Atom Heart Father",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Atum",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Baby Face",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bad Company",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bastet",
+          "aliases": [
+            "Bast"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Beach Boy",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bohemian Rhapsody",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Burning Down the House",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Cheap Trick",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Clash",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dark Blue Moon",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Diver Down",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ebony Devil",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Empress",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Epitaph",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Geb",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Green Day",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hanged Man",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Heaven's Door",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Hierophant Green",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Highway Star",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Horus",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Judgement",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Justice",
           "aliases": [],
           "rarity": "rare"
         },
@@ -318071,12 +318657,188 @@
           "rarity": "rare"
         },
         {
+          "name": "Kiss",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Limp Bizkit",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Love Deluxe",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Magician's Red",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Manhattan Transfer",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Metallica",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Notorious B.I.G",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Osiris",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Planet Waves",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Red Hot Chili Pepper",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Sethan",
+          "aliases": [
+            "Set"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Sheer Heart Attack",
           "aliases": [],
           "rarity": "rare"
         },
         {
+          "name": "Soft Machine",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Stray Cat",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Sun",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Survivor",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Tenore Sax",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Grateful Dead",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Tohth",
+          "aliases": [
+            "Thoth"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Under World",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "White Album",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Yo-Yo Ma",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Sabbath",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Boy II Man",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chariot Requiem",
+          "aliases": [
+            "Silver Chariot Requiem"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cinderella",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cream",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Cream Starter",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Death Thirteen",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon's Dream",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Emperor",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Enigma",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Foo Fighters",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Goo Goo Dolls",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Green, Green Grass of Home",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Harvest",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -318086,7 +318848,84 @@
           "rarity": "mythic"
         },
         {
+          "name": "High Priestess",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Highway to Hell",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jail House Lock",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jumpin' Jack Flash",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Khnum",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kraft Work",
+          "aliases": [
+            "Kraftwerk"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Little Feet",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lovers",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Man in the Mirror",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Marilyn Manson",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mr. President",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Oasis",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Oh! Lonesome Me",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pearl Jam",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ratt",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rolling Stones",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -318106,7 +318945,42 @@
           "rarity": "mythic"
         },
         {
+          "name": "Sky High",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Spice Girl",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Strength",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Super Fly",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Surface",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Talking Head",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Fool",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Lock",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -318126,12 +319000,27 @@
           "rarity": "mythic"
         },
         {
+          "name": "Tower of Gray",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Tusk ACT1",
           "aliases": [],
           "rarity": "mythic"
         },
         {
+          "name": "Wheel of Fortune",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Wired",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Yellow Temperance",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -319122,6 +320011,16 @@
           "rarity": "rare"
         },
         {
+          "name": "Isaac McDougal",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Tim Marcoh",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Pride",
           "aliases": [
             "Selim Bradley"
@@ -319139,6 +320038,16 @@
         },
         {
           "name": "Sloth",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Basque Grand",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Giolio Comanche",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -324013,6 +324922,13 @@
           "name": "So I’m a Spider So What?",
           "aliases": [],
           "rarity": "uncommon"
+        },
+        {
+          "name": "Lord of Mysteries",
+          "aliases": [
+            "Guimi Zhi Zhu"
+          ],
+          "rarity": "rare"
         },
         {
           "name": "The Beginning After the End",
