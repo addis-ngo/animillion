@@ -49,6 +49,10 @@
     "name": "Bohemian Rhapsody",
     "aliases": []
   },
+  "boku-no-rhythm-wo-kiitekure": {
+    "name": "Boku no Rhythm wo Kiitekure",
+    "aliases": []
+  },
   "boy-ii-man": {
     "name": "Boy II Man",
     "aliases": []
@@ -79,6 +83,10 @@
     "name": "Clash",
     "aliases": []
   },
+  "crazy-diamond": {
+    "name": "Crazy Diamond",
+    "aliases": []
+  },
   "cream": {
     "name": "Cream",
     "aliases": []
@@ -93,7 +101,9 @@
   },
   "death-thirteen": {
     "name": "Death Thirteen",
-    "aliases": []
+    "aliases": [
+      "Death 13"
+    ]
   },
   "diver-down": {
     "name": "Diver Down",
@@ -101,6 +111,10 @@
   },
   "dragon-s-dream": {
     "name": "Dragon's Dream",
+    "aliases": []
+  },
+  "earth-wind-and-fire": {
+    "name": "Earth, Wind and Fire",
     "aliases": []
   },
   "ebony-devil": {
@@ -133,6 +147,10 @@
   },
   "geb": {
     "name": "Geb",
+    "aliases": []
+  },
+  "gold-experience": {
+    "name": "Gold Experience",
     "aliases": []
   },
   "gold-experience-requiem": {
@@ -171,6 +189,10 @@
     "name": "Hey Ya!",
     "aliases": []
   },
+  "hierophant-green": {
+    "name": "Hierophant Green",
+    "aliases": []
+  },
   "high-priestess": {
     "name": "High Priestess",
     "aliases": []
@@ -185,6 +207,10 @@
   },
   "horus": {
     "name": "Horus",
+    "aliases": []
+  },
+  "in-a-silent-way": {
+    "name": "In a Silent Way",
     "aliases": []
   },
   "jail-house-lock": {
@@ -205,6 +231,14 @@
   },
   "khnum": {
     "name": "Khnum",
+    "aliases": []
+  },
+  "killer-queen": {
+    "name": "Killer Queen",
+    "aliases": []
+  },
+  "king-crimson": {
+    "name": "King Crimson",
     "aliases": []
   },
   "kiss": {
@@ -245,6 +279,10 @@
     "name": "Man in the Mirror",
     "aliases": []
   },
+  "mandom": {
+    "name": "Mandom",
+    "aliases": []
+  },
   "manhattan-transfer": {
     "name": "Manhattan Transfer",
     "aliases": []
@@ -255,6 +293,10 @@
   },
   "metallica": {
     "name": "Metallica",
+    "aliases": []
+  },
+  "moody-blues": {
+    "name": "Moody Blues",
     "aliases": []
   },
   "mr-president": {
@@ -323,6 +365,10 @@
     "name": "Sheer Heart Attack",
     "aliases": []
   },
+  "silver-chariot": {
+    "name": "Silver Chariot",
+    "aliases": []
+  },
   "sky-high": {
     "name": "Sky High",
     "aliases": []
@@ -333,6 +379,10 @@
   },
   "spice-girl": {
     "name": "Spice Girl",
+    "aliases": []
+  },
+  "star-platinum": {
+    "name": "Star Platinum",
     "aliases": []
   },
   "sticky-fingers": {
@@ -353,6 +403,12 @@
   },
   "sun": {
     "name": "Sun",
+    "aliases": [
+      "The Sun"
+    ]
+  },
+  "super-fly": {
+    "name": "Super Fly",
     "aliases": []
   },
   "surface": {
@@ -385,6 +441,10 @@
   },
   "the-lock": {
     "name": "The Lock",
+    "aliases": []
+  },
+  "the-world": {
+    "name": "The World",
     "aliases": []
   },
   "tohth": {
