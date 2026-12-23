@@ -102,12 +102,8 @@
         "katen-kyokotsu"
       ],
       "rare": [
-        "benihime",
-        "kyoka-suigetsu",
-        "minazuki",
-        "nozarashi",
-        "ryujin-jakka",
         "ashisogi-jizo",
+        "benihime",
         "engetsu",
         "fuji-kujaku",
         "gegetsuburi",
@@ -117,23 +113,27 @@
         "hozukimaru",
         "ichimonji",
         "itegumo",
-        "kazeshini"
+        "kazeshini",
+        "kyoka-suigetsu",
+        "minazuki",
+        "nozarashi",
+        "ryujin-jakka"
       ],
       "mythic": [
-        "shinso",
-        "sode-no-shirayuki",
-        "tobiume",
-        "zabimaru",
         "kinpika",
         "kinshara",
         "nejibana",
         "sakanade",
         "sayafushi",
+        "shinso",
+        "sode-no-shirayuki",
         "suzumebachi",
         "suzumushi",
         "tachikaze",
         "tengumaru",
-        "tenken"
+        "tenken",
+        "tobiume",
+        "zabimaru"
       ],
       "legendary": [
         "wabisuke"
@@ -210,22 +210,22 @@
       ],
       "uncommon": [
         "hanta-sero",
-        "yuga-aoyama",
-        "toru-hagakure"
+        "toru-hagakure",
+        "yuga-aoyama"
       ],
       "rare": [
-        "minoru-mineta",
-        "mashirao-ojiro",
         "denki-kaminari",
         "eijiro-kirishima",
         "kyoka-jiro",
+        "mashirao-ojiro",
         "mina-ashido",
+        "minoru-mineta",
         "momo-yaoyorozu"
       ],
       "mythic": [
-        "ochaco-uraraka",
         "koji-koda",
         "mezo-shoji",
+        "ochaco-uraraka",
         "rikido-sato",
         "shoto-todoroki",
         "tenya-iida",
@@ -350,8 +350,8 @@
     "prompt": "Name an Akatsuki member from Naruto Shippuden including former members.",
     "answers": {
       "common": [
-        "pain",
-        "obito-uchiha"
+        "obito-uchiha",
+        "pain"
       ],
       "uncommon": [
         "deidara",
@@ -437,24 +437,24 @@
     "prompt": "Name a current or former Hashira in Demon Slayer.",
     "answers": {
       "common": [
-        "mitsuri-kanroji",
-        "giyu-tomioka"
+        "giyu-tomioka",
+        "mitsuri-kanroji"
       ],
       "uncommon": [
         "kyojuro-rengoku",
         "shinobu-kocho"
       ],
       "rare": [
-        "obanai-iguro",
         "gyomei-himejima",
-        "sakonji-urokodaki",
-        "muichiro-tokito"
+        "muichiro-tokito",
+        "obanai-iguro",
+        "sakonji-urokodaki"
       ],
       "mythic": [
-        "tengen-uzui",
         "jigoro-kuwajima",
         "sanemi-shinazugawa",
-        "shinjuro-rengoku"
+        "shinjuro-rengoku",
+        "tengen-uzui"
       ],
       "legendary": [
         "kanae-kocho"
@@ -467,8 +467,8 @@
     "prompt": "Name a member of the Phantom Troupe in Hunter x Hunter including past members.",
     "answers": {
       "common": [
-        "pakunoda",
-        "hisoka-morow"
+        "hisoka-morow",
+        "pakunoda"
       ],
       "uncommon": [
         "chrollo-lucilfer",
@@ -771,10 +771,10 @@
         "envy"
       ],
       "rare": [
-        "wrath",
         "lust",
+        "roy-mustang",
         "solf-j-kimblee",
-        "roy-mustang"
+        "wrath"
       ],
       "mythic": [
         "pride",
@@ -792,8 +792,8 @@
     "prompt": "Name a character whose primary weapon is a sword.",
     "answers": {
       "common": [
-        "roronoa-zoro",
-        "one-piece-dracule-mihawk"
+        "one-piece-dracule-mihawk",
+        "roronoa-zoro"
       ],
       "uncommon": [
         "tanjiro-kamado",
@@ -802,20 +802,78 @@
       "rare": [
         "asta",
         "asuna",
+        "berserk-casca",
+        "berserk-griffith",
+        "berserk-guts",
+        "brook",
         "byakuya-kuchiki",
+        "claymore-clare",
+        "claymore-miria",
+        "claymore-teresa",
+        "demon-slayer-kokushibou",
+        "demon-slayer-yoriichi-tsugikuni",
+        "dororo-hyakkimaru",
         "erza-scarlet",
+        "fairy-tail-kagura-mikazuchi",
+        "fairy-tail-panther-lily",
         "fate-zero-saber",
+        "fire-force-arthur-boyle",
+        "gin-ichimaru",
         "gintama-gintoki-sakata",
         "giyu-tomioka",
+        "goblin-slayer",
         "ichigo-kurosaki",
+        "ikkaku-madarame",
         "inosuke-hashibira",
+        "isshin-kurosaki",
+        "jushiro-ukitake",
+        "kanao-tsuyuri",
         "kenpachi-zaraki",
         "kirito",
+        "kisame-hoshigaki",
+        "kisuke-urahara",
+        "klein",
         "kyojuro-rengoku",
         "levi-ackerman",
+        "maki-zenin",
+        "mayuri-kurotsuchi",
         "mikasa-ackerman",
+        "mitsuri-kanroji",
+        "muichiro-tokito",
+        "naruto-chojuro",
+        "naruto-killer-bee",
+        "naruto-mifune",
+        "naruto-suigetsu-hozuki",
+        "naruto-zabuza-momochi",
+        "obanai-iguro",
+        "one-piece-cavendish",
+        "one-piece-denjiro",
+        "one-piece-kaku",
+        "one-piece-kinemon",
+        "one-piece-kozuki-oden",
+        "one-piece-ryuma",
+        "one-piece-shiryu",
+        "one-piece-tashigi",
+        "one-piece-vista",
+        "rangiku-matsumoto",
+        "renji-abarai",
+        "retsu-unohana",
         "rukia-kuchiki",
-        "yami-sukehiro"
+        "rurouni-kenshin-hajime-saito",
+        "rurouni-kenshin-kenshin-himura",
+        "sajin-komamura",
+        "sanemi-shinazugawa",
+        "shinobu-kocho",
+        "shunsui-kyoraku",
+        "sosuke-aizen",
+        "sword-art-online-alice-zuberg",
+        "sword-art-online-eugeo",
+        "tengen-uzui",
+        "toshiro-hitsugaya",
+        "trafalgar-law",
+        "yami-sukehiro",
+        "yumichika-ayasegawa",
+        "yuta-okkotsu"
       ],
       "mythic": [
         "gintama-kotaro-katsura",
@@ -833,21 +891,57 @@
     "prompt": "Name a character whose primary weapon is a gun.",
     "answers": {
       "common": [
-        "spike-spiegel",
-        "faye-valentine"
+        "faye-valentine",
+        "spike-spiegel"
       ],
       "uncommon": [
-        "riza-hawkeye",
-        "jet-black"
+        "jet-black",
+        "riza-hawkeye"
       ],
       "rare": [
         "one-piece-van-augur",
         "one-piece-yasopp"
       ],
       "mythic": [
+        "akame-ga-kill-mine",
+        "attack-on-titan-gabi-braun",
+        "attack-on-titan-kenny-ackerman",
+        "black-cat-train-heartnet",
+        "black-lagoon-revy",
+        "black-lagoon-roberta",
+        "blue-exorcist-yukio-okumura",
+        "cyberpunk-edgerunners-maine",
+        "cyberpunk-edgerunners-rebecca",
+        "danganronpa-mukuro-ikusaba",
+        "death-the-kid",
         "fate-zero-kiritsugu-emiya",
+        "fate-zero-maiya-hisau",
+        "genya-shinazugawa",
+        "ghost-in-the-shell-batou",
+        "ghost-in-the-shell-motoko-kusanagi",
+        "gunslinger-girl-claes",
+        "gunslinger-girl-henrietta",
+        "gunslinger-girl-rico",
+        "gunslinger-girl-triela",
+        "gurren-lagann-yoko-littner",
+        "hellsing-alucard",
+        "hellsing-seras-victoria",
+        "jojo-guido-mista",
+        "jojo-hol-horse",
+        "lycoris-recoil-chisato-nishikigi",
+        "lycoris-recoil-takina-inoue",
+        "madoka-magica-homura-akemi",
+        "my-hero-academia-lady-nagant",
         "one-piece-benn-beckman",
-        "one-piece-capone-bege"
+        "one-piece-capone-bege",
+        "psycho-pass-akane-tsunemori",
+        "psycho-pass-nobuchika-ginoza",
+        "psycho-pass-shinya-kogami",
+        "sinon",
+        "sword-art-online-behemoth",
+        "sword-art-online-dyne",
+        "trigun-nicholas-d-wolfwood",
+        "trigun-vash-the-stampede"
       ],
       "legendary": [
         "one-piece-izou"
@@ -860,12 +954,12 @@
     "prompt": "Name a character who teaches or mentors other characters.",
     "answers": {
       "common": [
-        "kakashi-hatake",
-        "jiraiya"
+        "jiraiya",
+        "kakashi-hatake"
       ],
       "uncommon": [
-        "tsunade",
-        "all-might"
+        "all-might",
+        "tsunade"
       ],
       "rare": [
         "genkai",
@@ -876,9 +970,34 @@
         "satoru-gojo"
       ],
       "mythic": [
+        "biscuit-krueger",
+        "fairy-tail-gildarts-clive",
+        "fairy-tail-makarov-dreyar",
+        "fullmetal-alchemist-izumi-curtis",
+        "gran-torino",
+        "haikyu-ittetsu-takeda",
+        "haikyu-keishin-ukai",
+        "haikyu-koushi-sugawara",
+        "jujutsu-kaisen-masamichi-yaga",
+        "kento-nanami",
         "kisuke-urahara",
         "master-roshi",
-        "roy-mustang"
+        "minato-namikaze",
+        "my-hero-academia-nezu",
+        "naruto-asuma-sarutobi",
+        "naruto-hiruzen-sarutobi",
+        "naruto-might-guy",
+        "naruto-yamato",
+        "one-piece-dracule-mihawk",
+        "orochimaru",
+        "present-mic",
+        "roy-mustang",
+        "sakonji-urokodaki",
+        "sanemi-shinazugawa",
+        "shunsui-kyoraku",
+        "tengen-uzui",
+        "utahime-iori",
+        "wing"
       ],
       "legendary": [
         "dragon-ball-whis"
@@ -891,8 +1010,8 @@
     "prompt": "Name a shonen anime.",
     "answers": {
       "common": [
-        "one-piece",
-        "naruto"
+        "naruto",
+        "one-piece"
       ],
       "uncommon": [
         "bleach",
@@ -921,9 +1040,21 @@
         "the-promised-neverland"
       ],
       "mythic": [
+        "blue-exorcist",
+        "d-gray-man",
+        "dan-da-dan",
         "food-wars-shokugeki-no-soma",
+        "kaiju-no-8",
+        "noragami",
+        "sakamoto-days",
+        "shaman-king",
         "slam-dunk",
-        "spy-x-family"
+        "spy-x-family",
+        "twin-star-exorcists",
+        "wind-breaker",
+        "world-trigger",
+        "yu-gi-oh",
+        "yu-gi-oh-5d-s"
       ],
       "legendary": [
         "boruto-naruto-next-generations"
@@ -940,18 +1071,27 @@
         "dragon-ball-z"
       ],
       "uncommon": [
-        "dragon-ball-super",
-        "dragon-ball-gt"
+        "dragon-ball-gt",
+        "dragon-ball-super"
       ],
       "rare": [
+        "cross-ange",
+        "dragon-ball-daima",
+        "dragon-ball-super-beerus",
         "fairy-tail",
         "miss-kobayashi-s-dragon-maid",
-        "seven-deadly-sins"
+        "seven-deadly-sins",
+        "the-familiar-of-zero",
+        "the-vision-of-escaflowne"
       ],
       "mythic": [
+        "dragon-ball-super-broly",
+        "gate",
         "overlord",
         "rage-of-bahamut-genesis",
-        "that-time-i-got-reincarnated-as-a-slime"
+        "that-time-i-got-reincarnated-as-a-slime",
+        "the-ancient-magus-bride",
+        "the-rising-of-the-shield-hero"
       ],
       "legendary": [
         "dragon-quest-the-adventure-of-dai"
@@ -968,22 +1108,34 @@
         "naruto"
       ],
       "uncommon": [
-        "my-hero-academia",
-        "hunter-x-hunter"
+        "hunter-x-hunter",
+        "my-hero-academia"
       ],
       "rare": [
+        "bamboo-blade",
         "blue-lock",
         "food-wars-shokugeki-no-soma",
+        "free",
         "haikyu",
         "jujutsu-kaisen",
         "kuroko-s-basketball",
         "one-piece",
+        "prince-of-tennis",
+        "yu-gi-oh",
         "yu-yu-hakusho"
       ],
       "mythic": [
         "beyblade",
+        "captain-tsubasa",
+        "chihayafuru",
+        "fate-zero",
+        "one-punch-man",
+        "pokemon",
         "record-of-ragnarok",
-        "shaman-king"
+        "shaman-king",
+        "the-first-slam-dunk",
+        "umamusume-pretty-derby",
+        "yuri-on-ice"
       ],
       "legendary": [
         "black-clover"
@@ -1005,13 +1157,20 @@
       ],
       "rare": [
         "gakkou-gurashi",
+        "god-eater",
         "heavenly-delusion",
-        "seraph-of-the-end"
+        "kabaneri-of-the-iron-fortress",
+        "seraph-of-the-end",
+        "zom-100-bucket-list-of-the-dead"
       ],
       "mythic": [
+        "blue-gender",
+        "deca-dence",
         "desert-punk",
         "from-the-new-world",
-        "girls-last-tour"
+        "gargantia-on-the-verdurous-planet",
+        "girls-last-tour",
+        "high-school-of-the-dead"
       ],
       "legendary": [
         "casshern-sins"
@@ -1024,8 +1183,8 @@
     "prompt": "Name an anime where a game or virtual world drives the plot.",
     "answers": {
       "common": [
-        "sword-art-online",
-        "no-game-no-life"
+        "no-game-no-life",
+        "sword-art-online"
       ],
       "uncommon": [
         "log-horizon",
@@ -1035,12 +1194,20 @@
         "accel-world",
         "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense",
         "hack-sign",
-        "overlord"
+        "overlord",
+        "quality-assurance-in-another-world",
+        "the-king-s-avatar",
+        "yu-gi-oh-5d-s"
       ],
       "mythic": [
+        "beyblade",
         "cardfight-vanguard",
         "danball-senki",
-        "yu-gi-oh"
+        "danganronpa-the-animation",
+        "overgeared",
+        "trapped-in-a-dating-sim",
+        "yu-gi-oh",
+        "yu-gi-oh-gx"
       ],
       "legendary": [
         "hi-score-girl"
@@ -1053,21 +1220,28 @@
     "prompt": "Name an anime featuring aliens.",
     "answers": {
       "common": [
-        "dragon-ball-z",
-        "dragon-ball-super"
+        "dragon-ball-super",
+        "dragon-ball-z"
       ],
       "uncommon": [
-        "gintama",
-        "dan-da-dan"
+        "dan-da-dan",
+        "gintama"
       ],
       "rare": [
         "cat-planet-cuties",
+        "flcl",
+        "neon-genesis-evangelion",
         "one-punch-man",
         "parasyte-the-maxim",
+        "space-battleship-yamato",
         "space-dandy",
+        "to-love-ru",
         "urusei-yatsura"
       ],
       "mythic": [
+        "dragon-ball",
+        "dragon-ball-gt",
+        "gurren-lagann",
         "knights-of-sidonia",
         "tenchi-muyo",
         "terra-formars"
@@ -1083,18 +1257,22 @@
     "prompt": "Name an anime featuring witches.",
     "answers": {
       "common": [
-        "little-witch-academia",
-        "flying-witch"
+        "flying-witch",
+        "little-witch-academia"
       ],
       "uncommon": [
         "burn-the-witch",
         "witch-hunter-robin"
       ],
       "rare": [
+        "fate-stay-night",
         "kiki-s-delivery-service",
-        "puella-magi-madoka-magica"
+        "puella-magi-madoka-magica",
+        "the-witch-and-the-beast",
+        "yamada-kun-and-the-seven-witches"
       ],
       "mythic": [
+        "re-zero-starting-life-in-another-world",
         "soul-eater",
         "the-ancient-magus-bride",
         "tweeny-witches"
@@ -1114,17 +1292,24 @@
         "k-on"
       ],
       "uncommon": [
-        "girls-band-cry",
-        "beck-mongolian-chop-squad"
+        "beck-mongolian-chop-squad",
+        "girls-band-cry"
       ],
       "rare": [
+        "blue-giant",
         "carole-tuesday",
+        "d4dj-first-mix",
         "given",
-        "sound-euphonium"
+        "nana",
+        "sound-euphonium",
+        "those-snow-white-notes"
       ],
       "mythic": [
         "kids-on-the-slope",
+        "macross-frontier",
+        "nodame-cantabile",
         "show-by-rock",
+        "tari-tari",
         "white-album-2"
       ],
       "legendary": [
@@ -1142,17 +1327,22 @@
         "one-punch-man"
       ],
       "uncommon": [
-        "tiger-bunny",
-        "go-go-loser-ranger"
+        "go-go-loser-ranger",
+        "tiger-bunny"
       ],
       "rare": [
+        "gatchaman-crowds",
         "to-be-hero-x",
         "vigilante-my-hero-academia-illegals"
       ],
       "mythic": [
         "gatchaman",
         "heroman",
-        "tentai-senshi-sunred"
+        "pretty-cure",
+        "sailor-moon",
+        "saint-seiya",
+        "tentai-senshi-sunred",
+        "zetman"
       ],
       "legendary": [
         "shy"
@@ -1173,11 +1363,17 @@
         "twin-star-exorcists"
       ],
       "rare": [
+        "beyond-the-boundary",
+        "inuyasha",
+        "jujutsu-kaisen-0",
         "noragami",
+        "nura-rise-of-the-yokai-clan",
         "seraph-of-the-end"
       ],
       "mythic": [
         "bleach",
+        "dan-da-dan",
+        "gegege-no-kitaro",
         "hell-teacher-nube",
         "shaman-king"
       ],
@@ -1200,15 +1396,24 @@
         "higurashi-when-they-cry"
       ],
       "rare": [
+        "boogiepop-and-others",
+        "dan-da-dan",
         "ghost-hunt",
+        "ghost-stories",
         "mononoke",
-        "summer-time-rendering",
-        "rascal-does-not-dream-of-bunny-girl-senpai"
+        "rascal-does-not-dream-of-bunny-girl-senpai",
+        "shadows-house",
+        "summer-time-rendering"
       ],
       "mythic": [
+        "b-the-beginning",
+        "boogiepop-phantom",
         "dusk-maiden-of-amnesia",
+        "orange",
+        "paranoia-agent",
+        "the-summer-hikaru-died",
         "undead-murder-farce",
-        "orange"
+        "xxxholic"
       ],
       "legendary": [
         "the-garden-of-sinners"
@@ -1221,9 +1426,9 @@
     "prompt": "Name an anime featuring assassins.",
     "answers": {
       "common": [
-        "spy-x-family",
         "assassination-classroom",
-        "hunter-x-hunter"
+        "hunter-x-hunter",
+        "spy-x-family"
       ],
       "uncommon": [
         "akame-ga-kill",
@@ -1231,15 +1436,18 @@
         "gintama"
       ],
       "rare": [
-        "sakamoto-days",
-        "jujutsu-kaisen"
+        "black-cat",
+        "bleach",
+        "hell-s-paradise",
+        "jujutsu-kaisen",
+        "naruto",
+        "naruto-shippuden",
+        "ninja-kamui",
+        "one-piece",
+        "sakamoto-days"
       ],
       "mythic": [
         "91-days",
-        "phantom-requiem-for-the-phantom",
-        "the-eminence-in-shadow",
-        "the-detective-is-already-dead",
-        "lycoris-recoil",
         "fate-apocrypha",
         "fate-grand-order-absolute-demonic-front-babylonia",
         "fate-kaleid-liner-prisma-illya",
@@ -1247,7 +1455,11 @@
         "fate-stay-night-heaven-s-feel",
         "fate-stay-night-unlimited-blade-works",
         "fate-strange-fake",
-        "fate-zero"
+        "fate-zero",
+        "lycoris-recoil",
+        "phantom-requiem-for-the-phantom",
+        "the-detective-is-already-dead",
+        "the-eminence-in-shadow"
       ],
       "legendary": [
         "the-fable"
@@ -1264,17 +1476,22 @@
         "that-time-i-got-reincarnated-as-a-slime"
       ],
       "uncommon": [
-        "the-devil-is-a-part-timer",
-        "the-misfit-of-demon-king-academy",
         "demon-slayer-infinity-castle",
         "demon-slayer-kimetsu-no-yaiba",
-        "demon-slayer-mugen-train"
+        "demon-slayer-mugen-train",
+        "the-devil-is-a-part-timer",
+        "the-misfit-of-demon-king-academy"
       ],
       "rare": [
+        "blue-exorcist",
+        "demon-king-daimao",
         "demon-lord-retry",
-        "helck"
+        "helck",
+        "slayers"
       ],
       "mythic": [
+        "devilman-crybaby",
+        "dragon-quest-the-adventure-of-dai",
         "how-not-to-summon-a-demon-lord",
         "konosuba",
         "seven-deadly-sins"
@@ -1290,21 +1507,31 @@
     "prompt": "Name an anime involving a military conflict.",
     "answers": {
       "common": [
-        "attack-on-titan",
-        "86-eighty-six"
+        "86-eighty-six",
+        "attack-on-titan"
       ],
       "uncommon": [
-        "mobile-suit-gundam",
-        "code-geass-lelouch-of-the-rebellion"
+        "code-geass-lelouch-of-the-rebellion",
+        "mobile-suit-gundam"
       ],
       "rare": [
+        "crest-of-the-stars",
         "fullmetal-alchemist-brotherhood",
+        "gate",
+        "gurren-lagann",
         "legend-of-the-galactic-heroes",
-        "saga-of-tanya-the-evil"
+        "mobile-suit-gundam-seed",
+        "saga-of-tanya-the-evil",
+        "strike-witches"
       ],
       "mythic": [
         "aldnoah-zero",
+        "area-88",
+        "armored-trooper-votoms",
+        "banner-of-the-stars",
         "kingdom",
+        "mobile-suit-gundam-wing",
+        "space-battleship-yamato",
         "vinland-saga"
       ],
       "legendary": [
@@ -1327,12 +1554,21 @@
       ],
       "rare": [
         "blade-of-the-immortal",
-        "samurai-champloo"
+        "nobunaga-concerto",
+        "samurai-7",
+        "samurai-champloo",
+        "samurai-deeper-kyo",
+        "shinsengumi-peacemaker",
+        "the-elusive-samurai"
       ],
       "mythic": [
         "hakuoki",
+        "hell-s-paradise",
         "sengoku-basara",
-        "shigurui"
+        "shigurui",
+        "sword-of-the-stranger",
+        "the-ambition-of-oda-nobuna",
+        "yaiba-samurai-legend"
       ],
       "legendary": [
         "peace-maker-kurogane"
@@ -1345,23 +1581,28 @@
     "prompt": "Name an anime featuring yokai.",
     "answers": {
       "common": [
-        "inuyasha",
-        "gegege-no-kitaro"
+        "gegege-no-kitaro",
+        "inuyasha"
       ],
       "uncommon": [
-        "nura-rise-of-the-yokai-clan",
+        "dan-da-dan",
         "dororo",
-        "dan-da-dan"
+        "nura-rise-of-the-yokai-clan"
       ],
       "rare": [
+        "hanyo-no-yashahime",
         "hell-teacher-nube",
-        "xxxholic",
-        "mob-psycho-100"
+        "mob-psycho-100",
+        "xxxholic"
       ],
       "mythic": [
+        "ayakashi-japanese-classic-horror",
+        "hanako-kun",
         "kamisama-kiss",
         "mononoke",
-        "spirited-away"
+        "spirited-away",
+        "tactics",
+        "the-summer-hikaru-died"
       ],
       "legendary": [
         "the-boy-and-the-heron"
@@ -1382,12 +1623,17 @@
         "vivy-fluorite-eye-s-song"
       ],
       "rare": [
+        "apocalypse-hotel",
+        "chobits",
+        "gargantia-on-the-verdurous-planet",
         "ghost-in-the-shell",
         "ghost-in-the-shell-stand-alone-complex",
         "plastic-memories"
       ],
       "mythic": [
+        "casshern-sins",
         "dimension-w",
+        "edens-zero",
         "heaven-s-lost-property",
         "pluto"
       ],
@@ -1411,13 +1657,20 @@
       ],
       "rare": [
         "big-windup",
+        "cross-game",
+        "eyeshield-21",
         "free",
-        "slam-dunk"
+        "run-with-the-wind",
+        "slam-dunk",
+        "the-first-slam-dunk"
       ],
       "mythic": [
         "cinderella-nine",
+        "days",
         "hanebado",
-        "harukana-receive"
+        "harukana-receive",
+        "ping-pong-the-animation",
+        "prince-of-tennis"
       ],
       "legendary": [
         "bamboo-blade"
@@ -1434,15 +1687,23 @@
         "yona-of-the-dawn"
       ],
       "uncommon": [
-        "ascendance-of-a-bookworm",
-        "arslan-senki"
+        "arslan-senki",
+        "ascendance-of-a-bookworm"
       ],
       "rare": [
+        "princess-principal",
         "ranking-of-kings",
-        "the-rose-of-versailles"
+        "the-rising-of-the-shield-hero",
+        "the-rose-of-versailles",
+        "the-vision-of-escaflowne"
       ],
       "mythic": [
+        "code-geass-lelouch-of-the-rebellion",
         "ooku-the-inner-chambers",
+        "overlord",
+        "the-eminence-in-shadow",
+        "the-legend-of-the-legendary-heroes",
+        "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady",
         "the-most-heretical-last-boss-queen",
         "the-twelve-kingdoms"
       ],
@@ -1457,8 +1718,8 @@
     "prompt": "Name an anime centered on a family or found family.",
     "answers": {
       "common": [
-        "spy-x-family",
-        "fruits-basket"
+        "fruits-basket",
+        "spy-x-family"
       ],
       "uncommon": [
         "clannad",
@@ -1466,10 +1727,17 @@
       ],
       "rare": [
         "barakamon",
-        "kakushigoto"
+        "buddy-daddies",
+        "fullmetal-alchemist-brotherhood",
+        "kakushigoto",
+        "the-boy-and-the-beast",
+        "the-quintessential-quintuplets"
       ],
       "mythic": [
+        "demon-slayer-kimetsu-no-yaiba",
         "hinamatsuri",
+        "miss-kobayashi-s-dragon-maid",
+        "ranking-of-kings",
         "sweetness-and-lightning",
         "the-yakuza-s-guide-to-babysitting"
       ],
@@ -1484,21 +1752,28 @@
     "prompt": "Name an anime featuring a secret society or clandestine group.",
     "answers": {
       "common": [
-        "naruto",
-        "bleach"
+        "bleach",
+        "naruto"
       ],
       "uncommon": [
         "fullmetal-alchemist-brotherhood",
         "the-eminence-in-shadow"
       ],
       "rare": [
+        "bungo-stray-dogs",
         "code-geass-lelouch-of-the-rebellion",
-        "jujutsu-kaisen"
+        "darker-than-black",
+        "jujutsu-kaisen",
+        "psycho-pass",
+        "tokyo-ghoul"
       ],
       "mythic": [
         "death-note",
+        "hunter-x-hunter",
+        "one-piece",
         "seraph-of-the-end",
-        "spy-x-family"
+        "spy-x-family",
+        "the-promised-neverland"
       ],
       "legendary": [
         "attack-on-titan"
@@ -1508,7 +1783,7 @@
   {
     "id": "p327",
     "category": "specific",
-    "prompt": "Name an anime about people making art.",
+    "prompt": "Name an anime about people creating or performing art.",
     "answers": {
       "common": [
         "blue-period",
@@ -1519,13 +1794,24 @@
         "look-back"
       ],
       "rare": [
+        "kakushigoto",
+        "monthly-girls-nozaki-kun",
         "shirobako",
         "this-art-club-has-a-problem"
       ],
       "mythic": [
+        "beck-mongolian-chop-squad",
+        "blue-giant",
+        "bocchi-the-rock",
         "comic-girls",
+        "given",
         "glass-mask",
-        "hidamari-sketch"
+        "hidamari-sketch",
+        "kids-on-the-slope",
+        "nana",
+        "sound-euphonium",
+        "the-pet-girl-of-sakurasou",
+        "your-lie-in-april"
       ],
       "legendary": [
         "otaku-no-video"
@@ -1542,17 +1828,22 @@
         "dragon-ball-z"
       ],
       "uncommon": [
-        "yu-yu-hakusho",
-        "naruto"
+        "naruto",
+        "yu-yu-hakusho"
       ],
       "rare": [
         "dragon-ball-super",
-        "hunter-x-hunter"
+        "hunter-x-hunter",
+        "one-punch-man",
+        "ranma-1-2"
       ],
       "mythic": [
         "baki",
+        "bamboo-blade",
+        "dragon-ball-gt",
         "kenichi-the-mightiest-disciple",
-        "record-of-ragnarok"
+        "record-of-ragnarok",
+        "ring-ni-kakero"
       ],
       "legendary": [
         "hajime-no-ippo"
@@ -1565,28 +1856,34 @@
     "prompt": "Name an anime featuring a talking animal.",
     "answers": {
       "common": [
-        "pokemon",
-        "beastars"
+        "beastars",
+        "pokemon"
       ],
       "uncommon": [
-        "odd-taxi",
         "aggretsuko",
+        "odd-taxi",
         "soul-eater"
       ],
       "rare": [
-        "wolf-s-rain",
-        "puella-magi-madoka-magica",
+        "bleach",
+        "danganronpa-the-animation",
+        "fairy-tail",
         "jujutsu-kaisen",
         "jujutsu-kaisen-0",
+        "puella-magi-madoka-magica",
         "sailor-moon",
-        "fairy-tail",
-        "danganronpa-the-animation",
-        "bleach"
+        "wolf-s-rain"
       ],
       "mythic": [
         "bananya",
+        "dragon-ball",
+        "dragon-ball-z",
         "gegege-no-kitaro",
-        "spirited-away"
+        "miss-kobayashi-s-dragon-maid",
+        "one-piece",
+        "princess-mononoke",
+        "spirited-away",
+        "the-boy-and-the-beast"
       ],
       "legendary": [
         "the-cat-returns"
@@ -1608,11 +1905,21 @@
       ],
       "rare": [
         "another",
-        "the-kindaichi-case-files"
+        "b-the-beginning",
+        "monster",
+        "psycho-pass",
+        "ron-kamonohashi-s-forbidden-deductions",
+        "the-detective-is-already-dead",
+        "the-kindaichi-case-files",
+        "the-millionaire-detective-balance-unlimited"
       ],
       "mythic": [
+        "ace-attorney",
         "gosick",
+        "id-invaded",
         "moriarty-the-patriot",
+        "pluto",
+        "un-go",
         "undead-murder-farce"
       ],
       "legendary": [
@@ -1626,21 +1933,30 @@
     "prompt": "Name an anime where the main cast travels by ship.",
     "answers": {
       "common": [
-        "one-piece",
-        "cowboy-bebop"
+        "cowboy-bebop",
+        "one-piece"
       ],
       "uncommon": [
-        "space-battleship-yamato",
-        "astra-lost-in-space"
+        "astra-lost-in-space",
+        "space-battleship-yamato"
       ],
       "rare": [
+        "bodacious-space-pirates",
+        "captain-harlock",
+        "crest-of-the-stars",
         "edens-zero",
+        "gargantia-on-the-verdurous-planet",
+        "legend-of-the-galactic-heroes",
         "outlaw-star"
       ],
       "mythic": [
         "arpeggio-of-blue-steel",
+        "banner-of-the-stars",
         "blue-submarine-no-6",
-        "high-school-fleet"
+        "high-school-fleet",
+        "mobile-suit-gundam",
+        "space-dandy",
+        "vandread"
       ],
       "legendary": [
         "vinland-saga"
@@ -1662,17 +1978,23 @@
       ],
       "rare": [
         "bamboo-blade",
+        "captain-tsubasa",
+        "chihayafuru",
+        "cinderella-nine",
+        "eyeshield-21",
+        "ping-pong-the-animation",
         "prince-of-tennis"
       ],
       "mythic": [
         "big-windup",
+        "cross-game",
+        "days",
         "free",
         "hanebado",
-        "food-wars-shokugeki-no-soma"
+        "harukana-receive"
       ],
       "legendary": [
-        "my-hero-academia"
-        
+        "the-first-slam-dunk"
       ]
     }
   },
@@ -1687,18 +2009,24 @@
         "wotakoi-love-is-hard-for-otaku"
       ],
       "uncommon": [
-        "psycho-pass",
-        "monster"
+        "monster",
+        "psycho-pass"
       ],
       "rare": [
+        "aggretsuko",
         "black-lagoon",
         "odd-taxi",
-        "smoking-behind-the-supermarket-with-you"
+        "shirobako",
+        "smoking-behind-the-supermarket-with-you",
+        "the-yakuza-s-guide-to-babysitting"
       ],
       "mythic": [
         "barakamon",
         "bartender",
-        "space-brothers"
+        "buddy-daddies",
+        "great-pretender",
+        "space-brothers",
+        "wave-listen-to-me"
       ],
       "legendary": [
         "bartender-glass-of-god"
@@ -1715,19 +2043,25 @@
         "tokyo-ghoul"
       ],
       "uncommon": [
-        "parasyte-the-maxim",
-        "chainsaw-man"
+        "chainsaw-man",
+        "parasyte-the-maxim"
       ],
       "rare": [
+        "blue-exorcist",
+        "dan-da-dan",
         "devilman-crybaby",
-        "jujutsu-kaisen",
-        "dan-da-dan"
+        "dragon-ball-z",
+        "high-school-dxd",
+        "inuyasha",
+        "jujutsu-kaisen"
       ],
       "mythic": [
         "dorohedoro",
         "gleipnir",
+        "jujutsu-kaisen-0",
         "kaiju-no-8",
-        "the-eminence-in-shadow"
+        "naruto",
+        "seraph-of-the-end"
       ],
       "legendary": [
         "bleach"
@@ -1740,24 +2074,31 @@
     "prompt": "Name an anime featuring a criminal organization.",
     "answers": {
       "common": [
-        "one-piece",
-        "jojo-s-bizarre-adventure"
+        "jojo-s-bizarre-adventure",
+        "one-piece"
       ],
       "uncommon": [
-        "black-lagoon",
-        "91-days"
+        "91-days",
+        "black-lagoon"
       ],
       "rare": [
+        "baccano",
         "banana-fish",
-        "bungo-stray-dogs"
+        "bungo-stray-dogs",
+        "hunter-x-hunter",
+        "my-hero-academia",
+        "naruto-shippuden",
+        "one-punch-man",
+        "tokyo-ghoul"
       ],
       "mythic": [
+        "cyberpunk-edgerunners",
+        "cyberpunk-edgerunners-2",
         "durarara",
         "gangsta",
         "great-pretender",
         "moriarty-the-patriot",
-        "cyberpunk-edgerunners",
-        "cyberpunk-edgerunners-2"
+        "psycho-pass"
       ],
       "legendary": [
         "akudama-drive"
@@ -1770,18 +2111,24 @@
     "prompt": "Name an anime about a person reincarnated into another world.",
     "answers": {
       "common": [
-        "that-time-i-got-reincarnated-as-a-slime",
-        "mushoku-tensei-jobless-reincarnation"
+        "mushoku-tensei-jobless-reincarnation",
+        "that-time-i-got-reincarnated-as-a-slime"
       ],
       "uncommon": [
-        "so-im-a-spider-so-what",
-        "saga-of-tanya-the-evil"
+        "saga-of-tanya-the-evil",
+        "so-im-a-spider-so-what"
       ],
       "rare": [
+        "the-beginning-after-the-end",
         "the-eminence-in-shadow",
+        "the-most-heretical-last-boss-queen",
+        "trapped-in-a-dating-sim",
+        "villainess-level-99",
         "wise-man-s-grandchild"
       ],
       "mythic": [
+        "am-i-actually-the-strongest",
+        "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world",
         "by-the-grace-of-the-gods",
         "reborn-as-a-vending-machine-i-now-wander-the-dungeon",
         "the-faraway-paladin"
@@ -1801,15 +2148,22 @@
         "pluto"
       ],
       "uncommon": [
-        "vivy-fluorite-eye-s-song",
-        "den-noh-coil"
+        "den-noh-coil",
+        "vivy-fluorite-eye-s-song"
       ],
       "rare": [
+        "apocalypse-hotel",
+        "casshern-sins",
+        "chobits",
+        "gargantia-on-the-verdurous-planet",
+        "ghost-in-the-shell-stand-alone-complex",
         "serial-experiments-lain",
-        "ghost-in-the-shell-stand-alone-complex"
+        "the-orbital-children"
       ],
       "mythic": [
+        "astro-boy",
         "dimension-w",
+        "edens-zero",
         "plastic-memories",
         "robotics-notes",
         "sword-art-online"
@@ -1829,15 +2183,20 @@
         "code-geass-lelouch-of-the-rebellion"
       ],
       "uncommon": [
-        "one-piece",
-        "akame-ga-kill"
+        "akame-ga-kill",
+        "one-piece"
       ],
       "rare": [
         "guilty-crown",
+        "kingdom",
+        "mobile-suit-gundam",
+        "mobile-suit-gundam-wing",
         "the-eminence-in-shadow"
       ],
       "mythic": [
+        "arslan-senki",
         "fullmetal-alchemist-brotherhood",
+        "mobile-suit-gundam-seed",
         "seraph-of-the-end",
         "the-promised-neverland"
       ],

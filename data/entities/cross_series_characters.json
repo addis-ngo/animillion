@@ -1,0 +1,142 @@
+{
+  "berserk-casca": {
+    "name": "Casca (Berserk)",
+    "aliases": []
+  },
+  "berserk-griffith": {
+    "name": "Griffith (Berserk)",
+    "aliases": []
+  },
+  "berserk-guts": {
+    "name": "Guts",
+    "aliases": []
+  },
+  "black-cat-train-heartnet": {
+    "name": "Train Heartnet",
+    "aliases": []
+  },
+  "black-lagoon-revy": {
+    "name": "Revy",
+    "aliases": []
+  },
+  "black-lagoon-roberta": {
+    "name": "Roberta",
+    "aliases": []
+  },
+  "claymore-clare": {
+    "name": "Clare",
+    "aliases": []
+  },
+  "claymore-miria": {
+    "name": "Miria (Claymore)",
+    "aliases": []
+  },
+  "claymore-teresa": {
+    "name": "Teresa (Claymore)",
+    "aliases": []
+  },
+  "cyberpunk-edgerunners-maine": {
+    "name": "Maine (Cyberpunk: Edgerunners)",
+    "aliases": []
+  },
+  "cyberpunk-edgerunners-rebecca": {
+    "name": "Rebecca (Cyberpunk: Edgerunners)",
+    "aliases": []
+  },
+  "fairy-tail-panther-lily": {
+    "name": "Panther Lily",
+    "aliases": []
+  },
+  "ghost-in-the-shell-batou": {
+    "name": "Batou (Ghost in the Shell)",
+    "aliases": []
+  },
+  "ghost-in-the-shell-motoko-kusanagi": {
+    "name": "Motoko Kusanagi",
+    "aliases": []
+  },
+  "gunslinger-girl-claes": {
+    "name": "Claes",
+    "aliases": []
+  },
+  "gunslinger-girl-henrietta": {
+    "name": "Henrietta (Gunslinger Girl)",
+    "aliases": []
+  },
+  "gunslinger-girl-rico": {
+    "name": "Rico (Gunslinger Girl)",
+    "aliases": []
+  },
+  "gunslinger-girl-triela": {
+    "name": "Triela",
+    "aliases": []
+  },
+  "hellsing-alucard": {
+    "name": "Alucard (Hellsing)",
+    "aliases": []
+  },
+  "hellsing-seras-victoria": {
+    "name": "Seras Victoria",
+    "aliases": []
+  },
+  "lycoris-recoil-chisato-nishikigi": {
+    "name": "Chisato Nishikigi",
+    "aliases": []
+  },
+  "lycoris-recoil-takina-inoue": {
+    "name": "Takina Inoue",
+    "aliases": []
+  },
+  "my-hero-academia-lady-nagant": {
+    "name": "Lady Nagant",
+    "aliases": []
+  },
+  "naruto-chojuro": {
+    "name": "Chojuro (Naruto)",
+    "aliases": []
+  },
+  "naruto-hiruzen-sarutobi": {
+    "name": "Hiruzen Sarutobi",
+    "aliases": []
+  },
+  "naruto-might-guy": {
+    "name": "Might Guy",
+    "aliases": []
+  },
+  "naruto-suigetsu-hozuki": {
+    "name": "Suigetsu Hozuki",
+    "aliases": []
+  },
+  "one-piece-denjiro": {
+    "name": "Denjiro",
+    "aliases": []
+  },
+  "one-piece-ryuma": {
+    "name": "Ryuma (One Piece)",
+    "aliases": []
+  },
+  "one-piece-shiryu": {
+    "name": "Shiryu (One Piece)",
+    "aliases": []
+  },
+  "psycho-pass-shinya-kogami": {
+    "name": "Shinya Kogami",
+    "aliases": []
+  },
+  "rurouni-kenshin-hajime-saito": {
+    "name": "Hajime Saito (Rurouni Kenshin)",
+    "aliases": []
+  },
+  "rurouni-kenshin-kenshin-himura": {
+    "name": "Kenshin Himura",
+    "aliases": []
+  },
+  "trigun-nicholas-d-wolfwood": {
+    "name": "Nicholas D. Wolfwood",
+    "aliases": []
+  },
+  "trigun-vash-the-stampede": {
+    "name": "Vash the Stampede",
+    "aliases": []
+  }
+}
