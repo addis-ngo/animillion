@@ -1538,5 +1538,274 @@
         "hajime-no-ippo"
       ]
     }
+  },
+  {
+    "id": "p331",
+    "category": "specific",
+    "prompt": "Name an anime featuring a talking animal.",
+    "answers": {
+      "common": [
+        "pokemon",
+        "beastars"
+      ],
+      "uncommon": [
+        "odd-taxi",
+        "aggretsuko"
+      ],
+      "rare": [
+        "wolf-s-rain"
+      ],
+      "mythic": [
+        "bananya",
+        "gegege-no-kitaro",
+        "spirited-away"
+      ],
+      "legendary": [
+        "the-cat-returns"
+      ]
+    }
+  },
+  {
+    "id": "p332",
+    "category": "specific",
+    "prompt": "Name an anime about solving a murder.",
+    "answers": {
+      "common": [
+        "death-note",
+        "detective-conan"
+      ],
+      "uncommon": [
+        "erased",
+        "higurashi-when-they-cry"
+      ],
+      "rare": [
+        "another",
+        "the-kindaichi-case-files"
+      ],
+      "mythic": [
+        "gosick",
+        "moriarty-the-patriot",
+        "undead-murder-farce"
+      ],
+      "legendary": [
+        "beautiful-bones-sakurakos-investigation"
+      ]
+    }
+  },
+  {
+    "id": "p334",
+    "category": "specific",
+    "prompt": "Name an anime where the main cast travels by ship.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "cowboy-bebop"
+      ],
+      "uncommon": [
+        "space-battleship-yamato",
+        "astra-lost-in-space"
+      ],
+      "rare": [
+        "edens-zero",
+        "outlaw-star"
+      ],
+      "mythic": [
+        "arpeggio-of-blue-steel",
+        "blue-submarine-no-6",
+        "high-school-fleet"
+      ],
+      "legendary": [
+        "vinland-saga"
+      ]
+    }
+  },
+  {
+    "id": "p335",
+    "category": "specific",
+    "prompt": "Name an anime featuring a tournament between schools.",
+    "answers": {
+      "common": [
+        "haikyu",
+        "kuroko-s-basketball"
+      ],
+      "uncommon": [
+        "ace-of-diamond",
+        "slam-dunk"
+      ],
+      "rare": [
+        "bamboo-blade",
+        "prince-of-tennis"
+      ],
+      "mythic": [
+        "big-windup",
+        "free",
+        "hanebado"
+      ],
+      "legendary": [
+        "food-wars-shokugeki-no-soma"
+      ]
+    }
+  },
+  {
+    "id": "p337",
+    "category": "specific",
+    "prompt": "Name an anime where the protagonist is a professional adult.",
+    "answers": {
+      "common": [
+        "cowboy-bebop",
+        "spy-x-family"
+      ],
+      "uncommon": [
+        "psycho-pass",
+        "monster"
+      ],
+      "rare": [
+        "black-lagoon",
+        "odd-taxi"
+      ],
+      "mythic": [
+        "barakamon",
+        "bartender",
+        "space-brothers"
+      ],
+      "legendary": [
+        "bartender-glass-of-god"
+      ]
+    }
+  },
+  {
+    "id": "p339",
+    "category": "specific",
+    "prompt": "Name an anime featuring a human transforming into a monster.",
+    "answers": {
+      "common": [
+        "attack-on-titan",
+        "tokyo-ghoul"
+      ],
+      "uncommon": [
+        "parasyte-the-maxim",
+        "chainsaw-man"
+      ],
+      "rare": [
+        "devilman-crybaby",
+        "jujutsu-kaisen"
+      ],
+      "mythic": [
+        "dorohedoro",
+        "gleipnir",
+        "kaiju-no-8"
+      ],
+      "legendary": [
+        "bleach"
+      ]
+    }
+  },
+  {
+    "id": "p340",
+    "category": "specific",
+    "prompt": "Name an anime featuring a criminal organization.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "jojo-s-bizarre-adventure"
+      ],
+      "uncommon": [
+        "black-lagoon",
+        "91-days"
+      ],
+      "rare": [
+        "banana-fish",
+        "bungo-stray-dogs"
+      ],
+      "mythic": [
+        "durarara",
+        "gangsta",
+        "great-pretender"
+      ],
+      "legendary": [
+        "akudama-drive"
+      ]
+    }
+  },
+  {
+    "id": "p342",
+    "category": "specific",
+    "prompt": "Name an anime about a person reincarnated into another world.",
+    "answers": {
+      "common": [
+        "that-time-i-got-reincarnated-as-a-slime",
+        "mushoku-tensei-jobless-reincarnation"
+      ],
+      "uncommon": [
+        "so-im-a-spider-so-what",
+        "saga-of-tanya-the-evil"
+      ],
+      "rare": [
+        "the-eminence-in-shadow",
+        "wise-man-s-grandchild"
+      ],
+      "mythic": [
+        "by-the-grace-of-the-gods",
+        "reborn-as-a-vending-machine-i-now-wander-the-dungeon",
+        "the-faraway-paladin"
+      ],
+      "legendary": [
+        "konosuba"
+      ]
+    }
+  },
+  {
+    "id": "p344",
+    "category": "specific",
+    "prompt": "Name an anime involving an artificial intelligence.",
+    "answers": {
+      "common": [
+        "ghost-in-the-shell",
+        "pluto"
+      ],
+      "uncommon": [
+        "vivy-fluorite-eye-s-song",
+        "den-noh-coil"
+      ],
+      "rare": [
+        "serial-experiments-lain",
+        "ghost-in-the-shell-stand-alone-complex"
+      ],
+      "mythic": [
+        "dimension-w",
+        "plastic-memories",
+        "robotics-notes"
+      ],
+      "legendary": [
+        "cyberpunk-edgerunners"
+      ]
+    }
+  },
+  {
+    "id": "p345",
+    "category": "specific",
+    "prompt": "Name an anime featuring an organized rebellion.",
+    "answers": {
+      "common": [
+        "attack-on-titan",
+        "code-geass-lelouch-of-the-rebellion"
+      ],
+      "uncommon": [
+        "one-piece",
+        "akame-ga-kill"
+      ],
+      "rare": [
+        "guilty-crown",
+        "the-eminence-in-shadow"
+      ],
+      "mythic": [
+        "fullmetal-alchemist-brotherhood",
+        "seraph-of-the-end",
+        "the-promised-neverland"
+      ],
+      "legendary": [
+        "gurren-lagann"
+      ]
+    }
   }
 ]
