@@ -1570,10 +1570,18 @@
       ],
       "uncommon": [
         "odd-taxi",
-        "aggretsuko"
+        "aggretsuko",
+        "soul-eater"
       ],
       "rare": [
-        "wolf-s-rain"
+        "wolf-s-rain",
+        "puella-magi-madoka-magica",
+        "jujutsu-kaisen",
+        "jujutsu-kaisen-0",
+        "sailor-moon",
+        "fairy-tail",
+        "danganronpa-the-animation",
+        "bleach"
       ],
       "mythic": [
         "bananya",
@@ -1659,21 +1667,24 @@
       "mythic": [
         "big-windup",
         "free",
-        "hanebado"
+        "hanebado",
+        "food-wars-shokugeki-no-soma"
       ],
       "legendary": [
-        "food-wars-shokugeki-no-soma"
+        "my-hero-academia"
+        
       ]
     }
   },
   {
     "id": "p337",
     "category": "specific",
-    "prompt": "Name an anime where the protagonist is a professional adult.",
+    "prompt": "Name an anime where the protagonist is a professional working adult.",
     "answers": {
       "common": [
         "cowboy-bebop",
-        "spy-x-family"
+        "spy-x-family",
+        "wotakoi-love-is-hard-for-otaku"
       ],
       "uncommon": [
         "psycho-pass",
@@ -1681,7 +1692,8 @@
       ],
       "rare": [
         "black-lagoon",
-        "odd-taxi"
+        "odd-taxi",
+        "smoking-behind-the-supermarket-with-you"
       ],
       "mythic": [
         "barakamon",
@@ -1708,12 +1720,14 @@
       ],
       "rare": [
         "devilman-crybaby",
-        "jujutsu-kaisen"
+        "jujutsu-kaisen",
+        "dan-da-dan"
       ],
       "mythic": [
         "dorohedoro",
         "gleipnir",
-        "kaiju-no-8"
+        "kaiju-no-8",
+        "the-eminence-in-shadow"
       ],
       "legendary": [
         "bleach"
@@ -1740,7 +1754,10 @@
       "mythic": [
         "durarara",
         "gangsta",
-        "great-pretender"
+        "great-pretender",
+        "moriarty-the-patriot",
+        "cyberpunk-edgerunners",
+        "cyberpunk-edgerunners-2"
       ],
       "legendary": [
         "akudama-drive"
@@ -1794,7 +1811,8 @@
       "mythic": [
         "dimension-w",
         "plastic-memories",
-        "robotics-notes"
+        "robotics-notes",
+        "sword-art-online"
       ],
       "legendary": [
         "cyberpunk-edgerunners"
