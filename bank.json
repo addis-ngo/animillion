@@ -314665,6 +314665,21 @@
           "rarity": "uncommon"
         },
         {
+          "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+          "aliases": [
+            "Bunny Girl Senpai",
+            "Seishun Buta Yarou"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "A Couple of Cuckoos",
+          "aliases": [
+            "Kakkou no Iinazuke"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "A Sign of Affection",
           "aliases": [
             "Yubisaki to Renren"
@@ -319984,6 +319999,15 @@
           "rarity": "uncommon"
         },
         {
+          "name": "Yami Sukehiro",
+          "aliases": [
+            "Sukehiro",
+            "Sukehiro Yami",
+            "Yami"
+          ],
+          "rarity": "uncommon"
+        },
+        {
           "name": "Genkai",
           "aliases": [],
           "rarity": "rare"
@@ -322890,7 +322914,17 @@
           "rarity": "common"
         },
         {
+          "name": "K-On! (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
           "name": "Keep Your Hands Off Eizouken!",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Oshi no Ko",
           "aliases": [],
           "rarity": "common"
         },
@@ -322903,6 +322937,11 @@
           "name": "Look Back",
           "aliases": [],
           "rarity": "uncommon"
+        },
+        {
+          "name": "D4DJ First Mix",
+          "aliases": [],
+          "rarity": "rare"
         },
         {
           "name": "Kakushigoto",
