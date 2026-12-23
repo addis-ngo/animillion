@@ -83,6 +83,10 @@
     "name": "Cream",
     "aliases": []
   },
+  "cream-starter": {
+    "name": "Cream Starter",
+    "aliases": []
+  },
   "dark-blue-moon": {
     "name": "Dark Blue Moon",
     "aliases": []
@@ -161,6 +165,10 @@
   },
   "hermit-purple": {
     "name": "Hermit Purple",
+    "aliases": []
+  },
+  "hey-ya": {
+    "name": "Hey Ya!",
     "aliases": []
   },
   "high-priestess": {
@@ -261,6 +269,10 @@
     "name": "Oasis",
     "aliases": []
   },
+  "oh-lonesome-me": {
+    "name": "Oh! Lonesome Me",
+    "aliases": []
+  },
   "osiris": {
     "name": "Osiris",
     "aliases": []
@@ -287,6 +299,14 @@
   },
   "rolling-stones": {
     "name": "Rolling Stones",
+    "aliases": []
+  },
+  "scan": {
+    "name": "Scan",
+    "aliases": []
+  },
+  "scary-monsters": {
+    "name": "Scary Monsters",
     "aliases": []
   },
   "sethan": {
@@ -373,8 +393,24 @@
       "Thoth"
     ]
   },
+  "tomb-of-the-boom-1": {
+    "name": "Tomb of the Boom 1",
+    "aliases": []
+  },
+  "tomb-of-the-boom-2": {
+    "name": "Tomb of the Boom 2",
+    "aliases": []
+  },
+  "tomb-of-the-boom-3": {
+    "name": "Tomb of the Boom 3",
+    "aliases": []
+  },
   "tower-of-gray": {
     "name": "Tower of Gray",
+    "aliases": []
+  },
+  "tusk-act1": {
+    "name": "Tusk ACT1",
     "aliases": []
   },
   "under-world": {
@@ -395,6 +431,10 @@
   },
   "whitesnake": {
     "name": "Whitesnake",
+    "aliases": []
+  },
+  "wired": {
+    "name": "Wired",
     "aliases": []
   },
   "yellow-temperance": {
