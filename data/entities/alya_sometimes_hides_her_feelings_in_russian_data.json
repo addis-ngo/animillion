@@ -5,7 +5,10 @@
   },
   "alya-sometimes-hides-her-feelings-in-russian-alisa-mikhailovna-kujou": {
     "name": "Alisa Mikhailovna Kujou",
-    "aliases": []
+    "aliases": [
+      "Alya Kujou",
+      "Alya"
+    ]
   },
   "alya-sometimes-hides-her-feelings-in-russian-andou": {
     "name": "Andou",
@@ -41,7 +44,10 @@
   },
   "alya-sometimes-hides-her-feelings-in-russian-maria-mikhailovna-kujou": {
     "name": "Maria Mikhailovna Kujou",
-    "aliases": []
+    "aliases": [
+      "Masha Kujou",
+      "Masha"
+    ]
   },
   "alya-sometimes-hides-her-feelings-in-russian-masachika-kuze": {
     "name": "Masachika Kuze",
