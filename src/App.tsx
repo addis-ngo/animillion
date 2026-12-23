@@ -54,6 +54,7 @@ export function App() {
   const [resumed, setResumed] = useState(false);
   const [rewinding, setRewinding] = useState(false);
   const [logoFadeIn, setLogoFadeIn] = useState(false);
+  const [justTimedOut, setJustTimedOut] = useState(false);
 
   const worldRef = useRef<WorldCanvasHandle | null>(null);
   const dialogRef = useRef<HTMLDialogElement | null>(null);
@@ -68,12 +69,15 @@ export function App() {
   const lastDayRef = useRef<number | undefined>(undefined);
   const soundRef = useRef(sound);
   const runnerRef = useRef(runnerId);
+  const answerInputRef = useRef(answerInput);
+  const expiredDeadlineRef = useRef(0);
   const wasSignedInRef = useRef(false);
   const finishRef = useRef<() => void>(() => {});
 
   stateRef.current = gameState;
   soundRef.current = sound;
   runnerRef.current = runnerId;
+  answerInputRef.current = answerInput;
 
   const beep = useCallback((f: number) => {
     if (!soundRef.current || !window.AudioContext) return;
@@ -212,10 +216,15 @@ export function App() {
         if (delta && !s.deadline) {
           const last = s.rows[s.rows.length - 1];
           if (last?.name && last.points) {
+            setJustTimedOut(false);
             const col = RARITY_PALETTE[g.tiers.indexOf(last.tier)] || '#fffef4';
             worldRef.current?.say(`${last.name}!`, col, 0);
             worldRef.current?.spawnGain(last.points, last.tier);
+          } else if (last?.name === "Time's Up") {
+            setJustTimedOut(true);
+            worldRef.current?.say("Time's Up!", '#ff6591', 0);
           } else {
+            setJustTimedOut(false);
             worldRef.current?.hideBubble();
           }
           if (last?.points && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -270,6 +279,7 @@ export function App() {
 
         if (action === 'start' || action === 'replay') {
           setLogoFadeIn(false);
+          setJustTimedOut(false);
         }
         setRewinding(false);
         setMode('play');
@@ -309,6 +319,8 @@ export function App() {
     stateRef.current = null;
     setGameState(null);
     setReady(false);
+    setJustTimedOut(false);
+    expiredDeadlineRef.current = 0;
     setMode('home');
     void act('sync');
     // The game is resynced when account access or selected mode changes.
@@ -351,10 +363,15 @@ export function App() {
         setClockSec(Math.max(0, Math.ceil(rem / 1000)));
       }
       setResetText(`Next run in ${new Date(86400000 - (now % 86400000)).toISOString().slice(11, 19)}`);
-      if (
-        (s.deadline && rem <= 0) ||
-        (!activeUnlimited && (Math.floor(now / 86400000) !== lastDayRef.current ||
-        (s.day !== lastDayRef.current && now % 86400000 >= 900000)))
+      if (s.deadline && rem <= 0) {
+        if (expiredDeadlineRef.current !== s.deadline && !busyRef.current && !motionRef.current) {
+          expiredDeadlineRef.current = s.deadline;
+          const draft = answerInputRef.current.trim();
+          void act(draft ? 'answer' : 'sync', draft || undefined);
+        }
+      } else if (
+        !activeUnlimited && (Math.floor(now / 86400000) !== lastDayRef.current ||
+        (s.day !== lastDayRef.current && now % 86400000 >= 900000))
       ) {
         void act('sync');
       }
@@ -500,13 +517,9 @@ export function App() {
                 </button>
               </>
             ) : mode === 'home' ? (
-              <>
-                <h2>How niche is your anime knowledge?</h2>
-                <p>7 prompts. 25 seconds each. Rarer answers take you farther.</p>
-                <button className="primary wide" disabled={!ready || !account.entitlementsReady} onClick={() => void act('start')}>
-                  {activeUnlimited ? 'Start unlimited run ▶' : 'Start daily run ▶'}
-                </button>
-              </>
+              <button className="primary wide" disabled={!ready || !account.entitlementsReady} onClick={() => void act('start')}>
+                {activeUnlimited ? 'Start unlimited run ▶' : 'Start daily run ▶'}
+              </button>
             ) : mode === 'play' ? (
               <>
                 <h2 id="prompt">{promptText}</h2>
@@ -593,19 +606,27 @@ export function App() {
                 </div>
               </>
             ) : mode === 'rest' ? (
-              <button
-                className="primary wide"
-                onClick={() => {
-                  worldRef.current?.hideBubble();
-                  void act('start');
-                }}
-              >
-                Next prompt →
-              </button>
-            ) : mode === 'end' && activeUnlimited ? (
-              <button className="primary wide" onClick={() => void act('replay')}>
-                Play unlimited
-              </button>
+              <>
+                {justTimedOut && <p className="timeout-msg">Time&apos;s Up</p>}
+                <button
+                  className="primary wide"
+                  onClick={() => {
+                    worldRef.current?.hideBubble();
+                    void act('start');
+                  }}
+                >
+                  Next prompt →
+                </button>
+              </>
+            ) : mode === 'end' && (activeUnlimited || justTimedOut) ? (
+              <>
+                {justTimedOut && <p className="timeout-msg">Time&apos;s Up</p>}
+                {activeUnlimited && (
+                  <button className="primary wide" onClick={() => void act('replay')}>
+                    Play unlimited
+                  </button>
+                )}
+              </>
             ) : null}
           </div>
 

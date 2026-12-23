@@ -9,6 +9,10 @@ interface HelpModalProps {
 export function HelpModal({ tiers, meters }: HelpModalProps) {
   return (
     <div className="help-wrap">
+      <h3 className="help-lead">How niche is your anime knowledge?</h3>
+      <p className="help-text">
+        7 prompts. 25 seconds each. Rarer answers take you farther.
+      </p>
       <p className="help-text">
         Answer seven anime prompts. You get 25 seconds each. Try another answer as often as you like
         until one is accepted or time runs out. Press Enter on a suggested spelling to fill it in,

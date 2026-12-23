@@ -52,8 +52,11 @@ if(i<7){
 let valid=cmd.index===i&&cmd.day===s.day
 if(valid&&cmd.action==='start'&&!s.deadline)s.deadline=now+25000
 if(s.deadline&&(now>=s.deadline||valid&&['answer','skip'].includes(cmd.action))){
-let miss=now>=s.deadline?'Time up':cmd.action==='skip'?'Skipped':''
-let {ans,hint,ambiguous}=miss?{}:match(q,String(cmd.input||'').slice(0,100))
+let expired=now>=s.deadline
+let graceAnswer=expired&&valid&&cmd.action==='answer'&&now<=s.deadline+3000
+let typed=String(cmd.input||'').slice(0,100)
+let {ans,hint,ambiguous}=cmd.action==='skip'||(expired&&!graceAnswer)||!typed.trim()?{}:match(q,typed)
+let miss=ans?'':expired?"Time's Up":cmd.action==='skip'?'Skipped':''
 if(miss||ans){
 let points=ans?meters[tiers.indexOf(ans.rarity)]:0
 s.rows.push({prompt:q.prompt,name:miss||ans.name,tier:ans?.rarity||'',points});s.total+=points;s.deadline=0
