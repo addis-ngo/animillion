@@ -60,7 +60,7 @@ async function start() {
   }
 
   app.listen(port, host, () => {
-    console.log(`Anime Krillion listening on http://${host}:${port}`);
+    console.log(`One Animillion listening on http://${host}:${port}`);
   });
 }
 

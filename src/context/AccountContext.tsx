@@ -148,7 +148,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
       if (auth.currentUser?.uid !== firebaseUser.uid) return;
       setEntitlements(status);
       setBillingError('');
-      setCheckoutNotice('Anime Krillion Unlimited is active.');
+      setCheckoutNotice('One Animillion Unlimited is active.');
       clear();
     }).catch((err: unknown) => {
       setCheckoutNotice(err instanceof Error ? err.message : 'Could not confirm your purchase. Refresh to try again.');

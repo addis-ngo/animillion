@@ -58,7 +58,7 @@ async function verifyFirebaseToken(token) {
 
 async function signedIn(req) {
   const token = /^Bearer (.+)$/.exec(req.headers.authorization || '')?.[1]
-  if (!token) throw new HttpError(401, 'Sign in to use Anime Krillion Unlimited.')
+  if (!token) throw new HttpError(401, 'Sign in to use One Animillion Unlimited.')
   let user
   try {
     user = await verifyFirebaseToken(token)

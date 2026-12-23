@@ -1,6 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import bank from '../bank-loader';
 import { capLabel, gameGlobals, RARITY_PALETTE, type RunRow } from '../lib/gameGlobals';
+import { PromptText } from './PromptText';
 
 interface BankAnswer {
   name: string;
@@ -269,7 +270,9 @@ export function AnswersModal({ day, rows }: AnswersModalProps) {
               >
                 <span className="ans-num">{i + 1}</span>
                 <span className="ans-main">
-                  <span className="ans-prompt">{r.prompt}</span>
+                  <span className="ans-prompt">
+                    <PromptText text={r.prompt} />
+                  </span>
                   <span className="ans-chosen">{r.name}</span>
                   <span className="ans-meta" style={{ color: r.tier ? color : '#7b91b8' }}>
                     {tierLabel}

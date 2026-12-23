@@ -17,6 +17,7 @@ import { SettingsModal } from './components/SettingsModal';
 import { HelpModal } from './components/HelpModal';
 import { AnswersModal } from './components/AnswersModal';
 import { ShareFallbackModal } from './components/ShareFallbackModal';
+import { PromptText } from './components/PromptText';
 
 type ViewMode = 'home' | 'play' | 'run' | 'rest' | 'end';
 type ModalKind =
@@ -443,7 +444,7 @@ export function App() {
 
   const handleShare = async () => {
     if (!gameState || gameState.rows.length < 7) return;
-    const text = `Anime Krillion #${gameState.day - 20807 + 1} · ${gameState.total} m\n${gameState.rows
+    const text = `One Animillion #${gameState.day - 20807 + 1} · ${gameState.total} m\n${gameState.rows
       .map((x) => SHARE_EMOJIS[g.tiers.indexOf(x.tier) + 1])
       .join('')}`;
     try {
@@ -527,7 +528,9 @@ export function App() {
               </button>
             ) : mode === 'play' ? (
               <>
-                <h2 id="prompt">{promptText}</h2>
+                <h2 id="prompt">
+                  <PromptText text={promptText} />
+                </h2>
                 <form
                   className="row"
                   onSubmit={(e) => {

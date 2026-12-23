@@ -252014,7 +252014,7 @@
     {
       "id": "p041",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with A. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with A.",
       "answers": [
         {
           "name": "A Galaxy Next Door",
@@ -252471,7 +252471,7 @@
     {
       "id": "p042",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with B. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with B.",
       "answers": [
         {
           "name": "B Gata H Kei",
@@ -252993,7 +252993,7 @@
     {
       "id": "p043",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with C. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with C.",
       "answers": [
         {
           "name": "Call of the Night",
@@ -253335,7 +253335,7 @@
     {
       "id": "p044",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with D. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with D.",
       "answers": [
         {
           "name": "D-Frag! (Anime)",
@@ -253732,7 +253732,7 @@
     {
       "id": "p045",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with E. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with E.",
       "answers": [
         {
           "name": "Elfen Lied",
@@ -253844,7 +253844,7 @@
     {
       "id": "p046",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with F. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with F.",
       "answers": [
         {
           "name": "FLCL (Anime)",
@@ -254046,7 +254046,7 @@
     {
       "id": "p047",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with G. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with G.",
       "answers": [
         {
           "name": "Gad Guard",
@@ -254363,7 +254363,7 @@
     {
       "id": "p048",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with H. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with H.",
       "answers": [
         {
           "name": "Haganai (Anime)",
@@ -254650,7 +254650,7 @@
     {
       "id": "p049",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with I. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with I.",
       "answers": [
         {
           "name": "I Have a Crush at Work",
@@ -254822,7 +254822,7 @@
     {
       "id": "p050",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with J. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with J.",
       "answers": [
         {
           "name": "JoJo's Bizarre Adventure",
@@ -254918,7 +254918,7 @@
     {
       "id": "p051",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with K. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with K.",
       "answers": [
         {
           "name": "K (Anime)",
@@ -255195,7 +255195,7 @@
     {
       "id": "p052",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with M. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with M.",
       "answers": [
         {
           "name": "M3: The Dark Metal",
@@ -255642,7 +255642,7 @@
     {
       "id": "p053",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with N. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with N.",
       "answers": [
         {
           "name": "Nana (Anime)",
@@ -255824,7 +255824,7 @@
     {
       "id": "p054",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with O. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with O.",
       "answers": [
         {
           "name": "One Piece",
@@ -255966,7 +255966,7 @@
     {
       "id": "p055",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with P. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with P.",
       "answers": [
         {
           "name": "Pandora Hearts",
@@ -256233,7 +256233,7 @@
     {
       "id": "p056",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with R. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with R.",
       "answers": [
         {
           "name": "Ragna Crimson",
@@ -256420,7 +256420,7 @@
     {
       "id": "p057",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with S. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with S.",
       "answers": [
         {
           "name": "School-Live!",
@@ -256987,7 +256987,7 @@
     {
       "id": "p058",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with T. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with T.",
       "answers": [
         {
           "name": "Tactics (Anime)",
@@ -257729,7 +257729,7 @@
     {
       "id": "p059",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with V. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with V.",
       "answers": [
         {
           "name": "Vinland Saga",
@@ -257821,7 +257821,7 @@
     {
       "id": "p060",
       "category": "letters",
-      "prompt": "Name an anime whose listed title starts with Y. Count the first word, including articles.",
+      "prompt": "Name an anime series that starts with Y.",
       "answers": [
         {
           "name": "Your Lie in April",
@@ -257923,7 +257923,7 @@
     {
       "id": "p271",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with A.",
+      "prompt": "Name an anime character whose name starts with A.",
       "answers": [
         {
           "name": "Arataka Reigen",
@@ -259675,6 +259675,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Alucard (Hellsing)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Andrea Farnese",
           "aliases": [],
           "rarity": "mythic"
@@ -261225,6 +261230,221 @@
           "rarity": "mythic"
         },
         {
+          "name": "Arthur (Black Butler)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Aida (Charlotte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Aria (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Artemis (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Abel (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Angel (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Aria (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Assassin (Fate/Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Anne (Food Wars!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Azazel (High School DxD)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Abe (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Amane (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Asta (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Abi (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Asuka (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ayame (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Anita (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Aida (Jujutsu Kaisen)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Arumi (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Asuka (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Anna (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Akane (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Amachi (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ayame (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Albion (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Antonio (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Arrow (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Abe (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Actress (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Andou (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Aki (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Alan (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ann (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Aya (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Akame (Samurai Champloo)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Anne (Seven Deadly Sins)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Arthur Pendragon (Seven Deadly Sins)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "André (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Announcer (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Argo (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ake (Vinland Saga)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Akashi (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ayame (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Asato Kido",
           "aliases": [],
           "rarity": "legendary"
@@ -261234,7 +261454,7 @@
     {
       "id": "p272",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with B.",
+      "prompt": "Name an anime character whose name starts with B.",
       "answers": [
         {
           "name": "Ban",
@@ -262529,6 +262749,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Batou (Ghost in the Shell)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Bubbles",
           "aliases": [],
           "rarity": "mythic"
@@ -263659,6 +263884,101 @@
           "rarity": "mythic"
         },
         {
+          "name": "Bartender (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ban (Bleach)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bob (Cowboy Bebop)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Basil (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bob (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bora (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bartender (Frieren)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Baro (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Barry (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Botan (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bun (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bandai (Mob Psycho 100)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bisuke (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bishamon (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bobby (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bartender (Oshi no Ko)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bat (The Detective Is Already Dead)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Big Johnny",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Byakko (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Baldok",
           "aliases": [],
           "rarity": "legendary"
@@ -263668,7 +263988,7 @@
     {
       "id": "p273",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with C.",
+      "prompt": "Name an anime character whose name starts with C.",
       "answers": [
         {
           "name": "Chika Fujiwara",
@@ -265179,6 +265499,31 @@
           "rarity": "rare"
         },
         {
+          "name": "Casca (Berserk)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Clare",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Claes",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Chisato Nishikigi",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Chojuro (Naruto)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Coco (Earth Land)",
           "aliases": [],
           "rarity": "mythic"
@@ -266524,6 +266869,123 @@
           "rarity": "mythic"
         },
         {
+          "name": "Chao (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cynthia (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Catherine (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Captain (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cookie (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carne (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chaka (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Class Representative (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chihiro (Mob Psycho 100)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chairman (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Charlotte (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chiyo (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cancer (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carmen (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cosmos (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cain (Re:Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carlos (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Conrad (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Charlotte (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Clarence (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cyan",
+          "aliases": [
+            "Lucky Cyan"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chome (Tokyo Revengers)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Captain (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Chonbo",
           "aliases": [],
           "rarity": "legendary"
@@ -266533,7 +266995,7 @@
     {
       "id": "p274",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with D.",
+      "prompt": "Name an anime character whose name starts with D.",
       "answers": [
         {
           "name": "Denji",
@@ -267702,6 +268164,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Denjiro",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Dvalinn Gulliver",
           "aliases": [],
           "rarity": "mythic"
@@ -268724,6 +269191,86 @@
           "rarity": "mythic"
         },
         {
+          "name": "Dieter (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "David (Code Geass)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Doll (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Demon King (Fruits Basket)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Detective (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dale (Mushoku Tensei)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dock (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Daikoku (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Doll (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Drake (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Director (Oshi no Ko)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dominic (The Promised Neverland)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Daphne (Re:Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Daruma (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Donny (Seven Deadly Sins)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Driver (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Dr. Ichigaki",
           "aliases": [],
           "rarity": "legendary"
@@ -268733,7 +269280,7 @@
     {
       "id": "p275",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with E.",
+      "prompt": "Name an anime character whose name starts with E.",
       "answers": [
         {
           "name": "Eren Yeager",
@@ -270105,6 +270652,71 @@
           "rarity": "mythic"
         },
         {
+          "name": "Ein (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Endou (Food Wars!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Edison (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Elise (Mushoku Tensei)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Eri (My Hero Academia)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ebisu (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Enma (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Eugene (The Promised Neverland)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Elizabeth (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Endou (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Edgar (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Emma (Vinland Saga)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Eris (Violet Evergarden)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Estrid",
           "aliases": [],
           "rarity": "legendary"
@@ -270114,7 +270726,7 @@
     {
       "id": "p276",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with F.",
+      "prompt": "Name an anime character whose name starts with F.",
       "answers": [
         {
           "name": "Frieren",
@@ -271549,6 +272161,61 @@
           "rarity": "mythic"
         },
         {
+          "name": "Fuku (Demon Slayer)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farmer (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Faust (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fukurou (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farmer (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fuyou (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Francois (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fukurokuju (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fukurou (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fukuda (Terror in Resonance)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fox (Vinland Saga)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Futaba Miyamizu",
           "aliases": [],
           "rarity": "legendary"
@@ -271558,7 +272225,7 @@
     {
       "id": "p277",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with G.",
+      "prompt": "Name an anime character whose name starts with G.",
       "answers": [
         {
           "name": "Gintoki Sakata",
@@ -273069,6 +273736,16 @@
           "rarity": "rare"
         },
         {
+          "name": "Griffith (Berserk)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Guts",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Gattai Zamasu",
           "aliases": [],
           "rarity": "mythic"
@@ -274369,6 +275046,161 @@
           "rarity": "mythic"
         },
         {
+          "name": "Gin (Bungo Stray Dogs)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gotou (Demon Slayer)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gala (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gozu (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Giovanni (Fire Force)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Georg (High School DxD)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gido (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gotou (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gozu (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gyro (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Genbu (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ginta (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gozu (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Giran (My Hero Academia)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gari (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ginkaku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gozu (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Genzou (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gin (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gina (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Giovanni (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gordon (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Granny (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gotanda Taishi",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gaston (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gustav (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gintoki Sakata (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gurio Umino",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gina (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ghostblade",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Genbu (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Gouki",
           "aliases": [],
           "rarity": "legendary"
@@ -274378,7 +275210,7 @@
     {
       "id": "p278",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with H.",
+      "prompt": "Name an anime character whose name starts with H.",
       "answers": [
         {
           "name": "Hitagi Senjougahara",
@@ -275976,6 +276808,21 @@
           "rarity": "rare"
         },
         {
+          "name": "Henrietta (Gunslinger Girl)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hiruzen Sarutobi",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hajime Saito (Rurouni Kenshin)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Hosoyamada",
           "aliases": [],
           "rarity": "mythic"
@@ -277356,6 +278203,186 @@
           "rarity": "mythic"
         },
         {
+          "name": "Hana (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hugo (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hou (Bleach)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Harada (Clannad)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haru (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hiroshi (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hiroshi (Fruits Basket)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Harris (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hide (Highschool of the Dead)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hanzo (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haruna (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hina (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hana (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hitomi (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hans (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Heinz (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hisako (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hanako (Mob Psycho 100)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hakkaku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haruna (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hina (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Honoka (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hotaru (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hitomi (My Teen Romantic Comedy SNAFU)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haruna (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Henrietta (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hermes (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hyakkimaru (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hikoichi (Samurai Champloo)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hiro (Soul Eater)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Huey (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hongou (Quintessential Quintuplets)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Haru (Tokyo Ghoul)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hina (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hokushin (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Hinageshi",
           "aliases": [],
           "rarity": "legendary"
@@ -277365,7 +278392,7 @@
     {
       "id": "p279",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with I.",
+      "prompt": "Name an anime character whose name starts with I.",
       "answers": [
         {
           "name": "Itsuki Nakano",
@@ -278964,6 +279991,46 @@
           "rarity": "mythic"
         },
         {
+          "name": "Ibara (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Izumi (Blue Exorcist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Igarashi (Clannad)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Inoue (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Iris (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ishihara (Mob Psycho 100)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ibara (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Izumi (Your Lie in April)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Iwamoto",
           "aliases": [],
           "rarity": "legendary"
@@ -278973,7 +280040,7 @@
     {
       "id": "p280",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with J.",
+      "prompt": "Name an anime character whose name starts with J.",
       "answers": [
         {
           "name": "Johan Liebert",
@@ -280615,6 +281682,71 @@
           "rarity": "mythic"
         },
         {
+          "name": "Joker (Black Butler)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jose (Death Note)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jude (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jin (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jack (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jonathan (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Joseph (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Judy (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Julius (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "James (Solo Leveling)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jack the Ripper (Soul Eater)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jin (The Apothecary Diaries)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jiro (Tokyo Ghoul)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Jorge Saotome",
           "aliases": [],
           "rarity": "legendary"
@@ -280624,7 +281756,7 @@
     {
       "id": "p281",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with K.",
+      "prompt": "Name an anime character whose name starts with K.",
       "answers": [
         {
           "name": "Killua Zoldyck",
@@ -283769,6 +284901,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Kenshin Himura",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Karameel",
           "aliases": [],
           "rarity": "mythic"
@@ -286594,6 +287731,346 @@
           "rarity": "mythic"
         },
         {
+          "name": "Kaku (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kaya (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ken (Bleach)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kinoshita (Blue Exorcist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kouta (Charlotte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kinoshita (Clannad)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kinoshita (Code Geass)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kazu (Deadman Wonderland)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kaname (Demon Slayer)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kaname (Dororo)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kurama (Elfen Lied)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kiyo (Food Wars!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kou (Food Wars!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kousuke (Food Wars!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Karin (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kobayashi (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kuroda (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kokuou (Goblin Slayer)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kiyoshi (Haikyu!!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kurt (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kimura (Hyouka)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kagura (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kai (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ken (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kirara (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kohaku (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kujaku (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kenzou (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "King (One-Punch Man)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "King (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kanako (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kanna (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Karura (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kinkaku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kokuou (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kokuyou (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kousuke (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kujaku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kurama (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Karasu (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Karma (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kaya (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Keith (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "King (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Koala (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kodama (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kokoro (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kotetsu (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Koumei (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kujaku (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kuro (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kaede (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kaidou (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Koby (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kagura (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kiriko (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kobayashi (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kyouko (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ken (Samurai Champloo)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kei (Solo Leveling)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ken (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kurt (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kurahashi (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Katou (Terror in Resonance)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kana (The Eminence in Shadow)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ken (To Be Hero X)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Komugi (Your Lie in April)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kuroda (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Kuronue",
           "aliases": [],
           "rarity": "legendary"
@@ -286603,7 +288080,7 @@
     {
       "id": "p282",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with L.",
+      "prompt": "Name an anime character whose name starts with L.",
       "answers": [
         {
           "name": "Lelouch Lamperouge",
@@ -287557,6 +289034,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Lady Nagant",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Lepanto Tank",
           "aliases": [],
           "rarity": "mythic"
@@ -288322,6 +289804,141 @@
           "rarity": "mythic"
         },
         {
+          "name": "Luna (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lily (Bleach)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Laura (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lina (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lyra (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Loki (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lyra (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Leo (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lydia (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lucifer (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Loki (High School DxD)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Luca (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Luna (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Leonardo (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Librarian (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Liz (My Dress-Up Darling)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Land (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Leo (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lily (No Game No Life)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Loki (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lily (One-Punch Man)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Landlady (Ouran High School Host Club)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Luci★Fer (Overlord)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lucas (Re:Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lin (Spirited Away)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Little Johnny",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lucas (Violet Evergarden)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Lizard",
           "aliases": [],
           "rarity": "legendary"
@@ -288331,7 +289948,7 @@
     {
       "id": "p283",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with M.",
+      "prompt": "Name an anime character whose name starts with M.",
       "answers": [
         {
           "name": "Monkey D. Luffy",
@@ -291436,6 +293053,26 @@
           "rarity": "rare"
         },
         {
+          "name": "Miria (Claymore)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Maine (Cyberpunk: Edgerunners)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Motoko Kusanagi",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Might Guy",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Macao (Edolas)",
           "aliases": [],
           "rarity": "mythic"
@@ -294206,6 +295843,296 @@
           "rarity": "mythic"
         },
         {
+          "name": "Mimi (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mori (Assassination Classroom)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mayu (Bleach)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Metastacia",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Murata (Cowboy Bebop)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maid (Demon Slayer)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mozu (Dr. STONE)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mary (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Midnight (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Miko (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mimi (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mitsuru (Fruits Basket)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Miles (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Matsuo (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mori (Hyouka)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mezu (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mark (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mary (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Morgan (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mio (Made in Abyss)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Miko (Mushoku Tensei)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Meryl (My Hero Academia)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mustard (My Hero Academia)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maki (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mifune (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mii (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Miroku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Momiji (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Muu (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mayu (Noragami)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mao (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Marco (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mari (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Marie (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Michael (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Momonga (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Morgan (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Miki (Parasyte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Momiji (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Muller (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maid (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Manami (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maya (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mukuro (Samurai Champloo)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maid (Shield Hero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mosquito (Soul Eater)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Makkuro-Kurosuke (Spirited Away)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Max (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Madam (The Apothecary Diaries)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Meimei (The Apothecary Diaries)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Marco (The Eminence in Shadow)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Marie (The Eminence in Shadow)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Milia (The Eminence in Shadow)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maid (Tokyo Ghoul)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Magni (Vinland Saga)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Maria (Violet Evergarden)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mitamura (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Miyuki (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Musashi",
           "aliases": [],
           "rarity": "legendary"
@@ -294215,7 +296142,7 @@
     {
       "id": "p284",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with N.",
+      "prompt": "Name an anime character whose name starts with N.",
       "answers": [
         {
           "name": "Naruto Uzumaki",
@@ -295398,6 +297325,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Nicholas D. Wolfwood",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Nana Asahina",
           "aliases": [],
           "rarity": "mythic"
@@ -296373,6 +298305,101 @@
           "rarity": "mythic"
         },
         {
+          "name": "Nagai (Assassination Classroom)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nick (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nero (Black Clover)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nako (Charlotte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nero (Cowboy Bebop)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nana (Darling in the Franxx)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Noriko (Death Note)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nakayama (The Devil Is a Part-Timer!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Narrator (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Naomi (Highschool of the Dead)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nazuna (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Narrator (Kaguya-sama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nine (My Hero Academia)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Narrator (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Natsu (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nana (Noragami)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nerine (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nakano (Parasyte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Nat (The Promised Neverland)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Natsume",
           "aliases": [],
           "rarity": "legendary"
@@ -296382,7 +298409,7 @@
     {
       "id": "p285",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with O.",
+      "prompt": "Name an anime character whose name starts with O.",
       "answers": [
         {
           "name": "Osamu Dazai",
@@ -297495,6 +299522,41 @@
           "rarity": "mythic"
         },
         {
+          "name": "Ogre (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Oshou (Blue Exorcist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Oboro (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Onigumo (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Otohime (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Orochi (One-Punch Man)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Osamu (Psycho-Pass)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Older Bin-Brother",
           "aliases": [],
           "rarity": "legendary"
@@ -297504,7 +299566,7 @@
     {
       "id": "p286",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with P.",
+      "prompt": "Name an anime character whose name starts with P.",
       "answers": [
         {
           "name": "Power",
@@ -299073,6 +301135,106 @@
           "rarity": "mythic"
         },
         {
+          "name": "Phil (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Politician (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Papa (Darling in the Franxx)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Paul (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pell (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pedro (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Puu (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pilot (Highschool of the Dead)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pike (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Principal (Kill la Kill)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Priest (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Prometheus (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Peter (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Police Chief (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Prostitute (Monster)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pedro (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pandora (Re:Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Paul (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Priest (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Peter (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Pomelo",
           "aliases": [],
           "rarity": "legendary"
@@ -299082,7 +301244,7 @@
     {
       "id": "p287",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with R.",
+      "prompt": "Name an anime character whose name starts with R.",
       "answers": [
         {
           "name": "Roronoa Zoro",
@@ -300843,6 +303005,31 @@
           "rarity": "rare"
         },
         {
+          "name": "Revy",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Roberta",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Rebecca (Cyberpunk: Edgerunners)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Rico (Gunslinger Girl)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ryuma (One Piece)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Reo Kondou",
           "aliases": [],
           "rarity": "mythic"
@@ -302367,6 +304554,141 @@
           "rarity": "mythic"
         },
         {
+          "name": "Roy (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ray (DanMachi)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rock (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ritsu (Fire Force)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rick (Fullmetal Alchemist)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Reporter (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ruri (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rain (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ran (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rin (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ran (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rasa (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ruka (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Robber (No Game No Life)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Raijin (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Run (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rom (Re:Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rem (Death Note)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Renji (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Riko (Seraph of the End)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rosa (Seven Deadly Sins)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Reporter (Steins;Gate)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rock (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Roy (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rock (To Be Hero X)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryou (Tokyo Ghoul)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rui (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Risho",
           "aliases": [],
           "rarity": "legendary"
@@ -302376,7 +304698,7 @@
     {
       "id": "p288",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with S.",
+      "prompt": "Name an anime character whose name starts with S.",
       "answers": [
         {
           "name": "Satoru Gojo",
@@ -305876,6 +308198,26 @@
           "rarity": "rare"
         },
         {
+          "name": "Seras Victoria",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Suigetsu Hozuki",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shiryu (One Piece)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shinya Kogami",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Shuuji Niekawa",
           "aliases": [],
           "rarity": "mythic"
@@ -309025,6 +311367,381 @@
           "rarity": "mythic"
         },
         {
+          "name": "Sora (Akame ga Kill!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saitou (Angel Beats!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shinigami (Assassination Classroom)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shiro (Assassination Classroom)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Snake (Black Butler)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shrieker",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shiina (Chainsaw Man)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saitou (Charlotte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sugimoto (Charlotte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saki (Clannad)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sasaki (Clannad)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shiro (Deadman Wonderland)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sasaki (Death Note)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sudou (Death Note)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Satan (Devilman Crybaby)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sango (Dr. STONE)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shou (Dr. STONE)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shura (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saitou (Elfen Lied)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Satou (Elfen Lied)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shou (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Silver (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Simon (Fairy Tail)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saber (Fate/Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Secretary (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Store Manager (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sasaki (Haikyu!!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shura (Hunter x Hunter)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sayo (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shion (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sorbet (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saori (Jujutsu Kaisen)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shou (Maid Sama!)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sugimoto (Mob Psycho 100)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sara (Mushoku Tensei)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suzuka (My Dress-Up Darling)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sagan (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sai (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shima (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shin (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shion (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shizuku (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shuu (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sora (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suika (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sasaki (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sayo (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shura (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suleiman (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sebas Tian (Overlord)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sasaki (Parasyte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Simon (The Promised Neverland)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shinpachi Shimura (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suzuki (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Saori (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Scar (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sister (Sailor Moon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shishido (Seraph of the End)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Simon (Seven Deadly Sins)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shopkeeper (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sniper (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sam (Sword Art Online)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shimada (Terror in Resonance)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shin (The Apothecary Diaries)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suiren (The Apothecary Diaries)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shimoda (Quintessential Quintuplets)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shuu (Tokyo Ghoul)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Satsuki (Your Lie in April)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sawa (Your Lie in April)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shachi (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shigure (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shu (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shura (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suzaku (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Suzuki (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Sukezo Gondawara",
           "aliases": [],
           "rarity": "legendary"
@@ -309034,7 +311751,7 @@
     {
       "id": "p289",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with T.",
+      "prompt": "Name an anime character whose name starts with T.",
       "answers": [
         {
           "name": "Tanjiro Kamado",
@@ -311148,6 +313865,26 @@
           "rarity": "rare"
         },
         {
+          "name": "Train Heartnet",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Teresa (Claymore)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Triela",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Takina Inoue",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Tapion",
           "aliases": [],
           "rarity": "mythic"
@@ -312993,6 +315730,201 @@
           "rarity": "mythic"
         },
         {
+          "name": "Thoma (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tom (Attack on Titan)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Taki (Charlotte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Taxi Driver (Cowboy Bebop)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tatsumi (Death Parade)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takeuchi (Demon Slayer)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tama (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takahashi (Erased)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tom (Gintama)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tajima (Highschool of the Dead)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tsubaki (Inuyasha)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tama (JoJo's Bizarre Adventure)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takashi (Jujutsu Kaisen)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Terry (KonoSuba)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Taichi (Kuroko's Basketball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tanaka (Kuroko's Basketball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Taro (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tatara (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Towa (Log Horizon)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takeuchi (Mob Psycho 100)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tamaki (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Toki (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tsubaki (Naruto)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takemikazuchi (Noragami)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tatsumi (Noragami)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Take (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tobio (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tom (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Touma (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tristan (One Piece)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tarou (Parasyte)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takahashi (Psycho-Pass)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tina (Re:Zero)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tamura (Tensura)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Takashi (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tanaka (Saiki K.)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Thetis (Seven Deadly Sins)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tsubaki (Quintessential Quintuplets)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Touya (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
           "name": "Tsukihito Amanuma",
           "aliases": [],
           "rarity": "legendary"
@@ -313002,7 +315934,7 @@
     {
       "id": "p290",
       "category": "letters",
-      "prompt": "Name a listed anime character whose displayed name starts with W.",
+      "prompt": "Name an anime character whose name starts with W.",
       "answers": [
         {
           "name": "Wolfgang Grimmer",
@@ -313780,6 +316712,21 @@
         },
         {
           "name": "Who's Who",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Warp (Dragon Ball)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Waiter (Spy x Family)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Waitress (Spy x Family)",
           "aliases": [],
           "rarity": "mythic"
         },

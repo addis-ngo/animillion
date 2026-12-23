@@ -224,7 +224,7 @@ export function SettingsModal({
           UPGRADES <span className="stg-tier">{tier}</span>
         </div>
         <div className="stg-card stg-upgrade">
-          <strong>Anime Krillion Unlimited</strong>
+          <strong>One Animillion Unlimited</strong>
           <small>Play unlimited rounds of 7 prompts with fresh questions each run.</small>
           <small className="stg-price">$5 USD one-time purchase</small>
           {unlimited ? (

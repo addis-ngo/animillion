@@ -39,7 +39,7 @@ module.exports = async (req, res) => {
           quantity: 1,
           price_data: {
             currency: 'usd', unit_amount: PRICE_CENTS,
-            product_data: { name: 'Anime Krillion Unlimited', description: 'One-time access to unlimited 7-prompt runs.' },
+            product_data: { name: 'One Animillion Unlimited', description: 'One-time access to unlimited 7-prompt runs.' },
           },
         }],
         success_url: base + '/?upgrade=success&session_id={CHECKOUT_SESSION_ID}',

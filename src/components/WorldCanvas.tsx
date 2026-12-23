@@ -322,7 +322,7 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
       <div id="land" ref={landRef}>
         <canvas ref={canvasRef} id="world" width={480} height={174} aria-label="Animated route" />
         <h1 id="logo" className={logoClassName}>
-          ANIME <em>KRILLION</em>
+          ONE <em>ANIMILLION</em>
         </h1>
         <div id="reset" hidden={!showReset}>
           {resetText}

@@ -2,7 +2,7 @@
   {
     "id": "p041",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with A. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with A.",
     "answers": {
       "common": [
         "a-galaxy-next-door",
@@ -151,7 +151,7 @@
   {
     "id": "p042",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with B. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with B.",
     "answers": {
       "common": [
         "b-gata-h-kei",
@@ -310,7 +310,7 @@
   {
     "id": "p043",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with C. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with C.",
     "answers": {
       "common": [
         "call-of-the-night",
@@ -415,7 +415,7 @@
   {
     "id": "p044",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with D. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with D.",
     "answers": {
       "common": [
         "d-frag",
@@ -529,7 +529,7 @@
   {
     "id": "p045",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with E. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with E.",
     "answers": {
       "common": [
         "elfen-lied",
@@ -573,7 +573,7 @@
   {
     "id": "p046",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with F. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with F.",
     "answers": {
       "common": [
         "flcl",
@@ -651,7 +651,7 @@
   {
     "id": "p047",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with G. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with G.",
     "answers": {
       "common": [
         "gad-guard",
@@ -752,7 +752,7 @@
   {
     "id": "p048",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with H. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with H.",
     "answers": {
       "common": [
         "haganai",
@@ -853,7 +853,7 @@
   {
     "id": "p049",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with I. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with I.",
     "answers": {
       "common": [
         "i-have-a-crush-at-work",
@@ -917,7 +917,7 @@
   {
     "id": "p050",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with J. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with J.",
     "answers": {
       "common": [
         "jojo-s-bizarre-adventure",
@@ -959,7 +959,7 @@
   {
     "id": "p051",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with K. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with K.",
     "answers": {
       "common": [
         "k",
@@ -1050,7 +1050,7 @@
   {
     "id": "p052",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with M. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with M.",
     "answers": {
       "common": [
         "m3-the-dark-metal",
@@ -1199,7 +1199,7 @@
   {
     "id": "p053",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with N. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with N.",
     "answers": {
       "common": [
         "nana",
@@ -1260,7 +1260,7 @@
   {
     "id": "p054",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with O. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with O.",
     "answers": {
       "common": [
         "one-piece",
@@ -1313,7 +1313,7 @@
   {
     "id": "p055",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with P. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with P.",
     "answers": {
       "common": [
         "pandora-hearts",
@@ -1402,7 +1402,7 @@
   {
     "id": "p056",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with R. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with R.",
     "answers": {
       "common": [
         "ragna-crimson",
@@ -1472,7 +1472,7 @@
   {
     "id": "p057",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with S. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with S.",
     "answers": {
       "common": [
         "gakkou-gurashi",
@@ -1638,7 +1638,7 @@
   {
     "id": "p058",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with T. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with T.",
     "answers": {
       "common": [
         "tactics",
@@ -1864,7 +1864,7 @@
   {
     "id": "p059",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with V. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with V.",
     "answers": {
       "common": [
         "vinland-saga",
@@ -1901,7 +1901,7 @@
   {
     "id": "p060",
     "category": "letters",
-    "prompt": "Name an anime whose listed title starts with Y. Count the first word, including articles.",
+    "prompt": "Name an anime series that starts with Y.",
     "answers": {
       "common": [
         "your-lie-in-april",
@@ -1950,7 +1950,7 @@
   {
     "id": "p271",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with A.",
+    "prompt": "Name an anime character whose name starts with A.",
     "answers": {
       "common": [
         "arataka-reigen",
@@ -2291,7 +2291,8 @@
         "chunibyo-aunt-tsuyuri",
         "classroom-of-the-elite-atsuomi-ayanokoji",
         "code-geass-alfred-g-darlton",
-        "code-geass-alicia-lohmeyer"
+        "code-geass-alicia-lohmeyer",
+        "hellsing-alucard"
       ],
       "mythic": [
         "code-geass-andrea-farnese",
@@ -2603,7 +2604,50 @@
         "violet-evergarden-aunt-cannary",
         "your-lie-in-april-akira-takayanagi",
         "yu-yu-hakusho-akarenja",
-        "yu-yu-hakusho-aorenja"
+        "yu-yu-hakusho-aorenja",
+        "black-butler-arthur",
+        "charlotte-aida",
+        "danmachi-aria",
+        "danmachi-artemis",
+        "fairy-tail-abel",
+        "fairy-tail-angel",
+        "fairy-tail-aria",
+        "fate-zero-assassin",
+        "food-wars-anne",
+        "high-school-dxd-azazel",
+        "hunter-x-hunter-abe",
+        "hunter-x-hunter-amane",
+        "hunter-x-hunter-asta",
+        "inuyasha-abi",
+        "inuyasha-asuka",
+        "inuyasha-ayame",
+        "jojo-anita",
+        "jujutsu-kaisen-aida",
+        "log-horizon-arumi",
+        "log-horizon-asuka",
+        "monster-anna",
+        "naruto-akane",
+        "naruto-amachi",
+        "naruto-ayame",
+        "one-piece-albion",
+        "one-piece-antonio",
+        "one-piece-arrow",
+        "saiki-k-abe",
+        "saiki-k-actress",
+        "saiki-k-andou",
+        "sailor-moon-aki",
+        "sailor-moon-alan",
+        "sailor-moon-ann",
+        "sailor-moon-aya",
+        "samurai-champloo-akame",
+        "seven-deadly-sins-anne",
+        "seven-deadly-sins-arthur-pendragon",
+        "spy-x-family-andr",
+        "sword-art-online-announcer",
+        "sword-art-online-argo",
+        "vinland-saga-ake",
+        "yu-yu-hakusho-akashi",
+        "yu-yu-hakusho-ayame"
       ],
       "legendary": [
         "yu-yu-hakusho-asato-kido"
@@ -2647,12 +2691,57 @@
         "Todo",
         "Todo Aoi"
       ]
+    },
+    "nameOverrides": {
+      "black-butler-arthur": "Arthur (Black Butler)",
+      "charlotte-aida": "Aida (Charlotte)",
+      "danmachi-aria": "Aria (DanMachi)",
+      "danmachi-artemis": "Artemis (DanMachi)",
+      "fairy-tail-abel": "Abel (Fairy Tail)",
+      "fairy-tail-angel": "Angel (Fairy Tail)",
+      "fairy-tail-aria": "Aria (Fairy Tail)",
+      "fate-zero-assassin": "Assassin (Fate/Zero)",
+      "food-wars-anne": "Anne (Food Wars!)",
+      "high-school-dxd-azazel": "Azazel (High School DxD)",
+      "hunter-x-hunter-abe": "Abe (Hunter x Hunter)",
+      "hunter-x-hunter-amane": "Amane (Hunter x Hunter)",
+      "hunter-x-hunter-asta": "Asta (Hunter x Hunter)",
+      "inuyasha-abi": "Abi (Inuyasha)",
+      "inuyasha-asuka": "Asuka (Inuyasha)",
+      "inuyasha-ayame": "Ayame (Inuyasha)",
+      "jojo-anita": "Anita (JoJo's Bizarre Adventure)",
+      "jujutsu-kaisen-aida": "Aida (Jujutsu Kaisen)",
+      "log-horizon-arumi": "Arumi (Log Horizon)",
+      "log-horizon-asuka": "Asuka (Log Horizon)",
+      "monster-anna": "Anna (Monster)",
+      "naruto-akane": "Akane (Naruto)",
+      "naruto-amachi": "Amachi (Naruto)",
+      "naruto-ayame": "Ayame (Naruto)",
+      "one-piece-albion": "Albion (One Piece)",
+      "one-piece-antonio": "Antonio (One Piece)",
+      "one-piece-arrow": "Arrow (One Piece)",
+      "saiki-k-abe": "Abe (Saiki K.)",
+      "saiki-k-actress": "Actress (Saiki K.)",
+      "saiki-k-andou": "Andou (Saiki K.)",
+      "sailor-moon-aki": "Aki (Sailor Moon)",
+      "sailor-moon-alan": "Alan (Sailor Moon)",
+      "sailor-moon-ann": "Ann (Sailor Moon)",
+      "sailor-moon-aya": "Aya (Sailor Moon)",
+      "samurai-champloo-akame": "Akame (Samurai Champloo)",
+      "seven-deadly-sins-anne": "Anne (Seven Deadly Sins)",
+      "seven-deadly-sins-arthur-pendragon": "Arthur Pendragon (Seven Deadly Sins)",
+      "spy-x-family-andr": "André (Spy x Family)",
+      "sword-art-online-announcer": "Announcer (Sword Art Online)",
+      "sword-art-online-argo": "Argo (Sword Art Online)",
+      "vinland-saga-ake": "Ake (Vinland Saga)",
+      "yu-yu-hakusho-akashi": "Akashi (Yu Yu Hakusho)",
+      "yu-yu-hakusho-ayame": "Ayame (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p272",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with B.",
+    "prompt": "Name an anime character whose name starts with B.",
     "answers": {
       "common": [
         "seven-deadly-sins-ban",
@@ -2908,7 +2997,8 @@
         "dragon-ball-bollarator",
         "dragon-ball-botamo",
         "dragon-ball-brianne-de-chateau",
-        "dragon-ball-broly"
+        "dragon-ball-broly",
+        "ghost-in-the-shell-batou"
       ],
       "mythic": [
         "dragon-ball-bubbles",
@@ -3136,7 +3226,26 @@
         "vinland-saga-badger",
         "vinland-saga-brodd",
         "violet-evergarden-brigadier-general-merkulov",
-        "yu-yu-hakusho-bakken"
+        "yu-yu-hakusho-bakken",
+        "attack-on-titan-bartender",
+        "bleach-ban",
+        "cowboy-bebop-bob",
+        "dragon-ball-basil",
+        "fairy-tail-bob",
+        "fairy-tail-bora",
+        "frieren-bartender",
+        "hunter-x-hunter-baro",
+        "hunter-x-hunter-barry",
+        "inuyasha-botan",
+        "inuyasha-bun",
+        "mob-psycho-100-bandai",
+        "naruto-bisuke",
+        "one-piece-bishamon",
+        "one-piece-bobby",
+        "oshi-no-ko-bartender",
+        "the-detective-is-already-dead-bat",
+        "to-be-hero-x-big-johnny",
+        "yu-yu-hakusho-byakko"
       ],
       "legendary": [
         "yu-yu-hakusho-baldok"
@@ -3147,12 +3256,32 @@
         "Kuchiki",
         "Kuchiki Byakuya"
       ]
+    },
+    "nameOverrides": {
+      "attack-on-titan-bartender": "Bartender (Attack on Titan)",
+      "bleach-ban": "Ban (Bleach)",
+      "cowboy-bebop-bob": "Bob (Cowboy Bebop)",
+      "dragon-ball-basil": "Basil (Dragon Ball)",
+      "fairy-tail-bob": "Bob (Fairy Tail)",
+      "fairy-tail-bora": "Bora (Fairy Tail)",
+      "frieren-bartender": "Bartender (Frieren)",
+      "hunter-x-hunter-baro": "Baro (Hunter x Hunter)",
+      "hunter-x-hunter-barry": "Barry (Hunter x Hunter)",
+      "inuyasha-botan": "Botan (Inuyasha)",
+      "inuyasha-bun": "Bun (Inuyasha)",
+      "mob-psycho-100-bandai": "Bandai (Mob Psycho 100)",
+      "naruto-bisuke": "Bisuke (Naruto)",
+      "one-piece-bishamon": "Bishamon (One Piece)",
+      "one-piece-bobby": "Bobby (One Piece)",
+      "oshi-no-ko-bartender": "Bartender (Oshi no Ko)",
+      "the-detective-is-already-dead-bat": "Bat (The Detective Is Already Dead)",
+      "yu-yu-hakusho-byakko": "Byakko (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p273",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with C.",
+    "prompt": "Name an anime character whose name starts with C.",
     "answers": {
       "common": [
         "chika-fujiwara",
@@ -3452,7 +3581,12 @@
         "fairy-tail-celestial-spirit-king",
         "fairy-tail-charl-s",
         "fairy-tail-chico-c-hammitt",
-        "fairy-tail-chief-of-the-white-shrine-maidens"
+        "fairy-tail-chief-of-the-white-shrine-maidens",
+        "berserk-casca",
+        "claymore-clare",
+        "gunslinger-girl-claes",
+        "lycoris-recoil-chisato-nishikigi",
+        "naruto-chojuro"
       ],
       "mythic": [
         "fairy-tail-coco-earth-land",
@@ -3723,7 +3857,30 @@
         "the-eminence-in-shadow-claudia",
         "the-eminence-in-shadow-crimson",
         "tokyo-ghoul-chie-hori",
-        "tokyo-ghoul-chuu-hachikawa"
+        "tokyo-ghoul-chuu-hachikawa",
+        "dragon-ball-chao",
+        "dragon-ball-cynthia",
+        "gintama-catherine",
+        "hunter-x-hunter-captain",
+        "hunter-x-hunter-cookie",
+        "jojo-carne",
+        "jojo-chaka",
+        "jojo-class-representative",
+        "mob-psycho-100-chihiro",
+        "monster-chairman",
+        "monster-charlotte",
+        "naruto-chiyo",
+        "one-piece-cancer",
+        "one-piece-carmen",
+        "one-piece-cosmos",
+        "re-zero-cain",
+        "reincarnated-as-a-slime-carlos",
+        "spy-x-family-conrad",
+        "sword-art-online-charlotte",
+        "sword-art-online-clarence",
+        "to-be-hero-x-cyan",
+        "tokyo-revengers-chome",
+        "yu-yu-hakusho-captain"
       ],
       "legendary": [
         "tokyo-revengers-chonbo"
@@ -3738,12 +3895,36 @@
         "Candice"
       ],
       "charlotte-chuhlhourne": []
+    },
+    "nameOverrides": {
+      "dragon-ball-chao": "Chao (Dragon Ball)",
+      "dragon-ball-cynthia": "Cynthia (Dragon Ball)",
+      "gintama-catherine": "Catherine (Gintama)",
+      "hunter-x-hunter-captain": "Captain (Hunter x Hunter)",
+      "hunter-x-hunter-cookie": "Cookie (Hunter x Hunter)",
+      "jojo-carne": "Carne (JoJo's Bizarre Adventure)",
+      "jojo-chaka": "Chaka (JoJo's Bizarre Adventure)",
+      "jojo-class-representative": "Class Representative (JoJo's Bizarre Adventure)",
+      "mob-psycho-100-chihiro": "Chihiro (Mob Psycho 100)",
+      "monster-chairman": "Chairman (Monster)",
+      "monster-charlotte": "Charlotte (Monster)",
+      "naruto-chiyo": "Chiyo (Naruto)",
+      "one-piece-cancer": "Cancer (One Piece)",
+      "one-piece-carmen": "Carmen (One Piece)",
+      "one-piece-cosmos": "Cosmos (One Piece)",
+      "re-zero-cain": "Cain (Re:Zero)",
+      "reincarnated-as-a-slime-carlos": "Carlos (Tensura)",
+      "spy-x-family-conrad": "Conrad (Spy x Family)",
+      "sword-art-online-charlotte": "Charlotte (Sword Art Online)",
+      "sword-art-online-clarence": "Clarence (Sword Art Online)",
+      "tokyo-revengers-chome": "Chome (Tokyo Revengers)",
+      "yu-yu-hakusho-captain": "Captain (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p274",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with D.",
+    "prompt": "Name an anime character whose name starts with D.",
     "answers": {
       "common": [
         "denji",
@@ -3977,7 +4158,8 @@
         "danmachi-daphne-rauros",
         "danmachi-demeter",
         "danmachi-dionysus",
-        "danmachi-dormul-bolster"
+        "danmachi-dormul-bolster",
+        "one-piece-denjiro"
       ],
       "mythic": [
         "danmachi-dvalinn-gulliver",
@@ -4183,7 +4365,23 @@
         "to-be-hero-x-da-xiong",
         "tokyo-ghoul-donato-porpora",
         "vinland-saga-drott",
-        "violet-evergarden-daisy-magnolia"
+        "violet-evergarden-daisy-magnolia",
+        "attack-on-titan-dieter",
+        "code-geass-david",
+        "fairy-tail-doll",
+        "fruits-basket-demon-king",
+        "monster-detective",
+        "mushoku-tensei-dale",
+        "naruto-dock",
+        "one-piece-daikoku",
+        "one-piece-doll",
+        "one-piece-drake",
+        "oshi-no-ko-director",
+        "promised-neverland-dominic",
+        "re-zero-daphne",
+        "sailor-moon-daruma",
+        "seven-deadly-sins-donny",
+        "spy-x-family-driver"
       ],
       "legendary": [
         "yu-yu-hakusho-dr-ichigaki"
@@ -4194,12 +4392,30 @@
         "Desmond",
         "Desmond Damian"
       ]
+    },
+    "nameOverrides": {
+      "attack-on-titan-dieter": "Dieter (Attack on Titan)",
+      "code-geass-david": "David (Code Geass)",
+      "fairy-tail-doll": "Doll (Fairy Tail)",
+      "fruits-basket-demon-king": "Demon King (Fruits Basket)",
+      "monster-detective": "Detective (Monster)",
+      "mushoku-tensei-dale": "Dale (Mushoku Tensei)",
+      "naruto-dock": "Dock (Naruto)",
+      "one-piece-daikoku": "Daikoku (One Piece)",
+      "one-piece-doll": "Doll (One Piece)",
+      "one-piece-drake": "Drake (One Piece)",
+      "oshi-no-ko-director": "Director (Oshi no Ko)",
+      "promised-neverland-dominic": "Dominic (The Promised Neverland)",
+      "re-zero-daphne": "Daphne (Re:Zero)",
+      "sailor-moon-daruma": "Daruma (Sailor Moon)",
+      "seven-deadly-sins-donny": "Donny (Seven Deadly Sins)",
+      "spy-x-family-driver": "Driver (Spy x Family)"
     }
   },
   {
     "id": "p275",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with E.",
+    "prompt": "Name an anime character whose name starts with E.",
     "answers": {
       "common": [
         "eren-yeager",
@@ -4474,7 +4690,20 @@
         "the-apothecary-diaries-emperor",
         "the-eminence-in-shadow-elisabeth",
         "to-be-hero-x-enlighter",
-        "tokyo-ghoul-elder-sister-nishio"
+        "tokyo-ghoul-elder-sister-nishio",
+        "danmachi-ein",
+        "food-wars-endou",
+        "fullmetal-alchemist-edison",
+        "mushoku-tensei-elise",
+        "my-hero-academia-eri",
+        "naruto-ebisu",
+        "naruto-enma",
+        "promised-neverland-eugene",
+        "saiki-k-elizabeth",
+        "sailor-moon-endou",
+        "spy-x-family-edgar",
+        "vinland-saga-emma",
+        "violet-evergarden-eris"
       ],
       "legendary": [
         "vinland-saga-estrid"
@@ -4496,12 +4725,27 @@
         "Kirishima Eijiro",
         "Red Riot"
       ]
+    },
+    "nameOverrides": {
+      "danmachi-ein": "Ein (DanMachi)",
+      "food-wars-endou": "Endou (Food Wars!)",
+      "fullmetal-alchemist-edison": "Edison (Fullmetal Alchemist)",
+      "mushoku-tensei-elise": "Elise (Mushoku Tensei)",
+      "my-hero-academia-eri": "Eri (My Hero Academia)",
+      "naruto-ebisu": "Ebisu (Naruto)",
+      "naruto-enma": "Enma (Naruto)",
+      "promised-neverland-eugene": "Eugene (The Promised Neverland)",
+      "saiki-k-elizabeth": "Elizabeth (Saiki K.)",
+      "sailor-moon-endou": "Endou (Sailor Moon)",
+      "spy-x-family-edgar": "Edgar (Spy x Family)",
+      "vinland-saga-emma": "Emma (Vinland Saga)",
+      "violet-evergarden-eris": "Eris (Violet Evergarden)"
     }
   },
   {
     "id": "p276",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with F.",
+    "prompt": "Name an anime character whose name starts with F.",
     "answers": {
       "common": [
         "frieren",
@@ -4785,7 +5029,18 @@
         "sword-art-online-frenica-szeski",
         "the-apothecary-diaries-fengming",
         "the-apothecary-diaries-fengxian",
-        "to-be-hero-x-firm-man"
+        "to-be-hero-x-firm-man",
+        "demon-slayer-fuku",
+        "dragon-ball-farmer",
+        "fairy-tail-faust",
+        "hunter-x-hunter-fukurou",
+        "monster-farmer",
+        "naruto-fuyou",
+        "one-piece-francois",
+        "one-piece-fukurokuju",
+        "one-piece-fukurou",
+        "terror-in-resonance-fukuda",
+        "vinland-saga-fox"
       ],
       "legendary": [
         "your-name-futaba-miyamizu"
@@ -4804,12 +5059,25 @@
         "Frost Fiona",
         "Nightfall"
       ]
+    },
+    "nameOverrides": {
+      "demon-slayer-fuku": "Fuku (Demon Slayer)",
+      "dragon-ball-farmer": "Farmer (Dragon Ball)",
+      "fairy-tail-faust": "Faust (Fairy Tail)",
+      "hunter-x-hunter-fukurou": "Fukurou (Hunter x Hunter)",
+      "monster-farmer": "Farmer (Monster)",
+      "naruto-fuyou": "Fuyou (Naruto)",
+      "one-piece-francois": "Francois (One Piece)",
+      "one-piece-fukurokuju": "Fukurokuju (One Piece)",
+      "one-piece-fukurou": "Fukurou (One Piece)",
+      "terror-in-resonance-fukuda": "Fukuda (Terror in Resonance)",
+      "vinland-saga-fox": "Fox (Vinland Saga)"
     }
   },
   {
     "id": "p277",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with G.",
+    "prompt": "Name an anime character whose name starts with G.",
     "answers": {
       "common": [
         "gintama-gintoki-sakata",
@@ -5099,7 +5367,9 @@
         "dr-stone-gozan",
         "dragon-ball-gajira-norimaki",
         "dragon-ball-garlic-junior",
-        "dragon-ball-gasshu"
+        "dragon-ball-gasshu",
+        "berserk-griffith",
+        "berserk-guts"
       ],
       "mythic": [
         "dragon-ball-gattai-zamasu",
@@ -5361,7 +5631,38 @@
         "vinland-saga-gardar",
         "vinland-saga-grimm",
         "vinland-saga-gunnar",
-        "yu-yu-hakusho-gonzou-tarukane"
+        "yu-yu-hakusho-gonzou-tarukane",
+        "bungo-stray-dogs-gin",
+        "demon-slayer-gotou",
+        "dragon-ball-gala",
+        "dragon-ball-gozu",
+        "fire-force-giovanni",
+        "high-school-dxd-georg",
+        "hunter-x-hunter-gido",
+        "hunter-x-hunter-gotou",
+        "hunter-x-hunter-gozu",
+        "hunter-x-hunter-gyro",
+        "inuyasha-genbu",
+        "inuyasha-ginta",
+        "inuyasha-gozu",
+        "my-hero-academia-giran",
+        "naruto-gari",
+        "naruto-ginkaku",
+        "naruto-gozu",
+        "one-piece-genzou",
+        "one-piece-gin",
+        "one-piece-gina",
+        "one-piece-giovanni",
+        "one-piece-gordon",
+        "one-piece-granny",
+        "oshi-no-ko-gotanda-taishi",
+        "reincarnated-as-a-slime-gaston",
+        "reincarnated-as-a-slime-gustav",
+        "saiki-k-gintoki-sakata",
+        "sailor-moon-gurio-umino",
+        "spy-x-family-gina",
+        "to-be-hero-x-ghostblade",
+        "yu-yu-hakusho-genbu"
       ],
       "legendary": [
         "yu-yu-hakusho-gouki"
@@ -5390,12 +5691,42 @@
       "giriko-kutsuzawa": [
         "Kutsuzawa Giriko"
       ]
+    },
+    "nameOverrides": {
+      "bungo-stray-dogs-gin": "Gin (Bungo Stray Dogs)",
+      "demon-slayer-gotou": "Gotou (Demon Slayer)",
+      "dragon-ball-gala": "Gala (Dragon Ball)",
+      "dragon-ball-gozu": "Gozu (Dragon Ball)",
+      "fire-force-giovanni": "Giovanni (Fire Force)",
+      "high-school-dxd-georg": "Georg (High School DxD)",
+      "hunter-x-hunter-gido": "Gido (Hunter x Hunter)",
+      "hunter-x-hunter-gotou": "Gotou (Hunter x Hunter)",
+      "hunter-x-hunter-gozu": "Gozu (Hunter x Hunter)",
+      "hunter-x-hunter-gyro": "Gyro (Hunter x Hunter)",
+      "inuyasha-genbu": "Genbu (Inuyasha)",
+      "inuyasha-ginta": "Ginta (Inuyasha)",
+      "inuyasha-gozu": "Gozu (Inuyasha)",
+      "my-hero-academia-giran": "Giran (My Hero Academia)",
+      "naruto-gari": "Gari (Naruto)",
+      "naruto-ginkaku": "Ginkaku (Naruto)",
+      "naruto-gozu": "Gozu (Naruto)",
+      "one-piece-genzou": "Genzou (One Piece)",
+      "one-piece-gin": "Gin (One Piece)",
+      "one-piece-gina": "Gina (One Piece)",
+      "one-piece-giovanni": "Giovanni (One Piece)",
+      "one-piece-gordon": "Gordon (One Piece)",
+      "one-piece-granny": "Granny (One Piece)",
+      "reincarnated-as-a-slime-gaston": "Gaston (Tensura)",
+      "reincarnated-as-a-slime-gustav": "Gustav (Tensura)",
+      "saiki-k-gintoki-sakata": "Gintoki Sakata (Saiki K.)",
+      "spy-x-family-gina": "Gina (Spy x Family)",
+      "yu-yu-hakusho-genbu": "Genbu (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p278",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with H.",
+    "prompt": "Name an anime character whose name starts with H.",
     "answers": {
       "common": [
         "bakemonogatari-hitagi-senjougahara",
@@ -5702,7 +6033,10 @@
         "bunny-girl-senpai-hotaru-okazaki",
         "chainsaw-man-henchman",
         "chainsaw-man-himeno-s-younger-sister",
-        "charlotte-honoka"
+        "charlotte-honoka",
+        "gunslinger-girl-henrietta",
+        "naruto-hiruzen-sarutobi",
+        "rurouni-kenshin-hajime-saito"
       ],
       "mythic": [
         "charlotte-hosoyamada",
@@ -5980,7 +6314,43 @@
         "tokyo-revengers-hasegawa",
         "tokyo-revengers-hostess-club-employee",
         "vinland-saga-harald",
-        "your-name-hitoha-miyamizu"
+        "your-name-hitoha-miyamizu",
+        "akame-ga-kill-hana",
+        "attack-on-titan-hugo",
+        "bleach-hou",
+        "clannad-harada",
+        "dragon-ball-haru",
+        "fairy-tail-hiroshi",
+        "fruits-basket-hiroshi",
+        "fullmetal-alchemist-harris",
+        "highschool-of-the-dead-hide",
+        "hunter-x-hunter-hanzo",
+        "hunter-x-hunter-haruna",
+        "hunter-x-hunter-hina",
+        "inuyasha-hana",
+        "inuyasha-hitomi",
+        "konosuba-hans",
+        "konosuba-heinz",
+        "log-horizon-hisako",
+        "mob-psycho-100-hanako",
+        "naruto-hakkaku",
+        "naruto-haku",
+        "naruto-haruna",
+        "naruto-hina",
+        "naruto-honoka",
+        "naruto-hotaru",
+        "oregairu-hitomi",
+        "reincarnated-as-a-slime-haruna",
+        "reincarnated-as-a-slime-henrietta",
+        "reincarnated-as-a-slime-hermes",
+        "saiki-k-hyakkimaru",
+        "samurai-champloo-hikoichi",
+        "soul-eater-hiro",
+        "sword-art-online-huey",
+        "the-quintessential-quintuplets-hongou",
+        "tokyo-ghoul-haru",
+        "yu-yu-hakusho-hina",
+        "yu-yu-hakusho-hokushin"
       ],
       "legendary": [
         "yu-yu-hakusho-hinageshi"
@@ -6010,12 +6380,50 @@
       "hinata-hyuga": [
         "Hyuga Hinata"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-hana": "Hana (Akame ga Kill!)",
+      "attack-on-titan-hugo": "Hugo (Attack on Titan)",
+      "bleach-hou": "Hou (Bleach)",
+      "clannad-harada": "Harada (Clannad)",
+      "dragon-ball-haru": "Haru (Dragon Ball)",
+      "fairy-tail-hiroshi": "Hiroshi (Fairy Tail)",
+      "fruits-basket-hiroshi": "Hiroshi (Fruits Basket)",
+      "fullmetal-alchemist-harris": "Harris (Fullmetal Alchemist)",
+      "highschool-of-the-dead-hide": "Hide (Highschool of the Dead)",
+      "hunter-x-hunter-hanzo": "Hanzo (Hunter x Hunter)",
+      "hunter-x-hunter-haruna": "Haruna (Hunter x Hunter)",
+      "hunter-x-hunter-hina": "Hina (Hunter x Hunter)",
+      "inuyasha-hana": "Hana (Inuyasha)",
+      "inuyasha-hitomi": "Hitomi (Inuyasha)",
+      "konosuba-hans": "Hans (KonoSuba)",
+      "konosuba-heinz": "Heinz (KonoSuba)",
+      "log-horizon-hisako": "Hisako (Log Horizon)",
+      "mob-psycho-100-hanako": "Hanako (Mob Psycho 100)",
+      "naruto-hakkaku": "Hakkaku (Naruto)",
+      "naruto-haku": "Haku (Naruto)",
+      "naruto-haruna": "Haruna (Naruto)",
+      "naruto-hina": "Hina (Naruto)",
+      "naruto-honoka": "Honoka (Naruto)",
+      "naruto-hotaru": "Hotaru (Naruto)",
+      "oregairu-hitomi": "Hitomi (My Teen Romantic Comedy SNAFU)",
+      "reincarnated-as-a-slime-haruna": "Haruna (Tensura)",
+      "reincarnated-as-a-slime-henrietta": "Henrietta (Tensura)",
+      "reincarnated-as-a-slime-hermes": "Hermes (Tensura)",
+      "saiki-k-hyakkimaru": "Hyakkimaru (Saiki K.)",
+      "samurai-champloo-hikoichi": "Hikoichi (Samurai Champloo)",
+      "soul-eater-hiro": "Hiro (Soul Eater)",
+      "sword-art-online-huey": "Huey (Sword Art Online)",
+      "the-quintessential-quintuplets-hongou": "Hongou (Quintessential Quintuplets)",
+      "tokyo-ghoul-haru": "Haru (Tokyo Ghoul)",
+      "yu-yu-hakusho-hina": "Hina (Yu Yu Hakusho)",
+      "yu-yu-hakusho-hokushin": "Hokushin (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p279",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with I.",
+    "prompt": "Name an anime character whose name starts with I.",
     "answers": {
       "common": [
         "the-quintessential-quintuplets-itsuki-nakano",
@@ -6331,7 +6739,15 @@
         "tokyo-revengers-izana-kurokawa",
         "violet-evergarden-isidor",
         "yu-yu-hakusho-ice-maiden-elder",
-        "yu-yu-hakusho-itsuki"
+        "yu-yu-hakusho-itsuki",
+        "akame-ga-kill-ibara",
+        "blue-exorcist-izumi",
+        "clannad-igarashi",
+        "gintama-inoue",
+        "konosuba-iris",
+        "mob-psycho-100-ishihara",
+        "naruto-ibara",
+        "your-lie-in-april-izumi"
       ],
       "legendary": [
         "yu-yu-hakusho-iwamoto"
@@ -6362,12 +6778,22 @@
         "Yamanaka",
         "Yamanaka Ino"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-ibara": "Ibara (Akame ga Kill!)",
+      "blue-exorcist-izumi": "Izumi (Blue Exorcist)",
+      "clannad-igarashi": "Igarashi (Clannad)",
+      "gintama-inoue": "Inoue (Gintama)",
+      "konosuba-iris": "Iris (KonoSuba)",
+      "mob-psycho-100-ishihara": "Ishihara (Mob Psycho 100)",
+      "naruto-ibara": "Ibara (Naruto)",
+      "your-lie-in-april-izumi": "Izumi (Your Lie in April)"
     }
   },
   {
     "id": "p280",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with J.",
+    "prompt": "Name an anime character whose name starts with J.",
     "answers": {
       "common": [
         "monster-johan-liebert",
@@ -6690,7 +7116,20 @@
         "the-eminence-in-shadow-jaga-imo",
         "the-eminence-in-shadow-juggernaut",
         "the-quintessential-quintuplets-jinnosuke-mudou",
-        "tokyo-revengers-jin-akashi"
+        "tokyo-revengers-jin-akashi",
+        "black-butler-joker",
+        "death-note-jose",
+        "fullmetal-alchemist-jude",
+        "jin",
+        "jojo-jack",
+        "one-piece-jonathan",
+        "one-piece-joseph",
+        "one-piece-judy",
+        "one-piece-julius",
+        "solo-leveling-james",
+        "soul-eater-jack-the-ripper",
+        "the-apothecary-diaries-jin",
+        "tokyo-ghoul-jiro"
       ],
       "legendary": [
         "yu-yu-hakusho-jorge-saotome"
@@ -6715,12 +7154,27 @@
         "Novachrono",
         "Novachrono Julius"
       ]
+    },
+    "nameOverrides": {
+      "black-butler-joker": "Joker (Black Butler)",
+      "death-note-jose": "Jose (Death Note)",
+      "fullmetal-alchemist-jude": "Jude (Fullmetal Alchemist)",
+      "jin": "Jin (Yu Yu Hakusho)",
+      "jojo-jack": "Jack (JoJo's Bizarre Adventure)",
+      "one-piece-jonathan": "Jonathan (One Piece)",
+      "one-piece-joseph": "Joseph (One Piece)",
+      "one-piece-judy": "Judy (One Piece)",
+      "one-piece-julius": "Julius (One Piece)",
+      "solo-leveling-james": "James (Solo Leveling)",
+      "soul-eater-jack-the-ripper": "Jack the Ripper (Soul Eater)",
+      "the-apothecary-diaries-jin": "Jin (The Apothecary Diaries)",
+      "tokyo-ghoul-jiro": "Jiro (Tokyo Ghoul)"
     }
   },
   {
     "id": "p281",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with K.",
+    "prompt": "Name an anime character whose name starts with K.",
     "answers": {
       "common": [
         "killua-zoldyck",
@@ -7316,7 +7770,8 @@
         "fairy-tail-kalard",
         "fairy-tail-kalen-berg",
         "fairy-tail-kamika",
-        "fairy-tail-karakka"
+        "fairy-tail-karakka",
+        "rurouni-kenshin-kenshin-himura"
       ],
       "mythic": [
         "fairy-tail-karameel",
@@ -7883,7 +8338,75 @@
         "yu-yu-hakusho-kokou",
         "yu-yu-hakusho-kujou",
         "yu-yu-hakusho-kuroko-satou",
-        "yu-yu-hakusho-kuromomotarou"
+        "yu-yu-hakusho-kuromomotarou",
+        "akame-ga-kill-kaku",
+        "attack-on-titan-kaya",
+        "bleach-ken",
+        "blue-exorcist-kinoshita",
+        "charlotte-kouta",
+        "clannad-kinoshita",
+        "code-geass-kinoshita",
+        "deadman-wonderland-kazu",
+        "demon-slayer-kaname",
+        "dororo-kaname",
+        "elfen-lied-kurama",
+        "food-wars-kiyo",
+        "food-wars-kou",
+        "food-wars-kousuke",
+        "fullmetal-alchemist-karin",
+        "gintama-kobayashi",
+        "gintama-kuroda",
+        "goblin-slayer-kokuou",
+        "haikyu-kiyoshi",
+        "hunter-x-hunter-kurt",
+        "hyouka-kimura",
+        "inuyasha-kagura",
+        "inuyasha-kai",
+        "inuyasha-ken",
+        "inuyasha-kirara",
+        "inuyasha-kohaku",
+        "inuyasha-kujaku",
+        "jojo-kenzou",
+        "king",
+        "konosuba-king",
+        "log-horizon-kanako",
+        "naruto-kanna",
+        "naruto-karura",
+        "naruto-kinkaku",
+        "naruto-kokuou",
+        "naruto-kokuyou",
+        "naruto-kousuke",
+        "naruto-kujaku",
+        "naruto-kurama",
+        "one-piece-karasu",
+        "one-piece-karma",
+        "one-piece-kaya",
+        "one-piece-keith",
+        "one-piece-king",
+        "one-piece-koala",
+        "one-piece-kodama",
+        "one-piece-kokoro",
+        "one-piece-kotetsu",
+        "one-piece-koumei",
+        "one-piece-kujaku",
+        "one-piece-kuro",
+        "reincarnated-as-a-slime-kaede",
+        "reincarnated-as-a-slime-kaidou",
+        "reincarnated-as-a-slime-koby",
+        "saiki-k-kagura",
+        "sailor-moon-kiriko",
+        "sailor-moon-kobayashi",
+        "sailor-moon-kyouko",
+        "samurai-champloo-ken",
+        "solo-leveling-kei",
+        "spy-x-family-ken",
+        "spy-x-family-kurt",
+        "sword-art-online-kurahashi",
+        "terror-in-resonance-katou",
+        "the-eminence-in-shadow-kana",
+        "to-be-hero-x-ken",
+        "your-lie-in-april-komugi",
+        "yu-yu-hakusho-kuroda"
       ],
       "legendary": [
         "yu-yu-hakusho-kuronue"
@@ -7975,12 +8498,82 @@
         "Nishino",
         "Nishino Kimi"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-kaku": "Kaku (Akame ga Kill!)",
+      "attack-on-titan-kaya": "Kaya (Attack on Titan)",
+      "bleach-ken": "Ken (Bleach)",
+      "blue-exorcist-kinoshita": "Kinoshita (Blue Exorcist)",
+      "charlotte-kouta": "Kouta (Charlotte)",
+      "clannad-kinoshita": "Kinoshita (Clannad)",
+      "code-geass-kinoshita": "Kinoshita (Code Geass)",
+      "deadman-wonderland-kazu": "Kazu (Deadman Wonderland)",
+      "demon-slayer-kaname": "Kaname (Demon Slayer)",
+      "dororo-kaname": "Kaname (Dororo)",
+      "elfen-lied-kurama": "Kurama (Elfen Lied)",
+      "food-wars-kiyo": "Kiyo (Food Wars!)",
+      "food-wars-kou": "Kou (Food Wars!)",
+      "food-wars-kousuke": "Kousuke (Food Wars!)",
+      "fullmetal-alchemist-karin": "Karin (Fullmetal Alchemist)",
+      "gintama-kobayashi": "Kobayashi (Gintama)",
+      "gintama-kuroda": "Kuroda (Gintama)",
+      "goblin-slayer-kokuou": "Kokuou (Goblin Slayer)",
+      "haikyu-kiyoshi": "Kiyoshi (Haikyu!!)",
+      "hunter-x-hunter-kurt": "Kurt (Hunter x Hunter)",
+      "hyouka-kimura": "Kimura (Hyouka)",
+      "inuyasha-kagura": "Kagura (Inuyasha)",
+      "inuyasha-kai": "Kai (Inuyasha)",
+      "inuyasha-ken": "Ken (Inuyasha)",
+      "inuyasha-kirara": "Kirara (Inuyasha)",
+      "inuyasha-kohaku": "Kohaku (Inuyasha)",
+      "inuyasha-kujaku": "Kujaku (Inuyasha)",
+      "jojo-kenzou": "Kenzou (JoJo's Bizarre Adventure)",
+      "king": "King (One-Punch Man)",
+      "konosuba-king": "King (KonoSuba)",
+      "log-horizon-kanako": "Kanako (Log Horizon)",
+      "naruto-kanna": "Kanna (Naruto)",
+      "naruto-karura": "Karura (Naruto)",
+      "naruto-kinkaku": "Kinkaku (Naruto)",
+      "naruto-kokuou": "Kokuou (Naruto)",
+      "naruto-kokuyou": "Kokuyou (Naruto)",
+      "naruto-kousuke": "Kousuke (Naruto)",
+      "naruto-kujaku": "Kujaku (Naruto)",
+      "naruto-kurama": "Kurama (Naruto)",
+      "one-piece-karasu": "Karasu (One Piece)",
+      "one-piece-karma": "Karma (One Piece)",
+      "one-piece-kaya": "Kaya (One Piece)",
+      "one-piece-keith": "Keith (One Piece)",
+      "one-piece-king": "King (One Piece)",
+      "one-piece-koala": "Koala (One Piece)",
+      "one-piece-kodama": "Kodama (One Piece)",
+      "one-piece-kokoro": "Kokoro (One Piece)",
+      "one-piece-kotetsu": "Kotetsu (One Piece)",
+      "one-piece-koumei": "Koumei (One Piece)",
+      "one-piece-kujaku": "Kujaku (One Piece)",
+      "one-piece-kuro": "Kuro (One Piece)",
+      "reincarnated-as-a-slime-kaede": "Kaede (Tensura)",
+      "reincarnated-as-a-slime-kaidou": "Kaidou (Tensura)",
+      "reincarnated-as-a-slime-koby": "Koby (Tensura)",
+      "saiki-k-kagura": "Kagura (Saiki K.)",
+      "sailor-moon-kiriko": "Kiriko (Sailor Moon)",
+      "sailor-moon-kobayashi": "Kobayashi (Sailor Moon)",
+      "sailor-moon-kyouko": "Kyouko (Sailor Moon)",
+      "samurai-champloo-ken": "Ken (Samurai Champloo)",
+      "solo-leveling-kei": "Kei (Solo Leveling)",
+      "spy-x-family-ken": "Ken (Spy x Family)",
+      "spy-x-family-kurt": "Kurt (Spy x Family)",
+      "sword-art-online-kurahashi": "Kurahashi (Sword Art Online)",
+      "terror-in-resonance-katou": "Katou (Terror in Resonance)",
+      "the-eminence-in-shadow-kana": "Kana (The Eminence in Shadow)",
+      "to-be-hero-x-ken": "Ken (To Be Hero X)",
+      "your-lie-in-april-komugi": "Komugi (Your Lie in April)",
+      "yu-yu-hakusho-kuroda": "Kuroda (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p282",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with L.",
+    "prompt": "Name an anime character whose name starts with L.",
     "answers": {
       "common": [
         "lelouch-lamperouge",
@@ -8163,7 +8756,8 @@
         "log-horizon-lord-kiliva",
         "log-horizon-lord-marves",
         "monster-lunge-s-wife",
-        "one-piece-lemoncheese"
+        "one-piece-lemoncheese",
+        "my-hero-academia-lady-nagant"
       ],
       "mythic": [
         "one-piece-lepanto-tank",
@@ -8318,7 +8912,34 @@
         "the-apothecary-diaries-loulan",
         "to-be-hero-x-liu-zhen",
         "to-be-hero-x-luo-tong",
-        "tokyo-revengers-leanman"
+        "tokyo-revengers-leanman",
+        "akame-ga-kill-luna",
+        "bleach-lily",
+        "danmachi-laura",
+        "danmachi-lina",
+        "danmachi-lyra",
+        "fairy-tail-loki",
+        "fairy-tail-lyra",
+        "fullmetal-alchemist-leo",
+        "fullmetal-alchemist-lydia",
+        "gintama-lucifer",
+        "high-school-dxd-loki",
+        "jojo-luca",
+        "konosuba-luna",
+        "log-horizon-leonardo",
+        "monster-librarian",
+        "my-dress-up-darling-liz",
+        "naruto-land",
+        "naruto-leo",
+        "no-game-no-life-lily",
+        "one-piece-loki",
+        "one-punch-man-lily",
+        "ouran-host-club-landlady",
+        "overlord-luci-fer",
+        "re-zero-lucas",
+        "spirited-away-lin",
+        "to-be-hero-x-little-johnny",
+        "violet-evergarden-lucas"
       ],
       "legendary": [
         "vinland-saga-lizard"
@@ -8341,12 +8962,40 @@
       "lisa-yadomaru": [
         "Yadomaru Lisa"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-luna": "Luna (Akame ga Kill!)",
+      "bleach-lily": "Lily (Bleach)",
+      "danmachi-laura": "Laura (DanMachi)",
+      "danmachi-lina": "Lina (DanMachi)",
+      "danmachi-lyra": "Lyra (DanMachi)",
+      "fairy-tail-loki": "Loki (Fairy Tail)",
+      "fairy-tail-lyra": "Lyra (Fairy Tail)",
+      "fullmetal-alchemist-leo": "Leo (Fullmetal Alchemist)",
+      "fullmetal-alchemist-lydia": "Lydia (Fullmetal Alchemist)",
+      "gintama-lucifer": "Lucifer (Gintama)",
+      "high-school-dxd-loki": "Loki (High School DxD)",
+      "jojo-luca": "Luca (JoJo's Bizarre Adventure)",
+      "konosuba-luna": "Luna (KonoSuba)",
+      "log-horizon-leonardo": "Leonardo (Log Horizon)",
+      "monster-librarian": "Librarian (Monster)",
+      "my-dress-up-darling-liz": "Liz (My Dress-Up Darling)",
+      "naruto-land": "Land (Naruto)",
+      "naruto-leo": "Leo (Naruto)",
+      "no-game-no-life-lily": "Lily (No Game No Life)",
+      "one-piece-loki": "Loki (One Piece)",
+      "one-punch-man-lily": "Lily (One-Punch Man)",
+      "ouran-host-club-landlady": "Landlady (Ouran High School Host Club)",
+      "overlord-luci-fer": "Luci★Fer (Overlord)",
+      "re-zero-lucas": "Lucas (Re:Zero)",
+      "spirited-away-lin": "Lin (Spirited Away)",
+      "violet-evergarden-lucas": "Lucas (Violet Evergarden)"
     }
   },
   {
     "id": "p283",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with M.",
+    "prompt": "Name an anime character whose name starts with M.",
     "answers": {
       "common": [
         "monkey-d-luffy",
@@ -8930,7 +9579,11 @@
         "durarara-morita",
         "elfen-lied-mayu-s-stepfather",
         "erased-misato-yanagihara",
-        "fairy-tail-macao-conbolt"
+        "fairy-tail-macao-conbolt",
+        "claymore-miria",
+        "cyberpunk-edgerunners-maine",
+        "ghost-in-the-shell-motoko-kusanagi",
+        "naruto-might-guy"
       ],
       "mythic": [
         "fairy-tail-macao-edolas",
@@ -9486,7 +10139,65 @@
         "yu-yu-hakusho-minoru-kamiya",
         "yu-yu-hakusho-mitsunari-yanagisawa",
         "yu-yu-hakusho-momorenja",
-        "yu-yu-hakusho-murugu"
+        "yu-yu-hakusho-murugu",
+        "akame-ga-kill-mimi",
+        "assassination-classroom-mori",
+        "bleach-mayu",
+        "bleach-metastacia",
+        "cowboy-bebop-murata",
+        "demon-slayer-maid",
+        "dr-stone-mozu",
+        "fairy-tail-mary",
+        "fairy-tail-midnight",
+        "fairy-tail-miko",
+        "fairy-tail-mimi",
+        "fruits-basket-mitsuru",
+        "fullmetal-alchemist-miles",
+        "gintama-matsuo",
+        "hyouka-mori",
+        "inuyasha-mezu",
+        "jojo-mark",
+        "konosuba-mary",
+        "konosuba-morgan",
+        "made-in-abyss-mio",
+        "mushoku-tensei-miko",
+        "my-hero-academia-meryl",
+        "my-hero-academia-mustard",
+        "naruto-maki",
+        "naruto-mifune",
+        "naruto-mii",
+        "naruto-miroku",
+        "naruto-momiji",
+        "naruto-muu",
+        "noragami-mayu",
+        "one-piece-mao",
+        "one-piece-marco",
+        "one-piece-mari",
+        "one-piece-marie",
+        "one-piece-michael",
+        "one-piece-momonga",
+        "one-piece-morgan",
+        "parasyte-miki",
+        "reincarnated-as-a-slime-momiji",
+        "reincarnated-as-a-slime-muller",
+        "sailor-moon-maid",
+        "sailor-moon-manami",
+        "sailor-moon-maya",
+        "samurai-champloo-mukuro",
+        "shield-hero-maid",
+        "soul-eater-mosquito",
+        "spirited-away-makkuro-kurosuke",
+        "sword-art-online-max",
+        "the-apothecary-diaries-madam",
+        "the-apothecary-diaries-meimei",
+        "the-eminence-in-shadow-marco",
+        "the-eminence-in-shadow-marie",
+        "the-eminence-in-shadow-milia",
+        "tokyo-ghoul-maid",
+        "vinland-saga-magni",
+        "violet-evergarden-maria",
+        "yu-yu-hakusho-mitamura",
+        "yu-yu-hakusho-miyuki"
       ],
       "legendary": [
         "yu-yu-hakusho-musashi"
@@ -9581,12 +10292,71 @@
       "momo-hinamori": [
         "Hinamori Momo"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-mimi": "Mimi (Akame ga Kill!)",
+      "assassination-classroom-mori": "Mori (Assassination Classroom)",
+      "bleach-mayu": "Mayu (Bleach)",
+      "cowboy-bebop-murata": "Murata (Cowboy Bebop)",
+      "demon-slayer-maid": "Maid (Demon Slayer)",
+      "dr-stone-mozu": "Mozu (Dr. STONE)",
+      "fairy-tail-mary": "Mary (Fairy Tail)",
+      "fairy-tail-midnight": "Midnight (Fairy Tail)",
+      "fairy-tail-miko": "Miko (Fairy Tail)",
+      "fairy-tail-mimi": "Mimi (Fairy Tail)",
+      "fruits-basket-mitsuru": "Mitsuru (Fruits Basket)",
+      "fullmetal-alchemist-miles": "Miles (Fullmetal Alchemist)",
+      "gintama-matsuo": "Matsuo (Gintama)",
+      "hyouka-mori": "Mori (Hyouka)",
+      "inuyasha-mezu": "Mezu (Inuyasha)",
+      "jojo-mark": "Mark (JoJo's Bizarre Adventure)",
+      "konosuba-mary": "Mary (KonoSuba)",
+      "konosuba-morgan": "Morgan (KonoSuba)",
+      "made-in-abyss-mio": "Mio (Made in Abyss)",
+      "mushoku-tensei-miko": "Miko (Mushoku Tensei)",
+      "my-hero-academia-meryl": "Meryl (My Hero Academia)",
+      "my-hero-academia-mustard": "Mustard (My Hero Academia)",
+      "naruto-maki": "Maki (Naruto)",
+      "naruto-mifune": "Mifune (Naruto)",
+      "naruto-mii": "Mii (Naruto)",
+      "naruto-miroku": "Miroku (Naruto)",
+      "naruto-momiji": "Momiji (Naruto)",
+      "naruto-muu": "Muu (Naruto)",
+      "noragami-mayu": "Mayu (Noragami)",
+      "one-piece-mao": "Mao (One Piece)",
+      "one-piece-marco": "Marco (One Piece)",
+      "one-piece-mari": "Mari (One Piece)",
+      "one-piece-marie": "Marie (One Piece)",
+      "one-piece-michael": "Michael (One Piece)",
+      "one-piece-momonga": "Momonga (One Piece)",
+      "one-piece-morgan": "Morgan (One Piece)",
+      "parasyte-miki": "Miki (Parasyte)",
+      "reincarnated-as-a-slime-momiji": "Momiji (Tensura)",
+      "reincarnated-as-a-slime-muller": "Muller (Tensura)",
+      "sailor-moon-maid": "Maid (Sailor Moon)",
+      "sailor-moon-manami": "Manami (Sailor Moon)",
+      "sailor-moon-maya": "Maya (Sailor Moon)",
+      "samurai-champloo-mukuro": "Mukuro (Samurai Champloo)",
+      "shield-hero-maid": "Maid (Shield Hero)",
+      "soul-eater-mosquito": "Mosquito (Soul Eater)",
+      "spirited-away-makkuro-kurosuke": "Makkuro-Kurosuke (Spirited Away)",
+      "sword-art-online-max": "Max (Sword Art Online)",
+      "the-apothecary-diaries-madam": "Madam (The Apothecary Diaries)",
+      "the-apothecary-diaries-meimei": "Meimei (The Apothecary Diaries)",
+      "the-eminence-in-shadow-marco": "Marco (The Eminence in Shadow)",
+      "the-eminence-in-shadow-marie": "Marie (The Eminence in Shadow)",
+      "the-eminence-in-shadow-milia": "Milia (The Eminence in Shadow)",
+      "tokyo-ghoul-maid": "Maid (Tokyo Ghoul)",
+      "vinland-saga-magni": "Magni (Vinland Saga)",
+      "violet-evergarden-maria": "Maria (Violet Evergarden)",
+      "yu-yu-hakusho-mitamura": "Mitamura (Yu Yu Hakusho)",
+      "yu-yu-hakusho-miyuki": "Miyuki (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p284",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with N.",
+    "prompt": "Name an anime character whose name starts with N.",
     "answers": {
       "common": [
         "naruto-uzumaki",
@@ -9811,7 +10581,8 @@
         "overlord-ninya-beiron",
         "overlord-noah-zweden",
         "psycho-pass-nobuo-ookura",
-        "re-zero-naoko-natsuki"
+        "re-zero-naoko-natsuki",
+        "trigun-nicholas-d-wolfwood"
       ],
       "mythic": [
         "sailor-moon-nana-asahina",
@@ -10008,7 +10779,26 @@
         "tokyo-revengers-nobutaka-osanai",
         "violet-evergarden-nephew-cannary",
         "your-lie-in-april-nashida",
-        "yu-yu-hakusho-nankai"
+        "yu-yu-hakusho-nankai",
+        "assassination-classroom-nagai",
+        "attack-on-titan-nick",
+        "black-clover-nero",
+        "charlotte-nako",
+        "cowboy-bebop-nero",
+        "darling-in-the-franxx-nana",
+        "death-note-noriko",
+        "devil-is-a-part-timer-nakayama",
+        "fullmetal-alchemist-narrator",
+        "highschool-of-the-dead-naomi",
+        "inuyasha-nazuna",
+        "kaguya-sama-narrator",
+        "my-hero-academia-nine",
+        "naruto-narrator",
+        "naruto-natsu",
+        "noragami-nana",
+        "one-piece-nerine",
+        "parasyte-nakano",
+        "promised-neverland-nat"
       ],
       "legendary": [
         "yu-yu-hakusho-natsume"
@@ -10043,12 +10833,33 @@
         "Robin",
         "Robin Nico"
       ]
+    },
+    "nameOverrides": {
+      "assassination-classroom-nagai": "Nagai (Assassination Classroom)",
+      "attack-on-titan-nick": "Nick (Attack on Titan)",
+      "black-clover-nero": "Nero (Black Clover)",
+      "charlotte-nako": "Nako (Charlotte)",
+      "cowboy-bebop-nero": "Nero (Cowboy Bebop)",
+      "darling-in-the-franxx-nana": "Nana (Darling in the Franxx)",
+      "death-note-noriko": "Noriko (Death Note)",
+      "devil-is-a-part-timer-nakayama": "Nakayama (The Devil Is a Part-Timer!)",
+      "fullmetal-alchemist-narrator": "Narrator (Fullmetal Alchemist)",
+      "highschool-of-the-dead-naomi": "Naomi (Highschool of the Dead)",
+      "inuyasha-nazuna": "Nazuna (Inuyasha)",
+      "kaguya-sama-narrator": "Narrator (Kaguya-sama)",
+      "my-hero-academia-nine": "Nine (My Hero Academia)",
+      "naruto-narrator": "Narrator (Naruto)",
+      "naruto-natsu": "Natsu (Naruto)",
+      "noragami-nana": "Nana (Noragami)",
+      "one-piece-nerine": "Nerine (One Piece)",
+      "parasyte-nakano": "Nakano (Parasyte)",
+      "promised-neverland-nat": "Nat (The Promised Neverland)"
     }
   },
   {
     "id": "p285",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with O.",
+    "prompt": "Name an anime character whose name starts with O.",
     "answers": {
       "common": [
         "bungo-stray-dogs-osamu-dazai",
@@ -10273,7 +11084,14 @@
         "sailor-moon-osouji",
         "samurai-champloo-o-hatsu",
         "samurai-champloo-otawa-hankichi",
-        "soul-eater-ox-ford"
+        "soul-eater-ox-ford",
+        "akame-ga-kill-ogre",
+        "blue-exorcist-oshou",
+        "naruto-oboro",
+        "one-piece-onigumo",
+        "one-piece-otohime",
+        "one-punch-man-orochi",
+        "psycho-pass-osamu"
       ],
       "legendary": [
         "tokyo-ghoul-older-bin-brother"
@@ -10284,12 +11102,21 @@
         "Suwen",
         "Suwen Otto"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-ogre": "Ogre (Akame ga Kill!)",
+      "blue-exorcist-oshou": "Oshou (Blue Exorcist)",
+      "naruto-oboro": "Oboro (Naruto)",
+      "one-piece-onigumo": "Onigumo (One Piece)",
+      "one-piece-otohime": "Otohime (One Piece)",
+      "one-punch-man-orochi": "Orochi (One-Punch Man)",
+      "psycho-pass-osamu": "Osamu (Psycho-Pass)"
     }
   },
   {
     "id": "p286",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with P.",
+    "prompt": "Name an anime character whose name starts with P.",
     "answers": {
       "common": [
         "power",
@@ -10605,7 +11432,27 @@
         "spy-x-family-princess-honey",
         "spy-x-family-purse-snatcher",
         "sword-art-online-pitohui",
-        "the-quintessential-quintuplets-president-oda"
+        "the-quintessential-quintuplets-president-oda",
+        "attack-on-titan-phil",
+        "attack-on-titan-politician",
+        "darling-in-the-franxx-papa",
+        "dragon-ball-paul",
+        "dragon-ball-pell",
+        "fullmetal-alchemist-pedro",
+        "gintama-puu",
+        "highschool-of-the-dead-pilot",
+        "hunter-x-hunter-pike",
+        "kill-la-kill-principal",
+        "konosuba-priest",
+        "log-horizon-prometheus",
+        "monster-peter",
+        "monster-police-chief",
+        "monster-prostitute",
+        "one-piece-pedro",
+        "re-zero-pandora",
+        "reincarnated-as-a-slime-paul",
+        "sailor-moon-priest",
+        "sword-art-online-peter"
       ],
       "legendary": [
         "to-be-hero-x-pomelo"
@@ -10620,12 +11467,34 @@
         "Leyte",
         "Leyte Petra"
       ]
+    },
+    "nameOverrides": {
+      "attack-on-titan-phil": "Phil (Attack on Titan)",
+      "attack-on-titan-politician": "Politician (Attack on Titan)",
+      "darling-in-the-franxx-papa": "Papa (Darling in the Franxx)",
+      "dragon-ball-paul": "Paul (Dragon Ball)",
+      "dragon-ball-pell": "Pell (Dragon Ball)",
+      "fullmetal-alchemist-pedro": "Pedro (Fullmetal Alchemist)",
+      "gintama-puu": "Puu (Gintama)",
+      "highschool-of-the-dead-pilot": "Pilot (Highschool of the Dead)",
+      "hunter-x-hunter-pike": "Pike (Hunter x Hunter)",
+      "kill-la-kill-principal": "Principal (Kill la Kill)",
+      "konosuba-priest": "Priest (KonoSuba)",
+      "log-horizon-prometheus": "Prometheus (Log Horizon)",
+      "monster-peter": "Peter (Monster)",
+      "monster-police-chief": "Police Chief (Monster)",
+      "monster-prostitute": "Prostitute (Monster)",
+      "one-piece-pedro": "Pedro (One Piece)",
+      "re-zero-pandora": "Pandora (Re:Zero)",
+      "reincarnated-as-a-slime-paul": "Paul (Tensura)",
+      "sailor-moon-priest": "Priest (Sailor Moon)",
+      "sword-art-online-peter": "Peter (Sword Art Online)"
     }
   },
   {
     "id": "p287",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with R.",
+    "prompt": "Name an anime character whose name starts with R.",
     "answers": {
       "common": [
         "roronoa-zoro",
@@ -10960,7 +11829,12 @@
         "blue-lock-ruto-koura",
         "bungo-stray-dogs-reida",
         "bunny-girl-senpai-ryouko-hanawa",
-        "charlotte-ryuuya"
+        "charlotte-ryuuya",
+        "black-lagoon-revy",
+        "black-lagoon-roberta",
+        "cyberpunk-edgerunners-rebecca",
+        "gunslinger-girl-rico",
+        "one-piece-ryuma"
       ],
       "mythic": [
         "classroom-of-the-elite-reo-kondou",
@@ -11266,7 +12140,34 @@
         "violet-evergarden-rhodanthe",
         "violet-evergarden-russell-bailey",
         "your-lie-in-april-ryouko-miyazono",
-        "yu-yu-hakusho-rinku"
+        "yu-yu-hakusho-rinku",
+        "attack-on-titan-roy",
+        "danmachi-ray",
+        "dragon-ball-rock",
+        "fire-force-ritsu",
+        "fullmetal-alchemist-rick",
+        "gintama-reporter",
+        "inuyasha-ruri",
+        "konosuba-rain",
+        "konosuba-ran",
+        "konosuba-rin",
+        "naruto-ran",
+        "naruto-rasa",
+        "naruto-ruka",
+        "no-game-no-life-robber",
+        "one-piece-raijin",
+        "one-piece-run",
+        "re-zero-rom",
+        "rem-death-note",
+        "sailor-moon-renji",
+        "seraph-of-the-end-riko",
+        "seven-deadly-sins-rosa",
+        "steins-gate-reporter",
+        "sword-art-online-rock",
+        "sword-art-online-roy",
+        "to-be-hero-x-rock",
+        "tokyo-ghoul-ryou",
+        "yu-yu-hakusho-rui"
       ],
       "legendary": [
         "yu-yu-hakusho-risho"
@@ -11322,12 +12223,41 @@
       "ryunosuke-yuki": [
         "Yuki Ryunosuke"
       ]
+    },
+    "nameOverrides": {
+      "attack-on-titan-roy": "Roy (Attack on Titan)",
+      "danmachi-ray": "Ray (DanMachi)",
+      "dragon-ball-rock": "Rock (Dragon Ball)",
+      "fire-force-ritsu": "Ritsu (Fire Force)",
+      "fullmetal-alchemist-rick": "Rick (Fullmetal Alchemist)",
+      "gintama-reporter": "Reporter (Gintama)",
+      "inuyasha-ruri": "Ruri (Inuyasha)",
+      "konosuba-rain": "Rain (KonoSuba)",
+      "konosuba-ran": "Ran (KonoSuba)",
+      "konosuba-rin": "Rin (KonoSuba)",
+      "naruto-ran": "Ran (Naruto)",
+      "naruto-rasa": "Rasa (Naruto)",
+      "naruto-ruka": "Ruka (Naruto)",
+      "no-game-no-life-robber": "Robber (No Game No Life)",
+      "one-piece-raijin": "Raijin (One Piece)",
+      "one-piece-run": "Run (One Piece)",
+      "re-zero-rom": "Rom (Re:Zero)",
+      "rem-death-note": "Rem (Death Note)",
+      "sailor-moon-renji": "Renji (Sailor Moon)",
+      "seraph-of-the-end-riko": "Riko (Seraph of the End)",
+      "seven-deadly-sins-rosa": "Rosa (Seven Deadly Sins)",
+      "steins-gate-reporter": "Reporter (Steins;Gate)",
+      "sword-art-online-rock": "Rock (Sword Art Online)",
+      "sword-art-online-roy": "Roy (Sword Art Online)",
+      "to-be-hero-x-rock": "Rock (To Be Hero X)",
+      "tokyo-ghoul-ryou": "Ryou (Tokyo Ghoul)",
+      "yu-yu-hakusho-rui": "Rui (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p288",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with S.",
+    "prompt": "Name an anime character whose name starts with S.",
     "answers": {
       "common": [
         "satoru-gojo",
@@ -11986,7 +12916,11 @@
         "dragon-ball-suppaman",
         "dragon-maid-senmu-magatsuchi",
         "durarara-shiri",
-        "durarara-shoujirou-kitakoma"
+        "durarara-shoujirou-kitakoma",
+        "hellsing-seras-victoria",
+        "naruto-suigetsu-hozuki",
+        "one-piece-shiryu",
+        "psycho-pass-shinya-kogami"
       ],
       "mythic": [
         "durarara-shuuji-niekawa",
@@ -12617,7 +13551,82 @@
         "yu-yu-hakusho-shishiwakamaru",
         "yu-yu-hakusho-shuichi-hatanaka",
         "yu-yu-hakusho-souketsu",
-        "yu-yu-hakusho-sports-goblin"
+        "yu-yu-hakusho-sports-goblin",
+        "akame-ga-kill-sora",
+        "angel-beats-saitou",
+        "assassination-classroom-shinigami",
+        "assassination-classroom-shiro",
+        "black-butler-snake",
+        "bleach-shrieker",
+        "chainsaw-man-shiina",
+        "charlotte-saitou",
+        "charlotte-sugimoto",
+        "clannad-saki",
+        "clannad-sasaki",
+        "deadman-wonderland-shiro",
+        "death-note-sasaki",
+        "death-note-sudou",
+        "devilman-crybaby-satan",
+        "dr-stone-sango",
+        "dr-stone-shou",
+        "dragon-ball-shura",
+        "elfen-lied-saitou",
+        "elfen-lied-satou",
+        "fairy-tail-shou",
+        "fairy-tail-silver",
+        "fairy-tail-simon",
+        "fate-zero-saber",
+        "gintama-secretary",
+        "gintama-store-manager",
+        "haikyu-sasaki",
+        "hunter-x-hunter-shura",
+        "inuyasha-sayo",
+        "inuyasha-shion",
+        "jojo-sorbet",
+        "jujutsu-kaisen-saori",
+        "maid-sama-shou",
+        "mob-psycho-100-sugimoto",
+        "mushoku-tensei-sara",
+        "my-dress-up-darling-suzuka",
+        "naruto-sagan",
+        "naruto-sai",
+        "naruto-shima",
+        "naruto-shin",
+        "naruto-shion",
+        "naruto-shizuku",
+        "naruto-shuu",
+        "naruto-sora",
+        "naruto-suika",
+        "one-piece-sasaki",
+        "one-piece-sayo",
+        "one-piece-shura",
+        "one-piece-suleiman",
+        "overlord-sebas-tian",
+        "parasyte-sasaki",
+        "promised-neverland-simon",
+        "saiki-k-shinpachi-shimura",
+        "saiki-k-suzuki",
+        "sailor-moon-saori",
+        "sailor-moon-scar",
+        "sailor-moon-sister",
+        "seraph-of-the-end-shishido",
+        "seven-deadly-sins-simon",
+        "spy-x-family-shopkeeper",
+        "spy-x-family-sniper",
+        "sword-art-online-sam",
+        "terror-in-resonance-shimada",
+        "the-apothecary-diaries-shin",
+        "the-apothecary-diaries-suiren",
+        "the-quintessential-quintuplets-shimoda",
+        "tokyo-ghoul-shuu",
+        "your-lie-in-april-satsuki",
+        "your-lie-in-april-sawa",
+        "yu-yu-hakusho-shachi",
+        "yu-yu-hakusho-shigure",
+        "yu-yu-hakusho-shu",
+        "yu-yu-hakusho-shura",
+        "yu-yu-hakusho-suzaku",
+        "yu-yu-hakusho-suzuki"
       ],
       "legendary": [
         "yu-yu-hakusho-sukezo-gondawara"
@@ -12693,12 +13702,88 @@
       "sora-inoue": [
         "Inoue Sora"
       ]
+    },
+    "nameOverrides": {
+      "akame-ga-kill-sora": "Sora (Akame ga Kill!)",
+      "angel-beats-saitou": "Saitou (Angel Beats!)",
+      "assassination-classroom-shinigami": "Shinigami (Assassination Classroom)",
+      "assassination-classroom-shiro": "Shiro (Assassination Classroom)",
+      "black-butler-snake": "Snake (Black Butler)",
+      "chainsaw-man-shiina": "Shiina (Chainsaw Man)",
+      "charlotte-saitou": "Saitou (Charlotte)",
+      "charlotte-sugimoto": "Sugimoto (Charlotte)",
+      "clannad-saki": "Saki (Clannad)",
+      "clannad-sasaki": "Sasaki (Clannad)",
+      "deadman-wonderland-shiro": "Shiro (Deadman Wonderland)",
+      "death-note-sasaki": "Sasaki (Death Note)",
+      "death-note-sudou": "Sudou (Death Note)",
+      "devilman-crybaby-satan": "Satan (Devilman Crybaby)",
+      "dr-stone-sango": "Sango (Dr. STONE)",
+      "dr-stone-shou": "Shou (Dr. STONE)",
+      "dragon-ball-shura": "Shura (Dragon Ball)",
+      "elfen-lied-saitou": "Saitou (Elfen Lied)",
+      "elfen-lied-satou": "Satou (Elfen Lied)",
+      "fairy-tail-shou": "Shou (Fairy Tail)",
+      "fairy-tail-silver": "Silver (Fairy Tail)",
+      "fairy-tail-simon": "Simon (Fairy Tail)",
+      "fate-zero-saber": "Saber (Fate/Zero)",
+      "gintama-secretary": "Secretary (Gintama)",
+      "gintama-store-manager": "Store Manager (Gintama)",
+      "haikyu-sasaki": "Sasaki (Haikyu!!)",
+      "hunter-x-hunter-shura": "Shura (Hunter x Hunter)",
+      "inuyasha-sayo": "Sayo (Inuyasha)",
+      "inuyasha-shion": "Shion (Inuyasha)",
+      "jojo-sorbet": "Sorbet (JoJo's Bizarre Adventure)",
+      "jujutsu-kaisen-saori": "Saori (Jujutsu Kaisen)",
+      "maid-sama-shou": "Shou (Maid Sama!)",
+      "mob-psycho-100-sugimoto": "Sugimoto (Mob Psycho 100)",
+      "mushoku-tensei-sara": "Sara (Mushoku Tensei)",
+      "my-dress-up-darling-suzuka": "Suzuka (My Dress-Up Darling)",
+      "naruto-sagan": "Sagan (Naruto)",
+      "naruto-sai": "Sai (Naruto)",
+      "naruto-shima": "Shima (Naruto)",
+      "naruto-shin": "Shin (Naruto)",
+      "naruto-shion": "Shion (Naruto)",
+      "naruto-shizuku": "Shizuku (Naruto)",
+      "naruto-shuu": "Shuu (Naruto)",
+      "naruto-sora": "Sora (Naruto)",
+      "naruto-suika": "Suika (Naruto)",
+      "one-piece-sasaki": "Sasaki (One Piece)",
+      "one-piece-sayo": "Sayo (One Piece)",
+      "one-piece-shura": "Shura (One Piece)",
+      "one-piece-suleiman": "Suleiman (One Piece)",
+      "overlord-sebas-tian": "Sebas Tian (Overlord)",
+      "parasyte-sasaki": "Sasaki (Parasyte)",
+      "promised-neverland-simon": "Simon (The Promised Neverland)",
+      "saiki-k-shinpachi-shimura": "Shinpachi Shimura (Saiki K.)",
+      "saiki-k-suzuki": "Suzuki (Saiki K.)",
+      "sailor-moon-saori": "Saori (Sailor Moon)",
+      "sailor-moon-scar": "Scar (Sailor Moon)",
+      "sailor-moon-sister": "Sister (Sailor Moon)",
+      "seraph-of-the-end-shishido": "Shishido (Seraph of the End)",
+      "seven-deadly-sins-simon": "Simon (Seven Deadly Sins)",
+      "spy-x-family-shopkeeper": "Shopkeeper (Spy x Family)",
+      "spy-x-family-sniper": "Sniper (Spy x Family)",
+      "sword-art-online-sam": "Sam (Sword Art Online)",
+      "terror-in-resonance-shimada": "Shimada (Terror in Resonance)",
+      "the-apothecary-diaries-shin": "Shin (The Apothecary Diaries)",
+      "the-apothecary-diaries-suiren": "Suiren (The Apothecary Diaries)",
+      "the-quintessential-quintuplets-shimoda": "Shimoda (Quintessential Quintuplets)",
+      "tokyo-ghoul-shuu": "Shuu (Tokyo Ghoul)",
+      "your-lie-in-april-satsuki": "Satsuki (Your Lie in April)",
+      "your-lie-in-april-sawa": "Sawa (Your Lie in April)",
+      "yu-yu-hakusho-shachi": "Shachi (Yu Yu Hakusho)",
+      "yu-yu-hakusho-shigure": "Shigure (Yu Yu Hakusho)",
+      "yu-yu-hakusho-shu": "Shu (Yu Yu Hakusho)",
+      "yu-yu-hakusho-shura": "Shura (Yu Yu Hakusho)",
+      "yu-yu-hakusho-suzaku": "Suzaku (Yu Yu Hakusho)",
+      "yu-yu-hakusho-suzuki": "Suzuki (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p289",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with T.",
+    "prompt": "Name an anime character whose name starts with T.",
     "answers": {
       "common": [
         "tanjiro-kamado",
@@ -13098,7 +14183,11 @@
         "dragon-ball-tamagami-number-two",
         "dragon-ball-tambourine",
         "dragon-ball-tanmen",
-        "dragon-ball-tao-pai-pai"
+        "dragon-ball-tao-pai-pai",
+        "black-cat-train-heartnet",
+        "claymore-teresa",
+        "gunslinger-girl-triela",
+        "lycoris-recoil-takina-inoue"
       ],
       "mythic": [
         "dragon-ball-tapion",
@@ -13469,7 +14558,46 @@
         "your-lie-in-april-takahiko-arima",
         "your-name-toshiki-miyamizu",
         "yu-yu-hakusho-takenaka",
-        "yu-yu-hakusho-touou"
+        "yu-yu-hakusho-touou",
+        "attack-on-titan-thoma",
+        "attack-on-titan-tom",
+        "charlotte-taki",
+        "cowboy-bebop-taxi-driver",
+        "death-parade-tatsumi",
+        "demon-slayer-takeuchi",
+        "dragon-ball-tama",
+        "erased-takahashi",
+        "gintama-tom",
+        "highschool-of-the-dead-tajima",
+        "inuyasha-tsubaki",
+        "jojo-tama",
+        "jujutsu-kaisen-takashi",
+        "konosuba-terry",
+        "kuroko-basket-taichi",
+        "kuroko-basket-tanaka",
+        "log-horizon-taro",
+        "log-horizon-tatara",
+        "log-horizon-towa",
+        "mob-psycho-100-takeuchi",
+        "naruto-tamaki",
+        "naruto-toki",
+        "naruto-tsubaki",
+        "noragami-takemikazuchi",
+        "noragami-tatsumi",
+        "one-piece-take",
+        "one-piece-tobio",
+        "one-piece-tom",
+        "one-piece-touma",
+        "one-piece-tristan",
+        "parasyte-tarou",
+        "psycho-pass-takahashi",
+        "re-zero-tina",
+        "reincarnated-as-a-slime-tamura",
+        "saiki-k-takashi",
+        "saiki-k-tanaka",
+        "seven-deadly-sins-thetis",
+        "the-quintessential-quintuplets-tsubaki",
+        "yu-yu-hakusho-touya"
       ],
       "legendary": [
         "yu-yu-hakusho-tsukihito-amanuma"
@@ -13519,12 +14647,53 @@
         "Asui Tsuyu",
         "Froppy"
       ]
+    },
+    "nameOverrides": {
+      "attack-on-titan-thoma": "Thoma (Attack on Titan)",
+      "attack-on-titan-tom": "Tom (Attack on Titan)",
+      "charlotte-taki": "Taki (Charlotte)",
+      "cowboy-bebop-taxi-driver": "Taxi Driver (Cowboy Bebop)",
+      "death-parade-tatsumi": "Tatsumi (Death Parade)",
+      "demon-slayer-takeuchi": "Takeuchi (Demon Slayer)",
+      "dragon-ball-tama": "Tama (Dragon Ball)",
+      "erased-takahashi": "Takahashi (Erased)",
+      "gintama-tom": "Tom (Gintama)",
+      "highschool-of-the-dead-tajima": "Tajima (Highschool of the Dead)",
+      "inuyasha-tsubaki": "Tsubaki (Inuyasha)",
+      "jojo-tama": "Tama (JoJo's Bizarre Adventure)",
+      "jujutsu-kaisen-takashi": "Takashi (Jujutsu Kaisen)",
+      "konosuba-terry": "Terry (KonoSuba)",
+      "kuroko-basket-taichi": "Taichi (Kuroko's Basketball)",
+      "kuroko-basket-tanaka": "Tanaka (Kuroko's Basketball)",
+      "log-horizon-taro": "Taro (Log Horizon)",
+      "log-horizon-tatara": "Tatara (Log Horizon)",
+      "log-horizon-towa": "Towa (Log Horizon)",
+      "mob-psycho-100-takeuchi": "Takeuchi (Mob Psycho 100)",
+      "naruto-tamaki": "Tamaki (Naruto)",
+      "naruto-toki": "Toki (Naruto)",
+      "naruto-tsubaki": "Tsubaki (Naruto)",
+      "noragami-takemikazuchi": "Takemikazuchi (Noragami)",
+      "noragami-tatsumi": "Tatsumi (Noragami)",
+      "one-piece-take": "Take (One Piece)",
+      "one-piece-tobio": "Tobio (One Piece)",
+      "one-piece-tom": "Tom (One Piece)",
+      "one-piece-touma": "Touma (One Piece)",
+      "one-piece-tristan": "Tristan (One Piece)",
+      "parasyte-tarou": "Tarou (Parasyte)",
+      "psycho-pass-takahashi": "Takahashi (Psycho-Pass)",
+      "re-zero-tina": "Tina (Re:Zero)",
+      "reincarnated-as-a-slime-tamura": "Tamura (Tensura)",
+      "saiki-k-takashi": "Takashi (Saiki K.)",
+      "saiki-k-tanaka": "Tanaka (Saiki K.)",
+      "seven-deadly-sins-thetis": "Thetis (Seven Deadly Sins)",
+      "the-quintessential-quintuplets-tsubaki": "Tsubaki (Quintessential Quintuplets)",
+      "yu-yu-hakusho-touya": "Touya (Yu Yu Hakusho)"
     }
   },
   {
     "id": "p290",
     "category": "letters",
-    "prompt": "Name a listed anime character whose displayed name starts with W.",
+    "prompt": "Name an anime character whose name starts with W.",
     "answers": {
       "common": [
         "monster-wolfgang-grimmer",
@@ -13684,7 +14853,10 @@
         "jojo-wang-chan",
         "konosuba-walther-alex-barnes",
         "one-piece-wadatsumi",
-        "one-piece-who-s-who"
+        "one-piece-who-s-who",
+        "dragon-ball-warp",
+        "spy-x-family-waiter",
+        "spy-x-family-waitress"
       ],
       "legendary": [
         "seven-deadly-sins-weinheidt"
@@ -13695,6 +14867,11 @@
         "Marvell",
         "Marvell Wendy"
       ]
+    },
+    "nameOverrides": {
+      "dragon-ball-warp": "Warp (Dragon Ball)",
+      "spy-x-family-waiter": "Waiter (Spy x Family)",
+      "spy-x-family-waitress": "Waitress (Spy x Family)"
     }
   }
 ]
