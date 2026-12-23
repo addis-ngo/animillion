@@ -285,6 +285,7 @@
   "alya-sometimes-hides-her-feelings-in-russian": {
     "name": "Alya Sometimes Hides Her Feelings in Russian",
     "aliases": [
+      "Alya",
       "Roshidere"
     ]
   },
@@ -2679,7 +2680,10 @@
     "name": "JoJo's Bizarre Adventure",
     "aliases": [
       "JJBA",
-      "JoJo no Kimyou na Bouken"
+      "JoJo no Kimyou na Bouken",
+      "Jojo",
+      "Jojos",
+      "Jojo's"
     ]
   },
   "jormungand": {
@@ -2702,7 +2706,11 @@
   },
   "jujutsu-kaisen-0": {
     "name": "Jujutsu Kaisen 0",
-    "aliases": []
+    "aliases": [
+      "JJK 0",
+      "JJK Zero",
+      "Jujutsu Kaisen Zero"
+    ]
   },
   "jungle-emperor-leo": {
     "name": "Jungle Emperor Leo",
@@ -2749,7 +2757,10 @@
   "kaguya-sama-love-is-war": {
     "name": "Kaguya-sama: Love Is War",
     "aliases": [
-      "Kaguya-sama"
+      "Kaguya-sama",
+      "Kaguya sama",
+      "Love is War"
+      
     ]
   },
   "kaiba": {
