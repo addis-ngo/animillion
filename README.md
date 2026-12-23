@@ -1,4 +1,4 @@
-# Anime Krillion
+# One Animillion
 
 A daily pixel-art anime trivia runner. No runtime AI or external art requests. The game uses Canvas 2D, vanilla JavaScript and a Node serverless handler. Sprites are drawn procedurally from the supplied Ichigo and Deku references. Press Start 2P is bundled under the license in public/font-license.txt.
 
@@ -25,13 +25,13 @@ public/art.js contains the ordered route tables, sprites and scenery. Each entry
 
 ## Deku route
 
-The nine backgrounds are rendered in heroWorld in public/art.js. Thresholds are 0, 250, 500, 850, 1250, 1650, 2150, 2800 and 3500 meters. Each background has its own drawing logic. The combatArt routines use hand-coded pixel poses adapted from the supplied reference art. Stain appears in every third alley. The entrance features the U.A. glass towers and blue gate. In Kamino, All Might holds his victory pose next to the fallen All For One. Overhaul guards the villa gate. Shigaraki, Dabi, Toga, Twice and Spinner confront Gigantomachia in the Paranormal Liberation forest. The original reference sheet is not bundled. Preview run scrolls the scene independently of live distance.
+The nine backgrounds are rendered in heroWorld in public/art.js. Thresholds are 0, 300, 700, 1200, 1800, 2500, 3300, 4100 and 5000 meters. Each background has its own drawing logic. The combatArt routines use hand-coded pixel poses adapted from the supplied reference art. Stain appears in every third alley. The entrance features the U.A. glass towers and blue gate. In Kamino, All Might holds his victory pose next to the fallen All For One. Overhaul guards the villa gate. Shigaraki, Dabi, Toga, Twice and Spinner confront Gigantomachia in the Paranormal Liberation forest. The original reference sheet is not bundled. Preview run scrolls the scene independently of live distance.
 
 ## Full-screen run
 
 The scene continues behind the horizontal timer, answer field and Run button. The title moves left after the first prompt and fades back on completion. The question is centered over the environment. Results include a View answers control. The date occupies the right HUD position because distance already measures score.
 
-The Final War landmark uses a floating circular U.A. campus with two glass towers, suspension cables and translucent yellow panels. Background actors share pixel face and outline helpers in combatArt. In Scenarios, select Deku and preview Final War at 3,500 m.
+The Final War landmark uses a floating circular U.A. campus with two glass towers, suspension cables and translucent yellow panels. Background actors share pixel face and outline helpers in combatArt. In Scenarios, select Deku and preview Final War at 5,000 m.
 
 ## Test release 6
 
@@ -45,8 +45,8 @@ The travel plan in public/art.js allocates 1.2 seconds plus 3.5 ms per meter and
 
 ## Release 9
 
-Ichigo and Deku share nine distance milestones from 0 to 3,500 m. The picker preserves their previous IDs, 1 and 2. New players and former custom runners start with Ichigo. Select Scenarios and choose a landmark to preview it without changing your score.
+Ichigo and Deku share nine distance milestones from 0 to 5,000 m. The picker preserves their previous IDs, 1 and 2. New players and former custom runners start with Ichigo. Select Scenarios and choose a landmark to preview it without changing your score.
 
 ## Release 12
 
-Turn Back the Pendulum features Shinji and Hiyori in a moonlit forest at 1,250 m. The indexed sprite artwork in public/art.js adapts selected figures from the player-supplied Bleach sheet. Aizen retains the wings from the canyon reference. Yhwach's mantle and the hero route costumes use the earlier character references.
+Turn Back the Pendulum features Shinji and Hiyori in a moonlit forest at 1,800 m. The indexed sprite artwork in public/art.js adapts selected figures from the player-supplied Bleach sheet. Aizen retains the wings from the canyon reference. Yhwach's mantle and the hero route costumes use the earlier character references.

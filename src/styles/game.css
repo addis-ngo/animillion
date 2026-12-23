@@ -241,20 +241,37 @@ h1{font-size:6.3vw;top:clamp(84px,16vh,150px)}#reset{top:calc(clamp(84px,16vh,15
 /* Anchor both the first and subsequent questions to the viewport center. */
 #deck,#view[data-mode=play] #deck{position:static;background:transparent;box-shadow:none;border:none;min-height:262px;padding-top:0;padding-bottom:124px}
 #view[data-mode=play] #panel{clip-path:none;background:transparent;box-shadow:none;border:0;padding:0;text-align:center}
-#view[data-mode=play] #prompt,
-#view[data-mode=rest] #result-card{
+#view[data-mode=play] #prompt{
  position:absolute;left:50%;top:calc(50% - 62px);transform:translate(-50%,-50%);width:min(90%,680px);
  margin:0;clip-path:var(--cut);padding:24px 30px 28px;background:#0c172cf2;color:var(--light);
  box-shadow:inset 0 0 0 3px #36527d,inset 0 -6px #070e1f;text-align:center;font:clamp(12px,1.45vw,19px)/1.6 pixel;letter-spacing:.3px;z-index:4
 }
 #view[data-mode=rest] #result-card{
- top:max(150px,calc(50% - 135px));width:fit-content;max-width:min(86%,520px);padding:14px 24px 16px;
+ position:absolute;left:50%;top:max(150px,calc(50% - 135px));transform:translate(-50%,-50%);
+ width:fit-content;max-width:min(82%,520px);margin:0;padding:0;background:transparent;box-shadow:none;
+ text-align:center;color:var(--light);z-index:4;overflow:visible
+}
+#view[data-mode=rest] #result-card .res-box{
+ clip-path:var(--cut);padding:14px 24px 16px;background:#0c172cf2;
  box-shadow:inset 0 0 0 3px #36527d,inset 0 -6px #070e1f
+}
+#view[data-mode=rest] #result-card[data-taped="true"] .res-box{
+ padding:18px 28px 20px;min-width:168px
 }
 .res-answer{
  font:clamp(12px,1.35vw,17px)/1.4 pixel;color:#ffffff;letter-spacing:.3px;word-break:break-word;
  text-shadow:0 2px #070e1f
 }
+.res-tape{
+ position:absolute;z-index:2;pointer-events:none;user-select:none;white-space:nowrap;
+ background:transparent;border:0;box-shadow:none;padding:0;
+ font:clamp(9px,.95vw,12px)/1 pixel;letter-spacing:1px;text-transform:uppercase;
+ color:var(--tape-col,#ffe16a);
+ text-shadow:2px 0 #10142c,-2px 0 #10142c,0 2px #10142c,0 -2px #10142c,2px 2px #10142c,-2px 2px #10142c,0 4px #090d20;
+ image-rendering:pixelated
+}
+.res-tape-top{top:0;right:0;transform:translate(28%,-38%) rotate(14deg)}
+.res-tape-bot{bottom:0;right:0;transform:translate(28%,36%) rotate(-12deg);font-size:clamp(12px,1.45vw,18px);letter-spacing:.5px}
 #view[data-mode=play] .mini{margin:0 0 12px}
 #panel form{margin:0 auto}
 #view #clock{background:conic-gradient(from 0deg,var(--clock-fill,var(--blue)) var(--clock-deg,360deg),#10192fe0 0)}
@@ -279,21 +296,31 @@ h1{font-size:6.3vw;top:clamp(84px,16vh,150px)}#reset{top:calc(clamp(84px,16vh,15
 @media(max-width:740px){
  #deck,#view[data-mode=play] #deck{min-height:235px;padding:10px 3%}
  #view[data-mode=play] #prompt{font-size:clamp(11px,3.2vw,14px);line-height:1.55;padding:16px 16px 20px}
- #view[data-mode=rest] #result-card{padding:11px 18px 13px}
+ #view[data-mode=rest] #result-card .res-box{padding:11px 18px 13px}
+ #view[data-mode=rest] #result-card[data-taped="true"] .res-box{padding:15px 22px 17px;min-width:146px}
+ .res-tape{font-size:8px}
+ .res-tape-top{transform:translate(22%,-36%) rotate(13deg)}
+ .res-tape-bot{font-size:12px;transform:translate(22%,34%) rotate(-11deg)}
  #view[data-mode=play] form.row{grid-template-columns:36px minmax(0,1fr) auto}
  #view #track{bottom:16px}
 }
 @media(max-height:650px){
  #view[data-mode=play] #deck{min-height:130px;padding-block:8px}
  #view[data-mode=play] #prompt{top:50%;font-size:12px;padding:13px 16px 16px}
- #view[data-mode=rest] #result-card{top:max(115px,36%);font-size:12px;padding:11px 18px 13px}
+ #view[data-mode=rest] #result-card{top:max(115px,36%);font-size:12px}
+ #view[data-mode=rest] #result-card .res-box{padding:11px 18px 13px}
+ #view[data-mode=rest] #result-card[data-taped="true"] .res-box{padding:14px 22px 16px}
  #view[data-mode=play] #logo{top:17vh;font-size:min(4.5vw,28px)}
 }
 @media(max-height:460px){
  #view[data-mode=play] .mini{display:none}
  #view[data-mode=play] #logo{top:6px;font-size:16px}
  #view[data-mode=play] #prompt{font-size:11px;max-width:90%;padding:10px 13px 12px}
- #view[data-mode=rest] #result-card{top:max(88px,32%);font-size:11px;max-width:90%;padding:9px 14px 11px}
+ #view[data-mode=rest] #result-card{top:max(88px,32%);font-size:11px;max-width:84%}
+ #view[data-mode=rest] #result-card .res-box{padding:9px 14px 11px}
+ #view[data-mode=rest] #result-card[data-taped="true"] .res-box{padding:12px 18px 14px;min-width:132px}
+ .res-tape{font-size:8px}
+ .res-tape-bot{font-size:11px}
  #view[data-mode=play] #deck{min-height:92px}
 }
 @media(min-width:741px){
@@ -304,7 +331,7 @@ h1{font-size:6.3vw;top:clamp(84px,16vh,150px)}#reset{top:calc(clamp(84px,16vh,15
  #view #bar{margin-top:8px}
  #view #panel p{margin:3px 0 7px}
  #view[data-mode=play] #prompt{top:calc(50% - 51px);width:90%;font-size:clamp(10px,3vw,13px);line-height:1.55;padding:14px 14px 18px}
- #view[data-mode=rest] #result-card{top:max(126px,calc(50% - 110px));width:fit-content;max-width:86%}
+ #view[data-mode=rest] #result-card{top:max(126px,calc(50% - 110px));width:fit-content;max-width:80%}
 }
 @media(max-width:740px) and (max-height:730px){
  #view[data-mode=play] #deck{min-height:138px;padding-bottom:16px}
@@ -314,7 +341,9 @@ h1{font-size:6.3vw;top:clamp(84px,16vh,150px)}#reset{top:calc(clamp(84px,16vh,15
 @media(max-height:530px){
  #view[data-mode=play] #deck{min-height:92px}
  #view[data-mode=play] #prompt{top:50%;font-size:14px;max-width:85%;padding:9px 12px 12px}
- #view[data-mode=rest] #result-card{top:max(96px,34%);font-size:13px;max-width:85%;padding:9px 14px 11px}
+ #view[data-mode=rest] #result-card{top:max(96px,34%);font-size:13px;max-width:80%}
+ #view[data-mode=rest] #result-card .res-box{padding:9px 14px 11px}
+ #view[data-mode=rest] #result-card[data-taped="true"] .res-box{padding:12px 18px 14px}
 }
 /* True pixelated oval speech bubble rendered via crispEdges SVG behind the text. */
 #bubble{

@@ -4,6 +4,7 @@ import { useAccount } from './context/AccountContext';
 import { auth } from './lib/firebase';
 import { UNLIMITED_FEATURE, unlimitedGame } from './lib/premium';
 import {
+  capLabel,
   gameGlobals,
   RARITY_PALETTE,
   SHARE_EMOJIS,
@@ -615,13 +616,32 @@ export function App() {
               </>
             ) : mode === 'rest' ? (
               <>
-                {lastRow && (
-                  <div id="result-card">
-                    <div className="res-answer">
-                      {lastRow.points > 0 ? <>&ldquo;{lastRow.name}&rdquo;</> : lastRow.name}
+                {lastRow && (() => {
+                  const hasScore = lastRow.points > 0;
+                  const tierIdx = g.tiers.indexOf(lastRow.tier);
+                  const tierColor = RARITY_PALETTE[tierIdx] || '#eaf2ff';
+                  const tierLabel = lastRow.tier ? capLabel(lastRow.tier) : '';
+                  const tapeStyle = { '--tape-col': tierColor } as React.CSSProperties;
+                  return (
+                    <div id="result-card" data-taped={hasScore ? 'true' : undefined}>
+                      <div className="res-box">
+                        <div className="res-answer">
+                          {hasScore ? <>&ldquo;{lastRow.name}&rdquo;</> : lastRow.name}
+                        </div>
+                      </div>
+                      {hasScore && tierLabel && (
+                        <span className="res-tape res-tape-top" style={tapeStyle}>
+                          {tierLabel}
+                        </span>
+                      )}
+                      {hasScore && (
+                        <span className="res-tape res-tape-bot" style={tapeStyle}>
+                          +{lastRow.points}
+                        </span>
+                      )}
                     </div>
-                  </div>
-                )}
+                  );
+                })()}
                 <button
                   className="primary wide"
                   onClick={() => {

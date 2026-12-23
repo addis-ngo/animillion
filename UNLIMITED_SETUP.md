@@ -1,4 +1,4 @@
-# Anime Krillion Unlimited
+# One Animillion Unlimited
 
 Unlimited is a one-time $5 USD purchase for a verified Google account. Free players get the daily set of seven prompts. Premium players can start another seven-prompt run after finishing one. The server rotates through the question bank and tracks used prompts per account.
 

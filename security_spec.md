@@ -1,4 +1,4 @@
-# Security Specification — Anime Krillion Accounts
+# Security Specification — One Animillion Accounts
 
 ## 1. Data Invariants
 1. **Default-Deny Baseline:** Every Firestore path is denied by default unless explicitly permitted.
@@ -17,8 +17,8 @@
 4. **Unverified Email Write:** Authenticated user with `email_verified: false` tries to create or update `/users/{uid}`.
 5. **PII Read Leak:** User A calls `get` on `/users/{userB}` or `list` on `/users`.
 6. **Cross-User Run List:** User A queries `/users/{userB}/runs` or queries without `ownerId == userA`.
-7. **Fake Initial Stats:** Client creates `/users/{uid}` with `bestScore: 560, totalRuns: 99`.
-8. **Run Score / Distance Mismatch:** Client writes a run with `distance: 5600, score: 999` or `distance: 99999` or `promptsCompleted: 2`.
+7. **Fake Initial Stats:** Client creates `/users/{uid}` with `bestScore: 700, totalRuns: 99`.
+8. **Run Score / Distance Mismatch:** Client writes a run with `distance: 7000, score: 999` or `distance: 99999` or `promptsCompleted: 2`.
 9. **Orphaned / Non-Atomic Run:** Client writes a run doc without incrementing `/users/{uid}.totalRuns` by `1` in the same batch.
 10. **Immutable Field Tampering:** Client updates `createdAt` or `ownerId` on `/users/{uid}`, or updates/deletes an existing `/users/{uid}/runs/{runId}`.
 11. **Value Poisoning (Type/Size):** Client updates `/users/{uid}.displayName` to a 500-char string or a boolean, or injects a 200-char invalid `runId` containing spaces/slashes.

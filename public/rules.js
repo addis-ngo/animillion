@@ -1,4 +1,4 @@
-const tiers=['common','uncommon','rare','mythic','legendary'],meters=[100,200,350,550,800]
+const tiers=['common','uncommon','rare','mythic','legendary'],meters=[100,300,600,850,1000]
 function norm(s){return s.replaceAll('♀','female').replaceAll('♂','male').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')}
 function edits(a,b){
 let M=Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i||j))

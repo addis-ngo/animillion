@@ -1,7 +1,7 @@
 const routes=[
 ,
-'0|Agent of the Shinigami,250|Soul Society,500|Arrancar Invasion,850|Hueco Mundo,1250|Turn Back the Pendulum,1650|Fake Karakura,2150|Final Getsuga,2800|The Lost Agent (Fullbring),3500|Thousand Year Blood War',
-'0|Entrance Exams|ua,250|USJ Arc|usj,500|U.A. Sports Festival|sports,850|Hero Killer Arc|alleys,1250|Kamino Ward|kamino,1650|Shie Hassaikai|villa,2150|Paranormal Liberation Arc|battle,2800|Dark Deku|storm,3500|Final War|fortress'
+'0|Agent of the Shinigami,300|Soul Society,700|Arrancar Invasion,1200|Hueco Mundo,1800|Turn Back the Pendulum,2500|Fake Karakura,3300|Final Getsuga,4100|The Lost Agent (Fullbring),5000|Thousand Year Blood War',
+'0|Entrance Exams|ua,300|USJ Arc|usj,700|U.A. Sports Festival|sports,1200|Hero Killer Arc|alleys,1800|Kamino Ward|kamino,2500|Shie Hassaikai|villa,3300|Paranormal Liberation Arc|battle,4100|Dark Deku|storm,5000|Final War|fortress'
 ].map(s=>s.split(',').map(x=>x.split('|')))
 const arc=(id,d)=>routes[id].findLastIndex(a=>+a[0]<=d)
 const ink='#1c1935',white='#fff8e2',round=Math.round,{sin,cos,abs,floor}=Math
@@ -478,7 +478,7 @@ function drawFktUnit(sp,cx,foot,sc,flipX){
   ctx.fillStyle=col;ctx.fillRect(x0+rx,y0+ry,rw,rh)
  }
 }
-function drawFktCrowd(W,t,d=1650){
+function drawFktCrowd(W,t,d=2500){
  const list=batch3Art.fktCrowd;if(!list||list.length<35)return
  const wide=W>=420,mid=W>=360
  const sc=wide?.72:mid?.62:.54

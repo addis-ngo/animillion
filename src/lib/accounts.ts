@@ -263,7 +263,7 @@ export async function saveCompletedRun(
   if (runState.rows.length !== 7 || runState.deadline) return null;
   if (!ID_REGEX.test(user.uid)) return null;
 
-  const rawDist = Math.max(0, Math.min(5600, Math.round(Number(runState.total) || 0)));
+  const rawDist = Math.max(0, Math.min(7000, Math.round(Number(runState.total) || 0)));
   const distance = Math.floor(rawDist / 10) * 10;
   const score = Math.round(distance / 10);
 

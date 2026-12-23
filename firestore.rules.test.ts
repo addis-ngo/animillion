@@ -1,5 +1,5 @@
 /**
- * Security Rules Verification Spec — Anime Krillion Accounts
+ * Security Rules Verification Spec — One Animillion Accounts
  * Covers the Dirty Dozen attack payloads documented in security_spec.md.
  * Run with Firebase Emulator Suite & @firebase/rules-unit-testing when installed.
  */
@@ -73,7 +73,7 @@ export const dirtyDozenCases = [
     op: 'set',
     path: 'users/userA',
     auth: { uid: 'userA', email: 'a@example.com', email_verified: true },
-    data: { ownerId: 'userA', displayName: 'A', email: 'a@example.com', photoURL: '', bestScore: 560, bestDistance: 5600, totalRuns: 99 },
+    data: { ownerId: 'userA', displayName: 'A', email: 'a@example.com', photoURL: '', bestScore: 700, bestDistance: 7000, totalRuns: 99 },
     expect: 'PERMISSION_DENIED',
   },
   {
@@ -82,7 +82,7 @@ export const dirtyDozenCases = [
     op: 'create',
     path: 'users/userA/runs/2026-12-21_1',
     auth: { uid: 'userA', email: 'a@example.com', email_verified: true },
-    data: { ownerId: 'userA', dayKey: '2026-12-21', distance: 5600, score: 999, promptsCompleted: 7, characterId: 1 },
+    data: { ownerId: 'userA', dayKey: '2026-12-21', distance: 7000, score: 999, promptsCompleted: 7, characterId: 1 },
     expect: 'PERMISSION_DENIED',
   },
   {
@@ -100,7 +100,7 @@ export const dirtyDozenCases = [
     op: 'update',
     path: 'users/userA/runs/2026-12-21_1',
     auth: { uid: 'userA', email: 'a@example.com', email_verified: true },
-    data: { score: 560 },
+    data: { score: 700 },
     expect: 'PERMISSION_DENIED',
   },
   {

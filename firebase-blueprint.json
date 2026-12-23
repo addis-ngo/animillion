@@ -123,11 +123,11 @@
         },
         "distance": {
           "type": "number",
-          "description": "Total meters traveled (0 to 5600)."
+          "description": "Total meters traveled (0 to 7000)."
         },
         "score": {
           "type": "number",
-          "description": "Run score equal to distance divided by 10 (0 to 560)."
+          "description": "Run score equal to distance divided by 10 (0 to 700)."
         },
         "promptsCompleted": {
           "type": "number",
@@ -151,11 +151,11 @@
         },
         "mythicCount": {
           "type": "number",
-          "description": "Count of mythic answers (0 to 7)."
+          "description": "Count of Ball Knowledge (internal key: mythic) answers (0 to 7)."
         },
         "legendaryCount": {
           "type": "number",
-          "description": "Count of legendary answers (0 to 7)."
+          "description": "Count of One Animillion (internal key: legendary) answers (0 to 7)."
         },
         "bestAnswer": {
           "type": "string",

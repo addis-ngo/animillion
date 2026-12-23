@@ -51,10 +51,10 @@ service cloud.firestore {
         && data.photoURL.size() <= 512
         && data.bestScore is int
         && data.bestScore >= 0
-        && data.bestScore <= 560
+        && data.bestScore <= 700
         && data.bestDistance is int
         && data.bestDistance >= 0
-        && data.bestDistance <= 5600
+        && data.bestDistance <= 7000
         && data.bestScore * 10 == data.bestDistance
         && data.totalRuns is int
         && data.totalRuns >= 0
@@ -87,10 +87,10 @@ service cloud.firestore {
         && data.dayKey.matches('^\\d{4}-\\d{2}-\\d{2}$')
         && data.distance is int
         && data.distance >= 0
-        && data.distance <= 5600
+        && data.distance <= 7000
         && data.score is int
         && data.score >= 0
-        && data.score <= 560
+        && data.score <= 700
         && data.score * 10 == data.distance
         && data.promptsCompleted is int
         && data.promptsCompleted == 7

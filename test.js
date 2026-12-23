@@ -46,7 +46,7 @@ for(let day=20807;day<20907;day++){
  if(mode==='timeout')now+=25001
  s=play(bank,s,cmd,now).state;s=play(bank,s,cmd,now).state
  assert.equal(s.rows.length,index+1)}
- assert.equal(s.total,mode==='answer'?5600:0)}
+ assert.equal(s.total,mode==='answer'?7000:0)}
 }
 let ctx={save(){},restore(){},translate(){},fillRect(...a){assert(a.every(Number.isFinite))}}
 vm.runInNewContext(fs.readFileSync('public/art.js','utf8')+';routes.forEach((r,n)=>r.forEach(([d])=>{for(let width of [300,480])for(let run of [true,false])scene({width,getContext:()=>mock},n,+d,2,run,[])}))',{mock:ctx})
@@ -59,7 +59,7 @@ for(let [i,[distance]] of routeVM.landmarks.entries()){
  if(i)assert.equal(routeVM.arc(2,distance-1),i-1)
  for(let frame of [0,1,2,5,8])routeVM.scene({width:360,getContext:()=>ctx},2,+distance,frame,true,[],frame*104)
 }
-assert.equal(routeVM.arc(2,5600),8)
+assert.equal(routeVM.arc(2,7000),8)
 console.log('All nine Deku landmarks, boundary crossings and moving previews passed.')
 for(let n of [3,4,6]){
  const d=+routeVM.landmarks[n][0]
@@ -93,7 +93,7 @@ console.log('Updated campus, victory, villa and forest scenes passed at both wid
 for(const width of [300,480]){
  const layers=[]
  const draw={...ctx,fillRect(...pos){layers.push(this.fillStyle)}}
- routeVM.scene({width,getContext:()=>draw},2,3500,1,false,[])
+ routeVM.scene({width,getContext:()=>draw},2,5000,1,false,[])
  for(const color of ['#12437a','#b1d6ef','#ffe64267','#fff77252','#193e38'])assert(layers.includes(color))
 }
 console.log('Flying campus and translucent shield layers passed.')
@@ -120,8 +120,8 @@ for(const width of [300,480]){
 console.log('Replay, shield position, Eri, scope glint and costume tests passed.')
 // Every crossed landmark scrolls in order, including exact endpoints.
 for(let id=1;id<3;id++){
- for(let start=0;start<=4800;start+=50){
-  for(const step of [100,200,350,550,800]){
+ for(let start=0;start<=6000;start+=50){
+  for(const step of [100,300,600,850,1000]){
    let end=start+step,plan=routeVM.travelPlan(id,start,end)
    let last=start,visited=new Set(),previous=plan.from
    for(let elapsed=0;elapsed<plan.len;elapsed+=25){

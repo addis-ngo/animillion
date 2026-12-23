@@ -85,12 +85,21 @@ export const RUNNER_SERIES = ['', 'Bleach', 'My Hero Academia'] as const;
 export const RARITY_PALETTE = ['#b9bacc', '#69d8ff', '#ff5b6e', '#bf84ff', '#ffcb39'] as const;
 export const SHARE_EMOJIS = ['⬛', '⬜', '🟦', '🟥', '🟪', '🟨'] as const;
 
-export const capLabel = (x: string) => (x ? x.charAt(0).toUpperCase() + x.slice(1) : '');
+const TIER_LABELS: Record<string, string> = {
+  common: 'Common',
+  uncommon: 'Uncommon',
+  rare: 'Rare',
+  mythic: 'Ball Knowledge',
+  legendary: 'One Animillion',
+};
+
+export const capLabel = (x: string) =>
+  TIER_LABELS[x] || (x ? x.charAt(0).toUpperCase() + x.slice(1) : '');
 
 export function gameGlobals() {
   return {
     tiers: typeof tiers !== 'undefined' ? tiers : ['common', 'uncommon', 'rare', 'mythic', 'legendary'],
-    meters: typeof meters !== 'undefined' ? meters : [100, 200, 350, 550, 800],
+    meters: typeof meters !== 'undefined' ? meters : [100, 300, 600, 850, 1000],
     play,
     routes,
     arc,
