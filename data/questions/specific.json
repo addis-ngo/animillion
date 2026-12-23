@@ -508,7 +508,8 @@
       "rare": [
         "hierophant-green",
         "killer-queen",
-        "king-crimson"
+        "king-crimson",
+        "sheer-heart-attack"
       ],
       "mythic": [
         "silver-chariot",
@@ -772,6 +773,759 @@
       ],
       "legendary": [
         "gluttony"
+      ]
+    }
+  },
+  {
+    "id": "p301",
+    "category": "specific",
+    "prompt": "Name a character whose primary weapon is a sword.",
+    "answers": {
+      "common": [
+        "roronoa-zoro",
+        "one-piece-dracule-mihawk"
+      ],
+      "uncommon": [
+        "tanjiro-kamado",
+        "zenitsu-agatsuma"
+      ],
+      "rare": [
+        "asta",
+        "asuna",
+        "byakuya-kuchiki",
+        "erza-scarlet",
+        "fate-zero-saber",
+        "gintama-gintoki-sakata",
+        "giyu-tomioka",
+        "ichigo-kurosaki",
+        "inosuke-hashibira",
+        "kenpachi-zaraki",
+        "kirito",
+        "kyojuro-rengoku",
+        "levi-ackerman",
+        "mikasa-ackerman",
+        "rukia-kuchiki",
+        "yami-sukehiro"
+      ],
+      "mythic": [
+        "gintama-kotaro-katsura",
+        "one-piece-silvers-rayleigh",
+        "sesshomaru"
+      ],
+      "legendary": [
+        "shanks"
+      ]
+    }
+  },
+  {
+    "id": "p302",
+    "category": "specific",
+    "prompt": "Name a character whose primary weapon is a gun.",
+    "answers": {
+      "common": [
+        "spike-spiegel",
+        "faye-valentine"
+      ],
+      "uncommon": [
+        "riza-hawkeye",
+        "jet-black"
+      ],
+      "rare": [
+        "one-piece-van-augur",
+        "one-piece-yasopp"
+      ],
+      "mythic": [
+        "fate-zero-kiritsugu-emiya",
+        "one-piece-benn-beckman",
+        "one-piece-capone-bege"
+      ],
+      "legendary": [
+        "one-piece-izou"
+      ]
+    }
+  },
+  {
+    "id": "p303",
+    "category": "specific",
+    "prompt": "Name a character who teaches or mentors other characters.",
+    "answers": {
+      "common": [
+        "kakashi-hatake",
+        "jiraiya"
+      ],
+      "uncommon": [
+        "tsunade",
+        "all-might"
+      ],
+      "rare": [
+        "genkai",
+        "koro-sensei",
+        "my-hero-academia-shouta-aizawa",
+        "naruto-iruka-umino",
+        "one-piece-silvers-rayleigh",
+        "satoru-gojo"
+      ],
+      "mythic": [
+        "kisuke-urahara",
+        "master-roshi",
+        "roy-mustang"
+      ],
+      "legendary": [
+        "dragon-ball-whis"
+      ]
+    }
+  },
+  {
+    "id": "p304",
+    "category": "specific",
+    "prompt": "Name a shonen anime.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "naruto"
+      ],
+      "uncommon": [
+        "bleach",
+        "dragon-ball"
+      ],
+      "rare": [
+        "assassination-classroom",
+        "attack-on-titan",
+        "black-clover",
+        "blue-lock",
+        "chainsaw-man",
+        "death-note",
+        "demon-slayer-kimetsu-no-yaiba",
+        "dr-stone",
+        "dragon-ball-z",
+        "fairy-tail",
+        "fire-force",
+        "fullmetal-alchemist-brotherhood",
+        "gintama",
+        "haikyu",
+        "hunter-x-hunter",
+        "jojo-s-bizarre-adventure",
+        "jujutsu-kaisen",
+        "my-hero-academia",
+        "soul-eater",
+        "the-promised-neverland"
+      ],
+      "mythic": [
+        "food-wars-shokugeki-no-soma",
+        "slam-dunk",
+        "spy-x-family"
+      ],
+      "legendary": [
+        "boruto-naruto-next-generations"
+      ]
+    }
+  },
+  {
+    "id": "p306",
+    "category": "specific",
+    "prompt": "Name an anime featuring dragons.",
+    "answers": {
+      "common": [
+        "dragon-ball",
+        "dragon-ball-z"
+      ],
+      "uncommon": [
+        "dragon-ball-super",
+        "dragon-ball-gt"
+      ],
+      "rare": [
+        "fairy-tail",
+        "miss-kobayashi-s-dragon-maid",
+        "seven-deadly-sins"
+      ],
+      "mythic": [
+        "overlord",
+        "rage-of-bahamut-genesis",
+        "that-time-i-got-reincarnated-as-a-slime"
+      ],
+      "legendary": [
+        "dragon-quest-the-adventure-of-dai"
+      ]
+    }
+  },
+  {
+    "id": "p307",
+    "category": "specific",
+    "prompt": "Name an anime with a tournament arc or competition.",
+    "answers": {
+      "common": [
+        "dragon-ball-z",
+        "naruto"
+      ],
+      "uncommon": [
+        "my-hero-academia",
+        "hunter-x-hunter"
+      ],
+      "rare": [
+        "blue-lock",
+        "food-wars-shokugeki-no-soma",
+        "haikyu",
+        "jujutsu-kaisen",
+        "kuroko-s-basketball",
+        "one-piece",
+        "yu-yu-hakusho"
+      ],
+      "mythic": [
+        "beyblade",
+        "record-of-ragnarok",
+        "shaman-king"
+      ],
+      "legendary": [
+        "black-clover"
+      ]
+    }
+  },
+  {
+    "id": "p308",
+    "category": "specific",
+    "prompt": "Name an anime set in a post-apocalyptic world.",
+    "answers": {
+      "common": [
+        "attack-on-titan",
+        "dr-stone"
+      ],
+      "uncommon": [
+        "dr-stone-science-future",
+        "neon-genesis-evangelion"
+      ],
+      "rare": [
+        "gakkou-gurashi",
+        "heavenly-delusion",
+        "seraph-of-the-end"
+      ],
+      "mythic": [
+        "desert-punk",
+        "from-the-new-world",
+        "girls-last-tour"
+      ],
+      "legendary": [
+        "casshern-sins"
+      ]
+    }
+  },
+  {
+    "id": "p309",
+    "category": "specific",
+    "prompt": "Name an anime where a game or virtual world drives the plot.",
+    "answers": {
+      "common": [
+        "sword-art-online",
+        "no-game-no-life"
+      ],
+      "uncommon": [
+        "log-horizon",
+        "shangri-la-frontier"
+      ],
+      "rare": [
+        "accel-world",
+        "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense",
+        "hack-sign",
+        "overlord"
+      ],
+      "mythic": [
+        "cardfight-vanguard",
+        "danball-senki",
+        "yu-gi-oh"
+      ],
+      "legendary": [
+        "hi-score-girl"
+      ]
+    }
+  },
+  {
+    "id": "p310",
+    "category": "specific",
+    "prompt": "Name an anime featuring aliens.",
+    "answers": {
+      "common": [
+        "dragon-ball-z",
+        "dragon-ball-super"
+      ],
+      "uncommon": [
+        "gintama",
+        "dan-da-dan"
+      ],
+      "rare": [
+        "cat-planet-cuties",
+        "one-punch-man",
+        "parasyte-the-maxim",
+        "space-dandy",
+        "urusei-yatsura"
+      ],
+      "mythic": [
+        "knights-of-sidonia",
+        "tenchi-muyo",
+        "terra-formars"
+      ],
+      "legendary": [
+        "edens-zero"
+      ]
+    }
+  },
+  {
+    "id": "p311",
+    "category": "specific",
+    "prompt": "Name an anime featuring witches.",
+    "answers": {
+      "common": [
+        "little-witch-academia",
+        "flying-witch"
+      ],
+      "uncommon": [
+        "burn-the-witch",
+        "witch-hunter-robin"
+      ],
+      "rare": [
+        "kiki-s-delivery-service",
+        "puella-magi-madoka-magica"
+      ],
+      "mythic": [
+        "soul-eater",
+        "the-ancient-magus-bride",
+        "tweeny-witches"
+      ],
+      "legendary": [
+        "wandering-witch-the-journey-of-elaina"
+      ]
+    }
+  },
+  {
+    "id": "p312",
+    "category": "specific",
+    "prompt": "Name an anime about a band or musical ensemble.",
+    "answers": {
+      "common": [
+        "bocchi-the-rock",
+        "k-on"
+      ],
+      "uncommon": [
+        "girls-band-cry",
+        "beck-mongolian-chop-squad"
+      ],
+      "rare": [
+        "carole-tuesday",
+        "given",
+        "sound-euphonium"
+      ],
+      "mythic": [
+        "kids-on-the-slope",
+        "show-by-rock",
+        "white-album-2"
+      ],
+      "legendary": [
+        "rock-is-a-lady-s-modesty"
+      ]
+    }
+  },
+  {
+    "id": "p313",
+    "category": "specific",
+    "prompt": "Name an anime featuring superheroes.",
+    "answers": {
+      "common": [
+        "my-hero-academia",
+        "one-punch-man"
+      ],
+      "uncommon": [
+        "tiger-bunny",
+        "go-go-loser-ranger"
+      ],
+      "rare": [
+        "to-be-hero-x",
+        "vigilante-my-hero-academia-illegals"
+      ],
+      "mythic": [
+        "gatchaman",
+        "heroman",
+        "tentai-senshi-sunred"
+      ],
+      "legendary": [
+        "shy"
+      ]
+    }
+  },
+  {
+    "id": "p314",
+    "category": "specific",
+    "prompt": "Name an anime featuring exorcists.",
+    "answers": {
+      "common": [
+        "blue-exorcist",
+        "jujutsu-kaisen"
+      ],
+      "uncommon": [
+        "d-gray-man",
+        "twin-star-exorcists"
+      ],
+      "rare": [
+        "noragami",
+        "seraph-of-the-end"
+      ],
+      "mythic": [
+        "bleach",
+        "hell-teacher-nube",
+        "shaman-king"
+      ],
+      "legendary": [
+        "ghost-hunt"
+      ]
+    }
+  },
+  {
+    "id": "p315",
+    "category": "specific",
+    "prompt": "Name an anime involving a supernatural mystery.",
+    "answers": {
+      "common": [
+        "death-note",
+        "erased"
+      ],
+      "uncommon": [
+        "another",
+        "higurashi-when-they-cry"
+      ],
+      "rare": [
+        "ghost-hunt",
+        "mononoke",
+        "summer-time-rendering"
+      ],
+      "mythic": [
+        "dusk-maiden-of-amnesia",
+        "undead-murder-farce"
+      ],
+      "legendary": [
+        "the-garden-of-sinners"
+      ]
+    }
+  },
+  {
+    "id": "p316",
+    "category": "specific",
+    "prompt": "Name an anime featuring assassins.",
+    "answers": {
+      "common": [
+        "spy-x-family",
+        "assassination-classroom"
+      ],
+      "uncommon": [
+        "akame-ga-kill",
+        "black-lagoon"
+      ],
+      "rare": [
+        "sakamoto-days"
+      ],
+      "mythic": [
+        "91-days",
+        "phantom-requiem-for-the-phantom",
+        "the-eminence-in-shadow"
+      ],
+      "legendary": [
+        "the-fable"
+      ]
+    }
+  },
+  {
+    "id": "p317",
+    "category": "specific",
+    "prompt": "Name an anime featuring a demon lord.",
+    "answers": {
+      "common": [
+        "overlord",
+        "that-time-i-got-reincarnated-as-a-slime"
+      ],
+      "uncommon": [
+        "the-devil-is-a-part-timer",
+        "the-misfit-of-demon-king-academy"
+      ],
+      "rare": [
+        "demon-lord-retry",
+        "helck"
+      ],
+      "mythic": [
+        "how-not-to-summon-a-demon-lord",
+        "konosuba",
+        "seven-deadly-sins"
+      ],
+      "legendary": [
+        "welcome-to-demon-school-iruma-kun"
+      ]
+    }
+  },
+  {
+    "id": "p318",
+    "category": "specific",
+    "prompt": "Name an anime involving a military conflict.",
+    "answers": {
+      "common": [
+        "attack-on-titan",
+        "86-eighty-six"
+      ],
+      "uncommon": [
+        "mobile-suit-gundam",
+        "code-geass-lelouch-of-the-rebellion"
+      ],
+      "rare": [
+        "fullmetal-alchemist-brotherhood",
+        "legend-of-the-galactic-heroes",
+        "saga-of-tanya-the-evil"
+      ],
+      "mythic": [
+        "aldnoah-zero",
+        "kingdom",
+        "vinland-saga"
+      ],
+      "legendary": [
+        "zipang"
+      ]
+    }
+  },
+  {
+    "id": "p319",
+    "category": "specific",
+    "prompt": "Name an anime set in historical Japan.",
+    "answers": {
+      "common": [
+        "gintama",
+        "rurouni-kenshin"
+      ],
+      "uncommon": [
+        "dororo",
+        "golden-kamuy"
+      ],
+      "rare": [
+        "blade-of-the-immortal",
+        "samurai-champloo"
+      ],
+      "mythic": [
+        "hakuoki",
+        "sengoku-basara",
+        "shigurui"
+      ],
+      "legendary": [
+        "peace-maker-kurogane"
+      ]
+    }
+  },
+  {
+    "id": "p320",
+    "category": "specific",
+    "prompt": "Name an anime featuring yokai.",
+    "answers": {
+      "common": [
+        "inuyasha",
+        "gegege-no-kitaro"
+      ],
+      "uncommon": [
+        "nura-rise-of-the-yokai-clan",
+        "dororo"
+      ],
+      "rare": [
+        "hell-teacher-nube",
+        "xxxholic"
+      ],
+      "mythic": [
+        "kamisama-kiss",
+        "mononoke",
+        "spirited-away"
+      ],
+      "legendary": [
+        "the-boy-and-the-heron"
+      ]
+    }
+  },
+  {
+    "id": "p321",
+    "category": "specific",
+    "prompt": "Name an anime featuring an android or humanoid robot.",
+    "answers": {
+      "common": [
+        "astro-boy",
+        "dragon-ball-z"
+      ],
+      "uncommon": [
+        "dragon-ball-super",
+        "vivy-fluorite-eye-s-song"
+      ],
+      "rare": [
+        "ghost-in-the-shell",
+        "ghost-in-the-shell-stand-alone-complex",
+        "plastic-memories"
+      ],
+      "mythic": [
+        "dimension-w",
+        "heaven-s-lost-property",
+        "pluto"
+      ],
+      "legendary": [
+        "robotics-notes"
+      ]
+    }
+  },
+  {
+    "id": "p322",
+    "category": "specific",
+    "prompt": "Name an anime about a school sports team.",
+    "answers": {
+      "common": [
+        "haikyu",
+        "kuroko-s-basketball"
+      ],
+      "uncommon": [
+        "ace-of-diamond",
+        "captain-tsubasa"
+      ],
+      "rare": [
+        "big-windup",
+        "free",
+        "slam-dunk"
+      ],
+      "mythic": [
+        "cinderella-nine",
+        "hanebado",
+        "harukana-receive"
+      ],
+      "legendary": [
+        "bamboo-blade"
+      ]
+    }
+  },
+  {
+    "id": "p323",
+    "category": "specific",
+    "prompt": "Name an anime featuring a royal court or palace.",
+    "answers": {
+      "common": [
+        "the-apothecary-diaries",
+        "yona-of-the-dawn"
+      ],
+      "uncommon": [
+        "ascendance-of-a-bookworm",
+        "arslan-senki"
+      ],
+      "rare": [
+        "ranking-of-kings",
+        "the-rose-of-versailles"
+      ],
+      "mythic": [
+        "ooku-the-inner-chambers",
+        "the-most-heretical-last-boss-queen",
+        "the-twelve-kingdoms"
+      ],
+      "legendary": [
+        "kingdom"
+      ]
+    }
+  },
+  {
+    "id": "p324",
+    "category": "specific",
+    "prompt": "Name an anime centered on a family or found family.",
+    "answers": {
+      "common": [
+        "spy-x-family",
+        "fruits-basket"
+      ],
+      "uncommon": [
+        "clannad",
+        "wolf-children"
+      ],
+      "rare": [
+        "barakamon",
+        "kakushigoto"
+      ],
+      "mythic": [
+        "hinamatsuri",
+        "sweetness-and-lightning",
+        "the-yakuza-s-guide-to-babysitting"
+      ],
+      "legendary": [
+        "bunny-drop"
+      ]
+    }
+  },
+  {
+    "id": "p326",
+    "category": "specific",
+    "prompt": "Name an anime featuring a secret society or clandestine group.",
+    "answers": {
+      "common": [
+        "naruto",
+        "bleach"
+      ],
+      "uncommon": [
+        "fullmetal-alchemist-brotherhood",
+        "the-eminence-in-shadow"
+      ],
+      "rare": [
+        "code-geass-lelouch-of-the-rebellion",
+        "jujutsu-kaisen"
+      ],
+      "mythic": [
+        "death-note",
+        "seraph-of-the-end",
+        "spy-x-family"
+      ],
+      "legendary": [
+        "attack-on-titan"
+      ]
+    }
+  },
+  {
+    "id": "p327",
+    "category": "specific",
+    "prompt": "Name an anime about people making art.",
+    "answers": {
+      "common": [
+        "blue-period",
+        "keep-your-hands-off-eizouken"
+      ],
+      "uncommon": [
+        "bakuman",
+        "look-back"
+      ],
+      "rare": [
+        "shirobako",
+        "this-art-club-has-a-problem"
+      ],
+      "mythic": [
+        "comic-girls",
+        "glass-mask",
+        "hidamari-sketch"
+      ],
+      "legendary": [
+        "otaku-no-video"
+      ]
+    }
+  },
+  {
+    "id": "p328",
+    "category": "specific",
+    "prompt": "Name an anime featuring martial arts tournaments.",
+    "answers": {
+      "common": [
+        "dragon-ball",
+        "dragon-ball-z"
+      ],
+      "uncommon": [
+        "yu-yu-hakusho",
+        "naruto"
+      ],
+      "rare": [
+        "dragon-ball-super",
+        "hunter-x-hunter"
+      ],
+      "mythic": [
+        "baki",
+        "kenichi-the-mightiest-disciple",
+        "record-of-ragnarok"
+      ],
+      "legendary": [
+        "hajime-no-ippo"
       ]
     }
   }

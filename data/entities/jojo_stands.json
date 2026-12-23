@@ -1,0 +1,408 @@
+{
+  "achtung-baby": {
+    "name": "Achtung Baby",
+    "aliases": []
+  },
+  "aerosmith": {
+    "name": "Aerosmith",
+    "aliases": []
+  },
+  "anubis": {
+    "name": "Anubis",
+    "aliases": []
+  },
+  "aqua-necklace": {
+    "name": "Aqua Necklace",
+    "aliases": []
+  },
+  "atom-heart-father": {
+    "name": "Atom Heart Father",
+    "aliases": []
+  },
+  "atum": {
+    "name": "Atum",
+    "aliases": []
+  },
+  "baby-face": {
+    "name": "Baby Face",
+    "aliases": []
+  },
+  "bad-company": {
+    "name": "Bad Company",
+    "aliases": []
+  },
+  "bastet": {
+    "name": "Bastet",
+    "aliases": [
+      "Bast"
+    ]
+  },
+  "beach-boy": {
+    "name": "Beach Boy",
+    "aliases": []
+  },
+  "black-sabbath": {
+    "name": "Black Sabbath",
+    "aliases": []
+  },
+  "bohemian-rhapsody": {
+    "name": "Bohemian Rhapsody",
+    "aliases": []
+  },
+  "boy-ii-man": {
+    "name": "Boy II Man",
+    "aliases": []
+  },
+  "burning-down-the-house": {
+    "name": "Burning Down the House",
+    "aliases": []
+  },
+  "c-moon": {
+    "name": "C-Moon",
+    "aliases": []
+  },
+  "chariot-requiem": {
+    "name": "Chariot Requiem",
+    "aliases": [
+      "Silver Chariot Requiem"
+    ]
+  },
+  "cheap-trick": {
+    "name": "Cheap Trick",
+    "aliases": []
+  },
+  "cinderella": {
+    "name": "Cinderella",
+    "aliases": []
+  },
+  "clash": {
+    "name": "Clash",
+    "aliases": []
+  },
+  "cream": {
+    "name": "Cream",
+    "aliases": []
+  },
+  "dark-blue-moon": {
+    "name": "Dark Blue Moon",
+    "aliases": []
+  },
+  "death-thirteen": {
+    "name": "Death Thirteen",
+    "aliases": []
+  },
+  "diver-down": {
+    "name": "Diver Down",
+    "aliases": []
+  },
+  "dragon-s-dream": {
+    "name": "Dragon's Dream",
+    "aliases": []
+  },
+  "ebony-devil": {
+    "name": "Ebony Devil",
+    "aliases": []
+  },
+  "echoes": {
+    "name": "Echoes",
+    "aliases": []
+  },
+  "emperor": {
+    "name": "Emperor",
+    "aliases": []
+  },
+  "empress": {
+    "name": "Empress",
+    "aliases": []
+  },
+  "enigma": {
+    "name": "Enigma",
+    "aliases": []
+  },
+  "epitaph": {
+    "name": "Epitaph",
+    "aliases": []
+  },
+  "foo-fighters": {
+    "name": "Foo Fighters",
+    "aliases": []
+  },
+  "geb": {
+    "name": "Geb",
+    "aliases": []
+  },
+  "gold-experience-requiem": {
+    "name": "Gold Experience Requiem",
+    "aliases": []
+  },
+  "goo-goo-dolls": {
+    "name": "Goo Goo Dolls",
+    "aliases": []
+  },
+  "green-day": {
+    "name": "Green Day",
+    "aliases": []
+  },
+  "green-green-grass-of-home": {
+    "name": "Green, Green Grass of Home",
+    "aliases": []
+  },
+  "hanged-man": {
+    "name": "Hanged Man",
+    "aliases": []
+  },
+  "harvest": {
+    "name": "Harvest",
+    "aliases": []
+  },
+  "heaven-s-door": {
+    "name": "Heaven's Door",
+    "aliases": []
+  },
+  "hermit-purple": {
+    "name": "Hermit Purple",
+    "aliases": []
+  },
+  "high-priestess": {
+    "name": "High Priestess",
+    "aliases": []
+  },
+  "highway-star": {
+    "name": "Highway Star",
+    "aliases": []
+  },
+  "highway-to-hell": {
+    "name": "Highway to Hell",
+    "aliases": []
+  },
+  "horus": {
+    "name": "Horus",
+    "aliases": []
+  },
+  "jail-house-lock": {
+    "name": "Jail House Lock",
+    "aliases": []
+  },
+  "judgement": {
+    "name": "Judgement",
+    "aliases": []
+  },
+  "jumpin-jack-flash": {
+    "name": "Jumpin' Jack Flash",
+    "aliases": []
+  },
+  "justice": {
+    "name": "Justice",
+    "aliases": []
+  },
+  "khnum": {
+    "name": "Khnum",
+    "aliases": []
+  },
+  "kiss": {
+    "name": "Kiss",
+    "aliases": []
+  },
+  "kraft-work": {
+    "name": "Kraft Work",
+    "aliases": [
+      "Kraftwerk"
+    ]
+  },
+  "limp-bizkit": {
+    "name": "Limp Bizkit",
+    "aliases": []
+  },
+  "little-feet": {
+    "name": "Little Feet",
+    "aliases": []
+  },
+  "love-deluxe": {
+    "name": "Love Deluxe",
+    "aliases": []
+  },
+  "lovers": {
+    "name": "Lovers",
+    "aliases": []
+  },
+  "made-in-heaven": {
+    "name": "Made in Heaven",
+    "aliases": []
+  },
+  "magician-s-red": {
+    "name": "Magician's Red",
+    "aliases": []
+  },
+  "man-in-the-mirror": {
+    "name": "Man in the Mirror",
+    "aliases": []
+  },
+  "manhattan-transfer": {
+    "name": "Manhattan Transfer",
+    "aliases": []
+  },
+  "marilyn-manson": {
+    "name": "Marilyn Manson",
+    "aliases": []
+  },
+  "metallica": {
+    "name": "Metallica",
+    "aliases": []
+  },
+  "mr-president": {
+    "name": "Mr. President",
+    "aliases": []
+  },
+  "notorious-b-i-g": {
+    "name": "Notorious B.I.G",
+    "aliases": []
+  },
+  "oasis": {
+    "name": "Oasis",
+    "aliases": []
+  },
+  "osiris": {
+    "name": "Osiris",
+    "aliases": []
+  },
+  "pearl-jam": {
+    "name": "Pearl Jam",
+    "aliases": []
+  },
+  "planet-waves": {
+    "name": "Planet Waves",
+    "aliases": []
+  },
+  "purple-haze": {
+    "name": "Purple Haze",
+    "aliases": []
+  },
+  "ratt": {
+    "name": "Ratt",
+    "aliases": []
+  },
+  "red-hot-chili-pepper": {
+    "name": "Red Hot Chili Pepper",
+    "aliases": []
+  },
+  "rolling-stones": {
+    "name": "Rolling Stones",
+    "aliases": []
+  },
+  "sethan": {
+    "name": "Sethan",
+    "aliases": [
+      "Set"
+    ]
+  },
+  "sex-pistols": {
+    "name": "Sex Pistols",
+    "aliases": []
+  },
+  "sheer-heart-attack": {
+    "name": "Sheer Heart Attack",
+    "aliases": []
+  },
+  "sky-high": {
+    "name": "Sky High",
+    "aliases": []
+  },
+  "soft-machine": {
+    "name": "Soft Machine",
+    "aliases": []
+  },
+  "spice-girl": {
+    "name": "Spice Girl",
+    "aliases": []
+  },
+  "sticky-fingers": {
+    "name": "Sticky Fingers",
+    "aliases": []
+  },
+  "stone-free": {
+    "name": "Stone Free",
+    "aliases": []
+  },
+  "stray-cat": {
+    "name": "Stray Cat",
+    "aliases": []
+  },
+  "strength": {
+    "name": "Strength",
+    "aliases": []
+  },
+  "sun": {
+    "name": "Sun",
+    "aliases": []
+  },
+  "surface": {
+    "name": "Surface",
+    "aliases": []
+  },
+  "survivor": {
+    "name": "Survivor",
+    "aliases": []
+  },
+  "talking-head": {
+    "name": "Talking Head",
+    "aliases": []
+  },
+  "tenore-sax": {
+    "name": "Tenore Sax",
+    "aliases": []
+  },
+  "the-fool": {
+    "name": "The Fool",
+    "aliases": []
+  },
+  "the-grateful-dead": {
+    "name": "The Grateful Dead",
+    "aliases": []
+  },
+  "the-hand": {
+    "name": "The Hand",
+    "aliases": []
+  },
+  "the-lock": {
+    "name": "The Lock",
+    "aliases": []
+  },
+  "tohth": {
+    "name": "Tohth",
+    "aliases": [
+      "Thoth"
+    ]
+  },
+  "tower-of-gray": {
+    "name": "Tower of Gray",
+    "aliases": []
+  },
+  "under-world": {
+    "name": "Under World",
+    "aliases": []
+  },
+  "weather-report": {
+    "name": "Weather Report",
+    "aliases": []
+  },
+  "wheel-of-fortune": {
+    "name": "Wheel of Fortune",
+    "aliases": []
+  },
+  "white-album": {
+    "name": "White Album",
+    "aliases": []
+  },
+  "whitesnake": {
+    "name": "Whitesnake",
+    "aliases": []
+  },
+  "yellow-temperance": {
+    "name": "Yellow Temperance",
+    "aliases": []
+  },
+  "yo-yo-ma": {
+    "name": "Yo-Yo Ma",
+    "aliases": []
+  }
+}

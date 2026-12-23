@@ -39753,7 +39753,10 @@
         },
         {
           "name": "Alisa Mikhailovna Kujou",
-          "aliases": [],
+          "aliases": [
+            "Alya Kujou",
+            "Alya"
+          ],
           "rarity": "rare"
         },
         {
@@ -39783,7 +39786,10 @@
         },
         {
           "name": "Maria Mikhailovna Kujou",
-          "aliases": [],
+          "aliases": [
+            "Masha Kujou",
+            "Masha"
+          ],
           "rarity": "mythic"
         },
         {
@@ -48214,7 +48220,11 @@
         },
         {
           "name": "Shige Shige Tokugawa",
-          "aliases": [],
+          "aliases": [
+            "The Shogun",
+            "Shogun",
+            "Lord Shige Shige"
+          ],
           "rarity": "mythic"
         },
         {
@@ -69628,7 +69638,10 @@
         },
         {
           "name": "Alisa Mikhailovna Kujou",
-          "aliases": [],
+          "aliases": [
+            "Alya Kujou",
+            "Alya"
+          ],
           "rarity": "rare"
         },
         {
@@ -69653,7 +69666,10 @@
         },
         {
           "name": "Maria Mikhailovna Kujou",
-          "aliases": [],
+          "aliases": [
+            "Masha Kujou",
+            "Masha"
+          ],
           "rarity": "rare"
         },
         {
@@ -106597,7 +106613,11 @@
         },
         {
           "name": "Shige Shige Tokugawa",
-          "aliases": [],
+          "aliases": [
+            "The Shogun",
+            "Shogun",
+            "Lord Shige Shige"
+          ],
           "rarity": "mythic"
         },
         {
@@ -121088,7 +121108,10 @@
         },
         {
           "name": "Alisa Mikhailovna Kujou",
-          "aliases": [],
+          "aliases": [
+            "Alya Kujou",
+            "Alya"
+          ],
           "rarity": "rare"
         },
         {
@@ -152269,7 +152292,10 @@
         },
         {
           "name": "Maria Mikhailovna Kujou",
-          "aliases": [],
+          "aliases": [
+            "Masha Kujou",
+            "Masha"
+          ],
           "rarity": "rare"
         },
         {
@@ -167904,7 +167930,11 @@
         },
         {
           "name": "Shige Shige Tokugawa",
-          "aliases": [],
+          "aliases": [
+            "The Shogun",
+            "Shogun",
+            "Lord Shige Shige"
+          ],
           "rarity": "mythic"
         },
         {
@@ -177605,6 +177635,13 @@
           "rarity": "uncommon"
         },
         {
+          "name": "Kaguya-sama: Love Is War",
+          "aliases": [
+            "Kaguya-sama"
+          ],
+          "rarity": "uncommon"
+        },
+        {
           "name": "Asobi Asobase",
           "aliases": [],
           "rarity": "rare"
@@ -179749,6 +179786,11 @@
           "rarity": "rare"
         },
         {
+          "name": "Sheer Heart Attack",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
           "name": "Silver Chariot",
           "aliases": [],
           "rarity": "mythic"
@@ -180768,6 +180810,2105 @@
         {
           "name": "Gluttony",
           "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p301",
+      "category": "specific",
+      "prompt": "Name a character whose primary weapon is a sword.",
+      "answers": [
+        {
+          "name": "Roronoa Zoro",
+          "aliases": [
+            "Roronoa",
+            "Zoro",
+            "Zoro Roronoa"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dracule Mihawk",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Tanjiro Kamado",
+          "aliases": [
+            "Kamado Tanjiro",
+            "Tanjiro"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Zenitsu Agatsuma",
+          "aliases": [
+            "Agatsuma",
+            "Agatsuma Zenitsu",
+            "Zenitsu"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Asta",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Asuna",
+          "aliases": [
+            "Asuna Yuuki"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Byakuya Kuchiki",
+          "aliases": [
+            "Byakuya",
+            "Kuchiki",
+            "Kuchiki Byakuya"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Erza Scarlet",
+          "aliases": [
+            "Erza",
+            "Scarlet",
+            "Scarlet Erza"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Saber",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Gintoki Sakata",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Giyu Tomioka",
+          "aliases": [
+            "Giyu",
+            "Tomioka",
+            "Tomioka Giyu"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ichigo Kurosaki",
+          "aliases": [
+            "Ichigo",
+            "Kurosaki Ichigo"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Inosuke Hashibira",
+          "aliases": [
+            "Hashibira",
+            "Hashibira Inosuke",
+            "Inosuke"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kenpachi Zaraki",
+          "aliases": [
+            "Kenpachi",
+            "Zaraki Kenpachi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kirito",
+          "aliases": [
+            "Kazuto Kirigaya"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kyojuro Rengoku",
+          "aliases": [
+            "Kyojuro",
+            "Rengoku Kyojuro"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Levi Ackerman",
+          "aliases": [
+            "Ackerman Levi",
+            "Levi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Mikasa Ackerman",
+          "aliases": [
+            "Ackerman Mikasa",
+            "Mikasa"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Rukia Kuchiki",
+          "aliases": [
+            "Kuchiki Rukia",
+            "Rukia"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Yami Sukehiro",
+          "aliases": [
+            "Sukehiro",
+            "Sukehiro Yami",
+            "Yami"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kotaro Katsura",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Silvers Rayleigh",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sesshomaru",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shanks",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p302",
+      "category": "specific",
+      "prompt": "Name a character whose primary weapon is a gun.",
+      "answers": [
+        {
+          "name": "Spike Spiegel",
+          "aliases": [
+            "Spiegel",
+            "Spiegel Spike",
+            "Spike"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Faye Valentine",
+          "aliases": [
+            "Faye",
+            "Valentine",
+            "Valentine Faye"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Riza Hawkeye",
+          "aliases": [
+            "Hawkeye",
+            "Hawkeye Riza",
+            "Riza"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Jet Black",
+          "aliases": [
+            "Black Jet",
+            "Jet"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Van Augur",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Yasopp",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kiritsugu Emiya",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Benn Beckman",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Capone Bege",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Izou",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p303",
+      "category": "specific",
+      "prompt": "Name a character who teaches or mentors other characters.",
+      "answers": [
+        {
+          "name": "Kakashi Hatake",
+          "aliases": [
+            "Hatake",
+            "Hatake Kakashi",
+            "Kakashi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Jiraiya",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Tsunade",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "All Might",
+          "aliases": [
+            "Toshinori Yagi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Genkai",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Koro-sensei",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shouta Aizawa",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Iruka Umino",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Silvers Rayleigh",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Satoru Gojo",
+          "aliases": [
+            "Gojo",
+            "Gojo Satoru",
+            "Gojou",
+            "Satoru"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kisuke Urahara",
+          "aliases": [
+            "Kisuke",
+            "Urahara Kisuke"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Master Roshi",
+          "aliases": [
+            "Roshi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Roy Mustang",
+          "aliases": [
+            "Flame Alchemist",
+            "Mustang",
+            "Mustang Roy",
+            "Roy"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Whis",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p304",
+      "category": "specific",
+      "prompt": "Name a shonen anime.",
+      "answers": [
+        {
+          "name": "One Piece",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Naruto (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Bleach (Anime)",
+          "aliases": [
+            "Bleach (2004)"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Dragon Ball",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Assassination Classroom",
+          "aliases": [
+            "Ansatsu Kyoushitsu"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Attack on Titan",
+          "aliases": [
+            "AoT",
+            "Shingeki no Kyojin",
+            "SnK"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Clover",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Blue Lock",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Chainsaw Man",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Death Note",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Demon Slayer: Kimetsu no Yaiba",
+          "aliases": [
+            "Demon Slayer",
+            "Kimetsu no Yaiba"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dr. Stone",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dragon Ball Z",
+          "aliases": [
+            "DBZ"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Fairy Tail",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Fire Force",
+          "aliases": [
+            "Enen no Shouboutai"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Fullmetal Alchemist: Brotherhood",
+          "aliases": [
+            "FMAB"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Gintama",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Haikyu!! (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hunter x Hunter",
+          "aliases": [
+            "HxH"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "JoJo's Bizarre Adventure",
+          "aliases": [
+            "JJBA",
+            "JoJo no Kimyou na Bouken"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Jujutsu Kaisen",
+          "aliases": [
+            "JJK"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "My Hero Academia",
+          "aliases": [
+            "BNHA",
+            "Boku no Hero Academia",
+            "MHA"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Soul Eater",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Promised Neverland",
+          "aliases": [
+            "Yakusoku no Neverland"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Food Wars!: Shokugeki no Soma",
+          "aliases": [
+            "Food Wars",
+            "Shokugeki no Soma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Slam Dunk",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Spy x Family",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Boruto: Naruto Next Generations",
+          "aliases": [
+            "Boruto"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p306",
+      "category": "specific",
+      "prompt": "Name an anime featuring dragons.",
+      "answers": [
+        {
+          "name": "Dragon Ball",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Dragon Ball Z",
+          "aliases": [
+            "DBZ"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dragon Ball Super",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Dragon Ball GT",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Fairy Tail",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Miss Kobayashi's Dragon Maid",
+          "aliases": [
+            "Kobayashi-san Chi no Maid Dragon"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Seven Deadly Sins",
+          "aliases": [
+            "Nanatsu no Taizai",
+            "The Seven Deadly Sins"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Overlord (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rage of Bahamut: Genesis",
+          "aliases": [
+            "Shingeki no Bahamut"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "That Time I Got Reincarnated as a Slime",
+          "aliases": [
+            "Tensei Shitara Slime Datta Ken",
+            "TenSura"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon Quest: The Adventure of Dai",
+          "aliases": [
+            "Dai no Daibouken"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p307",
+      "category": "specific",
+      "prompt": "Name an anime with a tournament arc or competition.",
+      "answers": [
+        {
+          "name": "Dragon Ball Z",
+          "aliases": [
+            "DBZ"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Naruto (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "My Hero Academia",
+          "aliases": [
+            "BNHA",
+            "Boku no Hero Academia",
+            "MHA"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Hunter x Hunter",
+          "aliases": [
+            "HxH"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Blue Lock",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Food Wars!: Shokugeki no Soma",
+          "aliases": [
+            "Food Wars",
+            "Shokugeki no Soma"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Haikyu!! (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Jujutsu Kaisen",
+          "aliases": [
+            "JJK"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kuroko's Basketball",
+          "aliases": [
+            "Kuroko no Basket"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "One Piece",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Yu Yu Hakusho",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Beyblade (Anime)",
+          "aliases": [
+            "Bakuten Shoot Beyblade"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Record of Ragnarok",
+          "aliases": [
+            "Shuumatsu no Valkyrie"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shaman King",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Black Clover",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p308",
+      "category": "specific",
+      "prompt": "Name an anime set in a post-apocalyptic world.",
+      "answers": [
+        {
+          "name": "Attack on Titan",
+          "aliases": [
+            "AoT",
+            "Shingeki no Kyojin",
+            "SnK"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dr. Stone",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Dr. Stone: Science Future",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Neon Genesis Evangelion",
+          "aliases": [
+            "Evangelion",
+            "NGE"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Gakkou Gurashi!",
+          "aliases": [
+            "School-Live!"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Heavenly Delusion",
+          "aliases": [
+            "Tengoku Daimakyou"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Seraph of the End",
+          "aliases": [
+            "Owari no Seraph"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Desert Punk",
+          "aliases": [
+            "Sunabouzu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "From the New World",
+          "aliases": [
+            "Shinsekai yori"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Girls' Last Tour",
+          "aliases": [
+            "Shoujo Shuumatsu Ryokou"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Casshern Sins",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p309",
+      "category": "specific",
+      "prompt": "Name an anime where a game or virtual world drives the plot.",
+      "answers": [
+        {
+          "name": "Sword Art Online",
+          "aliases": [
+            "SAO"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "No Game No Life",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Log Horizon",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Shangri-La Frontier",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Accel World",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bofuri: I Don't Want to Get Hurt, So I'll Max Out My Defense",
+          "aliases": [
+            "Bofuri"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": ".hack//Sign (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Overlord (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Cardfight!! Vanguard",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Danball Senki",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Yu-Gi-Oh! (Anime)",
+          "aliases": [
+            "Yu-Gi-Oh! Duel Monsters"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hi Score Girl",
+          "aliases": [
+            "High Score Girl"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p310",
+      "category": "specific",
+      "prompt": "Name an anime featuring aliens.",
+      "answers": [
+        {
+          "name": "Dragon Ball Z",
+          "aliases": [
+            "DBZ"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dragon Ball Super",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Gintama",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Dan Da Dan",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Cat Planet Cuties",
+          "aliases": [
+            "Asobi ni Iku yo!"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "One Punch Man",
+          "aliases": [
+            "OPM"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Parasyte -the maxim-",
+          "aliases": [
+            "Kiseijuu",
+            "Parasyte"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Space Dandy",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Urusei Yatsura",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Knights of Sidonia",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tenchi Muyo!",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Terra Formars",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Edens Zero",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p311",
+      "category": "specific",
+      "prompt": "Name an anime featuring witches.",
+      "answers": [
+        {
+          "name": "Little Witch Academia",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Flying Witch",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "BURN THE WITCH",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Witch Hunter Robin",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Kiki's Delivery Service",
+          "aliases": [
+            "Majo no Takkyuubin"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Puella Magi Madoka Magica",
+          "aliases": [
+            "Madoka Magica",
+            "Mahou Shoujo Madoka Magica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Soul Eater",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Ancient Magus' Bride",
+          "aliases": [
+            "Mahoutsukai no Yome"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tweeny Witches",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wandering Witch: The Journey of Elaina",
+          "aliases": [
+            "Majo no Tabitabi"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p312",
+      "category": "specific",
+      "prompt": "Name an anime about a band or musical ensemble.",
+      "answers": [
+        {
+          "name": "Bocchi the Rock!",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "K-On! (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Girls Band Cry",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Beck: Mongolian Chop Squad",
+          "aliases": [
+            "Beck"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Carole & Tuesday",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Given (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Sound! Euphonium",
+          "aliases": [
+            "Hibike! Euphonium"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kids on the Slope",
+          "aliases": [
+            "Sakamichi no Apollon"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Show by Rock!!",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "White Album 2",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Rock Is a Lady's Modesty",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p313",
+      "category": "specific",
+      "prompt": "Name an anime featuring superheroes.",
+      "answers": [
+        {
+          "name": "My Hero Academia",
+          "aliases": [
+            "BNHA",
+            "Boku no Hero Academia",
+            "MHA"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "One Punch Man",
+          "aliases": [
+            "OPM"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Tiger & Bunny",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Go! Go! Loser Ranger!",
+          "aliases": [
+            "Sentai Daishikkaku"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "To Be Hero X",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Vigilante: My Hero Academia Illegals",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Gatchaman (Anime)",
+          "aliases": [
+            "Science Ninja Team Gatchaman"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Heroman (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tentai Senshi Sunred",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shy (Anime)",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p314",
+      "category": "specific",
+      "prompt": "Name an anime featuring exorcists.",
+      "answers": [
+        {
+          "name": "Blue Exorcist",
+          "aliases": [
+            "Ao no Exorcist"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Jujutsu Kaisen",
+          "aliases": [
+            "JJK"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "D.Gray-man (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Twin Star Exorcists",
+          "aliases": [
+            "Sousei no Onmyouji"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Noragami (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Seraph of the End",
+          "aliases": [
+            "Owari no Seraph"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bleach (Anime)",
+          "aliases": [
+            "Bleach (2004)"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hell Teacher Nube",
+          "aliases": [
+            "Jigoku Sensei Nube"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shaman King",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ghost Hunt",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p315",
+      "category": "specific",
+      "prompt": "Name an anime involving a supernatural mystery.",
+      "answers": [
+        {
+          "name": "Death Note",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Erased (Anime)",
+          "aliases": [
+            "Boku dake ga Inai Machi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Another (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Higurashi: When They Cry",
+          "aliases": [
+            "Higurashi no Naku Koro ni"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Ghost Hunt",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Mononoke (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Summer Time Rendering",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dusk Maiden of Amnesia",
+          "aliases": [
+            "Tasogare Otome x Amnesia"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Undead Murder Farce",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Garden of Sinners",
+          "aliases": [
+            "Kara no Kyoukai"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p316",
+      "category": "specific",
+      "prompt": "Name an anime featuring assassins.",
+      "answers": [
+        {
+          "name": "Spy x Family",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Assassination Classroom",
+          "aliases": [
+            "Ansatsu Kyoushitsu"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Akame ga Kill!",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Black Lagoon",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Sakamoto Days",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "91 Days",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Phantom: Requiem for the Phantom",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Eminence in Shadow",
+          "aliases": [
+            "Kage no Jitsuryokusha ni Naritakute!"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Fable",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p317",
+      "category": "specific",
+      "prompt": "Name an anime featuring a demon lord.",
+      "answers": [
+        {
+          "name": "Overlord (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "That Time I Got Reincarnated as a Slime",
+          "aliases": [
+            "Tensei Shitara Slime Datta Ken",
+            "TenSura"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "The Devil Is a Part-Timer!",
+          "aliases": [
+            "Hataraku Maou-sama!"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "The Misfit of Demon King Academy",
+          "aliases": [
+            "Maou Gakuin no Futekigousha"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Demon Lord, Retry!",
+          "aliases": [
+            "Maou-sama, Retry!"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Helck (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "How Not to Summon a Demon Lord",
+          "aliases": [
+            "Isekai Maou"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "KonoSuba (Anime)",
+          "aliases": [
+            "Kono Subarashii Sekai ni Shukufuku wo!"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Seven Deadly Sins",
+          "aliases": [
+            "Nanatsu no Taizai",
+            "The Seven Deadly Sins"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Welcome to Demon School! Iruma-kun",
+          "aliases": [
+            "Mairimashita! Iruma-kun"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p318",
+      "category": "specific",
+      "prompt": "Name an anime involving a military conflict.",
+      "answers": [
+        {
+          "name": "Attack on Titan",
+          "aliases": [
+            "AoT",
+            "Shingeki no Kyojin",
+            "SnK"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "86 Eighty-Six",
+          "aliases": [
+            "86",
+            "Eighty-Six"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Mobile Suit Gundam",
+          "aliases": [
+            "Kidou Senshi Gundam"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Code Geass: Lelouch of the Rebellion",
+          "aliases": [
+            "Code Geass"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Fullmetal Alchemist: Brotherhood",
+          "aliases": [
+            "FMAB"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Legend of the Galactic Heroes",
+          "aliases": [
+            "Ginga Eiyuu Densetsu",
+            "LOGH"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Saga of Tanya the Evil",
+          "aliases": [
+            "Youjo Senki"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Aldnoah.Zero (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kingdom (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Vinland Saga",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Zipang (Anime)",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p319",
+      "category": "specific",
+      "prompt": "Name an anime set in historical Japan.",
+      "answers": [
+        {
+          "name": "Gintama",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Rurouni Kenshin",
+          "aliases": [
+            "Samurai X"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dororo (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Golden Kamuy",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Blade of the Immortal",
+          "aliases": [
+            "Mugen no Juunin"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Samurai Champloo",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hakuoki (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sengoku Basara",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Shigurui",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Peace Maker Kurogane",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p320",
+      "category": "specific",
+      "prompt": "Name an anime featuring yokai.",
+      "answers": [
+        {
+          "name": "Inuyasha (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "GeGeGe no Kitaro",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Nura: Rise of the Yokai Clan",
+          "aliases": [
+            "Nurarihyon no Mago"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Dororo (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Hell Teacher Nube",
+          "aliases": [
+            "Jigoku Sensei Nube"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "xxxHOLiC (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kamisama Kiss",
+          "aliases": [
+            "Kamisama Hajimemashita"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Mononoke (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Spirited Away",
+          "aliases": [
+            "Sen to Chihiro no Kamikakushi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Boy and the Heron",
+          "aliases": [
+            "Kimitachi wa Dou Ikiru ka"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p321",
+      "category": "specific",
+      "prompt": "Name an anime featuring an android or humanoid robot.",
+      "answers": [
+        {
+          "name": "Astro Boy",
+          "aliases": [
+            "Mighty Atom",
+            "Tetsuwan Atom"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dragon Ball Z",
+          "aliases": [
+            "DBZ"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dragon Ball Super",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Vivy: Fluorite Eye's Song",
+          "aliases": [
+            "Vivy"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Ghost in the Shell",
+          "aliases": [
+            "Koukaku Kidoutai"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ghost in the Shell: Stand Alone Complex",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Plastic Memories",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dimension W",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Heaven's Lost Property",
+          "aliases": [
+            "Sora no Otoshimono"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pluto (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Robotics;Notes (Anime)",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p322",
+      "category": "specific",
+      "prompt": "Name an anime about a school sports team.",
+      "answers": [
+        {
+          "name": "Haikyu!! (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Kuroko's Basketball",
+          "aliases": [
+            "Kuroko no Basket"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Ace of Diamond",
+          "aliases": [
+            "Ace of the Diamond",
+            "Diamond no Ace"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Captain Tsubasa",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Big Windup!",
+          "aliases": [
+            "Ookiku Furikabutte"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Free! (Anime)",
+          "aliases": [
+            "Free! Iwatobi Swim Club"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Slam Dunk",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Cinderella Nine",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hanebado! (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Harukana Receive",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bamboo Blade",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p323",
+      "category": "specific",
+      "prompt": "Name an anime featuring a royal court or palace.",
+      "answers": [
+        {
+          "name": "The Apothecary Diaries",
+          "aliases": [
+            "Kusuriya no Hitorigoto"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Yona of the Dawn",
+          "aliases": [
+            "Akatsuki no Yona"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Ascendance of a Bookworm",
+          "aliases": [
+            "Honzuki no Gekokujou"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Arslan Senki",
+          "aliases": [
+            "The Heroic Legend of Arslan"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Ranking of Kings",
+          "aliases": [
+            "Ousama Ranking"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Rose of Versailles",
+          "aliases": [
+            "Versailles no Bara"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ooku: The Inner Chambers",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Most Heretical Last Boss Queen",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Twelve Kingdoms",
+          "aliases": [
+            "Juuni Kokuki"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kingdom (Anime)",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p324",
+      "category": "specific",
+      "prompt": "Name an anime centered on a family or found family.",
+      "answers": [
+        {
+          "name": "Spy x Family",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Fruits Basket",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Clannad (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Wolf Children",
+          "aliases": [
+            "Ookami Kodomo no Ame to Yuki"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Barakamon (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Kakushigoto",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hinamatsuri (Anime)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sweetness and Lightning",
+          "aliases": [
+            "Amaama to Inazuma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "The Yakuza's Guide to Babysitting",
+          "aliases": [
+            "Kumichou Musume to Sewagakari"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bunny Drop",
+          "aliases": [
+            "Usagi Drop"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p326",
+      "category": "specific",
+      "prompt": "Name an anime featuring a secret society or clandestine group.",
+      "answers": [
+        {
+          "name": "Naruto (Anime)",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Bleach (Anime)",
+          "aliases": [
+            "Bleach (2004)"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Fullmetal Alchemist: Brotherhood",
+          "aliases": [
+            "FMAB"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "The Eminence in Shadow",
+          "aliases": [
+            "Kage no Jitsuryokusha ni Naritakute!"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Code Geass: Lelouch of the Rebellion",
+          "aliases": [
+            "Code Geass"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Jujutsu Kaisen",
+          "aliases": [
+            "JJK"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Death Note",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Seraph of the End",
+          "aliases": [
+            "Owari no Seraph"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Spy x Family",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Attack on Titan",
+          "aliases": [
+            "AoT",
+            "Shingeki no Kyojin",
+            "SnK"
+          ],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p327",
+      "category": "specific",
+      "prompt": "Name an anime about people making art.",
+      "answers": [
+        {
+          "name": "Blue Period",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Keep Your Hands Off Eizouken!",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Bakuman (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Look Back",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Shirobako (Anime)",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "This Art Club Has a Problem!",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Comic Girls",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Glass Mask",
+          "aliases": [
+            "Glass no Kamen"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hidamari Sketch",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Otaku no Video",
+          "aliases": [],
+          "rarity": "legendary"
+        }
+      ]
+    },
+    {
+      "id": "p328",
+      "category": "specific",
+      "prompt": "Name an anime featuring martial arts tournaments.",
+      "answers": [
+        {
+          "name": "Dragon Ball",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "name": "Dragon Ball Z",
+          "aliases": [
+            "DBZ"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Yu Yu Hakusho",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Naruto (Anime)",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Dragon Ball Super",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hunter x Hunter",
+          "aliases": [
+            "HxH"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Baki (Anime)",
+          "aliases": [
+            "Baki the Grappler"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kenichi: The Mightiest Disciple",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Record of Ragnarok",
+          "aliases": [
+            "Shuumatsu no Valkyrie"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hajime no Ippo",
+          "aliases": [
+            "Fighting Spirit"
+          ],
           "rarity": "legendary"
         }
       ]
