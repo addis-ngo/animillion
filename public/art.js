@@ -1,6 +1,6 @@
 const routes=[
 ,
-'0|Agent of the Shinigami,300|Soul Society,700|Arrancar Invasion,1200|Hueco Mundo,1800|Turn Back the Pendulum,2500|Fake Karakura,3300|Final Getsuga,4100|The Lost Agent (Fullbring),5000|Thousand Year Blood War',
+'0|Agent of the Shinigami,300|Soul Society,700|Arrancar Invasion,1200|Turn Back the Pendulum,1800|Hueco Mundo,2500|Fake Karakura,3300|Final Getsuga,4100|The Lost Agent (Fullbring),5000|Thousand Year Blood War',
 '0|Entrance Exams|ua,300|USJ Arc|usj,700|U.A. Sports Festival|sports,1200|Hero Killer Arc|alleys,1800|Kamino Ward|kamino,2500|Shie Hassaikai|villa,3300|Paranormal Liberation Arc|battle,4100|Dark Deku|storm,5000|Final War|fortress'
 ].map(s=>s.split(',').map(x=>x.split('|')))
 const arc=(id,d)=>routes[id].findLastIndex(a=>+a[0]<=d)
@@ -1483,8 +1483,8 @@ function bleachWorld(W,n,d,t){
  '4063b6 ffd28c 987ca0 403959 ffc789 fff4bb',
  '439fd8 e2ffff 749cc2 393660 fff3dd ffa391',
  '214899 90dbe6 5271a2 1d294d b8d5ec 6ffff0',
+ '18202c 3b4a5e 2a3545 1a222e 9aa6b5 ffdf9e',
  '090b21 424678 34375c 23243d c7d8ed f5ffff',
- '102440 73c8b5 214052 112436 91b4aa cfffe3',
  '329efa c0f3ff 88bbd5 385670 fff9dc fffac4',
  '114777 e9efdb 918369 675545 fff9e3 ffffff',
  '141926 2b55a8 253647 161e2b 62787e 9cb5b6',
@@ -1498,9 +1498,9 @@ function bleachWorld(W,n,d,t){
  function band(a,b,f){return '#'+[1,3,5].map(i=>round(parseInt(a.slice(i,i+2),16)*(1-f)+parseInt(b.slice(i,i+2),16)*f).toString(16).padStart(2,'0')).join('')}
  for(let y=0;y<120;y+=4)box(0,y,W,4,band(top,base,Math.min(1,y/100)))
  box(0,120,W,22,shade)
- if(n===4||n===2||n===3||n===7||n===8){
+ if(n===2||n===4||n===7||n===8){
   for(let i=0;i<110;i++)box(wrap(i*137-d*.035,W),i*i%89,1,1,sin(t*2+i)>.6?glow:far)
- }else{
+ }else if(n!==3){
   if(n!==6)dot(round(W*.26),48,21,glow)
   if(n!==6)layer(89,.055,(x,i)=>{
    let y=16+i*31%46
@@ -1552,46 +1552,101 @@ function bleachWorld(W,n,d,t){
    box(x,34,3,108,shade);box(x-8,38,20,2,shade)
    for(let j=0;j<6;j++)dot(x+16+j*6,134-j%3*4,9,j%2?'#385269':'#49676b')
   })
- }else if(n===4){
-  // A moonlit clearing with layers of trunks, moss, fireflies and shafts of light.
-  const leaves=['#092c37','#104643','#1a6152','#34805f','#64a16d']
-  function crown(x,y,r,k){
-   for(let j=0;j<8;j++){
-    let a=x+round(sin(4*j)*r*.76),b=y+round(cos(5*j)*r*.45)
-    dot(a,b,r,leaves[k],round(r*.66))
-    dot(a-2,b-r*.37,round(r*.8),leaves[k+1],round(r*.34))
-   }
-  }
-  dot(X-32,28,16,'#e0fff1')
-  layer(21,.09,(x,i)=>{
-   box(x,0,5+i%5,128,'#316370');line(x+3,49,x-13,16,4,'#316370')
-   box(x+2,8,1,111,'#559584')
-   crown(x,109+i%9,13,2)
-  })
-  layer(67,.22,(x,i)=>{
-   let a=x+12+i*7%25
-   box(a,0,16,134,leaves[0]);box(a+2,0,5,129,'#145052')
-   line(a+7,65,a+29,20,7,leaves[0]);line(a,43,a-21,13,6,leaves[0])
-   for(let j=0;j<8;j++)box(a+2+j*7%13,13*j,2,14,leaves[1])
-   for(let s of [-1,1])line(a+7,102,a+7+s*25,131,8,leaves[0])
-   crown(a,8+i%9,23,1)
-  })
-  for(let j=0;j<7;j++)for(let k=0;k<116;k++)box(X-74+j*32-k*.57,k,4+j%3*4+k*.08,1,'#a9ffe719')
-  box(0,125,W,17,'#183936')
-  layer(30,.49,(x,i)=>{
-   crown(x,122+i%6,8,1)
-   for(let j=0;j<5;j++)box(x+j*5,132+(i*j)%9,6,1,leaves[2+j%3])
-  })
-  layer(99,.58,(x,i)=>{crown(x,i%2*12-5,20,0)
-   for(let j=0;j<5;j++){
-    let l=18+(i*13+j*19)%34
-    line(x+j*7,0,x+j*7-3,l,1,leaves[0])
-    for(let k=12+(i+j*7)%9;k<l;k+=6){let u=x+j*7-3+(k%4===0?-2:1);box(u,k,3,2,leaves[1]);box(u+1,k+1,1,2,leaves[2])}
+ }else if(n===3){
+  // Visoreds' abandoned warehouse hideout: corrugated walls, steel trusses, high windows, light shafts, shutter bay, crates & drums.
+  const wallDk='#242d3b',wallMd='#313d4f',wallLt='#415066',beamDk='#151b26',beamMd='#2c3647',beamHi='#57667d'
+  const crateDk='#543824',crateMd='#7c5233',crateLt='#9e6d45',rust='#7e3c2e',drumTeal='#2e5e68'
+  const floorDk='#28313e',floorMd='#3c4654',floorLt='#525f70'
+  // Solid warehouse back wall & corrugated vertical sheet-metal ribs.
+  box(0,0,W,20,beamDk);box(0,20,W,100,wallMd);box(0,118,W,24,floorMd)
+  layer(12,.08,x=>{box(x,20,2,98,wallDk);box(x+2,20,1,98,wallLt)})
+  // Horizontal wall panel seam & lower dark wainscoting stripe.
+  box(0,66,W,2,beamDk);box(0,68,W,1,wallLt)
+  box(0,104,W,14,wallDk);box(0,103,W,2,beamHi)
+  // High clerestory industrial grid windows casting soft diagonal light shafts across the warehouse.
+  layer(116,.08,(x,i)=>{
+   const wy=28,ww=54,wh=24
+   box(x-2,wy-2,ww+4,wh+4,beamDk)
+   box(x,wy,ww,wh,'#96b8c9')
+   box(x,wy,ww,6,'#c9e4ee')
+   box(x+4,wy+2,16,wh-4,'#e8f6fa')
+   // Steel window mullions.
+   for(let mx=13;mx<ww;mx+=13)box(x+mx,wy,2,wh,beamDk)
+   box(x,wy+11,ww,2,beamDk)
+   box(x-2,wy+wh+2,ww+4,2,beamHi)
+   // Angled volumetric dust-filled sunbeam streaming downward.
+   for(let k=0;k<88;k++){
+    const sx=x+k*.42,sy=wy+wh+k
+    if(sy<142)box(sx,sy,ww*.94,1,i%2?'#ffeec414':'#cce8ff12')
    }
   })
-  for(let i=0;i<31;i++){
-   const x=wrap(i*127+sin(i+t)*6-d*.2,W),y=42+i*23%89+sin(i+t*1.8)*4
-   if(sin(i*2+t*2)>.1){dot(x,y,3,'#bafa6233');box(x,y,1,2,'#efff9a')}
+  // Large corrugated roll-up shutter bay door anchored behind the hideout floor.
+  layer(260,.16,x=>{
+   const dx=x+40,dw=88,dy=56,dh=62
+   box(dx-5,dy-4,dw+10,dh+4,beamDk);box(dx-3,dy-2,dw+6,dh+2,beamMd)
+   for(let y=dy;y<dy+dh;y+=4){box(dx,y,dw,3,'#465366');box(dx,y,dw,1,'#5f7087');box(dx,y+3,dw,1,'#27303f')}
+   // Subtle weathered caution stripes along the door bottom bar.
+   box(dx-3,dy-5,dw+6,4,'#d99f2b')
+   for(let sx=0;sx<dw+4;sx+=10)box(dx-3+sx,dy-5,5,4,'#1c1f2b')
+   box(dx+dw/2-2,dy+dh-6,4,3,'#b8c2d1')
+  })
+  // Soaring ceiling I-beam steel roof trusses & hanging amber pendant lamps.
+  box(0,16,W,4,beamMd);box(0,19,W,2,beamDk);box(0,15,W,1,beamHi)
+  layer(48,.18,(x,i)=>{
+   line(x,0,x+24,16,2,beamMd);line(x+24,16,x+48,0,2,beamMd)
+   box(x+23,0,2,16,beamDk)
+   if(i%3===1){
+    const lx=x+24
+    box(lx,20,2,13,beamDk)
+    box(lx-6,33,14,3,beamMd);box(lx-8,35,18,2,beamDk)
+    box(lx-3,37,8,2,'#ffdf8e');box(lx-1,37,4,1,'#fff9dc')
+    dot(lx+1,40,11,'#ffcf6b1c',5)
+    for(let k=0;k<46;k++)box(lx-5-k*.28,39+k*1.6,12+k*.56,2,'#ffda8209')
+   }
+  })
+  // Poured concrete floor slabs with expansion joints & sunlit dust patches.
+  box(0,118,W,2,beamDk);box(0,120,W,2,floorLt)
+  layer(52,.44,(x,i)=>{
+   line(x,120,x-14,142,2,floorDk)
+   box(x+14,126+(i%3)*4,18,2,floorLt)
+   if(i%2===0)box(x+8,131,26,3,'#ffefc418')
+  })
+  // Stacked wooden shipping crates & industrial oil drums along the warehouse perimeter.
+  layer(158,.36,(x,i)=>{
+   const crate=(cx,cy,w,h)=>{
+    box(cx,cy,w,h,beamDk);box(cx+1,cy+1,w-2,h-2,crateMd)
+    box(cx+2,cy+2,w-4,2,crateLt);box(cx+2,cy+h-4,w-4,2,crateDk)
+    line(cx+3,cy+3,cx+w-4,cy+h-4,2,crateDk)
+    box(cx+1,cy+1,w-2,1,crateLt)
+   }
+   const drum=(dx,dy,c)=>{
+    box(dx,dy,14,22,beamDk);box(dx+1,dy+2,12,18,c)
+    box(dx+2,dy+2,3,18,c===rust?'#ad5d46':'#4b8591')
+    box(dx,dy+7,14,2,beamDk);box(dx,dy+14,14,2,beamDk)
+    box(dx+1,dy+1,12,2,'#8b95a6')
+   }
+   if(i%2===0){
+    crate(x+4,104,26,20);crate(x+32,108,20,16);crate(x+14,88,20,16)
+    drum(x+58,102,rust)
+   }else{
+    drum(x+8,102,drumTeal);drum(x+24,102,rust)
+    crate(x+44,100,24,24)
+   }
+  })
+  // Heavy riveted floor-to-ceiling steel H-pillars passing behind the runner & Visoreds.
+  layer(144,.28,x=>{
+   box(x,0,12,126,beamDk)
+   box(x+2,0,4,126,beamMd)
+   box(x+6,0,2,126,beamHi)
+   // Knee braces linking pillar to ceiling girder.
+   line(x,34,x-14,19,3,beamMd);line(x+12,34,x+26,19,3,beamMd)
+   // Bolted concrete base plate.
+   box(x-3,120,18,6,beamMd);box(x-3,120,18,1,beamHi)
+  })
+  // Subtle sunlit dust motes drifting across the warehouse air.
+  for(let i=0;i<24;i++){
+   const x=wrap(i*119+sin(i+t)*5-d*.14,W),y=26+i*19%102+sin(i+t*1.3)*3
+   box(x,y,1,1,sin(i*1.7+t*1.6)>0?'#fff2c6':'#d8e8f580')
   }
  }else if(n===1){
   layer(42,.12,(x,i)=>dot(x,105,48,far,34+i*11%25))
@@ -1616,7 +1671,7 @@ function bleachWorld(W,n,d,t){
   }
   for(let j=0;j<5;j++)box(X-45+j*13,49+sin(t+j)*4,24,1,'#523775')
   layer(78,.49,x=>{box(x,119,79,24,ink);box(x,117,79,3,lit);box(x+8,104,26,13,shade);box(x+6,103,30,2,lit)})
- }else if(n===3){
+ }else if(n===4){
   dot(X-68,35,20,glow);dot(X-75,29,19,band(top,base,.29))
   dot(X,100,81,lit,41);dot(X,99,73,'#8593b3',35)
   for(let i=-3;i<=3;i++){
@@ -1836,8 +1891,8 @@ function bleachWorld(W,n,d,t){
  box(0,142,W,32,ink);box(0,142,W,2,n===7?'#8ba2a4':white);box(0,144,W,9,far);box(0,154,W,5,shade)
  layer(43,1,x=>{box(x,144,2,9,ink);box(x+2,144,1,8,lit);box(x+7,151,19,1,shade);box(x+11,161,29,2,shade)})
  if(n!==7)for(let j=0;j<42;j++){
-  let rise=n===2||n===4
-  box(wrap(j*133-d*.6-t*12,W),wrap(j*71+t*(rise?-17:11),141),2+j%3,1+j%2,n===4?"#d4ff9970":n===6?"#fff7df80":n===1?'#ffa3c6':glow)
+  let rise=n===2
+  box(wrap(j*133-d*.6-t*12,W),wrap(j*71+t*(rise?-17:11),141),n===3?1+j%2:2+j%3,1+j%2,n===3?"#ffeec440":n===6?"#fff7df80":n===1?'#ffa3c6':glow)
  }
  spiritCast(n,X,W,t,d)
  return top
@@ -2840,8 +2895,8 @@ function spiritCast(n,X,W,t,d=0){
   const f=Math.min(1,1.25-1.25*cos(t*Math.PI/4))
   spirit('grimmjow',X+10-f*21,68+f*31+sin(t*3)*3,t,.76+.47*f)
  }
- if(n===3)ground('ulquiorra',X-43,1.19)
- if(n===4){ground('shinji',X-40,.78);ground('hiyori',X+13,.76)}
+ if(n===3){ground('shinji',X-40,.78);ground('hiyori',X+13,.76)}
+ if(n===4)ground('ulquiorra',X-43,1.19)
  if(n===5)drawFktCrowd(W,t,d)
  if(n===6)spirit('aizen',X,92+sin(t*2)*4,t,1.32)
  if(n===7&&batch3Art.ginjo){

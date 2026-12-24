@@ -151,7 +151,7 @@ for (const width of [300,360,480,900]) {
 }
 assert(!fs.readFileSync('index.html','utf8').includes('id="place"'))
 const ichigo=vm.runInNewContext(fs.readFileSync('public/art.js','utf8')+';routes[1]',{})
-assert.deepEqual(Array.from(ichigo,r=>r[1]),['Agent of the Shinigami','Soul Society','Arrancar Invasion','Hueco Mundo','Turn Back the Pendulum','Fake Karakura','Final Getsuga','The Lost Agent (Fullbring)','Thousand Year Blood War'])
+assert.deepEqual(Array.from(ichigo,r=>r[1]),['Agent of the Shinigami','Soul Society','Arrancar Invasion','Turn Back the Pendulum','Hueco Mundo','Fake Karakura','Final Getsuga','The Lost Agent (Fullbring)','Thousand Year Blood War'])
 ichigo.forEach(([d],i)=>{
  assert.equal(routeVM.arc(1,+d),i)
  if(i)assert.equal(routeVM.arc(1,d-1),i-1)
@@ -162,7 +162,7 @@ console.log('Ichigo route and both runner schedules passed.')
 for(const width of [300,320,480,900]){
  const cast={};vm.runInNewContext(fs.readFileSync('public/art.js','utf8')+';this.install=f=>{spirit=f}',cast)
  const paint=cast.spirit
- for(const [stage,names] of [[0,['rukia','orihime']],[1,['byakuya']],[2,['grimmjow']],[3,['ulquiorra']],[4,['shinji','hiyori']],[6,['aizen']],[8,['yhwach']]]){
+ for(const [stage,names] of [[0,['rukia','orihime']],[1,['byakuya']],[2,['grimmjow']],[3,['shinji','hiyori']],[4,['ulquiorra']],[6,['aizen']],[8,['yhwach']]]){
   const frames=[]
   for(const time of [0,.8,2.5,5,7.8]){
    const seen=[]
