@@ -227,6 +227,9 @@ export function App() {
             const bubbleMs = plan ? Math.max(1200, (plan.duration ?? plan.len) - 60) : 1500;
             worldRef.current?.say(`${last.name}!`, col, bubbleMs);
             worldRef.current?.spawnGain(last.points, last.tier);
+            if (last.tier === 'mythic' || last.tier === 'legendary') {
+              worldRef.current?.spawnBurst(last.tier);
+            }
           } else if (last?.name === "Time's Up") {
             setJustTimedOut(true);
             worldRef.current?.hideBubble();

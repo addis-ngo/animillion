@@ -1,12 +1,21 @@
-import React, { useEffect, useImperativeHandle, useRef } from 'react';
+import React, { useCallback, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { capLabel, gameGlobals, RARITY_PALETTE, type TravelPlan } from '../lib/gameGlobals';
 import { gradient, panorama } from '../lib/panorama';
+import { RamenBurst } from './RamenBurst';
 
 export interface WorldCanvasHandle {
   say: (text: string, color?: string, ms?: number) => void;
   fadeBubble: () => void;
   hideBubble: () => void;
   spawnGain: (points: number, tier: string) => void;
+  spawnBurst: (tier: string) => void;
+}
+
+interface ActiveBurst {
+  id: number;
+  tier: 'mythic' | 'legendary';
+  x: number;
+  y: number;
 }
 
 interface WorldCanvasProps {
@@ -29,6 +38,11 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
     const bubbleRef = useRef<HTMLDivElement | null>(null);
     const popupsRef = useRef<HTMLDivElement | null>(null);
     const bubbleTimerRef = useRef<{ timer?: number; hideTimer?: number } | null>(null);
+    const burstIdRef = useRef(0);
+    const [bursts, setBursts] = useState<ActiveBurst[]>([]);
+    const removeBurst = useCallback((id: number) => {
+      setBursts((prev) => prev.filter((b) => b.id !== id));
+    }, []);
     const propsRef = useRef({ runnerId, distance, onFrame });
     propsRef.current = { runnerId, distance, onFrame };
 
@@ -208,6 +222,25 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         add(`+${pts}`, '', 0);
         if (tier) add(capLabel(tier).toUpperCase(), 'tier', 130);
       },
+      spawnBurst(tier: string) {
+        if (tier !== 'mythic' && tier !== 'legendary') return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const b = bubbleRef.current;
+        const m = runnerMetrics();
+        let x = 0;
+        let y = 0;
+        if (b && !b.hidden && b.style.left && b.style.top) {
+          x = parseFloat(b.style.left);
+          y = parseFloat(b.style.top) - Math.max(10, b.offsetHeight / 2);
+        } else if (m) {
+          x = m.rx + Math.max(30, 24 * m.scale);
+          y = Math.max(46, m.headY - 26);
+        } else {
+          return;
+        }
+        const id = ++burstIdRef.current;
+        setBursts((prev) => [...prev, { id, tier, x, y }]);
+      },
     }));
 
     useEffect(() => {
@@ -326,6 +359,17 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         </h1>
         <div id="reset" hidden={!showReset}>
           {resetText}
+        </div>
+        <div id="bursts" aria-hidden="true">
+          {bursts.map((b) => (
+            <RamenBurst
+              key={b.id}
+              tier={b.tier}
+              x={b.x}
+              y={b.y}
+              onDone={() => removeBurst(b.id)}
+            />
+          ))}
         </div>
         <div id="bubble" ref={bubbleRef} hidden aria-live="polite" />
         <div id="popups" ref={popupsRef} aria-hidden="true" />
