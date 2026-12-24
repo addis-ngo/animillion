@@ -21,6 +21,7 @@ import { ShareFallbackModal } from './components/ShareFallbackModal';
 import { PromptText } from './components/PromptText';
 import { RamenIcon } from './components/RamenIcon';
 import { RunLogChart } from './components/RunLogChart';
+import { PixelArrowRightIcon, PixelPlayIcon, PixelShareIcon } from './components/PixelIcons';
 
 type ViewMode = 'home' | 'play' | 'run' | 'rest' | 'end';
 type ModalKind =
@@ -76,6 +77,13 @@ export function App() {
   const answerInputRef = useRef(answerInput);
   const expiredDeadlineRef = useRef(0);
   const wasSignedInRef = useRef(false);
+  const modeCacheRef = useRef<{ daily: GameState | null; unlimited: GameState | null }>({
+    daily: null,
+    unlimited: null,
+  });
+  const modePromptRef = useRef<{ daily: string; unlimited: string }>({ daily: '', unlimited: '' });
+  const prevActiveUnlimitedRef = useRef(activeUnlimited);
+  const prevUidRef = useRef<string | undefined>(account.user?.uid);
   const finishRef = useRef<() => void>(() => {});
 
   stateRef.current = gameState;
@@ -203,8 +211,12 @@ export function App() {
           ? await unlimitedGame(auth.currentUser!, cmd)
           : navigator.locks ? await navigator.locks.request('akr', update) : update();
         if (version !== accessVersionRef.current) return;
-        const delta = Boolean(cur && r.state.rows.length > cur.rows.length);
+        const delta = action !== 'sync' && Boolean(cur && r.state.rows.length > cur.rows.length);
         const s = r.state;
+        const modeKey = activeUnlimited ? 'unlimited' : 'daily';
+        modeCacheRef.current[modeKey] = s;
+        if (s.deadline && r.prompt) modePromptRef.current[modeKey] = r.prompt;
+        else if (!s.deadline) modePromptRef.current[modeKey] = '';
         stateRef.current = s;
         offsetTimeRef.current = r.now - Date.now();
         lastDayRef.current = Math.floor(r.now / 86400000);
@@ -212,7 +224,7 @@ export function App() {
         setGameState(s);
         setDisplayDist(s.total || 0);
 
-        if (!ready && s.rows.length && s.rows.length < 7) {
+        if ((action === 'sync' || !ready) && s.rows.length && s.rows.length < 7) {
           setResumed(true);
         } else {
           setResumed(false);
@@ -321,18 +333,64 @@ export function App() {
     }
   }, [isPremium, gameMode]);
 
-  // Switch between the daily game and the account's unlimited game when access or selected mode changes.
+  // Switch between the daily game and the account's unlimited game without flashing back to 0m/home.
   useEffect(() => {
     if (!account.ready || !account.entitlementsReady) return;
     accessVersionRef.current += 1;
     busyRef.current = false;
     motionRef.current = null;
-    stateRef.current = null;
-    setGameState(null);
-    setReady(false);
-    setJustTimedOut(false);
     expiredDeadlineRef.current = 0;
-    setMode('home');
+
+    const uid = account.user?.uid;
+    if (prevUidRef.current !== uid) {
+      modeCacheRef.current.unlimited = null;
+      modePromptRef.current.unlimited = '';
+      prevUidRef.current = uid;
+    }
+
+    const prevKey = prevActiveUnlimitedRef.current ? 'unlimited' : 'daily';
+    const nextKey = activeUnlimited ? 'unlimited' : 'daily';
+    if (stateRef.current && prevKey !== nextKey) {
+      modeCacheRef.current[prevKey] = stateRef.current;
+    }
+    prevActiveUnlimitedRef.current = activeUnlimited;
+
+    const now = Date.now() + offsetTimeRef.current;
+    let cached: GameState | null = modeCacheRef.current[nextKey];
+    if (nextKey === 'daily' && !cached) {
+      try {
+        const stored = JSON.parse(localStorage.akrun || 'null') as GameState | null;
+        if (stored && Array.isArray(stored.rows) && stored.day === Math.floor(now / 86400000)) {
+          cached = stored;
+          modeCacheRef.current.daily = stored;
+        }
+      } catch {
+        cached = null;
+      }
+    }
+
+    setJustTimedOut(false);
+    setSyncError('');
+
+    if (cached && (!cached.deadline || cached.deadline > now)) {
+      stateRef.current = cached;
+      setGameState(cached);
+      setDisplayDist(cached.total || 0);
+      setResumed(Boolean(cached.rows.length && cached.rows.length < 7));
+      if (cached.deadline) {
+        if (modePromptRef.current[nextKey]) setPromptText(modePromptRef.current[nextKey]);
+        setMode('play');
+      } else if (cached.rows.length === 7) {
+        setMode('end');
+      } else if (cached.rows.length > 0) {
+        setMode('rest');
+      } else {
+        worldRef.current?.hideBubble();
+        setMode('home');
+      }
+      setReady(true);
+    }
+
     void act('sync');
     // The game is resynced when account access or selected mode changes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -529,8 +587,9 @@ export function App() {
                 </button>
               </>
             ) : mode === 'home' ? (
-              <button className="primary wide" disabled={!ready || !account.entitlementsReady} onClick={() => void act('start')}>
-                {activeUnlimited ? 'Start unlimited run ▶' : 'Start daily run ▶'}
+              <button className="primary wide btn-with-icon" disabled={!ready || !account.entitlementsReady} onClick={() => void act('start')}>
+                <span>{activeUnlimited ? 'Start unlimited run' : 'Start daily run'}</span>
+                <PixelPlayIcon size={12} />
               </button>
             ) : mode === 'play' ? (
               <>
@@ -585,8 +644,9 @@ export function App() {
                       setSuggest('');
                     }}
                   />
-                  <button className="primary" aria-label="Submit">
-                    RUN ➜
+                  <button className="primary btn-with-icon" aria-label="Submit">
+                    <span>RUN</span>
+                    <PixelArrowRightIcon size={14} />
                   </button>
                 </form>
                 <div id="timebar" style={{ transform: `scaleX(${clockFrac})` }} />
@@ -651,20 +711,21 @@ export function App() {
                   );
                 })()}
                 <button
-                  className="primary wide"
+                  className="primary wide btn-with-icon"
                   onClick={() => {
                     worldRef.current?.hideBubble();
                     void act('start');
                   }}
                 >
-                  Next prompt →
+                  <span>Next prompt</span>
+                  <PixelArrowRightIcon size={14} />
                 </button>
               </>
             ) : mode === 'end' ? (
               <>
                 {justTimedOut && <p className="timeout-msg">Time&apos;s Up</p>}
                 {rows.length > 0 && (
-                  <RunLogChart rows={rows} tiers={g.tiers} />
+                  <RunLogChart rows={rows} tiers={g.tiers} day={gameState?.day} />
                 )}
               </>
             ) : null}
@@ -680,7 +741,7 @@ export function App() {
               title={shareCopied ? 'Copied!' : 'Share result'}
               onClick={() => void handleShare()}
             >
-              <img src="/assets/aistudio/image_e696f016.png" alt="" aria-hidden="true" />
+              <PixelShareIcon size={20} />
             </button>
             {mode === 'end' && activeUnlimited && (
               <button

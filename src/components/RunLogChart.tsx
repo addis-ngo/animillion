@@ -5,16 +5,26 @@ import { RamenIcon } from './RamenIcon';
 interface RunLogChartProps {
   rows: RunRow[];
   tiers: string[];
+  day?: number;
 }
 
 const MAX_METERS = 1000;
 const TICKS = [0, 250, 500, 750, 1000] as const;
 
-export function RunLogChart({ rows, tiers }: RunLogChartProps) {
+function formatRunDate(day?: number): string {
+  if (typeof day !== 'number' || !Number.isFinite(day)) return '';
+  const d = new Date(day * 86400000);
+  return `${d.getUTCMonth() + 1}/${d.getUTCDate()}/${d.getUTCFullYear()}`;
+}
+
+export function RunLogChart({ rows, tiers, day }: RunLogChartProps) {
+  const dateLabel = formatRunDate(day);
   return (
-    <section className="runlog" aria-label="Daily run distance chart">
+    <section className="runlog" aria-label="Run distance chart">
       <div className="runlog-head">
-        <span className="runlog-title">RUN LOG</span>
+        <span className="runlog-title">
+          RUN LOG{dateLabel && <span className="runlog-date">{dateLabel}</span>}
+        </span>
         <span className="runlog-rule" aria-hidden="true" />
       </div>
 
