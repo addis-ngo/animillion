@@ -19,6 +19,7 @@ import { HelpModal } from './components/HelpModal';
 import { AnswersModal } from './components/AnswersModal';
 import { ShareFallbackModal } from './components/ShareFallbackModal';
 import { PromptText } from './components/PromptText';
+import { RamenIcon } from './components/RamenIcon';
 
 type ViewMode = 'home' | 'play' | 'run' | 'rest' | 'end';
 type ModalKind =
@@ -629,6 +630,9 @@ export function App() {
                           {hasScore ? <>&ldquo;{lastRow.name}&rdquo;</> : lastRow.name}
                         </div>
                       </div>
+                      {hasScore && lastRow.tier && (
+                        <RamenIcon tier={lastRow.tier} size={38} className="res-ramen" />
+                      )}
                       {hasScore && tierLabel && (
                         <span className="res-tape res-tape-top" style={tapeStyle}>
                           {tierLabel}
