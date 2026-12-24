@@ -20,6 +20,7 @@ import { AnswersModal } from './components/AnswersModal';
 import { ShareFallbackModal } from './components/ShareFallbackModal';
 import { PromptText } from './components/PromptText';
 import { RamenIcon } from './components/RamenIcon';
+import { RunLogChart } from './components/RunLogChart';
 
 type ViewMode = 'home' | 'play' | 'run' | 'rest' | 'end';
 type ModalKind =
@@ -659,13 +660,11 @@ export function App() {
                   Next prompt →
                 </button>
               </>
-            ) : mode === 'end' && (activeUnlimited || justTimedOut) ? (
+            ) : mode === 'end' ? (
               <>
                 {justTimedOut && <p className="timeout-msg">Time&apos;s Up</p>}
-                {activeUnlimited && (
-                  <button className="primary wide" onClick={() => void act('replay')}>
-                    Play unlimited
-                  </button>
+                {rows.length > 0 && (
+                  <RunLogChart rows={rows} tiers={g.tiers} />
                 )}
               </>
             ) : null}
@@ -683,6 +682,15 @@ export function App() {
             >
               <img src="/assets/aistudio/image_e696f016.png" alt="" aria-hidden="true" />
             </button>
+            {mode === 'end' && activeUnlimited && (
+              <button
+                id="replayBtn"
+                disabled={locked}
+                onClick={() => void act('replay')}
+              >
+                Play unlimited
+              </button>
+            )}
             <button
               id="answersBtn"
               hidden={!done}

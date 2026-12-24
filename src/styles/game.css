@@ -30,6 +30,9 @@ button:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-
 #bar #help{display:inline-flex;align-items:center;justify-content:center;font:14px/1 pixel;width:44px;padding:0;position:relative}
 #bar #settings{font:14px/1 pixel;width:44px;padding:0;position:relative}
 #bar #answersBtn{padding:0 14px;min-width:104px}
+#bar #replayBtn{padding:0 14px;white-space:nowrap;background:var(--pink);color:#171326;--px-bd:#ff9fb6;box-shadow:var(--px3),inset 0 2px #ffd6e055,inset 0 -4px #ce3b69,0 5px #050916}
+#bar #replayBtn:hover{--px-bd:#ffd6e0;color:#171326;filter:brightness(1.1)}
+#bar #replayBtn:active{transform:translateY(2px);box-shadow:var(--px3),inset 0 2px #ffd6e055,inset 0 -2px #ce3b69,0 3px #050916}
 #bar #settings,#bar #shareBtn{display:inline-flex;align-items:center;justify-content:center;padding:0}
 #bar #shareBtn[hidden]{display:none}
 #bar #shareBtn{width:44px}
@@ -47,6 +50,62 @@ h2,p{margin:0}h2{font-size:clamp(19px,2vw,28px);letter-spacing:-.4px}p{line-heig
 #panel>.wide{grid-area:1/2/3/3}
 [data-mode=home] #panel>.wide,[data-mode=rest] #panel>.wide,[data-mode=end] #panel>.wide{grid-area:auto;margin:0 auto}
 .timeout-msg{margin:0;font:clamp(11px,1.2vw,14px)/1.4 pixel;letter-spacing:.5px;color:var(--pink);text-shadow:0 2px #070d1b}
+#view[data-mode=end] #deck{padding-top:10px;padding-bottom:26px;min-height:0}
+#view[data-mode=end] #panel{width:min(100%,860px)}
+.runlog{width:100%;padding:6px 14px 4px;text-align:left;user-select:none}
+.runlog-head{display:flex;align-items:center;gap:12px;margin:0 0 10px;padding-left:28px;padding-right:16px}
+.runlog-title{font:clamp(9px,.95vw,11px)/1 pixel;letter-spacing:1.4px;color:#dbe8ff;white-space:nowrap}
+.runlog-rule{flex:1;min-width:16px;height:0;border-top:1px dashed #6a86b355}
+.runlog-body{position:relative;padding-right:16px;padding-bottom:20px}
+.runlog-grid{position:absolute;left:28px;right:16px;top:0;bottom:20px;pointer-events:none}
+.runlog-vline{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed #7f9cc942}
+.runlog-vline.origin{border-left-color:#9eb8e070}
+.runlog-rows{position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;padding:4px 0}
+.runlog-row{display:flex;align-items:center;gap:0;height:22px;outline:none}
+.runlog-num{width:28px;flex:none;text-align:left;font:clamp(8px,.85vw,10px)/1 pixel;color:#8fa5cb;padding-left:4px}
+.runlog-track{position:relative;flex:1;height:100%}
+.runlog-line{
+ position:absolute;left:0;top:50%;height:6px;width:var(--rl-pct);display:block;
+ transform:translateY(-50%);transform-origin:left center;
+ will-change:transform,opacity;
+ animation:runlogDraw .85s cubic-bezier(.22,1,.36,1) var(--rl-delay,0ms) both
+}
+.runlog-marker{
+ position:absolute;left:var(--rl-pct);top:50%;transform:translate(-50%,-50%);
+ filter:drop-shadow(0 2px 0 #070d1b);
+ will-change:transform,opacity;
+ animation:runlogPop .38s cubic-bezier(.22,1,.36,1) calc(var(--rl-delay,0ms) + 460ms) both
+}
+.runlog-icon{display:block;image-rendering:pixelated}
+.runlog-row:hover .runlog-marker{transform:translate(-50%,-50%) scale(1.16)}
+.runlog-miss{
+ position:absolute;left:0;top:50%;transform:translate(-50%,-50%);
+ font:12px/1 pixel;color:#738ab2;text-shadow:0 2px #070d1b
+}
+.runlog-axis{position:absolute;left:28px;right:16px;bottom:0;height:14px;pointer-events:none}
+.runlog-tick{position:absolute;top:2px;transform:translateX(-50%);font:clamp(7px,.74vw,9px)/1 pixel;color:#7f96bd;white-space:nowrap}
+.runlog-tick:first-child{transform:translateX(0)}
+.runlog-tick:last-child{transform:translateX(-100%)}
+@keyframes runlogDraw{
+ 0%{opacity:0;transform:translateY(-50%) scaleX(0) scaleY(.18)}
+ 100%{opacity:1;transform:translateY(-50%) scaleX(1) scaleY(1)}
+}
+@keyframes runlogPop{from{transform:translate(-50%,-50%) scale(.3);opacity:0}to{transform:translate(-50%,-50%) scale(1);opacity:1}}
+@media(max-width:740px){
+ #view[data-mode=end] #deck{padding-top:8px;padding-bottom:20px}
+ .runlog{padding:4px 4px 2px}
+ .runlog-head{gap:8px;padding-left:22px;padding-right:12px;margin-bottom:8px}
+ .runlog-body{padding-right:12px;padding-bottom:18px}
+ .runlog-grid,.runlog-axis{left:22px;right:12px}
+ .runlog-rows{gap:4px}
+ .runlog-row{height:20px}
+ .runlog-num{width:22px;padding-left:2px;font-size:8px}
+ .runlog-icon{width:18px;height:18px}
+ .runlog-tick{font-size:7px}
+}
+@media(prefers-reduced-motion:reduce){
+ .runlog-line,.runlog-marker{animation:none!important}
+}
 footer{margin:20px auto 0;justify-content:center;flex-wrap:wrap;font:9px pixel;gap:15px 28px;color:#b3c1db}footer b{display:inline-block;width:10px;height:10px;margin-right:8px;vertical-align:-1px;--px-bd:#0e1427;box-shadow:var(--px2),inset 2px 2px rgba(255,255,255,.28)}
 [data-mode=play] #bar,[data-mode=run] #bar,[data-mode=run] footer,[data-mode=play] footer{display:none}
 [data-mode=play] #panel{padding:12px 24px 14px;clip-path:var(--cut);background:#0b1327;border-block:3px solid #24375a;text-align:left}
