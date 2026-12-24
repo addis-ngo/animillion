@@ -1,5 +1,6 @@
 import React from 'react';
 import { capLabel, RARITY_PALETTE } from '../lib/gameGlobals';
+import { RamenIcon } from './RamenIcon';
 
 interface HelpModalProps {
   tiers: string[];
@@ -25,7 +26,7 @@ export function HelpModal({ tiers, meters }: HelpModalProps) {
           return (
             <div className="help-tier" key={tier}>
               <span className="tier-key">
-                <i className="tier-dot" style={{ background: color }} />
+                <RamenIcon tier={tier} size={34} />
                 <span className="help-tier-name" style={{ color }}>
                   {capLabel(tier)}
                 </span>
