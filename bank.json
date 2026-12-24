@@ -320338,18 +320338,98 @@
       "prompt": "Name a One Piece Devil Fruit in English or Japanese.",
       "answers": [
         {
+          "name": "Gum-Gum Fruit",
+          "aliases": [
+            "Gum-Gum",
+            "Gomu Gomu no Mi",
+            "Human-Human Fruit, Model: Nika",
+            "Hito Hito no Mi, Model: Nika",
+            "Nika Fruit",
+            "Nika"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Chop-Chop Fruit",
+          "aliases": [
+            "Chop-Chop",
+            "Bara Bara no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Flower-Flower Fruit",
+          "aliases": [
+            "Flower-Flower",
+            "Hana Hana no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
           "name": "Flame-Flame Fruit",
           "aliases": [
             "Flame-Flame",
+            "Flare-Flare Fruit",
             "Mera Mera no Mi"
           ],
           "rarity": "common"
         },
         {
-          "name": "Gum-Gum Fruit",
+          "name": "Sand-Sand Fruit",
           "aliases": [
-            "Gomu Gomu no Mi",
-            "Gum-Gum"
+            "Sand-Sand",
+            "Suna Suna no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Rumble-Rumble Fruit",
+          "aliases": [
+            "Rumble-Rumble",
+            "Goro Goro no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Chilly-Chilly Fruit",
+          "aliases": [
+            "Chilly-Chilly",
+            "Ice-Ice Fruit",
+            "Ice-Ice",
+            "Hie Hie no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Revive-Revive Fruit",
+          "aliases": [
+            "Revive-Revive",
+            "Yomi Yomi no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Paw-Paw Fruit",
+          "aliases": [
+            "Paw-Paw",
+            "Nikyu Nikyu no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Op-Op Fruit",
+          "aliases": [
+            "Op-Op",
+            "Ope Ope no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Glint-Glint Fruit",
+          "aliases": [
+            "Glint-Glint",
+            "Light-Light Fruit",
+            "Pika Pika no Mi"
           ],
           "rarity": "common"
         },
@@ -320359,61 +320439,986 @@
             "Dark-Dark",
             "Yami Yami no Mi"
           ],
+          "rarity": "common"
+        },
+        {
+          "name": "Tremor-Tremor Fruit",
+          "aliases": [
+            "Tremor-Tremor",
+            "Gura Gura no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Mag-Mag Fruit",
+          "aliases": [
+            "Mag-Mag",
+            "Magma-Magma Fruit",
+            "Magu Magu no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "String-String Fruit",
+          "aliases": [
+            "String-String",
+            "Ito Ito no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Mochi-Mochi Fruit",
+          "aliases": [
+            "Mochi-Mochi",
+            "Mochi Mochi no Mi"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Fish-Fish Fruit, Model: Azure Dragon",
+          "aliases": [
+            "Uo Uo no Mi, Model: Seiryu",
+            "Azure Dragon Fruit"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Smooth-Smooth Fruit",
+          "aliases": [
+            "Smooth-Smooth",
+            "Slip-Slip Fruit",
+            "Slip-Slip",
+            "Sube Sube no Mi"
+          ],
           "rarity": "uncommon"
         },
         {
-          "name": "Flower-Flower Fruit",
+          "name": "Smoke-Smoke Fruit",
           "aliases": [
-            "Flower-Flower",
-            "Hana Hana no Mi"
+            "Smoke-Smoke",
+            "Plume-Plume Fruit",
+            "Moku Moku no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Bomb-Bomb Fruit",
+          "aliases": [
+            "Bomb-Bomb",
+            "Bomu Bomu no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Wax-Wax Fruit",
+          "aliases": [
+            "Wax-Wax",
+            "Doru Doru no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Human-Human Fruit",
+          "aliases": [
+            "Human-Human",
+            "Hito Hito no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Clone-Clone Fruit",
+          "aliases": [
+            "Clone-Clone",
+            "Mane Mane no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Dice-Dice Fruit",
+          "aliases": [
+            "Dice-Dice",
+            "Supa Supa no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Slow-Slow Fruit",
+          "aliases": [
+            "Slow-Slow",
+            "Noro Noro no Mi"
           ],
           "rarity": "uncommon"
         },
         {
           "name": "Door-Door Fruit",
           "aliases": [
-            "Doa Doa no Mi",
-            "Door-Door"
+            "Door-Door",
+            "Doa Doa no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Bubble-Bubble Fruit",
+          "aliases": [
+            "Bubble-Bubble",
+            "Soap-Soap Fruit",
+            "Soap-Soap",
+            "Awa Awa no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Cat-Cat Fruit, Model: Leopard",
+          "aliases": [
+            "Neko Neko no Mi, Model: Leopard"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Ox-Ox Fruit, Model: Giraffe",
+          "aliases": [
+            "Ushi Ushi no Mi, Model: Giraffe"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Hollow-Hollow Fruit",
+          "aliases": [
+            "Hollow-Hollow",
+            "Horo Horo no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Shadow-Shadow Fruit",
+          "aliases": [
+            "Shadow-Shadow",
+            "Kage Kage no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Clear-Clear Fruit",
+          "aliases": [
+            "Clear-Clear",
+            "Suke Suke no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Magnet-Magnet Fruit",
+          "aliases": [
+            "Magnet-Magnet",
+            "Jiki Jiki no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Love-Love Fruit",
+          "aliases": [
+            "Love-Love",
+            "Mero Mero no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Venom-Venom Fruit",
+          "aliases": [
+            "Venom-Venom",
+            "Doku Doku no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Horm-Horm Fruit",
+          "aliases": [
+            "Horm-Horm",
+            "Horu Horu no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Bird-Bird Fruit, Model: Phoenix",
+          "aliases": [
+            "Tori Tori no Mi, Model: Phoenix",
+            "Phoenix Fruit"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Human-Human Fruit, Model: Buddha",
+          "aliases": [
+            "Hito Hito no Mi, Model: Daibutsu",
+            "Hito Hito no Mi, Model: Buddha",
+            "Buddha Fruit"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Gas-Gas Fruit",
+          "aliases": [
+            "Gas-Gas",
+            "Gasu Gasu no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Hobby-Hobby Fruit",
+          "aliases": [
+            "Hobby-Hobby",
+            "Hobi Hobi no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Barrier-Barrier Fruit",
+          "aliases": [
+            "Barrier-Barrier",
+            "Bari Bari no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Soul-Soul Fruit",
+          "aliases": [
+            "Soul-Soul",
+            "Soru Soru no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Woods-Woods Fruit",
+          "aliases": [
+            "Woods-Woods",
+            "Forest-Forest Fruit",
+            "Mori Mori no Mi"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Kilo-Kilo Fruit",
+          "aliases": [
+            "Kilo-Kilo",
+            "Kiro Kiro no Mi"
           ],
           "rarity": "rare"
         },
         {
-          "name": "Op-Op Fruit",
+          "name": "Munch-Munch Fruit",
           "aliases": [
-            "Op-Op",
-            "Ope Ope no Mi"
+            "Munch-Munch",
+            "Baku Baku no Mi"
           ],
           "rarity": "rare"
         },
         {
-          "name": "Tremor-Tremor Fruit",
+          "name": "Ox-Ox Fruit, Model: Bison",
           "aliases": [
-            "Gura Gura no Mi",
-            "Tremor-Tremor"
+            "Ushi Ushi no Mi, Model: Bison",
+            "Ox-Ox Model Bison"
           ],
           "rarity": "rare"
         },
         {
-          "name": "Ice-Ice Fruit",
+          "name": "Spike-Spike Fruit",
           "aliases": [
-            "Hie Hie no Mi",
-            "Ice-Ice"
+            "Spike-Spike",
+            "Toge Toge no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Cage-Cage Fruit",
+          "aliases": [
+            "Cage-Cage",
+            "Bind-Bind Fruit",
+            "Ori Ori no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Jackal",
+          "aliases": [
+            "Inu Inu no Mi, Model: Jackal",
+            "Mutt-Mutt Fruit, Model: Jackal"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bird-Bird Fruit, Model: Falcon",
+          "aliases": [
+            "Tori Tori no Mi, Model: Falcon",
+            "Tweet-Tweet Fruit, Model: Falcon"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Spring-Spring Fruit",
+          "aliases": [
+            "Spring-Spring",
+            "Bane Bane no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Wolf",
+          "aliases": [
+            "Inu Inu no Mi, Model: Wolf",
+            "Mutt-Mutt Fruit, Model: Wolf"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Elephant-Elephant Fruit",
+          "aliases": [
+            "Elephant-Elephant",
+            "Zou Zou no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Rust-Rust Fruit",
+          "aliases": [
+            "Rust-Rust",
+            "Sabi Sabi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Castle-Castle Fruit",
+          "aliases": [
+            "Castle-Castle",
+            "Shiro Shiro no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Straw-Straw Fruit",
+          "aliases": [
+            "Straw-Straw",
+            "Wara Wara no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Tone-Tone Fruit",
+          "aliases": [
+            "Tone-Tone",
+            "Oto Oto no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Age-Age Fruit",
+          "aliases": [
+            "Age-Age",
+            "Toshi Toshi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Snip-Snip Fruit",
+          "aliases": [
+            "Snip-Snip",
+            "Choki Choki no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Wash-Wash Fruit",
+          "aliases": [
+            "Wash-Wash",
+            "Woshu Woshu no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Float-Float Fruit",
+          "aliases": [
+            "Float-Float",
+            "Fuwa Fuwa no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Mark-Mark Fruit",
+          "aliases": [
+            "Mark-Mark",
+            "Mato Mato no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Swamp-Swamp Fruit",
+          "aliases": [
+            "Swamp-Swamp",
+            "Numa Numa no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Snow-Snow Fruit",
+          "aliases": [
+            "Snow-Snow",
+            "Yuki Yuki no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Arms-Arms Fruit",
+          "aliases": [
+            "Arms-Arms",
+            "Buki Buki no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Press-Press Fruit",
+          "aliases": [
+            "Press-Press",
+            "Stomp-Stomp Fruit",
+            "Zushi Zushi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Glare-Glare Fruit",
+          "aliases": [
+            "Glare-Glare",
+            "Giro Giro no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ton-Ton Fruit",
+          "aliases": [
+            "Ton-Ton",
+            "Ton Ton no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Stone-Stone Fruit",
+          "aliases": [
+            "Stone-Stone",
+            "Ishi Ishi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Swim-Swim Fruit",
+          "aliases": [
+            "Swim-Swim",
+            "Sui Sui no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Stick-Stick Fruit",
+          "aliases": [
+            "Stick-Stick",
+            "Beta Beta no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Calm-Calm Fruit",
+          "aliases": [
+            "Calm-Calm",
+            "Nagi Nagi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Elephant-Elephant Fruit, Model: Mammoth",
+          "aliases": [
+            "Zou Zou no Mi, Model: Mammoth"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Bis-Bis Fruit",
+          "aliases": [
+            "Bis-Bis",
+            "Biscuit-Biscuit Fruit",
+            "Bisu Bisu no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Mirror-Mirror Fruit",
+          "aliases": [
+            "Mirror-Mirror",
+            "Mira Mira no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Book-Book Fruit",
+          "aliases": [
+            "Book-Book",
+            "Buku Buku no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Lick-Lick Fruit",
+          "aliases": [
+            "Lick-Lick",
+            "Pero Pero no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Memo-Memo Fruit",
+          "aliases": [
+            "Memo-Memo",
+            "Memo Memo no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Heat-Heat Fruit",
+          "aliases": [
+            "Heat-Heat",
+            "Netsu Netsu no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Time-Time Fruit",
+          "aliases": [
+            "Time-Time",
+            "Toki Toki no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ripe-Ripe Fruit",
+          "aliases": [
+            "Ripe-Ripe",
+            "Juku Juku no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Brush-Brush Fruit",
+          "aliases": [
+            "Brush-Brush",
+            "Fude Fude no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dango-Dango Fruit",
+          "aliases": [
+            "Dango-Dango",
+            "Kibi Kibi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Allosaurus",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Allosaurus"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Pteranodon",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Pteranodon"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Brachiosaurus",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Brachiosaurus"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Snake-Snake Fruit, Model: Yamata no Orochi",
+          "aliases": [
+            "Hebi Hebi no Mi, Model: Yamata no Orochi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Okuchi-no-Makami",
+          "aliases": [
+            "Inu Inu no Mi, Model: Okuchi no Makami"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Warp-Warp Fruit",
+          "aliases": [
+            "Warp-Warp",
+            "Wapu Wapu no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Brain-Brain Fruit",
+          "aliases": [
+            "Brain-Brain",
+            "Nomi Nomi no Mi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Nine-Tailed Fox",
+          "aliases": [
+            "Inu Inu no Mi, Model: Kyubi no Kitsune",
+            "Nine-Tailed Fox Fruit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Dachshund",
+          "aliases": [
+            "Inu Inu no Mi, Model: Dachshund",
+            "Mutt-Mutt Fruit, Model: Dachshund"
           ],
           "rarity": "mythic"
         },
         {
-          "name": "Sand-Sand Fruit",
+          "name": "Mole-Mole Fruit",
           "aliases": [
-            "Sand-Sand",
-            "Suna Suna no Mi"
+            "Mole-Mole",
+            "Mogu Mogu no Mi"
           ],
           "rarity": "mythic"
         },
         {
-          "name": "Soap-Soap Fruit",
+          "name": "Horse-Horse Fruit",
           "aliases": [
-            "Awa Awa no Mi",
-            "Soap-Soap"
+            "Horse-Horse",
+            "Uma Uma no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Berry-Berry Fruit",
+          "aliases": [
+            "Berry-Berry",
+            "Beri Beri no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Snake-Snake Fruit, Model: King Cobra",
+          "aliases": [
+            "Hebi Hebi no Mi, Model: King Cobra"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Snake-Snake Fruit, Model: Anaconda",
+          "aliases": [
+            "Hebi Hebi no Mi, Model: Anaconda"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Dalmatian",
+          "aliases": [
+            "Inu Inu no Mi, Model: Dalmatian"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Twin-Twin Fruit",
+          "aliases": [
+            "Twin-Twin"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pocket-Pocket Fruit",
+          "aliases": [
+            "Pocket-Pocket",
+            "Poke Poke no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sick-Sick Fruit",
+          "aliases": [
+            "Sick-Sick",
+            "Shiku Shiku no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Turtle-Turtle Fruit",
+          "aliases": [
+            "Turtle-Turtle",
+            "Kame Kame no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Spin-Spin Fruit",
+          "aliases": [
+            "Spin-Spin",
+            "Guru Guru no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Lizard-Lizard Fruit, Model: Axolotl",
+          "aliases": [
+            "Sara Sara no Mi, Model: Axolotl"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Stitch-Stitch Fruit",
+          "aliases": [
+            "Stitch-Stitch",
+            "Nui Nui no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Art-Art Fruit",
+          "aliases": [
+            "Art-Art",
+            "Ato Ato no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Jacket-Jacket Fruit",
+          "aliases": [
+            "Jacket-Jacket",
+            "Jake Jake no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pop-Pop Fruit",
+          "aliases": [
+            "Pop-Pop",
+            "Pamu Pamu no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ripple-Ripple Fruit",
+          "aliases": [
+            "Ripple-Ripple",
+            "Hira Hira no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Heal-Heal Fruit",
+          "aliases": [
+            "Heal-Heal",
+            "Chiyu Chiyu no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Strong-Strong Fruit",
+          "aliases": [
+            "Strong-Strong",
+            "Riki Riki no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bug-Bug Fruit, Model: Rhinoceros Beetle",
+          "aliases": [
+            "Mushi Mushi no Mi, Model: Kabutomushi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bug-Bug Fruit, Model: Hornet",
+          "aliases": [
+            "Mushi Mushi no Mi, Model: Suzumebachi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wring-Wring Fruit",
+          "aliases": [
+            "Wring-Wring",
+            "Shibo Shibo no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cream-Cream Fruit",
+          "aliases": [
+            "Cream-Cream",
+            "Kuri Kuri no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cook-Cook Fruit",
+          "aliases": [
+            "Cook-Cook",
+            "Kuku Kuku no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Egg-Egg Fruit",
+          "aliases": [
+            "Egg-Egg",
+            "Tama Tama no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bird-Bird Fruit, Model: Albatross",
+          "aliases": [
+            "Tori Tori no Mi, Model: Albatross"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Pump-Up Fruit",
+          "aliases": [
+            "Pump-Pump Fruit",
+            "Pump-Up",
+            "Kobu Kobu no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Soot-Soot Fruit",
+          "aliases": [
+            "Soot-Soot",
+            "Susu Susu no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Scroll-Scroll Fruit",
+          "aliases": [
+            "Scroll-Scroll",
+            "Maki Maki no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Triceratops",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Triceratops"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Spinosaurus",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Spinosaurus"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Pachycephalosaurus",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Pachycephalosaurus"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dog-Dog Fruit, Model: Tanuki",
+          "aliases": [
+            "Inu Inu no Mi, Model: Tanuki"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cat-Cat Fruit, Model: Saber-Toothed Tiger",
+          "aliases": [
+            "Neko Neko no Mi, Model: Saber Tiger"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Spider-Spider Fruit, Model: Rosamygale Grauvogeli",
+          "aliases": [
+            "Kumo Kumo no Mi, Model: Rosamygale Grauvogeli"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Human-Human Fruit, Model: Onyudo",
+          "aliases": [
+            "Hito Hito no Mi, Model: Onyudo"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Isle-Isle Fruit",
+          "aliases": [
+            "Isle-Isle",
+            "Island-Island Fruit",
+            "Shima Shima no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Gulp-Gulp Fruit",
+          "aliases": [
+            "Gulp-Gulp",
+            "Glug-Glug Fruit",
+            "Gabu Gabu no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Arrow-Arrow Fruit",
+          "aliases": [
+            "Arrow-Arrow",
+            "Aro Aro no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Thorn-Thorn Fruit",
+          "aliases": [
+            "Thorn-Thorn",
+            "Iba Iba no Mi"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Qilin",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Qilin",
+            "Ryu Ryu no Mi, Model: Kirin"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Dragon-Dragon Fruit, Model: Nidhoggr",
+          "aliases": [
+            "Ryu Ryu no Mi, Model: Nidhoggr"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Squirrel-Squirrel Fruit, Model: Ratatoskr",
+          "aliases": [
+            "Risu Risu no Mi, Model: Ratatoskr"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wheel-Wheel Fruit",
+          "aliases": [
+            "Wheel-Wheel",
+            "Shari Shari no Mi"
           ],
           "rarity": "legendary"
         }
@@ -322148,17 +323153,23 @@
       "answers": [
         {
           "name": "Star Platinum",
-          "aliases": [],
+          "aliases": [
+            "Star Platinum: The World"
+          ],
           "rarity": "common"
         },
         {
           "name": "Sticky Fingers",
-          "aliases": [],
+          "aliases": [
+            "Zipper Man"
+          ],
           "rarity": "common"
         },
         {
           "name": "Stone Free",
-          "aliases": [],
+          "aliases": [
+            "Stone Ocean"
+          ],
           "rarity": "common"
         },
         {
@@ -322169,13 +323180,35 @@
         {
           "name": "The World",
           "aliases": [
-            "Za Warudo"
+            "Za Warudo",
+            "TW",
+            "The World: Over Heaven"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Dirty Deeds Done Dirt Cheap",
+          "aliases": [
+            "D4C",
+            "D4C Love Train",
+            "Love Train",
+            "Filthy Acts at a Reasonable Price"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Wonder of U",
+          "aliases": [
+            "WoU",
+            "Wonder of You"
           ],
           "rarity": "common"
         },
         {
           "name": "Aerosmith",
-          "aliases": [],
+          "aliases": [
+            "Li'l Bomber"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -322192,7 +323225,12 @@
         },
         {
           "name": "Echoes",
-          "aliases": [],
+          "aliases": [
+            "Reverb",
+            "Echoes ACT1",
+            "Echoes ACT2",
+            "Echoes ACT3"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -322204,7 +323242,10 @@
         },
         {
           "name": "Gold Experience Requiem",
-          "aliases": [],
+          "aliases": [
+            "GER",
+            "Golden Wind Requiem"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -322214,26 +323255,68 @@
         },
         {
           "name": "Made in Heaven",
-          "aliases": [],
+          "aliases": [
+            "Maiden Heaven",
+            "Stairway to Heaven"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Purple Haze",
-          "aliases": [],
+          "aliases": [
+            "Purple Smoke"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Sex Pistols",
-          "aliases": [],
+          "aliases": [
+            "Six Bullets"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Weather Report",
-          "aliases": [],
+          "aliases": [
+            "Heavy Weather"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Whitesnake",
+          "aliases": [
+            "Pale Snake"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Moody Blues",
+          "aliases": [
+            "Moody Jazz"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Tusk ACT4",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Ball Breaker",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Soft & Wet",
+          "aliases": [
+            "Soft and Wet",
+            "Soft & Wet: Go Beyond",
+            "Soft and Wet: Go Beyond"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "November Rain",
           "aliases": [],
           "rarity": "uncommon"
         },
@@ -322311,7 +323394,9 @@
         },
         {
           "name": "Diver Down",
-          "aliases": [],
+          "aliases": [
+            "Diver Drive"
+          ],
           "rarity": "rare"
         },
         {
@@ -322377,7 +323462,9 @@
         {
           "name": "Killer Queen",
           "aliases": [
-            "Deadly Queen"
+            "Deadly Queen",
+            "Bites the Dust",
+            "Killer Queen: Bites the Dust"
           ],
           "rarity": "rare"
         },
@@ -322500,6 +323587,88 @@
         {
           "name": "Yo-Yo Ma",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Tusk ACT2",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Tusk ACT3",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Mandom",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Catch the Rainbow",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "20th Century Boy",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Civil War",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ticket to Ride",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Paisley Park",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Nut King Call",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Paper Moon King",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Speed King",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Doggy Style",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Vitamin C",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Smooth Operators",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Hustle",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "The Matte Kudasai",
+          "aliases": [
+            "Matte Kudasai"
+          ],
           "rarity": "rare"
         },
         {
@@ -322683,7 +323852,9 @@
         },
         {
           "name": "Spice Girl",
-          "aliases": [],
+          "aliases": [
+            "Spicy Lady"
+          ],
           "rarity": "mythic"
         },
         {
@@ -322738,7 +323909,9 @@
         },
         {
           "name": "Tusk ACT1",
-          "aliases": [],
+          "aliases": [
+            "Tusk"
+          ],
           "rarity": "mythic"
         },
         {
@@ -322757,10 +323930,172 @@
           "rarity": "mythic"
         },
         {
-          "name": "Moody Blues",
+          "name": "Earth Wind and Fire",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "In a Silent Way",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Boku no Rhythm wo Kiitekure",
           "aliases": [
-            "Moody Jazz"
+            "Listen to My Rhythm"
           ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tattoo You!",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Tubular Bells",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chocolate Disco",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Sugar Mountain",
+          "aliases": [
+            "Sugar Mountain's Spring"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "King Nothing",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Walking Heart",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "California King Bed",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Space Trucking",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Born This Way",
+          "aliases": [
+            "Going Underground"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Love Love Deluxe",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fun Fun Fun",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Les Feuilles",
+          "aliases": [
+            "Autumn Leaves"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "I Am a Rock",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Doobie Wah!",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Schott Key No.1",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Schott Key No.2",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Blue Hawaii",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Brain Storm",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ozon Baby",
+          "aliases": [
+            "Ozone Baby"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Doctor Wu",
+          "aliases": [
+            "Dr. Wu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Awaking III Leaves",
+          "aliases": [
+            "Awaking 3 Leaves"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bigmouth Strikes Again",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Glory Days",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Bags' Groove",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "200 Balloons",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "West End Girl",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Cat Size",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Milagro Man",
+          "aliases": [],
           "rarity": "legendary"
         }
       ]

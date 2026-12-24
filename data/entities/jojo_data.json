@@ -103,12 +103,6 @@
     "name": "Coco Jumbo",
     "aliases": []
   },
-  "jojo-crazy-diamond": {
-    "name": "Crazy Diamond",
-    "aliases": [
-      "Shining Diamond"
-    ]
-  },
   "jojo-d-g": {
     "name": "D&G",
     "aliases": []
@@ -229,12 +223,6 @@
     "name": "Gloria Costello",
     "aliases": []
   },
-  "jojo-gold-experience": {
-    "name": "Gold Experience",
-    "aliases": [
-      "Golden Wind"
-    ]
-  },
   "jojo-gray-fly": {
     "name": "Gray Fly",
     "aliases": []
@@ -261,10 +249,6 @@
   },
   "jojo-hayato-kawajiri": {
     "name": "Hayato Kawajiri",
-    "aliases": []
-  },
-  "jojo-hierophant-green": {
-    "name": "Hierophant Green",
     "aliases": []
   },
   "jojo-hol-horse": {
@@ -375,18 +359,6 @@
     "name": "Khan",
     "aliases": []
   },
-  "jojo-killer-queen": {
-    "name": "Killer Queen",
-    "aliases": [
-      "Deadly Queen"
-    ]
-  },
-  "jojo-king-crimson": {
-    "name": "King Crimson",
-    "aliases": [
-      "Emperor Crimson"
-    ]
-  },
   "jojo-kouichi-hirose": {
     "name": "Kouichi Hirose",
     "aliases": []
@@ -478,12 +450,6 @@
   "jojo-monica-ultello": {
     "name": "Monica Ultello",
     "aliases": []
-  },
-  "jojo-moody-blues": {
-    "name": "Moody Blues",
-    "aliases": [
-      "Moody Jazz"
-    ]
   },
   "jojo-mrs-menini": {
     "name": "Mrs. Menini",
@@ -659,10 +625,6 @@
     "name": "Shizuka Joestar",
     "aliases": []
   },
-  "jojo-silver-chariot": {
-    "name": "Silver Chariot",
-    "aliases": []
-  },
   "jojo-smokey-brown": {
     "name": "Smokey Brown",
     "aliases": []
@@ -687,20 +649,12 @@
     "name": "Squalo",
     "aliases": []
   },
-  "jojo-star-platinum": {
-    "name": "Star Platinum",
-    "aliases": []
-  },
   "jojo-steely-dan": {
     "name": "Steely Dan",
     "aliases": []
   },
   "jojo-straizo": {
     "name": "Straizo",
-    "aliases": []
-  },
-  "jojo-super-fly": {
-    "name": "Super Fly",
     "aliases": []
   },
   "jojo-suzie-q": {
@@ -730,12 +684,6 @@
   "jojo-terunosuke-miyamoto": {
     "name": "Terunosuke Miyamoto",
     "aliases": []
-  },
-  "jojo-the-world": {
-    "name": "The World",
-    "aliases": [
-      "Za Warudo"
-    ]
   },
   "jojo-thunder-mcqueen": {
     "name": "Thunder McQueen",

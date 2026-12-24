@@ -1,11 +1,21 @@
 {
+  "200-balloons": {
+    "name": "200 Balloons",
+    "aliases": []
+  },
+  "20th-century-boy": {
+    "name": "20th Century Boy",
+    "aliases": []
+  },
   "achtung-baby": {
     "name": "Achtung Baby",
     "aliases": []
   },
   "aerosmith": {
     "name": "Aerosmith",
-    "aliases": []
+    "aliases": [
+      "Li'l Bomber"
+    ]
   },
   "anubis": {
     "name": "Anubis",
@@ -23,12 +33,26 @@
     "name": "Atum",
     "aliases": []
   },
+  "awaking-iii-leaves": {
+    "name": "Awaking III Leaves",
+    "aliases": [
+      "Awaking 3 Leaves"
+    ]
+  },
   "baby-face": {
     "name": "Baby Face",
     "aliases": []
   },
   "bad-company": {
     "name": "Bad Company",
+    "aliases": []
+  },
+  "bags-groove": {
+    "name": "Bags' Groove",
+    "aliases": []
+  },
+  "ball-breaker": {
+    "name": "Ball Breaker",
     "aliases": []
   },
   "bastet": {
@@ -41,8 +65,16 @@
     "name": "Beach Boy",
     "aliases": []
   },
+  "bigmouth-strikes-again": {
+    "name": "Bigmouth Strikes Again",
+    "aliases": []
+  },
   "black-sabbath": {
     "name": "Black Sabbath",
+    "aliases": []
+  },
+  "blue-hawaii": {
+    "name": "Blue Hawaii",
     "aliases": []
   },
   "bohemian-rhapsody": {
@@ -51,10 +83,22 @@
   },
   "boku-no-rhythm-wo-kiitekure": {
     "name": "Boku no Rhythm wo Kiitekure",
-    "aliases": []
+    "aliases": [
+      "Listen to My Rhythm"
+    ]
+  },
+  "born-this-way": {
+    "name": "Born This Way",
+    "aliases": [
+      "Going Underground"
+    ]
   },
   "boy-ii-man": {
     "name": "Boy II Man",
+    "aliases": []
+  },
+  "brain-storm": {
+    "name": "Brain Storm",
     "aliases": []
   },
   "burning-down-the-house": {
@@ -63,6 +107,18 @@
   },
   "c-moon": {
     "name": "C-Moon",
+    "aliases": []
+  },
+  "california-king-bed": {
+    "name": "California King Bed",
+    "aliases": []
+  },
+  "cat-size": {
+    "name": "Cat Size",
+    "aliases": []
+  },
+  "catch-the-rainbow": {
+    "name": "Catch the Rainbow",
     "aliases": []
   },
   "chariot-requiem": {
@@ -75,8 +131,16 @@
     "name": "Cheap Trick",
     "aliases": []
   },
+  "chocolate-disco": {
+    "name": "Chocolate Disco",
+    "aliases": []
+  },
   "cinderella": {
     "name": "Cinderella",
+    "aliases": []
+  },
+  "civil-war": {
+    "name": "Civil War",
     "aliases": []
   },
   "clash": {
@@ -85,7 +149,9 @@
   },
   "crazy-diamond": {
     "name": "Crazy Diamond",
-    "aliases": []
+    "aliases": [
+      "Shining Diamond"
+    ]
   },
   "cream": {
     "name": "Cream",
@@ -101,12 +167,35 @@
   },
   "death-thirteen": {
     "name": "Death Thirteen",
+    "aliases": []
+  },
+  "dirty-deeds-done-dirt-cheap": {
+    "name": "Dirty Deeds Done Dirt Cheap",
     "aliases": [
-      "Death 13"
+      "D4C",
+      "D4C Love Train",
+      "Love Train",
+      "Filthy Acts at a Reasonable Price"
     ]
   },
   "diver-down": {
     "name": "Diver Down",
+    "aliases": [
+      "Diver Drive"
+    ]
+  },
+  "doctor-wu": {
+    "name": "Doctor Wu",
+    "aliases": [
+      "Dr. Wu"
+    ]
+  },
+  "doggy-style": {
+    "name": "Doggy Style",
+    "aliases": []
+  },
+  "doobie-wah": {
+    "name": "Doobie Wah!",
     "aliases": []
   },
   "dragon-s-dream": {
@@ -114,7 +203,7 @@
     "aliases": []
   },
   "earth-wind-and-fire": {
-    "name": "Earth, Wind and Fire",
+    "name": "Earth Wind and Fire",
     "aliases": []
   },
   "ebony-devil": {
@@ -123,7 +212,12 @@
   },
   "echoes": {
     "name": "Echoes",
-    "aliases": []
+    "aliases": [
+      "Reverb",
+      "Echoes ACT1",
+      "Echoes ACT2",
+      "Echoes ACT3"
+    ]
   },
   "emperor": {
     "name": "Emperor",
@@ -145,17 +239,30 @@
     "name": "Foo Fighters",
     "aliases": []
   },
+  "fun-fun-fun": {
+    "name": "Fun Fun Fun",
+    "aliases": []
+  },
   "geb": {
     "name": "Geb",
     "aliases": []
   },
+  "glory-days": {
+    "name": "Glory Days",
+    "aliases": []
+  },
   "gold-experience": {
     "name": "Gold Experience",
-    "aliases": []
+    "aliases": [
+      "Golden Wind"
+    ]
   },
   "gold-experience-requiem": {
     "name": "Gold Experience Requiem",
-    "aliases": []
+    "aliases": [
+      "GER",
+      "Golden Wind Requiem"
+    ]
   },
   "goo-goo-dolls": {
     "name": "Goo Goo Dolls",
@@ -209,6 +316,10 @@
     "name": "Horus",
     "aliases": []
   },
+  "i-am-a-rock": {
+    "name": "I Am a Rock",
+    "aliases": []
+  },
   "in-a-silent-way": {
     "name": "In a Silent Way",
     "aliases": []
@@ -235,10 +346,20 @@
   },
   "killer-queen": {
     "name": "Killer Queen",
-    "aliases": []
+    "aliases": [
+      "Deadly Queen",
+      "Bites the Dust",
+      "Killer Queen: Bites the Dust"
+    ]
   },
   "king-crimson": {
     "name": "King Crimson",
+    "aliases": [
+      "Emperor Crimson"
+    ]
+  },
+  "king-nothing": {
+    "name": "King Nothing",
     "aliases": []
   },
   "kiss": {
@@ -249,6 +370,12 @@
     "name": "Kraft Work",
     "aliases": [
       "Kraftwerk"
+    ]
+  },
+  "les-feuilles": {
+    "name": "Les Feuilles",
+    "aliases": [
+      "Autumn Leaves"
     ]
   },
   "limp-bizkit": {
@@ -263,13 +390,20 @@
     "name": "Love Deluxe",
     "aliases": []
   },
+  "love-love-deluxe": {
+    "name": "Love Love Deluxe",
+    "aliases": []
+  },
   "lovers": {
     "name": "Lovers",
     "aliases": []
   },
   "made-in-heaven": {
     "name": "Made in Heaven",
-    "aliases": []
+    "aliases": [
+      "Maiden Heaven",
+      "Stairway to Heaven"
+    ]
   },
   "magician-s-red": {
     "name": "Magician's Red",
@@ -295,9 +429,15 @@
     "name": "Metallica",
     "aliases": []
   },
+  "milagro-man": {
+    "name": "Milagro Man",
+    "aliases": []
+  },
   "moody-blues": {
     "name": "Moody Blues",
-    "aliases": []
+    "aliases": [
+      "Moody Jazz"
+    ]
   },
   "mr-president": {
     "name": "Mr. President",
@@ -305,6 +445,14 @@
   },
   "notorious-b-i-g": {
     "name": "Notorious B.I.G",
+    "aliases": []
+  },
+  "november-rain": {
+    "name": "November Rain",
+    "aliases": []
+  },
+  "nut-king-call": {
+    "name": "Nut King Call",
     "aliases": []
   },
   "oasis": {
@@ -319,6 +467,20 @@
     "name": "Osiris",
     "aliases": []
   },
+  "ozon-baby": {
+    "name": "Ozon Baby",
+    "aliases": [
+      "Ozone Baby"
+    ]
+  },
+  "paisley-park": {
+    "name": "Paisley Park",
+    "aliases": []
+  },
+  "paper-moon-king": {
+    "name": "Paper Moon King",
+    "aliases": []
+  },
   "pearl-jam": {
     "name": "Pearl Jam",
     "aliases": []
@@ -329,7 +491,9 @@
   },
   "purple-haze": {
     "name": "Purple Haze",
-    "aliases": []
+    "aliases": [
+      "Purple Smoke"
+    ]
   },
   "ratt": {
     "name": "Ratt",
@@ -351,6 +515,14 @@
     "name": "Scary Monsters",
     "aliases": []
   },
+  "schott-key-no-1": {
+    "name": "Schott Key No.1",
+    "aliases": []
+  },
+  "schott-key-no-2": {
+    "name": "Schott Key No.2",
+    "aliases": []
+  },
   "sethan": {
     "name": "Sethan",
     "aliases": [
@@ -359,7 +531,9 @@
   },
   "sex-pistols": {
     "name": "Sex Pistols",
-    "aliases": []
+    "aliases": [
+      "Six Bullets"
+    ]
   },
   "sheer-heart-attack": {
     "name": "Sheer Heart Attack",
@@ -373,25 +547,53 @@
     "name": "Sky High",
     "aliases": []
   },
+  "smooth-operators": {
+    "name": "Smooth Operators",
+    "aliases": []
+  },
+  "soft-and-wet": {
+    "name": "Soft & Wet",
+    "aliases": [
+      "Soft and Wet",
+      "Soft & Wet: Go Beyond",
+      "Soft and Wet: Go Beyond"
+    ]
+  },
   "soft-machine": {
     "name": "Soft Machine",
     "aliases": []
   },
+  "space-trucking": {
+    "name": "Space Trucking",
+    "aliases": []
+  },
+  "speed-king": {
+    "name": "Speed King",
+    "aliases": []
+  },
   "spice-girl": {
     "name": "Spice Girl",
-    "aliases": []
+    "aliases": [
+      "Spicy Lady"
+    ]
   },
   "star-platinum": {
     "name": "Star Platinum",
-    "aliases": []
+    "aliases": [
+      "Star Platinum: The World"
+    ]
   },
   "sticky-fingers": {
     "name": "Sticky Fingers",
-    "aliases": []
+    "aliases": [
+      "Zipper Man"
+    ]
   },
   "stone-free": {
     "name": "Stone Free",
-    "aliases": []
+    "aliases": [
+      "Stone Ocean"
+    ]
   },
   "stray-cat": {
     "name": "Stray Cat",
@@ -401,11 +603,15 @@
     "name": "Strength",
     "aliases": []
   },
+  "sugar-mountain": {
+    "name": "Sugar Mountain",
+    "aliases": [
+      "Sugar Mountain's Spring"
+    ]
+  },
   "sun": {
     "name": "Sun",
-    "aliases": [
-      "The Sun"
-    ]
+    "aliases": []
   },
   "super-fly": {
     "name": "Super Fly",
@@ -421,6 +627,10 @@
   },
   "talking-head": {
     "name": "Talking Head",
+    "aliases": []
+  },
+  "tattoo-you": {
+    "name": "Tattoo You!",
     "aliases": []
   },
   "tenore-sax": {
@@ -439,12 +649,30 @@
     "name": "The Hand",
     "aliases": []
   },
+  "the-hustle": {
+    "name": "The Hustle",
+    "aliases": []
+  },
   "the-lock": {
     "name": "The Lock",
     "aliases": []
   },
+  "the-matte-kudasai": {
+    "name": "The Matte Kudasai",
+    "aliases": [
+      "Matte Kudasai"
+    ]
+  },
   "the-world": {
     "name": "The World",
+    "aliases": [
+      "Za Warudo",
+      "TW",
+      "The World: Over Heaven"
+    ]
+  },
+  "ticket-to-ride": {
+    "name": "Ticket to Ride",
     "aliases": []
   },
   "tohth": {
@@ -469,16 +697,48 @@
     "name": "Tower of Gray",
     "aliases": []
   },
+  "tubular-bells": {
+    "name": "Tubular Bells",
+    "aliases": []
+  },
   "tusk-act1": {
     "name": "Tusk ACT1",
+    "aliases": [
+      "Tusk"
+    ]
+  },
+  "tusk-act2": {
+    "name": "Tusk ACT2",
+    "aliases": []
+  },
+  "tusk-act3": {
+    "name": "Tusk ACT3",
+    "aliases": []
+  },
+  "tusk-act4": {
+    "name": "Tusk ACT4",
     "aliases": []
   },
   "under-world": {
     "name": "Under World",
     "aliases": []
   },
+  "vitamin-c": {
+    "name": "Vitamin C",
+    "aliases": []
+  },
+  "walking-heart": {
+    "name": "Walking Heart",
+    "aliases": []
+  },
   "weather-report": {
     "name": "Weather Report",
+    "aliases": [
+      "Heavy Weather"
+    ]
+  },
+  "west-end-girl": {
+    "name": "West End Girl",
     "aliases": []
   },
   "wheel-of-fortune": {
@@ -491,11 +751,20 @@
   },
   "whitesnake": {
     "name": "Whitesnake",
-    "aliases": []
+    "aliases": [
+      "Pale Snake"
+    ]
   },
   "wired": {
     "name": "Wired",
     "aliases": []
+  },
+  "wonder-of-u": {
+    "name": "Wonder of U",
+    "aliases": [
+      "WoU",
+      "Wonder of You"
+    ]
   },
   "yellow-temperance": {
     "name": "Yellow Temperance",

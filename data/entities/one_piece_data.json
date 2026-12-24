@@ -59,6 +59,13 @@
     "name": "Adele",
     "aliases": []
   },
+  "one-piece-age-age-fruit": {
+    "name": "Age-Age Fruit",
+    "aliases": [
+      "Age-Age",
+      "Toshi Toshi no Mi"
+    ]
+  },
   "one-piece-agotogi": {
     "name": "Agotogi",
     "aliases": []
@@ -221,9 +228,30 @@
     "name": "Arlong Pirate",
     "aliases": []
   },
+  "one-piece-arms-arms-fruit": {
+    "name": "Arms-Arms Fruit",
+    "aliases": [
+      "Arms-Arms",
+      "Buki Buki no Mi"
+    ]
+  },
   "one-piece-arrow": {
     "name": "Arrow",
     "aliases": []
+  },
+  "one-piece-arrow-arrow-fruit": {
+    "name": "Arrow-Arrow Fruit",
+    "aliases": [
+      "Arrow-Arrow",
+      "Aro Aro no Mi"
+    ]
+  },
+  "one-piece-art-art-fruit": {
+    "name": "Art-Art Fruit",
+    "aliases": [
+      "Art-Art",
+      "Ato Ato no Mi"
+    ]
   },
   "one-piece-aruyutayan-v": {
     "name": "Aruyutayan V",
@@ -320,6 +348,13 @@
   "one-piece-barrel": {
     "name": "Barrel",
     "aliases": []
+  },
+  "one-piece-barrier-barrier-fruit": {
+    "name": "Barrier-Barrier Fruit",
+    "aliases": [
+      "Barrier-Barrier",
+      "Bari Bari no Mi"
+    ]
   },
   "one-piece-barry": {
     "name": "Barry",
@@ -427,6 +462,13 @@
     "name": "Bepo",
     "aliases": []
   },
+  "one-piece-berry-berry-fruit": {
+    "name": "Berry-Berry Fruit",
+    "aliases": [
+      "Berry-Berry",
+      "Beri Beri no Mi"
+    ]
+  },
   "one-piece-berry-good": {
     "name": "Berry Good",
     "aliases": []
@@ -471,9 +513,37 @@
     "name": "Bins",
     "aliases": []
   },
+  "one-piece-bird-bird-fruit-model-albatross": {
+    "name": "Bird-Bird Fruit, Model: Albatross",
+    "aliases": [
+      "Tori Tori no Mi, Model: Albatross"
+    ]
+  },
+  "one-piece-bird-bird-fruit-model-falcon": {
+    "name": "Bird-Bird Fruit, Model: Falcon",
+    "aliases": [
+      "Tori Tori no Mi, Model: Falcon",
+      "Tweet-Tweet Fruit, Model: Falcon"
+    ]
+  },
+  "one-piece-bird-bird-fruit-model-phoenix": {
+    "name": "Bird-Bird Fruit, Model: Phoenix",
+    "aliases": [
+      "Tori Tori no Mi, Model: Phoenix",
+      "Phoenix Fruit"
+    ]
+  },
   "one-piece-birdy": {
     "name": "Birdy",
     "aliases": []
+  },
+  "one-piece-bis-bis-fruit": {
+    "name": "Bis-Bis Fruit",
+    "aliases": [
+      "Bis-Bis",
+      "Biscuit-Biscuit Fruit",
+      "Bisu Bisu no Mi"
+    ]
   },
   "one-piece-bishamon": {
     "name": "Bishamon",
@@ -582,6 +652,13 @@
     "name": "Bokuden",
     "aliases": []
   },
+  "one-piece-bomb-bomb-fruit": {
+    "name": "Bomb-Bomb Fruit",
+    "aliases": [
+      "Bomb-Bomb",
+      "Bomu Bomu no Mi"
+    ]
+  },
   "one-piece-bomba": {
     "name": "Bomba",
     "aliases": []
@@ -622,6 +699,13 @@
     "name": "Boogie",
     "aliases": []
   },
+  "one-piece-book-book-fruit": {
+    "name": "Book-Book Fruit",
+    "aliases": [
+      "Book-Book",
+      "Buku Buku no Mi"
+    ]
+  },
   "one-piece-bookstore-part-timer": {
     "name": "Bookstore Part Timer",
     "aliases": []
@@ -654,6 +738,13 @@
     "name": "Brahm",
     "aliases": []
   },
+  "one-piece-brain-brain-fruit": {
+    "name": "Brain-Brain Fruit",
+    "aliases": [
+      "Brain-Brain",
+      "Nomi Nomi no Mi"
+    ]
+  },
   "one-piece-brannew": {
     "name": "Brannew",
     "aliases": []
@@ -682,6 +773,13 @@
     "name": "Brook",
     "aliases": []
   },
+  "one-piece-brush-brush-fruit": {
+    "name": "Brush-Brush Fruit",
+    "aliases": [
+      "Brush-Brush",
+      "Fude Fude no Mi"
+    ]
+  },
   "one-piece-bubblegum": {
     "name": "Bubblegum",
     "aliases": []
@@ -701,6 +799,18 @@
   "one-piece-buffalo": {
     "name": "Buffalo",
     "aliases": []
+  },
+  "one-piece-bug-bug-fruit-model-hornet": {
+    "name": "Bug-Bug Fruit, Model: Hornet",
+    "aliases": [
+      "Mushi Mushi no Mi, Model: Suzumebachi"
+    ]
+  },
+  "one-piece-bug-bug-fruit-model-rhinoceros-beetle": {
+    "name": "Bug-Bug Fruit, Model: Rhinoceros Beetle",
+    "aliases": [
+      "Mushi Mushi no Mi, Model: Kabutomushi"
+    ]
   },
   "one-piece-buggy": {
     "name": "Buggy",
@@ -754,6 +864,14 @@
     "name": "Cabaji",
     "aliases": []
   },
+  "one-piece-cage-cage-fruit": {
+    "name": "Cage-Cage Fruit",
+    "aliases": [
+      "Cage-Cage",
+      "Bind-Bind Fruit",
+      "Ori Ori no Mi"
+    ]
+  },
   "one-piece-caimanlady": {
     "name": "Caimanlady",
     "aliases": []
@@ -761,6 +879,13 @@
   "one-piece-calgara": {
     "name": "Calgara",
     "aliases": []
+  },
+  "one-piece-calm-calm-fruit": {
+    "name": "Calm-Calm Fruit",
+    "aliases": [
+      "Calm-Calm",
+      "Nagi Nagi no Mi"
+    ]
   },
   "one-piece-cancer": {
     "name": "Cancer",
@@ -821,6 +946,25 @@
   "one-piece-carrot": {
     "name": "Carrot",
     "aliases": []
+  },
+  "one-piece-castle-castle-fruit": {
+    "name": "Castle-Castle Fruit",
+    "aliases": [
+      "Castle-Castle",
+      "Shiro Shiro no Mi"
+    ]
+  },
+  "one-piece-cat-cat-fruit-model-leopard": {
+    "name": "Cat-Cat Fruit, Model: Leopard",
+    "aliases": [
+      "Neko Neko no Mi, Model: Leopard"
+    ]
+  },
+  "one-piece-cat-cat-fruit-model-saber-toothed-tiger": {
+    "name": "Cat-Cat Fruit, Model: Saber-Toothed Tiger",
+    "aliases": [
+      "Neko Neko no Mi, Model: Saber Tiger"
+    ]
   },
   "one-piece-catacombo": {
     "name": "Catacombo",
@@ -1216,6 +1360,13 @@
     "name": "Chome",
     "aliases": []
   },
+  "one-piece-chop-chop-fruit": {
+    "name": "Chop-Chop Fruit",
+    "aliases": [
+      "Chop-Chop",
+      "Bara Bara no Mi"
+    ]
+  },
   "one-piece-chou": {
     "name": "Chou",
     "aliases": []
@@ -1234,9 +1385,23 @@
     "name": "Cidre",
     "aliases": []
   },
+  "one-piece-clear-clear-fruit": {
+    "name": "Clear-Clear Fruit",
+    "aliases": [
+      "Clear-Clear",
+      "Suke Suke no Mi"
+    ]
+  },
   "one-piece-clione": {
     "name": "Clione",
     "aliases": []
+  },
+  "one-piece-clone-clone-fruit": {
+    "name": "Clone-Clone Fruit",
+    "aliases": [
+      "Clone-Clone",
+      "Mane Mane no Mi"
+    ]
   },
   "one-piece-clou-d-clover": {
     "name": "Clou D Clover",
@@ -1282,6 +1447,13 @@
     "name": "Cook Billy",
     "aliases": []
   },
+  "one-piece-cook-cook-fruit": {
+    "name": "Cook-Cook Fruit",
+    "aliases": [
+      "Cook-Cook",
+      "Kuku Kuku no Mi"
+    ]
+  },
   "one-piece-cook-shinpachi": {
     "name": "Cook Shinpachi",
     "aliases": []
@@ -1321,6 +1493,13 @@
   "one-piece-cowboy": {
     "name": "Cowboy",
     "aliases": []
+  },
+  "one-piece-cream-cream-fruit": {
+    "name": "Cream-Cream Fruit",
+    "aliases": [
+      "Cream-Cream",
+      "Kuri Kuri no Mi"
+    ]
   },
   "one-piece-crocodile": {
     "name": "Crocodile",
@@ -1390,6 +1569,13 @@
     "name": "Dancer on the Lady Mary",
     "aliases": []
   },
+  "one-piece-dango-dango-fruit": {
+    "name": "Dango-Dango Fruit",
+    "aliases": [
+      "Dango-Dango",
+      "Kibi Kibi no Mi"
+    ]
+  },
   "one-piece-danny": {
     "name": "Danny",
     "aliases": []
@@ -1457,6 +1643,13 @@
     "name": "Dice",
     "aliases": []
   },
+  "one-piece-dice-dice-fruit": {
+    "name": "Dice-Dice Fruit",
+    "aliases": [
+      "Dice-Dice",
+      "Supa Supa no Mi"
+    ]
+  },
   "one-piece-dick": {
     "name": "Dick",
     "aliases": []
@@ -1504,6 +1697,52 @@
   "one-piece-doc-q": {
     "name": "Doc Q",
     "aliases": []
+  },
+  "one-piece-dog-dog-fruit-model-dachshund": {
+    "name": "Dog-Dog Fruit, Model: Dachshund",
+    "aliases": [
+      "Inu Inu no Mi, Model: Dachshund",
+      "Mutt-Mutt Fruit, Model: Dachshund"
+    ]
+  },
+  "one-piece-dog-dog-fruit-model-dalmatian": {
+    "name": "Dog-Dog Fruit, Model: Dalmatian",
+    "aliases": [
+      "Inu Inu no Mi, Model: Dalmatian"
+    ]
+  },
+  "one-piece-dog-dog-fruit-model-jackal": {
+    "name": "Dog-Dog Fruit, Model: Jackal",
+    "aliases": [
+      "Inu Inu no Mi, Model: Jackal",
+      "Mutt-Mutt Fruit, Model: Jackal"
+    ]
+  },
+  "one-piece-dog-dog-fruit-model-nine-tailed-fox": {
+    "name": "Dog-Dog Fruit, Model: Nine-Tailed Fox",
+    "aliases": [
+      "Inu Inu no Mi, Model: Kyubi no Kitsune",
+      "Nine-Tailed Fox Fruit"
+    ]
+  },
+  "one-piece-dog-dog-fruit-model-okuchi-no-makami": {
+    "name": "Dog-Dog Fruit, Model: Okuchi-no-Makami",
+    "aliases": [
+      "Inu Inu no Mi, Model: Okuchi no Makami"
+    ]
+  },
+  "one-piece-dog-dog-fruit-model-tanuki": {
+    "name": "Dog-Dog Fruit, Model: Tanuki",
+    "aliases": [
+      "Inu Inu no Mi, Model: Tanuki"
+    ]
+  },
+  "one-piece-dog-dog-fruit-model-wolf": {
+    "name": "Dog-Dog Fruit, Model: Wolf",
+    "aliases": [
+      "Inu Inu no Mi, Model: Wolf",
+      "Mutt-Mutt Fruit, Model: Wolf"
+    ]
   },
   "one-piece-dogra": {
     "name": "Dogra",
@@ -1564,8 +1803,8 @@
   "one-piece-door-door-fruit": {
     "name": "Door-Door Fruit",
     "aliases": [
-      "Doa Doa no Mi",
-      "Door-Door"
+      "Door-Door",
+      "Doa Doa no Mi"
     ]
   },
   "one-piece-doran": {
@@ -1604,6 +1843,55 @@
     "name": "Dracule Mihawk",
     "aliases": [
       "Mihawk Dracule"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-allosaurus": {
+    "name": "Dragon-Dragon Fruit, Model: Allosaurus",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Allosaurus"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-brachiosaurus": {
+    "name": "Dragon-Dragon Fruit, Model: Brachiosaurus",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Brachiosaurus"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-nidhoggr": {
+    "name": "Dragon-Dragon Fruit, Model: Nidhoggr",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Nidhoggr"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-pachycephalosaurus": {
+    "name": "Dragon-Dragon Fruit, Model: Pachycephalosaurus",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Pachycephalosaurus"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-pteranodon": {
+    "name": "Dragon-Dragon Fruit, Model: Pteranodon",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Pteranodon"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-qilin": {
+    "name": "Dragon-Dragon Fruit, Model: Qilin",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Qilin",
+      "Ryu Ryu no Mi, Model: Kirin"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-spinosaurus": {
+    "name": "Dragon-Dragon Fruit, Model: Spinosaurus",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Spinosaurus"
+    ]
+  },
+  "one-piece-dragon-dragon-fruit-model-triceratops": {
+    "name": "Dragon-Dragon Fruit, Model: Triceratops",
+    "aliases": [
+      "Ryu Ryu no Mi, Model: Triceratops"
     ]
   },
   "one-piece-drake": {
@@ -1662,6 +1950,13 @@
     "name": "Egana",
     "aliases": []
   },
+  "one-piece-egg-egg-fruit": {
+    "name": "Egg-Egg Fruit",
+    "aliases": [
+      "Egg-Egg",
+      "Tama Tama no Mi"
+    ]
+  },
   "one-piece-egghead": {
     "name": "Egghead",
     "aliases": []
@@ -1669,6 +1964,19 @@
   "one-piece-el-drago": {
     "name": "El Drago",
     "aliases": []
+  },
+  "one-piece-elephant-elephant-fruit": {
+    "name": "Elephant-Elephant Fruit",
+    "aliases": [
+      "Elephant-Elephant",
+      "Zou Zou no Mi"
+    ]
+  },
+  "one-piece-elephant-elephant-fruit-model-mammoth": {
+    "name": "Elephant-Elephant Fruit, Model: Mammoth",
+    "aliases": [
+      "Zou Zou no Mi, Model: Mammoth"
+    ]
   },
   "one-piece-elizabello-ii": {
     "name": "Elizabello II",
@@ -1764,6 +2072,13 @@
     "name": "Finamore",
     "aliases": []
   },
+  "one-piece-fish-fish-fruit-model-azure-dragon": {
+    "name": "Fish-Fish Fruit, Model: Azure Dragon",
+    "aliases": [
+      "Uo Uo no Mi, Model: Seiryu",
+      "Azure Dragon Fruit"
+    ]
+  },
   "one-piece-fish-man-island": {
     "name": "Fish-Man Island",
     "aliases": []
@@ -1776,12 +2091,20 @@
     "name": "Flame-Flame Fruit",
     "aliases": [
       "Flame-Flame",
+      "Flare-Flare Fruit",
       "Mera Mera no Mi"
     ]
   },
   "one-piece-flapper": {
     "name": "Flapper",
     "aliases": []
+  },
+  "one-piece-float-float-fruit": {
+    "name": "Float-Float Fruit",
+    "aliases": [
+      "Float-Float",
+      "Fuwa Fuwa no Mi"
+    ]
   },
   "one-piece-flower-flower-fruit": {
     "name": "Flower-Flower Fruit",
@@ -1920,6 +2243,13 @@
     "name": "Gari",
     "aliases": []
   },
+  "one-piece-gas-gas-fruit": {
+    "name": "Gas-Gas Fruit",
+    "aliases": [
+      "Gas-Gas",
+      "Gasu Gasu no Mi"
+    ]
+  },
   "one-piece-gasparde": {
     "name": "Gasparde",
     "aliases": []
@@ -2028,6 +2358,21 @@
     "name": "Gladius",
     "aliases": []
   },
+  "one-piece-glare-glare-fruit": {
+    "name": "Glare-Glare Fruit",
+    "aliases": [
+      "Glare-Glare",
+      "Giro Giro no Mi"
+    ]
+  },
+  "one-piece-glint-glint-fruit": {
+    "name": "Glint-Glint Fruit",
+    "aliases": [
+      "Glint-Glint",
+      "Light-Light Fruit",
+      "Pika Pika no Mi"
+    ]
+  },
   "one-piece-gloriosa": {
     "name": "Gloriosa",
     "aliases": []
@@ -2115,11 +2460,23 @@
     "name": "Guillotine",
     "aliases": []
   },
+  "one-piece-gulp-gulp-fruit": {
+    "name": "Gulp-Gulp Fruit",
+    "aliases": [
+      "Gulp-Gulp",
+      "Glug-Glug Fruit",
+      "Gabu Gabu no Mi"
+    ]
+  },
   "one-piece-gum-gum-fruit": {
     "name": "Gum-Gum Fruit",
     "aliases": [
+      "Gum-Gum",
       "Gomu Gomu no Mi",
-      "Gum-Gum"
+      "Human-Human Fruit, Model: Nika",
+      "Hito Hito no Mi, Model: Nika",
+      "Nika Fruit",
+      "Nika"
     ]
   },
   "one-piece-gyaro": {
@@ -2230,9 +2587,23 @@
     "name": "Hawkins Basil",
     "aliases": []
   },
+  "one-piece-heal-heal-fruit": {
+    "name": "Heal-Heal Fruit",
+    "aliases": [
+      "Heal-Heal",
+      "Chiyu Chiyu no Mi"
+    ]
+  },
   "one-piece-heat": {
     "name": "Heat",
     "aliases": []
+  },
+  "one-piece-heat-heat-fruit": {
+    "name": "Heat-Heat Fruit",
+    "aliases": [
+      "Heat-Heat",
+      "Netsu Netsu no Mi"
+    ]
   },
   "one-piece-helmeppo": {
     "name": "Helmeppo",
@@ -2302,6 +2673,13 @@
     "name": "Hitetsu Tenguyama",
     "aliases": []
   },
+  "one-piece-hobby-hobby-fruit": {
+    "name": "Hobby-Hobby Fruit",
+    "aliases": [
+      "Hobby-Hobby",
+      "Hobi Hobi no Mi"
+    ]
+  },
   "one-piece-hocha": {
     "name": "Hocha",
     "aliases": []
@@ -2321,6 +2699,13 @@
   "one-piece-holdem": {
     "name": "Holdem",
     "aliases": []
+  },
+  "one-piece-hollow-hollow-fruit": {
+    "name": "Hollow-Hollow Fruit",
+    "aliases": [
+      "Hollow-Hollow",
+      "Horo Horo no Mi"
+    ]
   },
   "one-piece-holy": {
     "name": "Holy",
@@ -2345,6 +2730,20 @@
   "one-piece-honner": {
     "name": "Honner",
     "aliases": []
+  },
+  "one-piece-horm-horm-fruit": {
+    "name": "Horm-Horm Fruit",
+    "aliases": [
+      "Horm-Horm",
+      "Horu Horu no Mi"
+    ]
+  },
+  "one-piece-horse-horse-fruit": {
+    "name": "Horse-Horse Fruit",
+    "aliases": [
+      "Horse-Horse",
+      "Uma Uma no Mi"
+    ]
   },
   "one-piece-hotori": {
     "name": "Hotori",
@@ -2373,6 +2772,27 @@
   "one-piece-hublot": {
     "name": "Hublot",
     "aliases": []
+  },
+  "one-piece-human-human-fruit": {
+    "name": "Human-Human Fruit",
+    "aliases": [
+      "Human-Human",
+      "Hito Hito no Mi"
+    ]
+  },
+  "one-piece-human-human-fruit-model-buddha": {
+    "name": "Human-Human Fruit, Model: Buddha",
+    "aliases": [
+      "Hito Hito no Mi, Model: Daibutsu",
+      "Hito Hito no Mi, Model: Buddha",
+      "Buddha Fruit"
+    ]
+  },
+  "one-piece-human-human-fruit-model-onyudo": {
+    "name": "Human-Human Fruit, Model: Onyudo",
+    "aliases": [
+      "Hito Hito no Mi, Model: Onyudo"
+    ]
   },
   "one-piece-humphrey": {
     "name": "Humphrey",
@@ -2407,10 +2827,12 @@
     "aliases": []
   },
   "one-piece-ice-ice-fruit": {
-    "name": "Ice-Ice Fruit",
+    "name": "Chilly-Chilly Fruit",
     "aliases": [
-      "Hie Hie no Mi",
-      "Ice-Ice"
+      "Chilly-Chilly",
+      "Ice-Ice Fruit",
+      "Ice-Ice",
+      "Hie Hie no Mi"
     ]
   },
   "one-piece-iceburg": {
@@ -2481,6 +2903,14 @@
     "name": "Ishilly",
     "aliases": []
   },
+  "one-piece-isle-isle-fruit": {
+    "name": "Isle-Isle Fruit",
+    "aliases": [
+      "Isle-Isle",
+      "Island-Island Fruit",
+      "Shima Shima no Mi"
+    ]
+  },
   "one-piece-islewan": {
     "name": "Islewan",
     "aliases": []
@@ -2524,6 +2954,13 @@
   "one-piece-jack-in-the-box": {
     "name": "Jack-in-the-Box",
     "aliases": []
+  },
+  "one-piece-jacket-jacket-fruit": {
+    "name": "Jacket-Jacket Fruit",
+    "aliases": [
+      "Jacket-Jacket",
+      "Jake Jake no Mi"
+    ]
   },
   "one-piece-jaguar-d-saul": {
     "name": "Jaguar D. Saul",
@@ -2866,6 +3303,13 @@
     "name": "Killer",
     "aliases": []
   },
+  "one-piece-kilo-kilo-fruit": {
+    "name": "Kilo-Kilo Fruit",
+    "aliases": [
+      "Kilo-Kilo",
+      "Kiro Kiro no Mi"
+    ]
+  },
   "one-piece-kimel": {
     "name": "Kimel",
     "aliases": []
@@ -3162,6 +3606,13 @@
     "name": "Lepanto Tank",
     "aliases": []
   },
+  "one-piece-lick-lick-fruit": {
+    "name": "Lick-Lick Fruit",
+    "aliases": [
+      "Lick-Lick",
+      "Pero Pero no Mi"
+    ]
+  },
   "one-piece-lilith": {
     "name": "Lilith",
     "aliases": []
@@ -3210,6 +3661,12 @@
     "name": "Livia",
     "aliases": []
   },
+  "one-piece-lizard-lizard-fruit-model-axolotl": {
+    "name": "Lizard-Lizard Fruit, Model: Axolotl",
+    "aliases": [
+      "Sara Sara no Mi, Model: Axolotl"
+    ]
+  },
   "one-piece-loguetown": {
     "name": "Loguetown",
     "aliases": []
@@ -3237,6 +3694,13 @@
   "one-piece-lord-of-the-coast": {
     "name": "Lord of the Coast",
     "aliases": []
+  },
+  "one-piece-love-love-fruit": {
+    "name": "Love-Love Fruit",
+    "aliases": [
+      "Love-Love",
+      "Mero Mero no Mi"
+    ]
   },
   "one-piece-luca": {
     "name": "Luca",
@@ -3270,9 +3734,24 @@
     "name": "Madam",
     "aliases": []
   },
+  "one-piece-mag-mag-fruit": {
+    "name": "Mag-Mag Fruit",
+    "aliases": [
+      "Mag-Mag",
+      "Magma-Magma Fruit",
+      "Magu Magu no Mi"
+    ]
+  },
   "one-piece-magellan": {
     "name": "Magellan",
     "aliases": []
+  },
+  "one-piece-magnet-magnet-fruit": {
+    "name": "Magnet-Magnet Fruit",
+    "aliases": [
+      "Magnet-Magnet",
+      "Jiki Jiki no Mi"
+    ]
   },
   "one-piece-magra": {
     "name": "Magra",
@@ -3354,6 +3833,13 @@
     "name": "Marine Younger Brother",
     "aliases": []
   },
+  "one-piece-mark-mark-fruit": {
+    "name": "Mark-Mark Fruit",
+    "aliases": [
+      "Mark-Mark",
+      "Mato Mato no Mi"
+    ]
+  },
   "one-piece-mars-marcus": {
     "name": "Mars Marcus",
     "aliases": []
@@ -3427,6 +3913,13 @@
   "one-piece-mekao": {
     "name": "Mekao",
     "aliases": []
+  },
+  "one-piece-memo-memo-fruit": {
+    "name": "Memo-Memo Fruit",
+    "aliases": [
+      "Memo-Memo",
+      "Memo Memo no Mi"
+    ]
   },
   "one-piece-mendou": {
     "name": "Mendou",
@@ -3508,6 +4001,13 @@
     "name": "Minozebra",
     "aliases": []
   },
+  "one-piece-mirror-mirror-fruit": {
+    "name": "Mirror-Mirror Fruit",
+    "aliases": [
+      "Mirror-Mirror",
+      "Mira Mira no Mi"
+    ]
+  },
   "one-piece-mishoin-cashible": {
     "name": "Mishoin Cashible",
     "aliases": []
@@ -3576,6 +4076,13 @@
     "name": "Mochi",
     "aliases": []
   },
+  "one-piece-mochi-mochi-fruit": {
+    "name": "Mochi-Mochi Fruit",
+    "aliases": [
+      "Mochi-Mochi",
+      "Mochi Mochi no Mi"
+    ]
+  },
   "one-piece-moda": {
     "name": "Moda",
     "aliases": []
@@ -3591,6 +4098,13 @@
   "one-piece-mohmoo": {
     "name": "Mohmoo",
     "aliases": []
+  },
+  "one-piece-mole-mole-fruit": {
+    "name": "Mole-Mole Fruit",
+    "aliases": [
+      "Mole-Mole",
+      "Mogu Mogu no Mi"
+    ]
   },
   "one-piece-momonga": {
     "name": "Momonga",
@@ -3723,6 +4237,13 @@
   "one-piece-mummy-mee": {
     "name": "Mummy Mee",
     "aliases": []
+  },
+  "one-piece-munch-munch-fruit": {
+    "name": "Munch-Munch Fruit",
+    "aliases": [
+      "Munch-Munch",
+      "Baku Baku no Mi"
+    ]
   },
   "one-piece-musse": {
     "name": "Musse",
@@ -4017,6 +4538,19 @@
     "name": "Outlook III",
     "aliases": []
   },
+  "one-piece-ox-ox-fruit-model-bison": {
+    "name": "Ox-Ox Fruit, Model: Bison",
+    "aliases": [
+      "Ushi Ushi no Mi, Model: Bison",
+      "Ox-Ox Model Bison"
+    ]
+  },
+  "one-piece-ox-ox-fruit-model-giraffe": {
+    "name": "Ox-Ox Fruit, Model: Giraffe",
+    "aliases": [
+      "Ushi Ushi no Mi, Model: Giraffe"
+    ]
+  },
   "one-piece-p-psycho": {
     "name": "P Psycho",
     "aliases": []
@@ -4096,6 +4630,13 @@
   "one-piece-paulie": {
     "name": "Paulie",
     "aliases": []
+  },
+  "one-piece-paw-paw-fruit": {
+    "name": "Paw-Paw Fruit",
+    "aliases": [
+      "Paw-Paw",
+      "Nikyu Nikyu no Mi"
+    ]
   },
   "one-piece-peachbeard": {
     "name": "Peachbeard",
@@ -4185,6 +4726,13 @@
     "name": "Pizarro Avalo",
     "aliases": []
   },
+  "one-piece-pocket-pocket-fruit": {
+    "name": "Pocket-Pocket Fruit",
+    "aliases": [
+      "Pocket-Pocket",
+      "Poke Poke no Mi"
+    ]
+  },
   "one-piece-pogo": {
     "name": "Pogo",
     "aliases": []
@@ -4192,6 +4740,13 @@
   "one-piece-pomsky": {
     "name": "Pomsky",
     "aliases": []
+  },
+  "one-piece-pop-pop-fruit": {
+    "name": "Pop-Pop Fruit",
+    "aliases": [
+      "Pop-Pop",
+      "Pamu Pamu no Mi"
+    ]
   },
   "one-piece-poppoko": {
     "name": "Poppoko",
@@ -4240,6 +4795,14 @@
     "name": "Pound",
     "aliases": []
   },
+  "one-piece-press-press-fruit": {
+    "name": "Press-Press Fruit",
+    "aliases": [
+      "Press-Press",
+      "Stomp-Stomp Fruit",
+      "Zushi Zushi no Mi"
+    ]
+  },
   "one-piece-prince-grus": {
     "name": "Prince Grus",
     "aliases": []
@@ -4259,6 +4822,14 @@
   "one-piece-pukau": {
     "name": "Pukau",
     "aliases": []
+  },
+  "one-piece-pump-up-fruit": {
+    "name": "Pump-Up Fruit",
+    "aliases": [
+      "Pump-Pump Fruit",
+      "Pump-Up",
+      "Kobu Kobu no Mi"
+    ]
   },
   "one-piece-punch-bonk": {
     "name": "Punch Bonk",
@@ -4364,6 +4935,13 @@
     "name": "Reuder",
     "aliases": []
   },
+  "one-piece-revive-revive-fruit": {
+    "name": "Revive-Revive Fruit",
+    "aliases": [
+      "Revive-Revive",
+      "Yomi Yomi no Mi"
+    ]
+  },
   "one-piece-ricca": {
     "name": "Ricca",
     "aliases": []
@@ -4404,9 +4982,23 @@
     "name": "Rint",
     "aliases": []
   },
+  "one-piece-ripe-ripe-fruit": {
+    "name": "Ripe-Ripe Fruit",
+    "aliases": [
+      "Ripe-Ripe",
+      "Juku Juku no Mi"
+    ]
+  },
   "one-piece-ripper": {
     "name": "Ripper",
     "aliases": []
+  },
+  "one-piece-ripple-ripple-fruit": {
+    "name": "Ripple-Ripple Fruit",
+    "aliases": [
+      "Ripple-Ripple",
+      "Hira Hira no Mi"
+    ]
   },
   "one-piece-ririka": {
     "name": "Ririka",
@@ -4530,6 +5122,13 @@
     "name": "Rug Bear",
     "aliases": []
   },
+  "one-piece-rumble-rumble-fruit": {
+    "name": "Rumble-Rumble Fruit",
+    "aliases": [
+      "Rumble-Rumble",
+      "Goro Goro no Mi"
+    ]
+  },
   "one-piece-run": {
     "name": "Run",
     "aliases": []
@@ -4537,6 +5136,13 @@
   "one-piece-russian": {
     "name": "Russian",
     "aliases": []
+  },
+  "one-piece-rust-rust-fruit": {
+    "name": "Rust-Rust Fruit",
+    "aliases": [
+      "Rust-Rust",
+      "Sabi Sabi no Mi"
+    ]
   },
   "one-piece-ryudo": {
     "name": "Ryudo",
@@ -4681,6 +5287,13 @@
     "name": "Scratchmen Apoo",
     "aliases": []
   },
+  "one-piece-scroll-scroll-fruit": {
+    "name": "Scroll-Scroll Fruit",
+    "aliases": [
+      "Scroll-Scroll",
+      "Maki Maki no Mi"
+    ]
+  },
   "one-piece-sebastian": {
     "name": "Sebastian",
     "aliases": []
@@ -4708,6 +5321,13 @@
   "one-piece-shachi": {
     "name": "Shachi",
     "aliases": []
+  },
+  "one-piece-shadow-shadow-fruit": {
+    "name": "Shadow-Shadow Fruit",
+    "aliases": [
+      "Shadow-Shadow",
+      "Kage Kage no Mi"
+    ]
   },
   "one-piece-shaka": {
     "name": "Shaka",
@@ -4845,6 +5465,13 @@
     "name": "Sicilian",
     "aliases": []
   },
+  "one-piece-sick-sick-fruit": {
+    "name": "Sick-Sick Fruit",
+    "aliases": [
+      "Sick-Sick",
+      "Shiku Shiku no Mi"
+    ]
+  },
   "one-piece-silk": {
     "name": "Silk",
     "aliases": []
@@ -4871,6 +5498,21 @@
     "name": "Skypiea",
     "aliases": []
   },
+  "one-piece-slow-slow-fruit": {
+    "name": "Slow-Slow Fruit",
+    "aliases": [
+      "Slow-Slow",
+      "Noro Noro no Mi"
+    ]
+  },
+  "one-piece-smoke-smoke-fruit": {
+    "name": "Smoke-Smoke Fruit",
+    "aliases": [
+      "Smoke-Smoke",
+      "Plume-Plume Fruit",
+      "Moku Moku no Mi"
+    ]
+  },
   "one-piece-smoker": {
     "name": "Smoker",
     "aliases": []
@@ -4879,24 +5521,81 @@
     "name": "Smooge",
     "aliases": []
   },
+  "one-piece-smooth-smooth-fruit": {
+    "name": "Smooth-Smooth Fruit",
+    "aliases": [
+      "Smooth-Smooth",
+      "Slip-Slip Fruit",
+      "Slip-Slip",
+      "Sube Sube no Mi"
+    ]
+  },
   "one-piece-snake-building": {
     "name": "Snake Building",
     "aliases": []
   },
-  "one-piece-soap-soap-fruit": {
-    "name": "Soap-Soap Fruit",
+  "one-piece-snake-snake-fruit-model-anaconda": {
+    "name": "Snake-Snake Fruit, Model: Anaconda",
     "aliases": [
-      "Awa Awa no Mi",
-      "Soap-Soap"
+      "Hebi Hebi no Mi, Model: Anaconda"
+    ]
+  },
+  "one-piece-snake-snake-fruit-model-king-cobra": {
+    "name": "Snake-Snake Fruit, Model: King Cobra",
+    "aliases": [
+      "Hebi Hebi no Mi, Model: King Cobra"
+    ]
+  },
+  "one-piece-snake-snake-fruit-model-yamata-no-orochi": {
+    "name": "Snake-Snake Fruit, Model: Yamata no Orochi",
+    "aliases": [
+      "Hebi Hebi no Mi, Model: Yamata no Orochi"
+    ]
+  },
+  "one-piece-snip-snip-fruit": {
+    "name": "Snip-Snip Fruit",
+    "aliases": [
+      "Snip-Snip",
+      "Choki Choki no Mi"
+    ]
+  },
+  "one-piece-snow-snow-fruit": {
+    "name": "Snow-Snow Fruit",
+    "aliases": [
+      "Snow-Snow",
+      "Yuki Yuki no Mi"
+    ]
+  },
+  "one-piece-soap-soap-fruit": {
+    "name": "Bubble-Bubble Fruit",
+    "aliases": [
+      "Bubble-Bubble",
+      "Soap-Soap Fruit",
+      "Soap-Soap",
+      "Awa Awa no Mi"
     ]
   },
   "one-piece-solitaire": {
     "name": "Solitaire",
     "aliases": []
   },
+  "one-piece-soot-soot-fruit": {
+    "name": "Soot-Soot Fruit",
+    "aliases": [
+      "Soot-Soot",
+      "Susu Susu no Mi"
+    ]
+  },
   "one-piece-soran": {
     "name": "Soran",
     "aliases": []
+  },
+  "one-piece-soul-soul-fruit": {
+    "name": "Soul-Soul Fruit",
+    "aliases": [
+      "Soul-Soul",
+      "Soru Soru no Mi"
+    ]
   },
   "one-piece-spandam": {
     "name": "Spandam",
@@ -4926,17 +5625,50 @@
     "name": "Sphinx",
     "aliases": []
   },
+  "one-piece-spider-spider-fruit-model-rosamygale-grauvogeli": {
+    "name": "Spider-Spider Fruit, Model: Rosamygale Grauvogeli",
+    "aliases": [
+      "Kumo Kumo no Mi, Model: Rosamygale Grauvogeli"
+    ]
+  },
   "one-piece-spiel": {
     "name": "Spiel",
     "aliases": []
+  },
+  "one-piece-spike-spike-fruit": {
+    "name": "Spike-Spike Fruit",
+    "aliases": [
+      "Spike-Spike",
+      "Toge Toge no Mi"
+    ]
+  },
+  "one-piece-spin-spin-fruit": {
+    "name": "Spin-Spin Fruit",
+    "aliases": [
+      "Spin-Spin",
+      "Guru Guru no Mi"
+    ]
   },
   "one-piece-spoil": {
     "name": "Spoil",
     "aliases": []
   },
+  "one-piece-spring-spring-fruit": {
+    "name": "Spring-Spring Fruit",
+    "aliases": [
+      "Spring-Spring",
+      "Bane Bane no Mi"
+    ]
+  },
   "one-piece-squard": {
     "name": "Squard",
     "aliases": []
+  },
+  "one-piece-squirrel-squirrel-fruit-model-ratatoskr": {
+    "name": "Squirrel-Squirrel Fruit, Model: Ratatoskr",
+    "aliases": [
+      "Risu Risu no Mi, Model: Ratatoskr"
+    ]
   },
   "one-piece-stainless": {
     "name": "Stainless",
@@ -4962,13 +5694,41 @@
     "name": "Stevie",
     "aliases": []
   },
+  "one-piece-stick-stick-fruit": {
+    "name": "Stick-Stick Fruit",
+    "aliases": [
+      "Stick-Stick",
+      "Beta Beta no Mi"
+    ]
+  },
+  "one-piece-stitch-stitch-fruit": {
+    "name": "Stitch-Stitch Fruit",
+    "aliases": [
+      "Stitch-Stitch",
+      "Nui Nui no Mi"
+    ]
+  },
   "one-piece-stomp": {
     "name": "Stomp",
     "aliases": []
   },
+  "one-piece-stone-stone-fruit": {
+    "name": "Stone-Stone Fruit",
+    "aliases": [
+      "Stone-Stone",
+      "Ishi Ishi no Mi"
+    ]
+  },
   "one-piece-stool": {
     "name": "Stool",
     "aliases": []
+  },
+  "one-piece-straw-straw-fruit": {
+    "name": "Straw-Straw Fruit",
+    "aliases": [
+      "Straw-Straw",
+      "Wara Wara no Mi"
+    ]
   },
   "one-piece-strawberry": {
     "name": "Strawberry",
@@ -4977,6 +5737,20 @@
   "one-piece-streusen": {
     "name": "Streusen",
     "aliases": []
+  },
+  "one-piece-string-string-fruit": {
+    "name": "String-String Fruit",
+    "aliases": [
+      "String-String",
+      "Ito Ito no Mi"
+    ]
+  },
+  "one-piece-strong-strong-fruit": {
+    "name": "Strong-Strong Fruit",
+    "aliases": [
+      "Strong-Strong",
+      "Riki Riki no Mi"
+    ]
   },
   "one-piece-stussy": {
     "name": "Stussy",
@@ -5006,9 +5780,23 @@
     "name": "Suu",
     "aliases": []
   },
+  "one-piece-swamp-swamp-fruit": {
+    "name": "Swamp-Swamp Fruit",
+    "aliases": [
+      "Swamp-Swamp",
+      "Numa Numa no Mi"
+    ]
+  },
   "one-piece-sweet-pea": {
     "name": "Sweet Pea",
     "aliases": []
+  },
+  "one-piece-swim-swim-fruit": {
+    "name": "Swim-Swim Fruit",
+    "aliases": [
+      "Swim-Swim",
+      "Sui Sui no Mi"
+    ]
   },
   "one-piece-t-bone": {
     "name": "T-Bone",
@@ -5114,6 +5902,13 @@
     "name": "Thatch",
     "aliases": []
   },
+  "one-piece-thorn-thorn-fruit": {
+    "name": "Thorn-Thorn Fruit",
+    "aliases": [
+      "Thorn-Thorn",
+      "Iba Iba no Mi"
+    ]
+  },
   "one-piece-thriller-bark": {
     "name": "Thriller Bark",
     "aliases": []
@@ -5138,6 +5933,13 @@
     "name": "Tilestone",
     "aliases": []
   },
+  "one-piece-time-time-fruit": {
+    "name": "Time-Time Fruit",
+    "aliases": [
+      "Time-Time",
+      "Toki Toki no Mi"
+    ]
+  },
   "one-piece-tobio": {
     "name": "Tobio",
     "aliases": []
@@ -5157,6 +5959,20 @@
   "one-piece-tom": {
     "name": "Tom",
     "aliases": []
+  },
+  "one-piece-ton-ton-fruit": {
+    "name": "Ton-Ton Fruit",
+    "aliases": [
+      "Ton-Ton",
+      "Ton Ton no Mi"
+    ]
+  },
+  "one-piece-tone-tone-fruit": {
+    "name": "Tone-Tone Fruit",
+    "aliases": [
+      "Tone-Tone",
+      "Oto Oto no Mi"
+    ]
   },
   "one-piece-tonjit": {
     "name": "Tonjit",
@@ -5220,8 +6036,8 @@
   "one-piece-tremor-tremor-fruit": {
     "name": "Tremor-Tremor Fruit",
     "aliases": [
-      "Gura Gura no Mi",
-      "Tremor-Tremor"
+      "Tremor-Tremor",
+      "Gura Gura no Mi"
     ]
   },
   "one-piece-tristan": {
@@ -5243,6 +6059,19 @@
   "one-piece-turco": {
     "name": "Turco",
     "aliases": []
+  },
+  "one-piece-turtle-turtle-fruit": {
+    "name": "Turtle-Turtle Fruit",
+    "aliases": [
+      "Turtle-Turtle",
+      "Kame Kame no Mi"
+    ]
+  },
+  "one-piece-twin-twin-fruit": {
+    "name": "Twin-Twin Fruit",
+    "aliases": [
+      "Twin-Twin"
+    ]
   },
   "one-piece-ubau": {
     "name": "Ubau",
@@ -5307,6 +6136,13 @@
   "one-piece-vegapunk": {
     "name": "Vegapunk",
     "aliases": []
+  },
+  "one-piece-venom-venom-fruit": {
+    "name": "Venom-Venom Fruit",
+    "aliases": [
+      "Venom-Venom",
+      "Doku Doku no Mi"
+    ]
   },
   "one-piece-vergo": {
     "name": "Vergo",
@@ -5396,10 +6232,38 @@
     "name": "Warcury Topman",
     "aliases": []
   },
+  "one-piece-warp-warp-fruit": {
+    "name": "Warp-Warp Fruit",
+    "aliases": [
+      "Warp-Warp",
+      "Wapu Wapu no Mi"
+    ]
+  },
+  "one-piece-wash-wash-fruit": {
+    "name": "Wash-Wash Fruit",
+    "aliases": [
+      "Wash-Wash",
+      "Woshu Woshu no Mi"
+    ]
+  },
   "one-piece-water-7": {
     "name": "Water 7",
     "aliases": [
       "Water Seven"
+    ]
+  },
+  "one-piece-wax-wax-fruit": {
+    "name": "Wax-Wax Fruit",
+    "aliases": [
+      "Wax-Wax",
+      "Doru Doru no Mi"
+    ]
+  },
+  "one-piece-wheel-wheel-fruit": {
+    "name": "Wheel-Wheel Fruit",
+    "aliases": [
+      "Wheel-Wheel",
+      "Shari Shari no Mi"
     ]
   },
   "one-piece-whetton": {
@@ -5441,6 +6305,14 @@
     "name": "Wire",
     "aliases": []
   },
+  "one-piece-woods-woods-fruit": {
+    "name": "Woods-Woods Fruit",
+    "aliases": [
+      "Woods-Woods",
+      "Forest-Forest Fruit",
+      "Mori Mori no Mi"
+    ]
+  },
   "one-piece-woonan": {
     "name": "Woonan",
     "aliases": []
@@ -5448,6 +6320,13 @@
   "one-piece-woop-slap": {
     "name": "Woop Slap",
     "aliases": []
+  },
+  "one-piece-wring-wring-fruit": {
+    "name": "Wring-Wring Fruit",
+    "aliases": [
+      "Wring-Wring",
+      "Shibo Shibo no Mi"
+    ]
   },
   "one-piece-x-drake": {
     "name": "X Drake",
