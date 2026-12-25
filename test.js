@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict'),{questions,play,norm,match}=require('./public/rules'),bank=require('./bank.json'),vm=require('node:vm'),fs=require('node:fs')
-assert.equal(new Set(bank.prompts.map(q=>q.id)).size,450)
+assert.equal(new Set(bank.prompts.map(q=>q.id)).size,621)
 const castData=JSON.parse(fs.readFileSync('data/questions/casts.json','utf8'))
 const castById=new Map(castData.map(q=>[q.id,q]))
 for(const q of castData.filter(q=>q.sourceCastIds)) {

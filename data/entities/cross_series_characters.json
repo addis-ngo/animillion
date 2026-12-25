@@ -11,6 +11,10 @@
     "name": "Guts",
     "aliases": []
   },
+  "berserk-skull-knight": {
+    "name": "Skull Knight",
+    "aliases": []
+  },
   "black-cat-train-heartnet": {
     "name": "Train Heartnet",
     "aliases": []
@@ -22,6 +26,12 @@
   "black-lagoon-roberta": {
     "name": "Roberta",
     "aliases": []
+  },
+  "cardcaptor-sakura-sakura-kinomoto": {
+    "name": "Sakura Kinomoto",
+    "aliases": [
+      "Cardcaptor Sakura"
+    ]
   },
   "claymore-clare": {
     "name": "Clare",
@@ -42,6 +52,13 @@
   "cyberpunk-edgerunners-rebecca": {
     "name": "Rebecca (Cyberpunk: Edgerunners)",
     "aliases": []
+  },
+  "detective-conan-kaito-kid": {
+    "name": "Kaito Kid",
+    "aliases": [
+      "Kaito Kuroba",
+      "Phantom Thief Kid"
+    ]
   },
   "ghost-in-the-shell-batou": {
     "name": "Batou",
@@ -127,6 +144,12 @@
     "name": "Kenshin Himura",
     "aliases": []
   },
+  "skeleton-knight-arc": {
+    "name": "Arc",
+    "aliases": [
+      "Skeleton Knight"
+    ]
+  },
   "trigun-nicholas-d-wolfwood": {
     "name": "Nicholas D. Wolfwood",
     "aliases": []
@@ -134,5 +157,31 @@
   "trigun-vash-the-stampede": {
     "name": "Vash the Stampede",
     "aliases": []
+  },
+  "yugioh-joey-wheeler": {
+    "name": "Joey Wheeler",
+    "aliases": [
+      "Katsuya Jonouchi"
+    ]
+  },
+  "yugioh-seto-kaiba": {
+    "name": "Seto Kaiba",
+    "aliases": [
+      "Kaiba"
+    ]
+  },
+  "yugioh-yami-yugi": {
+    "name": "Yami Yugi",
+    "aliases": [
+      "Atem",
+      "Pharaoh Atem",
+      "Yugi"
+    ]
+  },
+  "yugioh-yugi-muto": {
+    "name": "Yugi Muto",
+    "aliases": [
+      "Yugi Mutou"
+    ]
   }
 }

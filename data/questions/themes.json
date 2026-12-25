@@ -79,7 +79,9 @@
         "zombie-land-saga-revenge",
         "love-live-school-idol-project",
         "the-idolmaster",
-        "idoly-pride"
+        "idoly-pride",
+        "ya-boy-kongming",
+        "fuuka"
       ],
       "mythic": [
         "carole-tuesday",
@@ -370,7 +372,18 @@
         "komi-can-t-communicate",
         "maison-ikkoku",
         "given",
-        "nana"
+        "nana",
+        "chitose-is-in-the-ramune-bottle",
+        "you-and-i-are-polar-opposites",
+        "the-ramparts-of-ice",
+        "my-love-story-with-yamada-kun-at-lv999",
+        "gimai-seikatsu",
+        "kubo-won-t-let-me-be-invisible",
+        "the-ice-guy-and-his-cool-female-colleague",
+        "tomo-chan-is-a-girl",
+        "insomniacs-after-school",
+        "the-girl-i-like-forgot-her-glasses",
+        "the-dreaming-boy-is-a-realist"
       ],
       "mythic": [
         "a-condition-called-love",
@@ -403,7 +416,14 @@
         "kanon",
         "a-whisker-away",
         "skip-and-loafer",
-        "kimi-ni-todoke"
+        "kimi-ni-todoke",
+        "suzuka",
+        "fuuka",
+        "a-town-where-you-live",
+        "the-cafe-terrace-and-its-goddesses",
+        "7th-time-loop",
+        "scum-s-wish",
+        "sing-yesterday-for-me"
       ],
       "legendary": [
         "lovely-complex"
@@ -523,7 +543,8 @@
         "dagashi-kashi",
         "isekai-izakaya-japanese-food-from-another-world",
         "yakitate-japan",
-        "yumeiro-patissiere"
+        "yumeiro-patissiere",
+        "diary-of-our-days-at-the-breakwater"
       ],
       "legendary": [
         "todays-menu-for-the-emiya-family"
@@ -580,7 +601,8 @@
         "star-detective-precure",
         "the-summer-hikaru-died",
         "hyouka",
-        "danganronpa-the-animation"
+        "danganronpa-the-animation",
+        "lord-el-melloi-ii-s-case-files"
       ],
       "legendary": [
         "un-go"
@@ -806,7 +828,9 @@
         "pripara",
         "the-idolmaster",
         "zombie-land-saga",
-        "macross"
+        "macross",
+        "ya-boy-kongming",
+        "jellyfish-can-t-swim-in-the-night"
       ],
       "mythic": [
         "d4dj-first-mix",
@@ -987,7 +1011,8 @@
         "am-i-actually-the-strongest",
         "demon-king-daimao",
         "the-misfit-of-demon-king-academy",
-        "high-school-dxd"
+        "high-school-dxd",
+        "apocalypse-hotel"
       ],
       "legendary": [
         "odd-taxi"
@@ -1025,6 +1050,1772 @@
       "legendary": [
         "animation-runner-kuromi"
       ]
+    }
+  },
+  {
+    "id": "p636",
+    "category": "themes",
+    "prompt": "Name an anime by Kyoto Animation.",
+    "answers": {
+      "common": [
+        "violet-evergarden",
+        "a-silent-voice",
+        "clannad"
+      ],
+      "uncommon": [
+        "k-on",
+        "haruhi-suzumiya",
+        "nichijou",
+        "miss-kobayashi-s-dragon-maid"
+      ],
+      "rare": [
+        "hyouka",
+        "love-chunibyo-other-delusions",
+        "beyond-the-boundary",
+        "free",
+        "sound-euphonium",
+        "lucky-star"
+      ],
+      "mythic": [
+        "tamako-market",
+        "amagi-brilliant-park",
+        "tsurune",
+        "liz-and-the-blue-bird",
+        "air"
+      ],
+      "legendary": [
+        "kanon"
+      ]
+    }
+  },
+  {
+    "id": "p637",
+    "category": "themes",
+    "prompt": "Name an anime by MAPPA.",
+    "answers": {
+      "common": [
+        "jujutsu-kaisen",
+        "attack-on-titan",
+        "chainsaw-man",
+        "vinland-saga"
+      ],
+      "uncommon": [
+        "banana-fish",
+        "dorohedoro",
+        "yuri-on-ice",
+        "hell-s-paradise",
+        "dororo"
+      ],
+      "rare": [
+        "kakegurui",
+        "the-god-of-high-school",
+        "zombie-land-saga",
+        "terror-in-resonance",
+        "kids-on-the-slope",
+        "days",
+        "hajime-no-ippo",
+        "campfire-cooking-in-another-world-with-my-absurd-skill"
+      ],
+      "mythic": [
+        "oblivion-battery",
+        "bucchigiri",
+        "lazarus",
+        "ranma-1-2",
+        "takopi-s-original-sin",
+        "jujutsu-kaisen-0"
+      ],
+      "legendary": [
+        "attack-on-titan-the-final-season"
+      ]
+    }
+  },
+  {
+    "id": "p638",
+    "category": "themes",
+    "prompt": "Name an anime by Ufotable.",
+    "answers": {
+      "common": [
+        "demon-slayer-kimetsu-no-yaiba",
+        "fate-zero"
+      ],
+      "uncommon": [
+        "fate-stay-night-unlimited-blade-works",
+        "fate-stay-night-heaven-s-feel"
+      ],
+      "rare": [
+        "the-garden-of-sinners",
+        "demon-slayer-mugen-train",
+        "demon-slayer-swordsmith-village-arc",
+        "demon-slayer-entertainment-district"
+      ],
+      "mythic": [
+        "tales-of-zestiria-the-x",
+        "god-eater"
+      ],
+      "legendary": [
+        "todays-menu-for-the-emiya-family"
+      ]
+    }
+  },
+  {
+    "id": "p639",
+    "category": "themes",
+    "prompt": "Name an anime by Wit Studio.",
+    "answers": {
+      "common": [
+        "attack-on-titan",
+        "spy-x-family",
+        "vinland-saga"
+      ],
+      "uncommon": [
+        "the-ancient-magus-bride",
+        "seraph-of-the-end",
+        "kabaneri-of-the-iron-fortress"
+      ],
+      "rare": [
+        "ranking-of-kings",
+        "vivy-fluorite-eye-s-song",
+        "great-pretender",
+        "bubble"
+      ],
+      "mythic": [
+        "after-the-rain",
+        "my-deer-friend-nokotan",
+        "suicide-squad-isekai",
+        "moonrise"
+      ],
+      "legendary": [
+        "spy-x-family-code-white"
+      ]
+    }
+  },
+  {
+    "id": "p640",
+    "category": "themes",
+    "prompt": "Name an anime by Bones.",
+    "answers": {
+      "common": [
+        "fullmetal-alchemist-brotherhood",
+        "my-hero-academia",
+        "mob-psycho-100",
+        "soul-eater",
+        "ouran-high-school-host-club"
+      ],
+      "uncommon": [
+        "bungo-stray-dogs",
+        "noragami",
+        "fullmetal-alchemist",
+        "space-dandy",
+        "eureka-seven"
+      ],
+      "rare": [
+        "darker-than-black",
+        "wolf-s-rain",
+        "rahxephon",
+        "blood-blockade-battlefront",
+        "snow-white-with-the-red-hair",
+        "carole-tuesday",
+        "sk8-the-infinity",
+        "the-case-study-of-vanitas",
+        "josee-the-tiger-and-the-fish"
+      ],
+      "mythic": [
+        "sword-of-the-stranger",
+        "gosick",
+        "no-6",
+        "blast-of-tempest",
+        "tokyo-magnitude-8-0",
+        "un-go",
+        "metallic-rouge"
+      ],
+      "legendary": [
+        "gachiakuta"
+      ]
+    }
+  },
+  {
+    "id": "p641",
+    "category": "themes",
+    "prompt": "Name an anime by Madhouse.",
+    "answers": {
+      "common": [
+        "death-note",
+        "hunter-x-hunter",
+        "one-punch-man",
+        "frieren-beyond-journey-s-end",
+        "monster",
+        "parasyte-the-maxim",
+        "no-game-no-life"
+      ],
+      "uncommon": [
+        "overlord",
+        "hajime-no-ippo",
+        "black-lagoon",
+        "cardcaptor-sakura",
+        "hellsing-ultimate",
+        "trigun",
+        "nana",
+        "beck-mongolian-chop-squad"
+      ],
+      "rare": [
+        "chihayafuru",
+        "death-parade",
+        "a-place-further-than-the-universe",
+        "the-girl-who-leapt-through-time",
+        "summer-wars",
+        "wolf-children",
+        "perfect-blue",
+        "paprika",
+        "millennium-actress",
+        "tokyo-godfathers",
+        "redline",
+        "ninja-scroll",
+        "kaiji",
+        "rainbow-nisha-rokubou-no-shichinin",
+        "claymore"
+      ],
+      "mythic": [
+        "ergo-proxy",
+        "texhnolyze",
+        "paranoia-agent",
+        "tatami-galaxy",
+        "acca-13-territory-inspection-dept",
+        "sonny-boy",
+        "orb-on-the-movements-of-the-earth",
+        "high-school-of-the-dead",
+        "btooom",
+        "the-irregular-at-magic-high-school",
+        "boogiepop-phantom"
+      ],
+      "legendary": [
+        "trigun-stampede"
+      ]
+    }
+  },
+  {
+    "id": "p642",
+    "category": "themes",
+    "prompt": "Name an anime by Toei Animation.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "dragon-ball-z",
+        "dragon-ball",
+        "dragon-ball-super",
+        "sailor-moon"
+      ],
+      "uncommon": [
+        "digimon-adventure",
+        "yu-gi-oh",
+        "slam-dunk",
+        "fist-of-the-north-star",
+        "saint-seiya"
+      ],
+      "rare": [
+        "world-trigger",
+        "dr-slump",
+        "dragon-quest-the-adventure-of-dai",
+        "toriko",
+        "pretty-cure",
+        "ojamajo-doremi",
+        "gegege-no-kitaro",
+        "galaxy-express-999",
+        "mazinger-z",
+        "captain-harlock"
+      ],
+      "mythic": [
+        "girls-band-cry",
+        "lovely-complex",
+        "mononoke",
+        "kyousougiga",
+        "the-first-slam-dunk",
+        "one-piece-film-red",
+        "dragon-ball-super-broly"
+      ],
+      "legendary": [
+        "dragon-ball-daima"
+      ]
+    }
+  },
+  {
+    "id": "p643",
+    "category": "themes",
+    "prompt": "Name an anime by Sunrise.",
+    "answers": {
+      "common": [
+        "code-geass-lelouch-of-the-rebellion",
+        "cowboy-bebop",
+        "gintama",
+        "mobile-suit-gundam",
+        "inuyasha"
+      ],
+      "uncommon": [
+        "mobile-suit-gundam-wing",
+        "mobile-suit-gundam-seed",
+        "mobile-suit-gundam-00",
+        "mobile-suit-gundam-iron-blooded-orphans",
+        "mobile-suit-gundam-the-witch-from-mercury",
+        "mobile-suit-gundam-unicorn"
+      ],
+      "rare": [
+        "city-hunter",
+        "outlaw-star",
+        "the-vision-of-escaflowne",
+        "daily-lives-of-high-school-boys",
+        "love-live-school-idol-project",
+        "cross-ange",
+        "tiger-bunny",
+        "valvrave-the-liberator",
+        "horizon-in-the-middle-of-nowhere"
+      ],
+      "mythic": [
+        "accel-world",
+        "yakitate-japan",
+        "kekkaishi",
+        "planetes",
+        "armored-trooper-votoms",
+        "birdie-wing-golf-girls-story",
+        "yashahime",
+        "mobile-suit-gundam-char-s-counterattack"
+      ],
+      "legendary": [
+        "mobile-suit-gundam-gquuuuuux"
+      ]
+    }
+  },
+  {
+    "id": "p644",
+    "category": "themes",
+    "prompt": "Name an anime by Studio Pierrot.",
+    "answers": {
+      "common": [
+        "naruto",
+        "naruto-shippuden",
+        "bleach",
+        "tokyo-ghoul"
+      ],
+      "uncommon": [
+        "black-clover",
+        "yu-yu-hakusho",
+        "great-teacher-onizuka",
+        "boruto-naruto-next-generations",
+        "akudama-drive"
+      ],
+      "rare": [
+        "yona-of-the-dawn",
+        "beelzebub",
+        "hikaru-no-go",
+        "mr-osomatsu",
+        "flame-of-recca",
+        "saiyuki",
+        "urusei-yatsura",
+        "kimagure-orange-road"
+      ],
+      "mythic": [
+        "ghost-stories",
+        "kingdom",
+        "bleach-thousand-year-blood-war",
+        "the-twelve-kingdoms",
+        "twin-star-exorcists",
+        "tokyo-mew-mew"
+      ],
+      "legendary": [
+        "fushigi-yuugi"
+      ]
+    }
+  },
+  {
+    "id": "p645",
+    "category": "themes",
+    "prompt": "Name an anime by A-1 Pictures.",
+    "answers": {
+      "common": [
+        "sword-art-online",
+        "solo-leveling",
+        "your-lie-in-april",
+        "kaguya-sama-love-is-war",
+        "erased",
+        "seven-deadly-sins"
+      ],
+      "uncommon": [
+        "fairy-tail",
+        "blue-exorcist",
+        "anohana-the-flower-we-saw-that-day",
+        "black-butler",
+        "86-eighty-six",
+        "mashle-magic-and-muscles"
+      ],
+      "rare": [
+        "lycoris-recoil",
+        "magi-the-labyrinth-of-magic",
+        "darling-in-the-franxx",
+        "makeine-too-many-losing-heroines",
+        "wotakoi-love-is-hard-for-otaku",
+        "blend-s",
+        "eromanga-sensei",
+        "saekano-how-to-raise-a-boring-girlfriend",
+        "aldnoah-zero",
+        "the-promised-neverland",
+        "grimgar-of-fantasy-and-ash"
+      ],
+      "mythic": [
+        "silver-spoon",
+        "wagnaria",
+        "space-brothers",
+        "nier-automata-ver1-1a",
+        "chivalry-of-a-failed-knight",
+        "re-creators",
+        "from-the-new-world",
+        "gate",
+        "demi-chan-wa-kataritai"
+      ],
+      "legendary": [
+        "sword-art-online-alicization"
+      ]
+    }
+  },
+  {
+    "id": "p646",
+    "category": "themes",
+    "prompt": "Name an anime by CloverWorks.",
+    "answers": {
+      "common": [
+        "bocchi-the-rock",
+        "my-dress-up-darling",
+        "spy-x-family"
+      ],
+      "uncommon": [
+        "rascal-does-not-dream-of-bunny-girl-senpai",
+        "the-promised-neverland",
+        "horimiya",
+        "wind-breaker"
+      ],
+      "rare": [
+        "wonder-egg-priority",
+        "the-elusive-samurai",
+        "akebi-s-sailor-uniform",
+        "shadows-house",
+        "tokyo-24th-ward",
+        "fairy-tail"
+      ],
+      "mythic": [
+        "fate-grand-order-absolute-demonic-front-babylonia",
+        "darling-in-the-franxx",
+        "slow-loop",
+        "persona-5-the-animation"
+      ],
+      "legendary": [
+        "the-fragrant-flower-blooms-with-dignity"
+      ]
+    }
+  },
+  {
+    "id": "p647",
+    "category": "themes",
+    "prompt": "Name an anime by Trigger.",
+    "answers": {
+      "common": [
+        "kill-la-kill",
+        "cyberpunk-edgerunners",
+        "little-witch-academia"
+      ],
+      "uncommon": [
+        "darling-in-the-franxx",
+        "delicious-in-dungeon",
+        "promare"
+      ],
+      "rare": [
+        "ssss-gridman",
+        "ssss-dynazenon",
+        "bna-brand-new-animal",
+        "kiznaiver"
+      ],
+      "mythic": [
+        "space-patrol-luluco",
+        "inferno-cop",
+        "ninja-slayer-from-animation",
+        "when-supernatural-battles-became-commonplace"
+      ],
+      "legendary": [
+        "panty-stocking-with-garterbelt"
+      ]
+    }
+  },
+  {
+    "id": "p648",
+    "category": "themes",
+    "prompt": "Name an anime by Shaft.",
+    "answers": {
+      "common": [
+        "monogatari-series",
+        "puella-magi-madoka-magica",
+        "nisekoi"
+      ],
+      "uncommon": [
+        "march-comes-in-like-a-lion",
+        "monogatari-series-second-season",
+        "kizumonogatari"
+      ],
+      "rare": [
+        "nisemonogatari",
+        "owarimonogatari",
+        "sayonara-zetsubou-sensei",
+        "arakawa-under-the-bridge",
+        "hidamari-sketch",
+        "ef-a-tale-of-memories",
+        "tsukimonogatari"
+      ],
+      "mythic": [
+        "mekakucity-actors",
+        "fireworks",
+        "pretty-boy-detective-club",
+        "monogatari-series-off-and-monster-season"
+      ],
+      "legendary": [
+        "magia-record"
+      ]
+    }
+  },
+  {
+    "id": "p649",
+    "category": "themes",
+    "prompt": "Name an anime by J.C.Staff.",
+    "answers": {
+      "common": [
+        "one-punch-man",
+        "toradora",
+        "food-wars-shokugeki-no-soma",
+        "saiki-k",
+        "a-certain-scientific-railgun"
+      ],
+      "uncommon": [
+        "a-certain-magical-index",
+        "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon",
+        "bakuman",
+        "golden-time",
+        "the-pet-girl-of-sakurasou"
+      ],
+      "rare": [
+        "maid-sama",
+        "nodame-cantabile",
+        "shakugan-no-shana",
+        "the-familiar-of-zero",
+        "prison-school",
+        "hi-score-girl",
+        "date-a-live",
+        "edens-zero",
+        "ghost-hunt"
+      ],
+      "mythic": [
+        "little-busters",
+        "honey-and-clover",
+        "slayers",
+        "revolutionary-girl-utena",
+        "azumanga-daioh",
+        "flying-witch",
+        "tsukimichi-moonlit-fantasy"
+      ],
+      "legendary": [
+        "wistoria-wand-and-sword"
+      ]
+    }
+  },
+  {
+    "id": "p650",
+    "category": "themes",
+    "prompt": "Name an anime by Production I.G.",
+    "answers": {
+      "common": [
+        "haikyu",
+        "psycho-pass",
+        "kuroko-s-basketball",
+        "ghost-in-the-shell"
+      ],
+      "uncommon": [
+        "ghost-in-the-shell-stand-alone-complex",
+        "guilty-crown",
+        "flcl",
+        "kimi-ni-todoke",
+        "kaiju-no-8"
+      ],
+      "rare": [
+        "heavenly-delusion",
+        "ace-of-diamond",
+        "run-with-the-wind",
+        "eden-of-the-east",
+        "b-the-beginning",
+        "moriarty-the-patriot",
+        "noblesse",
+        "aoashi"
+      ],
+      "mythic": [
+        "blood",
+        "blood-c",
+        "jin-roh-the-wolf-brigade",
+        "the-end-of-evangelion",
+        "sengoku-basara",
+        "gargantia-on-the-verdurous-planet"
+      ],
+      "legendary": [
+        "bunny-drop"
+      ]
+    }
+  },
+  {
+    "id": "p651",
+    "category": "themes",
+    "prompt": "Name an anime by White Fox.",
+    "answers": {
+      "common": [
+        "re-zero-starting-life-in-another-world",
+        "steins-gate"
+      ],
+      "uncommon": [
+        "akame-ga-kill",
+        "goblin-slayer"
+      ],
+      "rare": [
+        "the-devil-is-a-part-timer",
+        "katanagatari",
+        "jormungand",
+        "cautious-hero"
+      ],
+      "mythic": [
+        "girls-last-tour",
+        "is-the-order-a-rabbit",
+        "sengoku-youko"
+      ],
+      "legendary": [
+        "steins-gate-0"
+      ]
+    }
+  },
+  {
+    "id": "p652",
+    "category": "themes",
+    "prompt": "Name an anime by David Production.",
+    "answers": {
+      "common": [
+        "jojo-s-bizarre-adventure",
+        "fire-force"
+      ],
+      "uncommon": [
+        "cells-at-work",
+        "undead-unluck"
+      ],
+      "rare": [
+        "urusei-yatsura",
+        "inu-x-boku-ss",
+        "ben-to",
+        "thus-spoke-kishibe-rohan"
+      ],
+      "mythic": [
+        "sagrada-reset",
+        "captain-tsubasa"
+      ],
+      "legendary": [
+        "spriggan"
+      ]
+    }
+  },
+  {
+    "id": "p653",
+    "category": "themes",
+    "prompt": "Name an anime by Lerche.",
+    "answers": {
+      "common": [
+        "assassination-classroom",
+        "classroom-of-the-elite"
+      ],
+      "uncommon": [
+        "danganronpa-the-animation",
+        "given",
+        "hanako-kun"
+      ],
+      "rare": [
+        "gakkou-gurashi",
+        "asobi-asobase",
+        "scum-s-wish",
+        "kino-s-journey"
+      ],
+      "mythic": [
+        "radiant",
+        "astra-lost-in-space",
+        "monster-musume",
+        "carnival-phantasm"
+      ],
+      "legendary": [
+        "hakumei-and-mikochi"
+      ]
+    }
+  },
+  {
+    "id": "p654",
+    "category": "themes",
+    "prompt": "Name an anime by Doga Kobo.",
+    "answers": {
+      "common": [
+        "oshi-no-ko",
+        "plastic-memories",
+        "monthly-girls-nozaki-kun"
+      ],
+      "uncommon": [
+        "himouto-umaru-chan",
+        "alya-sometimes-hides-her-feelings-in-russian",
+        "new-game"
+      ],
+      "rare": [
+        "gabriel-dropout",
+        "how-heavy-are-the-dumbbells-you-lift",
+        "shikimori-s-not-just-a-cutie",
+        "the-helpful-fox-senko-san",
+        "my-senpai-is-annoying",
+        "yuruyuri"
+      ],
+      "mythic": [
+        "sing-yesterday-for-me",
+        "tada-never-falls-in-love",
+        "engaged-to-the-unidentified",
+        "jellyfish-can-t-swim-in-the-night"
+      ],
+      "legendary": [
+        "saint-cecilia-and-pastor-lawrence"
+      ]
+    },
+    "aliasOverrides": {
+      "yuruyuri": []
+    }
+  },
+  {
+    "id": "p655",
+    "category": "themes",
+    "prompt": "Name an anime by Science SARU.",
+    "answers": {
+      "common": [
+        "dan-da-dan",
+        "devilman-crybaby"
+      ],
+      "uncommon": [
+        "keep-your-hands-off-eizouken",
+        "scott-pilgrim-takes-off"
+      ],
+      "rare": [
+        "the-tatami-time-machine-blues",
+        "the-heike-story",
+        "ride-your-wave",
+        "lu-over-the-wall"
+      ],
+      "mythic": [
+        "inu-oh",
+        "the-night-is-short-walk-on-girl",
+        "japan-sinks-2020"
+      ],
+      "legendary": [
+        "yurei-deco"
+      ]
+    },
+    "aliasOverrides": {
+      "inu-oh": []
+    }
+  },
+  {
+    "id": "p656",
+    "category": "themes",
+    "prompt": "Name an anime by OLM.",
+    "answers": {
+      "common": [
+        "pokemon",
+        "komi-can-t-communicate"
+      ],
+      "uncommon": [
+        "the-apothecary-diaries",
+        "berserk"
+      ],
+      "rare": [
+        "odd-taxi",
+        "inazuma-eleven",
+        "yo-kai-watch",
+        "summertime-render",
+        "dark-gathering"
+      ],
+      "mythic": [
+        "dungeon-people",
+        "beheneko",
+        "zom-100-bucket-list-of-the-dead"
+      ],
+      "legendary": [
+        "beyblade-burst"
+      ]
+    },
+    "aliasOverrides": {
+      "yo-kai-watch": []
+    }
+  },
+  {
+    "id": "p657",
+    "category": "themes",
+    "prompt": "Name an anime by TMS Entertainment.",
+    "answers": {
+      "common": [
+        "dr-stone",
+        "detective-conan",
+        "lupin-iii"
+      ],
+      "uncommon": [
+        "fruits-basket",
+        "akira",
+        "relife",
+        "baki"
+      ],
+      "rare": [
+        "kamisama-kiss",
+        "d-gray-man",
+        "yowamushi-pedal",
+        "megalo-box",
+        "sakamoto-days",
+        "ashita-no-joe"
+      ],
+      "mythic": [
+        "rent-a-girlfriend",
+        "kenichi-the-mightiest-disciple",
+        "zetman",
+        "orange",
+        "itazura-na-kiss"
+      ],
+      "legendary": [
+        "brave-10"
+      ]
+    }
+  },
+  {
+    "id": "p672",
+    "category": "themes",
+    "prompt": "Name an anime adapted from a light novel.",
+    "answers": {
+      "common": [
+        "sword-art-online",
+        "re-zero-starting-life-in-another-world",
+        "konosuba",
+        "overlord",
+        "mushoku-tensei-jobless-reincarnation",
+        "that-time-i-got-reincarnated-as-a-slime",
+        "the-rising-of-the-shield-hero",
+        "no-game-no-life"
+      ],
+      "uncommon": [
+        "violet-evergarden",
+        "monogatari-series",
+        "toradora",
+        "my-teen-romantic-comedy-snafu",
+        "classroom-of-the-elite",
+        "rascal-does-not-dream-of-bunny-girl-senpai",
+        "haruhi-suzumiya",
+        "spice-and-wolf",
+        "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon",
+        "my-happy-marriage",
+        "the-angel-next-door-spoils-me-rotten",
+        "so-im-a-spider-so-what",
+        "ascendance-of-a-bookworm",
+        "tsukimichi-moonlit-fantasy",
+        "arifureta-from-commonplace-to-world-s-strongest"
+      ],
+      "rare": [
+        "the-eminence-in-shadow",
+        "the-apothecary-diaries",
+        "86-eighty-six",
+        "log-horizon",
+        "goblin-slayer",
+        "the-devil-is-a-part-timer",
+        "a-certain-magical-index",
+        "the-irregular-at-magic-high-school",
+        "alya-sometimes-hides-her-feelings-in-russian",
+        "date-a-live",
+        "high-school-dxd",
+        "fate-zero",
+        "the-familiar-of-zero",
+        "shakugan-no-shana",
+        "durarara",
+        "chitose-is-in-the-ramune-bottle",
+        "7th-time-loop",
+        "villainess-level-99",
+        "the-most-heretical-last-boss-queen",
+        "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady",
+        "trapped-in-a-dating-sim",
+        "campfire-cooking-in-another-world-with-my-absurd-skill",
+        "reborn-as-a-vending-machine-i-now-wander-the-dungeon",
+        "the-wrong-way-to-use-healing-magic",
+        "chillin-in-another-world-with-level-2-super-cheat-powers",
+        "the-faraway-paladin",
+        "how-not-to-summon-a-demon-lord",
+        "the-misfit-of-demon-king-academy",
+        "chivalry-of-a-failed-knight",
+        "gimai-seikatsu",
+        "the-dreaming-boy-is-a-realist",
+        "shoshimin-how-to-become-ordinary",
+        "monogatari-series-second-season",
+        "kizumonogatari",
+        "owarimonogatari",
+        "nisemonogatari",
+        "monogatari-series-off-and-monster-season"
+      ],
+      "mythic": [
+        "baccano",
+        "golden-time",
+        "the-pet-girl-of-sakurasou",
+        "hyouka",
+        "love-chunibyo-other-delusions",
+        "beyond-the-boundary",
+        "makeine-too-many-losing-heroines",
+        "slayers",
+        "katanagatari",
+        "grimgar-of-fantasy-and-ash",
+        "cautious-hero",
+        "saga-of-tanya-the-evil",
+        "lord-el-melloi-ii-s-case-files",
+        "pretty-boy-detective-club",
+        "the-detective-is-already-dead",
+        "outbreak-company",
+        "problem-children-are-coming-from-another-world",
+        "gate",
+        "wise-man-s-grandchild",
+        "demon-lord-retry",
+        "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world",
+        "i-ve-been-killing-slimes-for-300-years",
+        "restaurant-to-another-world",
+        "isekai-izakaya-japanese-food-from-another-world",
+        "the-water-magician",
+        "gosick",
+        "boogiepop-phantom",
+        "strike-the-blood",
+        "amagi-brilliant-park",
+        "full-metal-panic"
+      ],
+      "legendary": [
+        "kino-s-journey"
+      ]
+    }
+  },
+  {
+    "id": "p673",
+    "category": "themes",
+    "prompt": "Name an anime that is an original series with no prior source.",
+    "answers": {
+      "common": [
+        "code-geass-lelouch-of-the-rebellion",
+        "cowboy-bebop",
+        "neon-genesis-evangelion",
+        "gurren-lagann",
+        "kill-la-kill",
+        "puella-magi-madoka-magica",
+        "psycho-pass",
+        "death-parade",
+        "samurai-champloo"
+      ],
+      "uncommon": [
+        "angel-beats",
+        "anohana-the-flower-we-saw-that-day",
+        "charlotte",
+        "darling-in-the-franxx",
+        "lycoris-recoil",
+        "vivy-fluorite-eye-s-song",
+        "odd-taxi",
+        "terror-in-resonance",
+        "guilty-crown",
+        "flcl"
+      ],
+      "rare": [
+        "mobile-suit-gundam",
+        "eureka-seven",
+        "darker-than-black",
+        "ergo-proxy",
+        "paranoia-agent",
+        "space-dandy",
+        "carole-tuesday",
+        "great-pretender",
+        "wonder-egg-priority",
+        "plastic-memories",
+        "a-place-further-than-the-universe",
+        "yuri-on-ice",
+        "free",
+        "zombie-land-saga",
+        "akudama-drive",
+        "sonny-boy",
+        "sk8-the-infinity",
+        "keep-your-hands-off-eizouken",
+        "appare-ranman",
+        "akiba-maid-war",
+        "deca-dence",
+        "id-invaded",
+        "tamako-market"
+      ],
+      "mythic": [
+        "kabaneri-of-the-iron-fortress",
+        "promare",
+        "your-name",
+        "spirited-away",
+        "princess-mononoke",
+        "my-neighbor-totoro",
+        "the-boy-and-the-heron",
+        "weathering-with-you",
+        "suzume",
+        "jellyfish-can-t-swim-in-the-night",
+        "girls-band-cry",
+        "lazarus",
+        "serial-experiments-lain",
+        "texhnolyze",
+        "apocalypse-hotel",
+        "the-millionaire-detective-balance-unlimited",
+        "ninja-kamui",
+        "metallic-rouge",
+        "bucchigiri",
+        "flip-flappers",
+        "tokyo-magnitude-8-0",
+        "tada-never-falls-in-love",
+        "a-lull-in-the-sea"
+      ],
+      "legendary": [
+        "wolf-s-rain"
+      ]
+    }
+  },
+  {
+    "id": "p674",
+    "category": "themes",
+    "prompt": "Name an anime adapted from a visual novel.",
+    "answers": {
+      "common": [
+        "steins-gate",
+        "clannad",
+        "fate-stay-night-unlimited-blade-works",
+        "fate-stay-night-heaven-s-feel"
+      ],
+      "uncommon": [
+        "higurashi-when-they-cry",
+        "air",
+        "kanon",
+        "little-busters",
+        "rewrite"
+      ],
+      "rare": [
+        "school-days",
+        "white-album-2",
+        "the-fruit-of-grisaia",
+        "tsukihime",
+        "chaos-head",
+        "chaos-child",
+        "robotics-notes",
+        "ef-a-tale-of-memories"
+      ],
+      "mythic": [
+        "danganronpa-the-animation",
+        "umineko-when-they-cry",
+        "rumbling-hearts",
+        "phantom-requiem-for-the-phantom",
+        "heaven-s-lost-property",
+        "hakuoki"
+      ],
+      "legendary": [
+        "amnesia"
+      ]
+    }
+  },
+  {
+    "id": "p675",
+    "category": "themes",
+    "prompt": "Name an anime adapted from a card game or toy line.",
+    "answers": {
+      "common": [
+        "yu-gi-oh",
+        "yu-gi-oh-gx"
+      ],
+      "uncommon": [
+        "yu-gi-oh-5d-s",
+        "cardfight-vanguard"
+      ],
+      "rare": [
+        "beyblade",
+        "beyblade-burst",
+        "bakugan-battle-brawlers",
+        "digimon-adventure",
+        "pokemon"
+      ],
+      "mythic": [
+        "duel-masters",
+        "medabots",
+        "shadowverse"
+      ],
+      "legendary": [
+        "gundam-build-fighters"
+      ]
+    }
+  },
+  {
+    "id": "p676",
+    "category": "themes",
+    "prompt": "Name an anime adapted from a manga written by a woman.",
+    "answers": {
+      "common": [
+        "fullmetal-alchemist",
+        "fullmetal-alchemist-brotherhood",
+        "demon-slayer-kimetsu-no-yaiba",
+        "inuyasha",
+        "sailor-moon",
+        "fruits-basket",
+        "blue-exorcist",
+        "black-butler",
+        "noragami"
+      ],
+      "uncommon": [
+        "d-gray-man",
+        "magi-the-labyrinth-of-magic",
+        "ouran-high-school-host-club",
+        "cardcaptor-sakura",
+        "kamisama-kiss",
+        "yona-of-the-dawn",
+        "maid-sama",
+        "horimiya",
+        "a-silent-voice",
+        "banana-fish",
+        "given",
+        "to-your-eternity",
+        "mushishi"
+      ],
+      "rare": [
+        "beastars",
+        "witch-hat-atelier",
+        "delicious-in-dungeon",
+        "nana",
+        "kimi-ni-todoke",
+        "ranma-1-2",
+        "urusei-yatsura",
+        "the-ancient-magus-bride",
+        "pandora-hearts",
+        "the-case-study-of-vanitas",
+        "skip-and-loafer",
+        "my-love-story",
+        "chihayafuru",
+        "march-comes-in-like-a-lion",
+        "honey-and-clover",
+        "silver-spoon",
+        "gachiakuta",
+        "the-fragrant-flower-blooms-with-dignity",
+        "blue-period",
+        "katekyo-hitman-reborn",
+        "magic-knight-rayearth",
+        "xxxholic",
+        "tsubasa-reservoir-chronicle",
+        "chobits",
+        "maison-ikkoku",
+        "my-little-monster",
+        "barakamon",
+        "paradise-kiss"
+      ],
+      "mythic": [
+        "wotakoi-love-is-hard-for-otaku",
+        "a-sign-of-affection",
+        "hanako-kun",
+        "land-of-the-lustrous",
+        "dorohedoro",
+        "blue-spring-ride",
+        "orange",
+        "lovely-complex",
+        "the-rose-of-versailles",
+        "natsumes-book-of-friends",
+        "snow-white-with-the-red-hair",
+        "sasaki-and-miyano",
+        "citrus",
+        "ron-kamonohashi-s-forbidden-deductions",
+        "a-condition-called-love",
+        "kubo-won-t-let-me-be-invisible",
+        "the-ice-guy-and-his-cool-female-colleague",
+        "migi-and-dali",
+        "haven-t-you-heard-i-m-sakamoto",
+        "my-love-story-with-yamada-kun-at-lv999"
+      ],
+      "legendary": [
+        "angelic-layer"
+      ]
+    }
+  },
+  {
+    "id": "p677",
+    "category": "themes",
+    "prompt": "Name an anime that continues or concludes its story in a movie.",
+    "answers": {
+      "common": [
+        "demon-slayer-kimetsu-no-yaiba",
+        "jujutsu-kaisen",
+        "attack-on-titan",
+        "chainsaw-man",
+        "neon-genesis-evangelion",
+        "the-end-of-evangelion",
+        "puella-magi-madoka-magica",
+        "violet-evergarden"
+      ],
+      "uncommon": [
+        "a-silent-voice",
+        "code-geass-lelouch-of-the-rebellion",
+        "fate-stay-night-heaven-s-feel",
+        "gintama",
+        "haikyu",
+        "kuroko-s-basketball",
+        "kaguya-sama-love-is-war",
+        "spy-x-family",
+        "the-quintessential-quintuplets"
+      ],
+      "rare": [
+        "given",
+        "sound-euphonium",
+        "love-chunibyo-other-delusions",
+        "beyond-the-boundary",
+        "k-on",
+        "haruhi-suzumiya",
+        "tamako-market",
+        "clannad",
+        "dragon-ball-super",
+        "konosuba",
+        "no-game-no-life",
+        "made-in-abyss",
+        "overlord",
+        "rascal-does-not-dream-of-bunny-girl-senpai",
+        "saekano-how-to-raise-a-boring-girlfriend",
+        "sword-art-online",
+        "fairy-tail"
+      ],
+      "mythic": [
+        "my-hero-academia",
+        "one-piece",
+        "naruto",
+        "steins-gate",
+        "cowboy-bebop",
+        "mobile-suit-gundam",
+        "slam-dunk",
+        "free",
+        "yuri-on-ice",
+        "blue-lock",
+        "bungo-stray-dogs",
+        "black-butler",
+        "re-zero-starting-life-in-another-world"
+      ],
+      "legendary": [
+        "miss-kobayashi-s-dragon-maid"
+      ]
+    }
+  },
+  {
+    "id": "p678",
+    "category": "themes",
+    "prompt": "Name an anime with more than 100 episodes.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "naruto",
+        "naruto-shippuden",
+        "bleach",
+        "dragon-ball-z",
+        "dragon-ball",
+        "dragon-ball-super",
+        "pokemon",
+        "detective-conan"
+      ],
+      "uncommon": [
+        "hunter-x-hunter",
+        "gintama",
+        "fairy-tail",
+        "black-clover",
+        "my-hero-academia",
+        "jojo-s-bizarre-adventure",
+        "inuyasha",
+        "yu-yu-hakusho",
+        "sailor-moon"
+      ],
+      "rare": [
+        "yu-gi-oh",
+        "boruto-naruto-next-generations",
+        "slam-dunk",
+        "hajime-no-ippo",
+        "fist-of-the-north-star",
+        "saint-seiya",
+        "rurouni-kenshin",
+        "lupin-iii",
+        "sazae-san",
+        "shin-chan",
+        "doraemon",
+        "chibi-maruko-chan",
+        "toriko",
+        "d-gray-man",
+        "world-trigger",
+        "katekyo-hitman-reborn",
+        "inazuma-eleven"
+      ],
+      "mythic": [
+        "dr-slump",
+        "galaxy-express-999",
+        "kingdom",
+        "baki",
+        "ace-of-diamond",
+        "eyeshield-21",
+        "yowamushi-pedal",
+        "major",
+        "prince-of-tennis",
+        "captain-tsubasa",
+        "ranma-1-2",
+        "urusei-yatsura",
+        "ojamajo-doremi"
+      ],
+      "legendary": [
+        "city-hunter"
+      ]
+    }
+  },
+  {
+    "id": "p679",
+    "category": "themes",
+    "prompt": "Name an anime with exactly one cour of 11 to 13 episodes.",
+    "answers": {
+      "common": [
+        "puella-magi-madoka-magica",
+        "erased",
+        "death-parade",
+        "anohana-the-flower-we-saw-that-day",
+        "angel-beats",
+        "charlotte",
+        "terror-in-resonance"
+      ],
+      "uncommon": [
+        "odd-taxi",
+        "bocchi-the-rock",
+        "lycoris-recoil",
+        "chainsaw-man",
+        "violet-evergarden",
+        "no-game-no-life",
+        "more-than-a-married-couple-but-not-lovers",
+        "blue-period",
+        "tomo-chan-is-a-girl"
+      ],
+      "rare": [
+        "vivy-fluorite-eye-s-song",
+        "wonder-egg-priority",
+        "yuri-on-ice",
+        "keep-your-hands-off-eizouken",
+        "another",
+        "elfen-lied",
+        "a-place-further-than-the-universe",
+        "given",
+        "danganronpa-the-animation",
+        "akudama-drive",
+        "wotakoi-love-is-hard-for-otaku",
+        "mieruko-chan",
+        "the-ice-guy-and-his-cool-female-colleague",
+        "barakamon",
+        "bunny-drop",
+        "monthly-girls-nozaki-kun",
+        "asobi-asobase",
+        "hinamatsuri",
+        "prison-school",
+        "plastic-memories",
+        "sonny-boy",
+        "paranoia-agent",
+        "serial-experiments-lain",
+        "91-days",
+        "inuyashiki",
+        "btooom",
+        "astra-lost-in-space",
+        "land-of-the-lustrous",
+        "girls-last-tour",
+        "id-invaded",
+        "deca-dence",
+        "appare-ranman",
+        "d-frag",
+        "daily-lives-of-high-school-boys",
+        "haven-t-you-heard-i-m-sakamoto",
+        "gabriel-dropout",
+        "blend-s",
+        "the-helpful-fox-senko-san",
+        "my-senpai-is-annoying",
+        "pseudo-harem",
+        "a-sign-of-affection",
+        "a-condition-called-love",
+        "tsuki-ga-kirei",
+        "tsuredure-children",
+        "sing-yesterday-for-me",
+        "scum-s-wish",
+        "bloom-into-you",
+        "citrus",
+        "sasaki-and-miyano",
+        "boarding-school-juliet",
+        "chivalry-of-a-failed-knight",
+        "grimgar-of-fantasy-and-ash",
+        "cautious-hero",
+        "tamako-market",
+        "beyond-the-boundary",
+        "tada-never-falls-in-love",
+        "gakkou-gurashi",
+        "sweetness-and-lightning",
+        "relife",
+        "orange",
+        "ya-boy-kongming",
+        "akiba-maid-war",
+        "migi-and-dali",
+        "undead-murder-farce",
+        "insomniacs-after-school",
+        "jellyfish-can-t-swim-in-the-night",
+        "girls-band-cry",
+        "gimai-seikatsu",
+        "kubo-won-t-let-me-be-invisible",
+        "my-love-story-with-yamada-kun-at-lv999",
+        "the-fragrant-flower-blooms-with-dignity",
+        "makeine-too-many-losing-heroines"
+      ],
+      "mythic": [
+        "alya-sometimes-hides-her-feelings-in-russian",
+        "skip-and-loafer",
+        "heavenly-delusion",
+        "ping-pong-the-animation",
+        "tatami-galaxy",
+        "high-school-of-the-dead",
+        "deadman-wonderland",
+        "kiznaiver",
+        "7th-time-loop",
+        "villainess-level-99",
+        "the-most-heretical-last-boss-queen",
+        "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady",
+        "the-girl-i-like-forgot-her-glasses",
+        "the-dreaming-boy-is-a-realist",
+        "no-6",
+        "un-go",
+        "tokyo-magnitude-8-0",
+        "the-heike-story",
+        "the-god-of-high-school",
+        "noblesse",
+        "flip-flappers",
+        "black-bullet",
+        "gangsta",
+        "yamada-kun-and-the-seven-witches",
+        "flying-witch",
+        "diary-of-our-days-at-the-breakwater",
+        "my-deer-friend-nokotan",
+        "lazarus",
+        "ninja-kamui",
+        "metallic-rouge",
+        "bucchigiri",
+        "beautiful-bones-sakurakos-investigation",
+        "the-millionaire-detective-balance-unlimited",
+        "ameku-m-d-doctor-detective",
+        "the-summer-hikaru-died",
+        "the-shiunji-family-children",
+        "apocalypse-hotel",
+        "rock-is-a-lady-s-modesty",
+        "sankarea",
+        "dusk-maiden-of-amnesia",
+        "outbreak-company",
+        "drifters",
+        "zom-100-bucket-list-of-the-dead"
+      ],
+      "legendary": [
+        "bna-brand-new-animal"
+      ]
+    }
+  },
+  {
+    "id": "p680",
+    "category": "themes",
+    "prompt": "Name an anime that has a live-action adaptation.",
+    "answers": {
+      "common": [
+        "one-piece",
+        "naruto",
+        "bleach",
+        "death-note",
+        "fullmetal-alchemist",
+        "attack-on-titan",
+        "dragon-ball",
+        "cowboy-bebop",
+        "yu-yu-hakusho"
+      ],
+      "uncommon": [
+        "rurouni-kenshin",
+        "tokyo-ghoul",
+        "parasyte-the-maxim",
+        "erased",
+        "kaguya-sama-love-is-war",
+        "alice-in-borderland",
+        "kakegurui",
+        "assassination-classroom",
+        "gintama",
+        "your-lie-in-april"
+      ],
+      "rare": [
+        "tokyo-revengers",
+        "oshi-no-ko",
+        "mob-psycho-100",
+        "fist-of-the-north-star",
+        "city-hunter",
+        "great-teacher-onizuka",
+        "nana",
+        "nodame-cantabile",
+        "kimi-ni-todoke",
+        "golden-kamuy",
+        "ajin-demi-human",
+        "kingdom",
+        "initial-d",
+        "slam-dunk",
+        "jojo-s-bizarre-adventure",
+        "speed-racer",
+        "ghost-in-the-shell",
+        "blue-period",
+        "barakamon",
+        "ya-boy-kongming",
+        "cells-at-work",
+        "bakuman"
+      ],
+      "mythic": [
+        "ouran-high-school-host-club",
+        "fruits-basket",
+        "orange",
+        "relife",
+        "mushishi",
+        "beck-mongolian-chop-squad",
+        "chihayafuru",
+        "saint-seiya",
+        "inuyashiki",
+        "my-love-story",
+        "wotakoi-love-is-hard-for-otaku",
+        "kaiji",
+        "zom-100-bucket-list-of-the-dead",
+        "grand-blue-dreaming",
+        "my-little-monster",
+        "blue-spring-ride"
+      ],
+      "legendary": [
+        "sakamoto-days"
+      ]
+    }
+  },
+  {
+    "id": "p681",
+    "category": "themes",
+    "prompt": "Name an anime that has a stage play or musical adaptation.",
+    "answers": {
+      "common": [
+        "naruto",
+        "bleach",
+        "my-hero-academia",
+        "demon-slayer-kimetsu-no-yaiba",
+        "jujutsu-kaisen",
+        "attack-on-titan"
+      ],
+      "uncommon": [
+        "haikyu",
+        "sailor-moon",
+        "black-butler",
+        "death-note",
+        "tokyo-ghoul",
+        "hunter-x-hunter",
+        "one-piece"
+      ],
+      "rare": [
+        "yowamushi-pedal",
+        "bungo-stray-dogs",
+        "blue-lock",
+        "kuroko-s-basketball",
+        "yu-yu-hakusho",
+        "spy-x-family",
+        "chainsaw-man",
+        "mob-psycho-100",
+        "fruits-basket",
+        "nana",
+        "prince-of-tennis",
+        "psycho-pass",
+        "dr-stone",
+        "noragami",
+        "blue-period",
+        "lycoris-recoil"
+      ],
+      "mythic": [
+        "seraph-of-the-end",
+        "assassination-classroom",
+        "kaguya-sama-love-is-war",
+        "tokyo-revengers",
+        "fate-stay-night",
+        "banana-fish",
+        "code-geass-lelouch-of-the-rebellion",
+        "ouran-high-school-host-club",
+        "frieren-beyond-journey-s-end",
+        "gintama",
+        "sk8-the-infinity"
+      ],
+      "legendary": [
+        "fullmetal-alchemist"
+      ]
+    }
+  },
+  {
+    "id": "p682",
+    "category": "themes",
+    "prompt": "Name an anime that received a video game adaptation.",
+    "answers": {
+      "common": [
+        "dragon-ball-z",
+        "naruto",
+        "one-piece",
+        "bleach",
+        "my-hero-academia",
+        "demon-slayer-kimetsu-no-yaiba",
+        "attack-on-titan",
+        "jujutsu-kaisen"
+      ],
+      "uncommon": [
+        "sword-art-online",
+        "fairy-tail",
+        "one-punch-man",
+        "jojo-s-bizarre-adventure",
+        "yu-yu-hakusho",
+        "hunter-x-hunter",
+        "fist-of-the-north-star",
+        "saint-seiya",
+        "tokyo-ghoul"
+      ],
+      "rare": [
+        "black-clover",
+        "seven-deadly-sins",
+        "berserk",
+        "sailor-moon",
+        "code-geass-lelouch-of-the-rebellion",
+        "neon-genesis-evangelion",
+        "mobile-suit-gundam",
+        "cowboy-bebop",
+        "fullmetal-alchemist",
+        "kill-la-kill",
+        "gintama",
+        "yu-gi-oh",
+        "inuyasha",
+        "slam-dunk",
+        "captain-tsubasa",
+        "mob-psycho-100",
+        "blue-exorcist",
+        "the-promised-neverland",
+        "the-quintessential-quintuplets"
+      ],
+      "mythic": [
+        "haikyu",
+        "baki",
+        "initial-d",
+        "akame-ga-kill",
+        "re-zero-starting-life-in-another-world",
+        "konosuba",
+        "overlord",
+        "that-time-i-got-reincarnated-as-a-slime",
+        "solo-leveling",
+        "kaiju-no-8",
+        "spy-x-family",
+        "chainsaw-man",
+        "d-gray-man",
+        "katekyo-hitman-reborn",
+        "ranma-1-2",
+        "urusei-yatsura"
+      ],
+      "legendary": [
+        "made-in-abyss"
+      ]
+    }
+  },
+  {
+    "id": "p683",
+    "category": "themes",
+    "prompt": "Name an anime that shares a universe with another series by the same creator.",
+    "answers": {
+      "common": [
+        "fate-zero",
+        "fate-stay-night-unlimited-blade-works",
+        "fate-stay-night-heaven-s-feel",
+        "the-garden-of-sinners",
+        "tsukihime",
+        "a-certain-magical-index",
+        "a-certain-scientific-railgun",
+        "bleach",
+        "naruto-shippuden",
+        "dragon-ball-z",
+        "dragon-ball-super"
+      ],
+      "uncommon": [
+        "baccano",
+        "durarara",
+        "fire-force",
+        "soul-eater",
+        "steins-gate",
+        "kaguya-sama-love-is-war",
+        "oshi-no-ko",
+        "bleach-thousand-year-blood-war",
+        "sword-art-online",
+        "sword-art-online-alicization",
+        "monogatari-series",
+        "dragon-ball-daima"
+      ],
+      "rare": [
+        "chaos-head",
+        "chaos-child",
+        "robotics-notes",
+        "higurashi-when-they-cry",
+        "umineko-when-they-cry",
+        "cardcaptor-sakura",
+        "tsubasa-reservoir-chronicle",
+        "xxxholic",
+        "naruto",
+        "boruto-naruto-next-generations",
+        "dragon-ball",
+        "dr-slump",
+        "inuyasha",
+        "burn-the-witch",
+        "you-and-i-are-polar-opposites",
+        "tatami-galaxy",
+        "the-night-is-short-walk-on-girl",
+        "the-tatami-time-machine-blues",
+        "thus-spoke-kishibe-rohan",
+        "magic-knight-rayearth",
+        "chobits",
+        "angelic-layer",
+        "fate-grand-order-absolute-demonic-front-babylonia",
+        "monogatari-series-second-season",
+        "kizumonogatari",
+        "owarimonogatari",
+        "nisemonogatari",
+        "monogatari-series-off-and-monster-season",
+        "a-certain-scientific-accelerator",
+        "mobile-suit-zeta-gundam",
+        "mobile-suit-gundam-char-s-counterattack",
+        "mobile-suit-gundam-unicorn",
+        "the-garden-of-words"
+      ],
+      "mythic": [
+        "yashahime",
+        "your-name",
+        "weathering-with-you",
+        "suzume",
+        "mobile-suit-gundam",
+        "negima",
+        "uq-holder",
+        "jojo-s-bizarre-adventure",
+        "suzuka",
+        "a-town-where-you-live",
+        "fuuka",
+        "the-cafe-terrace-and-its-goddesses",
+        "accel-world",
+        "how-heavy-are-the-dumbbells-you-lift",
+        "kengan-ashura",
+        "lord-el-melloi-ii-s-case-files",
+        "fate-kaleid-liner-prisma-illya",
+        "todays-menu-for-the-emiya-family",
+        "carnival-phantasm",
+        "pretty-boy-detective-club",
+        "love-hina"
+      ],
+      "legendary": [
+        "the-ramparts-of-ice"
+      ]
+    },
+    "aliasOverrides": {
+      "uq-holder": []
     }
   }
 ]
