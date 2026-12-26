@@ -228,7 +228,7 @@ export function App() {
         else if (!s.deadline) modePromptRef.current[modeKey] = '';
         stateRef.current = s;
         offsetTimeRef.current = r.now - Date.now();
-        lastDayRef.current = Math.floor(r.now / 86400000);
+        lastDayRef.current = Math.floor((r.now - 18000000) / 86400000);
         setSyncError('');
         setGameState(s);
         setDisplayDist(s.total || 0);
@@ -369,7 +369,7 @@ export function App() {
     if (nextKey === 'daily' && !cached) {
       try {
         const stored = JSON.parse(localStorage.akrun || 'null') as GameState | null;
-        if (stored && Array.isArray(stored.rows) && stored.day === Math.floor(now / 86400000)) {
+        if (stored && Array.isArray(stored.rows) && stored.day === Math.floor((now - 18000000) / 86400000)) {
           cached = stored;
           modeCacheRef.current.daily = stored;
         }
@@ -440,7 +440,9 @@ export function App() {
         setClockFrac(frac);
         setClockSec(Math.max(0, Math.ceil(rem / 1000)));
       }
-      setResetText(`Next run in ${new Date(86400000 - (now % 86400000)).toISOString().slice(11, 19)}`);
+      const estNow = now - 18000000;
+      const estDayMs = ((estNow % 86400000) + 86400000) % 86400000;
+      setResetText(`Next run in ${new Date(86400000 - estDayMs).toISOString().slice(11, 19)}`);
       if (s.deadline && rem <= 0) {
         if (expiredDeadlineRef.current !== s.deadline && !busyRef.current && !motionRef.current) {
           expiredDeadlineRef.current = s.deadline;
@@ -448,8 +450,8 @@ export function App() {
           void act(draft ? 'answer' : 'sync', draft || undefined);
         }
       } else if (
-        !activeUnlimited && (Math.floor(now / 86400000) !== lastDayRef.current ||
-        (s.day !== lastDayRef.current && now % 86400000 >= 900000))
+        !activeUnlimited && (Math.floor(estNow / 86400000) !== lastDayRef.current ||
+        (s.day !== lastDayRef.current && estDayMs >= 900000))
       ) {
         void act('sync');
       }

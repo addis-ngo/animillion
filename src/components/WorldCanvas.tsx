@@ -36,6 +36,11 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
   ) {
     const landRef = useRef<HTMLDivElement | null>(null);
     const canvasRef = useRef<HTMLCanvasElement | null>(null);
+    const dekuCanvasRef = useRef<HTMLCanvasElement | null>(null);
+    const dekuImgsRef = useRef<{ idle: HTMLImageElement | null; run: HTMLImageElement | null }>({
+      idle: null,
+      run: null,
+    });
     const bubbleRef = useRef<HTMLDivElement | null>(null);
     const popupsRef = useRef<HTMLDivElement | null>(null);
     const bubbleTimerRef = useRef<{ timer?: number; hideTimer?: number } | null>(null);
@@ -46,6 +51,19 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
     }, []);
     const propsRef = useRef({ runnerId, distance, onFrame });
     propsRef.current = { runnerId, distance, onFrame };
+
+    useEffect(() => {
+      const idle = new Image();
+      idle.onload = () => {
+        dekuImgsRef.current.idle = idle;
+      };
+      idle.src = '/assets/deku-idle.png';
+      const run = new Image();
+      run.onload = () => {
+        dekuImgsRef.current.run = run;
+      };
+      run.src = '/assets/deku-run.png';
+    }, []);
 
     const runnerMetrics = () => {
       const land = landRef.current;
@@ -61,7 +79,7 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         width,
         height,
         rx: Math.round(w * 0.14) * scale,
-        headY: (sky + (propsRef.current.runnerId === 2 ? 90 : 85)) * scale,
+        headY: (sky + (propsRef.current.runnerId === 2 ? 85 : 85)) * scale,
         scale,
       };
     };
@@ -338,10 +356,86 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
           }
         }
         c.globalAlpha = 1;
+
+        const isMoving = Boolean(m);
+        const dekuCv = dekuCanvasRef.current;
+        const hdIdle = dekuImgsRef.current.idle;
+        const hdRun = dekuImgsRef.current.run;
+        const useHdDeku = Boolean(id === 2 && dekuCv && (isMoving ? hdRun : hdIdle));
+
         c.save();
         c.translate(0, sky);
-        g.drawPlayer(canvas, id, runnerTime, Boolean(m), null);
+        g.drawPlayer(canvas, id, runnerTime, isMoving, useHdDeku ? ({ hdDeku: '1' } as Record<string, string>) : null);
         c.restore();
+
+        if (dekuCv) {
+          if (useHdDeku) {
+            const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
+            const targetW = Math.round(width * dpr);
+            const targetH = Math.round(height * dpr);
+            if (dekuCv.width !== targetW || dekuCv.height !== targetH) {
+              dekuCv.width = targetW;
+              dekuCv.height = targetH;
+            }
+            dekuCv.style.width = `${width}px`;
+            dekuCv.style.height = `${height}px`;
+            const dc = dekuCv.getContext('2d');
+            if (dc) {
+              dc.setTransform(dpr, 0, 0, dpr, 0, 0);
+              dc.clearRect(0, 0, width, height);
+              dc.imageSmoothingEnabled = false;
+              const rx = Math.round(w * 0.14) * scale;
+              const footY = (sky + 143) * scale;
+              if (isMoving && hdRun) {
+                const fw = 58;
+                const fh = 74;
+                const frame = Math.floor(runnerTime * 12) % 6;
+                const dh = 56 * scale;
+                const dw = (fw / fh) * dh;
+                dc.drawImage(hdRun, frame * fw, 0, fw, fh, Math.round(rx - dw / 2), Math.round(footY - dh), Math.round(dw), Math.round(dh));
+              } else if (hdIdle) {
+                const dh = 56 * scale;
+                const dw = (hdIdle.naturalWidth / hdIdle.naturalHeight) * dh;
+                const x0 = Math.round(rx - dw / 2);
+                const y0 = Math.round(footY - dh);
+                const lift = Math.sin(runnerTime * 2.8) < 0 ? -Math.max(1, Math.round(dh / hdIdle.naturalHeight)) : 0;
+                if (lift) {
+                  // Gentle upper-body breathing bob while keeping both sneakers planted.
+                  const splitSrcY = 46;
+                  const splitDstY = Math.round((splitSrcY / hdIdle.naturalHeight) * dh);
+                  dc.drawImage(
+                    hdIdle,
+                    0,
+                    splitSrcY,
+                    hdIdle.naturalWidth,
+                    hdIdle.naturalHeight - splitSrcY,
+                    x0,
+                    y0 + splitDstY,
+                    Math.round(dw),
+                    Math.round(dh) - splitDstY,
+                  );
+                  dc.drawImage(
+                    hdIdle,
+                    0,
+                    0,
+                    hdIdle.naturalWidth,
+                    splitSrcY + 2,
+                    x0,
+                    y0 + lift,
+                    Math.round(dw),
+                    splitDstY + Math.round((2 / hdIdle.naturalHeight) * dh),
+                  );
+                } else {
+                  dc.drawImage(hdIdle, x0, y0, Math.round(dw), Math.round(dh));
+                }
+              }
+            }
+          } else if (dekuCv.width > 0 && dekuCv.height > 0) {
+            const dc = dekuCv.getContext('2d');
+            dc?.setTransform(1, 0, 0, 1, 0, 0);
+            dc?.clearRect(0, 0, dekuCv.width, dekuCv.height);
+          }
+        }
         positionBubble();
       };
       raf = requestAnimationFrame(loop);
@@ -355,6 +449,7 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
     return (
       <div id="land" ref={landRef}>
         <canvas ref={canvasRef} id="world" width={480} height={174} aria-label="Animated route" />
+        <canvas ref={dekuCanvasRef} id="deku-hd" aria-hidden="true" />
         <h1 id="logo" className={logoClassName}>
           ONE <em>ANIMILLION</em>
           {isUnlimited && <span className="logo-sub">UNLIMITED</span>}

@@ -14,6 +14,25 @@ export function CharacterPortrait({ runnerId, size = 96 }: CharacterPortraitProp
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
+    if (runnerId === 2) {
+      let active = true;
+      const img = new Image();
+      img.onload = () => {
+        if (!active) return;
+        const target = canvasRef.current;
+        if (!target) return;
+        const tctx = target.getContext('2d');
+        if (!tctx) return;
+        tctx.clearRect(0, 0, size, size);
+        tctx.imageSmoothingEnabled = false;
+        // Crop cleanly around Deku's full green hair, white highlight, face, collar, and fist.
+        tctx.drawImage(img, 2, 0, 36, 36, 0, 0, size, size);
+      };
+      img.src = '/assets/deku-idle.png';
+      return () => {
+        active = false;
+      };
+    }
     const g = gameGlobals();
     const off = document.createElement('canvas');
     off.width = 360;

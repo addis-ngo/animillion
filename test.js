@@ -37,7 +37,7 @@ for(let day=20807;day<20907;day++){
  assert.equal(new Set([...last.flat(),...ids]).size,last.length*7+7)
  last.push(ids);if(last.length>6)last.shift()
  for(let mode of ['answer','skip','timeout']){
- let s=null,now=day*86400000
+ let s=null,now=day*86400000+18000000
  for(let index=0;index<7;index++){
  let cmd={index,day,action:'start'}
  s=play(bank,s,cmd,now).state
@@ -97,7 +97,9 @@ for(const width of [300,480]){
  for(const color of ['#12437a','#b1d6ef','#ffe64267','#fff77252','#193e38'])assert(layers.includes(color))
 }
 console.log('Flying campus and translucent shield layers passed.')
-const dayIndex=20807, startTime=dayIndex*86400000+120000
+const dayIndex=20807, startTime=dayIndex*86400000+18000000+120000
+assert.equal(play(bank,null,{action:'sync'},dayIndex*86400000+17999999).state.day,dayIndex-1)
+assert.equal(play(bank,null,{action:'sync'},dayIndex*86400000+18000000).state.day,dayIndex)
 const finished={day:dayIndex,rows:questions(bank,dayIndex).map(q=>({prompt:q.prompt,points:100})),total:700,deadline:0}
 const replay={action:'replay',day:dayIndex,index:7}
 let again=play(bank,finished,replay,startTime)

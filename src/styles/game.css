@@ -4,6 +4,7 @@
 #land{position:relative;min-height:clamp(310px,38vw,650px);flex:1;background:var(--sky,#817ad5);overflow:hidden}
 canvas{display:block;width:100%;image-rendering:pixelated}
 #world{position:absolute;left:0}
+#deku-hd{position:absolute;left:0;top:0;pointer-events:none;image-rendering:pixelated;z-index:0}
 #land:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#1621440c 3px 4px)}
 h1{position:absolute;top:clamp(105px,14vh,185px);width:100%;margin:0;text-align:center;font:clamp(19px,5.35vw,86px)/1.32 pixel;letter-spacing:-.065em;word-spacing:-.7em;color:#ffe16a;-webkit-text-stroke:.13em var(--ink);paint-order:stroke fill;text-shadow:0 .12em var(--ink),0 .17em #10142d;white-space:nowrap;z-index:1}
 .logo-sub{display:block;margin-top:.06em;font-size:.31em;line-height:1.1;letter-spacing:.26em;word-spacing:0;text-indent:.26em;color:#ffe16a;-webkit-text-stroke:.22em var(--ink);paint-order:stroke fill;text-shadow:0 .16em var(--ink),0 .24em #10142d}

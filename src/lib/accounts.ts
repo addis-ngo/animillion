@@ -113,7 +113,7 @@ export function prevDayKey(dayKey: string): string {
   return new Date(ms - 86400000).toISOString().slice(0, 10);
 }
 
-export function computeActiveStreak(currentStreak: number, lastDailyKey: string, todayKey = dayKeyFromDay(Math.floor(Date.now() / 86400000))): number {
+export function computeActiveStreak(currentStreak: number, lastDailyKey: string, todayKey = dayKeyFromDay(Math.floor((Date.now() - 18000000) / 86400000))): number {
   if (!currentStreak || !lastDailyKey) return 0;
   if (lastDailyKey === todayKey || lastDailyKey === prevDayKey(todayKey)) return currentStreak;
   return 0;
@@ -232,7 +232,7 @@ export async function loadRecentRuns(uid: string): Promise<RunRecord[]> {
       };
     });
     items.sort((a, b) => b.createdAtMs - a.createdAtMs);
-    // Show at most one entry per UTC day so Recent Runs strictly reflects daily runs.
+    // Show at most one entry per EST day so Recent Runs strictly reflects daily runs.
     const seenDays = new Set<string>();
     const dailyOnly: RunRecord[] = [];
     for (const item of items) {

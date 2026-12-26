@@ -295,35 +295,80 @@ function gridToSpans(g){
  }
  return {w,h,spans}
 }
+function extractLightBgSprite(data,W,H,targetH,flipX=false){
+ const isNearBg=(x,y)=>{
+  const i=(y*W+x)*4,r=data[i],g=data[i+1],b=data[i+2],a=data[i+3]
+  if(a<128)return true
+  return r>=230&&g>=230&&b>=230&&abs(r-g)<=10&&abs(g-b)<=10
+ }
+ const bg=new Uint8Array(W*H),q=[]
+ for(let x=0;x<W;x++)q.push(x,(H-1)*W+x)
+ for(let y=0;y<H;y++)q.push(y*W,y*W+W-1)
+ while(q.length){
+  const idx=q.pop();if(bg[idx])continue
+  const x=idx%W,y=(idx/W)|0
+  if(!isNearBg(x,y))continue
+  bg[idx]=1
+  if(x>0)q.push(idx-1);if(x+1<W)q.push(idx+1);if(y>0)q.push(idx-W);if(y+1<H)q.push(idx+W)
+ }
+ // Trim outer 1-2px neutral anti-aliasing fringe touching transparent background.
+ for(let pass=0;pass<2;pass++){
+  const kill=[]
+  for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){
+   const idx=y*W+x;if(bg[idx]||!(bg[idx-1]||bg[idx+1]||bg[idx-W]||bg[idx+W]))continue
+   const i=idx*4,r=data[i],g=data[i+1],b=data[i+2]
+   const mn=Math.min(r,g,b),mx=Math.max(r,g,b)
+   if(mn>=120&&mx-mn<=20)kill.push(idx)
+  }
+  for(const idx of kill)bg[idx]=1
+ }
+ let minx=W,maxx=0,miny=H,maxy=0
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++)if(!bg[y*W+x]){
+  if(x<minx)minx=x;if(x>maxx)maxx=x;if(y<miny)miny=y;if(y>maxy)maxy=y
+ }
+ const bw=maxx-minx+1,bh=maxy-miny+1,cell=bh/targetH,cols=Math.max(1,round(bw/cell)),rows=targetH
+ const g=Array.from({length:rows},()=>Array(cols).fill(null))
+ for(let gy=0;gy<rows;gy++){
+  const sy0=floor(miny+gy*cell),sy1=Math.max(sy0,Math.min(maxy,floor(miny+(gy+1)*cell)-1))
+  for(let gx=0;gx<cols;gx++){
+   const rx=flipX?cols-1-gx:gx
+   const sx0=floor(minx+rx*cell),sx1=Math.max(sx0,Math.min(maxx,floor(minx+(rx+1)*cell)-1))
+   const bins=new Map();let bgCount=0,total=0
+   for(let y=sy0;y<=sy1;y++)for(let x=sx0;x<=sx1;x++){
+    total++
+    if(bg[y*W+x]){bgCount++;continue}
+    const i=(y*W+x)*4,r=data[i],gr=data[i+1],b=data[i+2]
+    const k=((r>>4)<<8)|((gr>>4)<<4)|(b>>4)
+    let e=bins.get(k);if(!e){e={n:0,r:0,g:0,b:0};bins.set(k,e)}
+    e.n++;e.r+=r;e.g+=gr;e.b+=b
+   }
+   if(bgCount>total*.52)continue
+   let best=null;for(const e of bins.values())if(!best||e.n>best.n)best=e
+   if(best)g[gy][gx]=ichigoHex([best.r/best.n,best.g/best.n,best.b/best.n])
+  }
+ }
+ return gridToSpans(g)
+}
 function buildDekuSprites(raw){
- // Close pure-black hair-shadow pockets on Deku's head so background never peeks through.
- const g=spansToGrid(raw),H=g.length,W=g[0].length,dark='#0a0e0c'
- for(let y=9;y<=17;y++){
-  let L=-1,R=-1;for(let x=0;x<W;x++)if(g[y][x]){if(L<0)L=x;R=x}
-  if(L>=0&&R>L)for(let x=Math.max(L,15);x<R;x++)if(!g[y][x])g[y][x]=dark
- }
- for(let x=17;x<=23&&x<W;x++){
-  let T=-1,B=-1;for(let y=0;y<=20;y++)if(g[y][x]){if(T<0)T=y;B=y}
-  if(T>=0&&B>T)for(let y=Math.max(T,9);y<=Math.min(B,16);y++)if(!g[y][x])g[y][x]=dark
- }
- for(let y=10;y<=16;y++){
-  let L=-1,R=-1;for(let x=0;x<=14;x++)if(g[y][x]){if(L<0)L=x;R=x}
-  if(L>=0&&R>L)for(let x=L;x<R;x++)if(!g[y][x])g[y][x]=dark
+ const g=spansToGrid(raw),W=g[0].length,H=g.length
+ // Keep the crisp white sole line visible on the front (right) sneaker above the bottom outline.
+ if(H===52&&W>=26){
+  for(let x=20;x<=25&&x<W;x++)g[H-2][x]='#f5f5f7'
  }
  const idle=gridToSpans(g)
- // Build crisp 6-frame animated pixel run cycle reusing the exact upper body + alternating sneakers.
- const OUT='#0b1210',PNT='#068857',PSH='#035d3b',RED='#d91627',RSH='#990f1d',WHT='#f5f5f7'
- const bobs=[0,-1,-2,0,-1,-2]
+ // Build crisp 6-frame animated pixel run cycle reusing the exact right-facing upper body + sneakers.
+ const OUT='#000000',PNT='#1eab60',PSH='#000000',RED='#f60000',RSH='#a80000',WHT='#f5f5f7',CUF='#a8a8a8'
+ const waist=33,bobs=[0,-1,-2,0,-1,-2]
  const poses=[
-  [[11,42],[ 4,47],true, [20,42],[24,52],false],
-  [[14,43],[ 9,49],true, [18,43],[15,52],false],
-  [[ 8,42],[ 2,45],true, [23,41],[28,48],false],
-  [[20,42],[24,52],false,[11,42],[ 4,47],true ],
-  [[18,43],[15,52],false,[14,43],[ 9,49],true ],
-  [[23,41],[28,48],false,[ 8,42],[ 2,45],true ]
+  [[13,44],[ 6,49],true, [21,44],[26,54],false],
+  [[16,45],[11,51],true, [19,45],[17,54],false],
+  [[10,44],[ 4,47],true, [24,43],[30,50],false],
+  [[21,44],[26,54],false,[13,44],[ 6,49],true ],
+  [[19,45],[17,54],false,[16,45],[11,51],true ],
+  [[24,43],[30,50],false,[10,44],[ 4,47],true ]
  ]
  const run=poses.map(([bk,bf,bl,fk,ff,fl],f)=>{
-  const bob=bobs[f],FW=40,FH=54,ox=7,oy=4+bob
+  const bob=bobs[f],FW=42,FH=56,ox=6,oy=4+bob
   const buf=Array.from({length:FH},()=>Array(FW).fill(null))
   const put=(x,y,c)=>{x=round(x);y=round(y);if(x>=0&&x<FW&&y>=0&&y<FH)buf[y][x]=c}
   const rect=(x,y,w,h,c)=>{for(let j=0;j<h;j++)for(let i=0;i<w;i++)put(x+i,y+j,c)}
@@ -341,17 +386,17 @@ function buildDekuSprites(raw){
    const sx=round(fx-3),sy=round(fy-4)
    if(lift){
     rect(sx-1,sy-1,8,7,OUT);rect(sx,sy,6,4,front?RED:RSH)
-    rect(sx,sy+1,2,1,WHT);rect(sx,sy+4,6,1,WHT)
+    rect(sx+1,sy,3,2,CUF);rect(sx,sy+4,6,1,front?WHT:CUF)
    }else{
     rect(sx-1,sy-1,10,6,OUT);rect(sx,sy,8,3,front?RED:RSH)
-    rect(sx+3,sy,2,2,WHT);rect(sx+1,sy+1,1,1,WHT);rect(sx,sy+3,8,1,WHT)
+    rect(sx+2,sy,3,2,CUF);rect(sx,sy+3,8,1,front?WHT:CUF)
    }
   }
-  drawLeg(ox+10,oy+32,ox+bk[0],bk[1],ox+bf[0],bf[1],false,bl)
-  drawLeg(ox+12,oy+32,ox+fk[0],fk[1],ox+ff[0],ff[1],true,fl)
-  rect(ox+6,oy+32,11,2,OUT);rect(ox+7,oy+32,9,1,PSH)
-  for(let y=0;y<=32;y++){
-   const lean=y<22?1:0
+  drawLeg(ox+11,oy+waist,ox+bk[0],bk[1],ox+bf[0],bf[1],false,bl)
+  drawLeg(ox+13,oy+waist,ox+fk[0],fk[1],ox+ff[0],ff[1],true,fl)
+  rect(ox+7,oy+waist,11,2,OUT);rect(ox+8,oy+waist,9,1,PNT)
+  for(let y=0;y<=waist;y++){
+   const lean=y<23?1:0
    for(let x=0;x<W;x++){const c=g[y][x];if(c)put(ox+x+lean,oy+y,c)}
   }
   return gridToSpans(buf)
@@ -373,11 +418,13 @@ function loadBatch3Assets(){
  load('/assets/aistudio/image_b4ab4217.png',(data,W)=>{
   batch3Art.yhwach=extractSharpSprite(data,W,182,89,1136,956,72,0,0,false,true,false)
  })
- load('/assets/aistudio/image_6a14dc14.png',(data,W)=>{
-  batch3Art.ulquiorra=extractSharpSprite(data,W,294, 51, 470,416,48,1,0,false,false,false)
-  const deku=buildDekuSprites(extractSharpSprite(data,W,643, 68, 827,415,50,0,0,false,false,true))
+ load('/assets/aistudio/image_70896f92.png',(data,W,H)=>{
+  const deku=buildDekuSprites(extractLightBgSprite(data,W,H,52,true))
   batch3Art.dekuIdle=deku.idle
   batch3Art.dekuRun=deku.run
+ })
+ load('/assets/aistudio/image_6a14dc14.png',(data,W)=>{
+  batch3Art.ulquiorra=extractSharpSprite(data,W,294, 51, 470,416,48,1,0,false,false,false)
   batch3Art.stain=extractSharpSprite(data,W,934, 39,1364,423,52,1,0,false,false,false)
   batch3Art.allmight=extractSharpSprite(data,W,387,477, 644,936,74,1,0,false,false,false)
   const rawNagant=extractSharpSprite(data,W,759,510,1148,943,56,1,0,false,false,false)
@@ -594,9 +641,9 @@ function drawDekuSprite(t,run){
  // Idle pose with gentle 1px breathing bob on upper body above the waist.
  const lift=sin(t*2.8)<0?-1:0,x0=round(-sp.w/2),y0=round(-sp.h)
  for(let i=0;i<sp.spans.length;i++){
-  const [x,y,w,c]=sp.spans[i],dy=y<32?lift:0
+  const [x,y,w,c]=sp.spans[i],dy=y<33?lift:0
   ctx.fillStyle=c;ctx.fillRect(x0+x,y0+y+dy,w,1)
-  if(lift&&y===32)ctx.fillRect(x0+x,y0+y-1,w,1)
+  if(lift&&y===33)ctx.fillRect(x0+x,y0+y-1,w,1)
  }
  return true
 }
@@ -752,6 +799,7 @@ function drawPlfLeague(c,t){
  return true
 }
 function runner(canvas,id,x,y,t,run,colors){
+if(id===2&&colors&&colors.hdDeku)return
 ctx=canvas.getContext('2d');ctx.save();ctx.translate(round(x),round(y))
 if(id===1&&drawIchigoSprite(t,run)){ctx.restore();return}
 if(id===2&&drawDekuSprite(t,run)){ctx.restore();return}

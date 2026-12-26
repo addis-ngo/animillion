@@ -39,7 +39,7 @@ function chooseQuestions(oldUsed, previous, roundNumber) {
 }
 
 function emptyResponse(now) {
-  return { state: { day: Math.floor(now / 86400000), rows: [], total: 0, deadline: 0 }, now, prompt: '', suggest: '', msg: '' }
+  return { state: { day: Math.floor((now - 18000000) / 86400000), rows: [], total: 0, deadline: 0 }, now, prompt: '', suggest: '', msg: '' }
 }
 
 async function handleUnlimited(uid, command) {
@@ -62,7 +62,7 @@ async function handleUnlimited(uid, command) {
       record = {
         roundId: randomUUID(), roundNumber,
         ...chooseQuestions(record?.used || [], record?.promptIds || [], roundNumber),
-        state: { day: Math.floor(now / 86400000), rows: [], total: 0, deadline: now + 25000 },
+        state: { day: Math.floor((now - 18000000) / 86400000), rows: [], total: 0, deadline: now + 25000 },
       }
     }
     if (!record) return emptyResponse(now)

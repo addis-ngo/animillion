@@ -45,8 +45,9 @@ let start=day*(i?1:3)+Math.floor((day+3-i)/4)
 return Array.from({length:(i?1:3)+Number(day%4===i)},(_,j)=>p[(start+j)%p.length])})
 let out=pools.flat();return out.slice(day%7).concat(out.slice(0,day%7))}
 function play(bank,state,cmd,now=Date.now(),selectedQuestions=null){
-let day=Math.floor(now/86400000),s=state||{day,rows:[],total:0,deadline:0}
-if(!selectedQuestions&&s.day!==day&&(s.rows.length===7||!s.deadline&&!s.rows.length||now>=day*86400000+900000))return play(bank,null,{action:'sync'},now)
+const estOff=-18000000
+let day=Math.floor((now+estOff)/86400000),s=state||{day,rows:[],total:0,deadline:0}
+if(!selectedQuestions&&s.day!==day&&(s.rows.length===7||!s.deadline&&!s.rows.length||now>=day*86400000-estOff+900000))return play(bank,null,{action:'sync'},now)
 let i=s.rows.length,q=(selectedQuestions||questions(bank,s.day))[i],msg='',suggest=''
 if(i<7){
 let valid=cmd.index===i&&cmd.day===s.day
