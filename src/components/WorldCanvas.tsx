@@ -26,11 +26,12 @@ interface WorldCanvasProps {
   logoClassName: string;
   showReset: boolean;
   resetText: string;
+  isUnlimited?: boolean;
 }
 
 export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>(
   function WorldCanvas(
-    { runnerId, distance, motionRef, onFrame, logoClassName, showReset, resetText },
+    { runnerId, distance, motionRef, onFrame, logoClassName, showReset, resetText, isUnlimited },
     ref,
   ) {
     const landRef = useRef<HTMLDivElement | null>(null);
@@ -356,6 +357,7 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         <canvas ref={canvasRef} id="world" width={480} height={174} aria-label="Animated route" />
         <h1 id="logo" className={logoClassName}>
           ONE <em>ANIMILLION</em>
+          {isUnlimited && <span className="logo-sub">UNLIMITED</span>}
         </h1>
         <div id="reset" hidden={!showReset}>
           {resetText}

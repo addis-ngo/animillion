@@ -29915,7 +29915,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -29930,7 +29932,10 @@
         },
         {
           "name": "Wilhelm van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Wilhelm",
+            "Sword Demon"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -29942,17 +29947,40 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Priscilla Barielle",
-          "aliases": [],
+          "aliases": [
+            "Priscilla"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Patrasche",
+          "aliases": [
+            "Patrache"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -29967,12 +29995,17 @@
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Anastasia Hoshin",
-          "aliases": [],
+          "aliases": [
+            "Anastasia"
+          ],
           "rarity": "rare"
         },
         {
@@ -29986,12 +30019,16 @@
         },
         {
           "name": "Theresia van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Theresia"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Meili Portroute",
-          "aliases": [],
+          "aliases": [
+            "Meili"
+          ],
           "rarity": "rare"
         },
         {
@@ -30001,7 +30038,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
@@ -30038,12 +30077,16 @@
         },
         {
           "name": "Capella Emerada Lugunica",
-          "aliases": [],
+          "aliases": [
+            "Capella"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Carmilla",
-          "aliases": [],
+          "aliases": [
+            "Witch of Lust"
+          ],
           "rarity": "rare"
         },
         {
@@ -30068,7 +30111,9 @@
         },
         {
           "name": "Daphne",
-          "aliases": [],
+          "aliases": [
+            "Witch of Gluttony"
+          ],
           "rarity": "rare"
         },
         {
@@ -30088,7 +30133,9 @@
         },
         {
           "name": "Hector",
-          "aliases": [],
+          "aliases": [
+            "Warlock of Melancholy"
+          ],
           "rarity": "rare"
         },
         {
@@ -30108,7 +30155,9 @@
         },
         {
           "name": "Kurgan",
-          "aliases": [],
+          "aliases": [
+            "Eight-Armed Kurgan"
+          ],
           "rarity": "rare"
         },
         {
@@ -30123,7 +30172,9 @@
         },
         {
           "name": "Melakura",
-          "aliases": [],
+          "aliases": [
+            "Melakuera"
+          ],
           "rarity": "rare"
         },
         {
@@ -30138,7 +30189,9 @@
         },
         {
           "name": "Minerva",
-          "aliases": [],
+          "aliases": [
+            "Witch of Wrath"
+          ],
           "rarity": "rare"
         },
         {
@@ -30158,7 +30211,9 @@
         },
         {
           "name": "Pandora",
-          "aliases": [],
+          "aliases": [
+            "Witch of Vainglory"
+          ],
           "rarity": "rare"
         },
         {
@@ -30183,7 +30238,10 @@
         },
         {
           "name": "Rui Arneb",
-          "aliases": [],
+          "aliases": [
+            "Louis Arneb",
+            "Louis"
+          ],
           "rarity": "rare"
         },
         {
@@ -30202,8 +30260,65 @@
           "rarity": "rare"
         },
         {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Reid Astrea",
+          "aliases": [
+            "Reid",
+            "First Sword Saint"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Flugel",
+          "aliases": [
+            "Sage Flugel",
+            "Great Sage"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Sekhmet",
-          "aliases": [],
+          "aliases": [
+            "Witch of Sloth"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30228,7 +30343,9 @@
         },
         {
           "name": "Typhon",
-          "aliases": [],
+          "aliases": [
+            "Witch of Pride"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30303,7 +30420,9 @@
         },
         {
           "name": "Hetaro Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Hetaro"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30313,7 +30432,10 @@
         },
         {
           "name": "Kadomon Risch",
-          "aliases": [],
+          "aliases": [
+            "Appa Guy",
+            "Appa Man"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30323,7 +30445,9 @@
         },
         {
           "name": "Kiritaka Muse",
-          "aliases": [],
+          "aliases": [
+            "Kiritaka"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30338,12 +30462,19 @@
         },
         {
           "name": "Lye Batenkaitos",
-          "aliases": [],
+          "aliases": [
+            "Lye",
+            "Ley Batenkaitos",
+            "Ley"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Maicrotof McMahon",
-          "aliases": [],
+          "aliases": [
+            "Miklotov McMahon",
+            "Miklotov"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30383,7 +30514,9 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30407,7 +30540,7 @@
           "rarity": "mythic"
         },
         {
-          "name": "Subaru's Gradfather",
+          "name": "Subaru's Grandfather",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -30423,7 +30556,9 @@
         },
         {
           "name": "Tivey Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Tivey"
+          ],
           "rarity": "mythic"
         },
         {
@@ -30433,6 +30568,111 @@
         },
         {
           "name": "Young Men's Leader",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hungry Horse King",
+          "aliases": [
+            "Centaur"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Guiltilaw",
+          "aliases": [
+            "Guiltylowe"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wolgarm",
+          "aliases": [
+            "Ulgarm"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Frufoo",
+          "aliases": [
+            "Furufu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Louanna Astrea",
+          "aliases": [
+            "Louanna"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fourier Lugunica",
+          "aliases": [
+            "Fourier"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farsale Lugunica",
+          "aliases": [
+            "Farsale"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Alec Hoshin",
+          "aliases": [
+            "Hoshin of the Wilderness",
+            "Hoshin"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carol Remendis",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Grimm Fauzen",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Bilma",
+          "aliases": [
+            "Bilma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Alma",
+          "aliases": [
+            "Alma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Delma",
+          "aliases": [
+            "Delma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ton",
+          "aliases": [
+            "Gaston Ton"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chin",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kan",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -99667,7 +99907,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -99687,7 +99929,10 @@
         },
         {
           "name": "Wilhelm van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Wilhelm",
+            "Sword Demon"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -99699,17 +99944,40 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Priscilla Barielle",
-          "aliases": [],
+          "aliases": [
+            "Priscilla"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Patrasche",
+          "aliases": [
+            "Patrache"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -99724,12 +99992,17 @@
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Anastasia Hoshin",
-          "aliases": [],
+          "aliases": [
+            "Anastasia"
+          ],
           "rarity": "rare"
         },
         {
@@ -99748,12 +100021,16 @@
         },
         {
           "name": "Theresia van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Theresia"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Meili Portroute",
-          "aliases": [],
+          "aliases": [
+            "Meili"
+          ],
           "rarity": "rare"
         },
         {
@@ -99813,7 +100090,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
@@ -99885,7 +100164,9 @@
         },
         {
           "name": "Carmilla",
-          "aliases": [],
+          "aliases": [
+            "Witch of Lust"
+          ],
           "rarity": "rare"
         },
         {
@@ -99910,7 +100191,9 @@
         },
         {
           "name": "Daphne",
-          "aliases": [],
+          "aliases": [
+            "Witch of Gluttony"
+          ],
           "rarity": "rare"
         },
         {
@@ -99925,7 +100208,9 @@
         },
         {
           "name": "Hector",
-          "aliases": [],
+          "aliases": [
+            "Warlock of Melancholy"
+          ],
           "rarity": "rare"
         },
         {
@@ -99940,7 +100225,9 @@
         },
         {
           "name": "Kurgan",
-          "aliases": [],
+          "aliases": [
+            "Eight-Armed Kurgan"
+          ],
           "rarity": "rare"
         },
         {
@@ -99955,7 +100242,9 @@
         },
         {
           "name": "Melakura",
-          "aliases": [],
+          "aliases": [
+            "Melakuera"
+          ],
           "rarity": "rare"
         },
         {
@@ -99970,7 +100259,9 @@
         },
         {
           "name": "Minerva",
-          "aliases": [],
+          "aliases": [
+            "Witch of Wrath"
+          ],
           "rarity": "rare"
         },
         {
@@ -99990,7 +100281,9 @@
         },
         {
           "name": "Pandora",
-          "aliases": [],
+          "aliases": [
+            "Witch of Vainglory"
+          ],
           "rarity": "rare"
         },
         {
@@ -100010,12 +100303,70 @@
         },
         {
           "name": "Rui Arneb",
-          "aliases": [],
+          "aliases": [
+            "Louis Arneb",
+            "Louis"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Ryuzu Shima",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Reid Astrea",
+          "aliases": [
+            "Reid",
+            "First Sword Saint"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Flugel",
+          "aliases": [
+            "Sage Flugel",
+            "Great Sage"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
           "rarity": "rare"
         },
         {
@@ -100025,7 +100376,9 @@
         },
         {
           "name": "Sekhmet",
-          "aliases": [],
+          "aliases": [
+            "Witch of Sloth"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100050,7 +100403,9 @@
         },
         {
           "name": "Typhon",
-          "aliases": [],
+          "aliases": [
+            "Witch of Pride"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100080,7 +100435,9 @@
         },
         {
           "name": "Capella Emerada Lugunica",
-          "aliases": [],
+          "aliases": [
+            "Capella"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100160,7 +100517,9 @@
         },
         {
           "name": "Hetaro Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Hetaro"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100170,7 +100529,10 @@
         },
         {
           "name": "Kadomon Risch",
-          "aliases": [],
+          "aliases": [
+            "Appa Guy",
+            "Appa Man"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100185,7 +100547,9 @@
         },
         {
           "name": "Kiritaka Muse",
-          "aliases": [],
+          "aliases": [
+            "Kiritaka"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100200,12 +100564,19 @@
         },
         {
           "name": "Lye Batenkaitos",
-          "aliases": [],
+          "aliases": [
+            "Lye",
+            "Ley Batenkaitos",
+            "Ley"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Maicrotof McMahon",
-          "aliases": [],
+          "aliases": [
+            "Miklotov McMahon",
+            "Miklotov"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100250,7 +100621,9 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100279,7 +100652,7 @@
           "rarity": "mythic"
         },
         {
-          "name": "Subaru's Gradfather",
+          "name": "Subaru's Grandfather",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -100295,7 +100668,9 @@
         },
         {
           "name": "Tivey Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Tivey"
+          ],
           "rarity": "mythic"
         },
         {
@@ -100310,6 +100685,111 @@
         },
         {
           "name": "Young Men's Leader",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hungry Horse King",
+          "aliases": [
+            "Centaur"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Guiltilaw",
+          "aliases": [
+            "Guiltylowe"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wolgarm",
+          "aliases": [
+            "Ulgarm"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Frufoo",
+          "aliases": [
+            "Furufu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Louanna Astrea",
+          "aliases": [
+            "Louanna"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fourier Lugunica",
+          "aliases": [
+            "Fourier"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farsale Lugunica",
+          "aliases": [
+            "Farsale"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Alec Hoshin",
+          "aliases": [
+            "Hoshin of the Wilderness",
+            "Hoshin"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carol Remendis",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Grimm Fauzen",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Bilma",
+          "aliases": [
+            "Bilma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Alma",
+          "aliases": [
+            "Alma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Delma",
+          "aliases": [
+            "Delma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ton",
+          "aliases": [
+            "Gaston Ton"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chin",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kan",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -135986,7 +136466,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -135996,22 +136478,34 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Priscilla Barielle",
-          "aliases": [],
+          "aliases": [
+            "Priscilla"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Wilhelm van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Wilhelm",
+            "Sword Demon"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -136025,6 +136519,20 @@
           "name": "Roswaal L Mathers",
           "aliases": [
             "Roswaal"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Patrasche",
+          "aliases": [
+            "Patrache"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
           ],
           "rarity": "uncommon"
         },
@@ -136240,7 +136748,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
@@ -136266,7 +136776,9 @@
         },
         {
           "name": "Anastasia Hoshin",
-          "aliases": [],
+          "aliases": [
+            "Anastasia"
+          ],
           "rarity": "rare"
         },
         {
@@ -136291,7 +136803,9 @@
         },
         {
           "name": "Capella Emerada Lugunica",
-          "aliases": [],
+          "aliases": [
+            "Capella"
+          ],
           "rarity": "rare"
         },
         {
@@ -136301,7 +136815,9 @@
         },
         {
           "name": "Carmilla",
-          "aliases": [],
+          "aliases": [
+            "Witch of Lust"
+          ],
           "rarity": "rare"
         },
         {
@@ -136326,12 +136842,17 @@
         },
         {
           "name": "Daphne",
-          "aliases": [],
+          "aliases": [
+            "Witch of Gluttony"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "rare"
         },
         {
@@ -136361,7 +136882,9 @@
         },
         {
           "name": "Hector",
-          "aliases": [],
+          "aliases": [
+            "Warlock of Melancholy"
+          ],
           "rarity": "rare"
         },
         {
@@ -136381,7 +136904,9 @@
         },
         {
           "name": "Kurgan",
-          "aliases": [],
+          "aliases": [
+            "Eight-Armed Kurgan"
+          ],
           "rarity": "rare"
         },
         {
@@ -136391,7 +136916,9 @@
         },
         {
           "name": "Meili Portroute",
-          "aliases": [],
+          "aliases": [
+            "Meili"
+          ],
           "rarity": "rare"
         },
         {
@@ -136401,7 +136928,9 @@
         },
         {
           "name": "Melakura",
-          "aliases": [],
+          "aliases": [
+            "Melakuera"
+          ],
           "rarity": "rare"
         },
         {
@@ -136416,7 +136945,9 @@
         },
         {
           "name": "Minerva",
-          "aliases": [],
+          "aliases": [
+            "Witch of Wrath"
+          ],
           "rarity": "rare"
         },
         {
@@ -136436,7 +136967,9 @@
         },
         {
           "name": "Pandora",
-          "aliases": [],
+          "aliases": [
+            "Witch of Vainglory"
+          ],
           "rarity": "rare"
         },
         {
@@ -136461,7 +136994,10 @@
         },
         {
           "name": "Rui Arneb",
-          "aliases": [],
+          "aliases": [
+            "Louis Arneb",
+            "Louis"
+          ],
           "rarity": "rare"
         },
         {
@@ -136481,7 +137017,64 @@
         },
         {
           "name": "Theresia van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Theresia"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Reid Astrea",
+          "aliases": [
+            "Reid",
+            "First Sword Saint"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Flugel",
+          "aliases": [
+            "Sage Flugel",
+            "Great Sage"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
           "rarity": "rare"
         },
         {
@@ -136756,7 +137349,9 @@
         },
         {
           "name": "Hetaro Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Hetaro"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136766,7 +137361,10 @@
         },
         {
           "name": "Kadomon Risch",
-          "aliases": [],
+          "aliases": [
+            "Appa Guy",
+            "Appa Man"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136776,7 +137374,9 @@
         },
         {
           "name": "Kiritaka Muse",
-          "aliases": [],
+          "aliases": [
+            "Kiritaka"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136791,12 +137391,19 @@
         },
         {
           "name": "Lye Batenkaitos",
-          "aliases": [],
+          "aliases": [
+            "Lye",
+            "Ley Batenkaitos",
+            "Ley"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Maicrotof McMahon",
-          "aliases": [],
+          "aliases": [
+            "Miklotov McMahon",
+            "Miklotov"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136836,7 +137443,9 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136856,7 +137465,9 @@
         },
         {
           "name": "Sekhmet",
-          "aliases": [],
+          "aliases": [
+            "Witch of Sloth"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136875,7 +137486,7 @@
           "rarity": "mythic"
         },
         {
-          "name": "Subaru's Gradfather",
+          "name": "Subaru's Grandfather",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -136901,12 +137512,16 @@
         },
         {
           "name": "Tivey Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Tivey"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Typhon",
-          "aliases": [],
+          "aliases": [
+            "Witch of Pride"
+          ],
           "rarity": "mythic"
         },
         {
@@ -136931,6 +137546,111 @@
             "Imamura Yudai",
             "Yudai"
           ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hungry Horse King",
+          "aliases": [
+            "Centaur"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Guiltilaw",
+          "aliases": [
+            "Guiltylowe"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wolgarm",
+          "aliases": [
+            "Ulgarm"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Frufoo",
+          "aliases": [
+            "Furufu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Louanna Astrea",
+          "aliases": [
+            "Louanna"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fourier Lugunica",
+          "aliases": [
+            "Fourier"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farsale Lugunica",
+          "aliases": [
+            "Farsale"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Alec Hoshin",
+          "aliases": [
+            "Hoshin of the Wilderness",
+            "Hoshin"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carol Remendis",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Grimm Fauzen",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Bilma",
+          "aliases": [
+            "Bilma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Alma",
+          "aliases": [
+            "Alma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Delma",
+          "aliases": [
+            "Delma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ton",
+          "aliases": [
+            "Gaston Ton"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chin",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kan",
+          "aliases": [],
           "rarity": "mythic"
         },
         {
@@ -198605,7 +199325,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -198615,22 +199337,34 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Priscilla Barielle",
-          "aliases": [],
+          "aliases": [
+            "Priscilla"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Wilhelm van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Wilhelm",
+            "Sword Demon"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -198644,6 +199378,20 @@
           "name": "Roswaal L Mathers",
           "aliases": [
             "Roswaal"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Patrasche",
+          "aliases": [
+            "Patrache"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
           ],
           "rarity": "uncommon"
         },
@@ -198854,7 +199602,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
@@ -198880,7 +199630,9 @@
         },
         {
           "name": "Anastasia Hoshin",
-          "aliases": [],
+          "aliases": [
+            "Anastasia"
+          ],
           "rarity": "rare"
         },
         {
@@ -198905,7 +199657,9 @@
         },
         {
           "name": "Capella Emerada Lugunica",
-          "aliases": [],
+          "aliases": [
+            "Capella"
+          ],
           "rarity": "rare"
         },
         {
@@ -198915,7 +199669,9 @@
         },
         {
           "name": "Carmilla",
-          "aliases": [],
+          "aliases": [
+            "Witch of Lust"
+          ],
           "rarity": "rare"
         },
         {
@@ -198940,12 +199696,17 @@
         },
         {
           "name": "Daphne",
-          "aliases": [],
+          "aliases": [
+            "Witch of Gluttony"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "rare"
         },
         {
@@ -198975,7 +199736,9 @@
         },
         {
           "name": "Hector",
-          "aliases": [],
+          "aliases": [
+            "Warlock of Melancholy"
+          ],
           "rarity": "rare"
         },
         {
@@ -198995,7 +199758,9 @@
         },
         {
           "name": "Kurgan",
-          "aliases": [],
+          "aliases": [
+            "Eight-Armed Kurgan"
+          ],
           "rarity": "rare"
         },
         {
@@ -199005,7 +199770,9 @@
         },
         {
           "name": "Meili Portroute",
-          "aliases": [],
+          "aliases": [
+            "Meili"
+          ],
           "rarity": "rare"
         },
         {
@@ -199015,7 +199782,9 @@
         },
         {
           "name": "Melakura",
-          "aliases": [],
+          "aliases": [
+            "Melakuera"
+          ],
           "rarity": "rare"
         },
         {
@@ -199030,7 +199799,9 @@
         },
         {
           "name": "Minerva",
-          "aliases": [],
+          "aliases": [
+            "Witch of Wrath"
+          ],
           "rarity": "rare"
         },
         {
@@ -199050,7 +199821,9 @@
         },
         {
           "name": "Pandora",
-          "aliases": [],
+          "aliases": [
+            "Witch of Vainglory"
+          ],
           "rarity": "rare"
         },
         {
@@ -199075,7 +199848,10 @@
         },
         {
           "name": "Rui Arneb",
-          "aliases": [],
+          "aliases": [
+            "Louis Arneb",
+            "Louis"
+          ],
           "rarity": "rare"
         },
         {
@@ -199095,7 +199871,64 @@
         },
         {
           "name": "Theresia van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Theresia"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Reid Astrea",
+          "aliases": [
+            "Reid",
+            "First Sword Saint"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Flugel",
+          "aliases": [
+            "Sage Flugel",
+            "Great Sage"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
           "rarity": "rare"
         },
         {
@@ -199362,7 +200195,9 @@
         },
         {
           "name": "Hetaro Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Hetaro"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199372,7 +200207,10 @@
         },
         {
           "name": "Kadomon Risch",
-          "aliases": [],
+          "aliases": [
+            "Appa Guy",
+            "Appa Man"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199382,7 +200220,9 @@
         },
         {
           "name": "Kiritaka Muse",
-          "aliases": [],
+          "aliases": [
+            "Kiritaka"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199397,12 +200237,19 @@
         },
         {
           "name": "Lye Batenkaitos",
-          "aliases": [],
+          "aliases": [
+            "Lye",
+            "Ley Batenkaitos",
+            "Ley"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Maicrotof McMahon",
-          "aliases": [],
+          "aliases": [
+            "Miklotov McMahon",
+            "Miklotov"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199442,7 +200289,9 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199462,7 +200311,9 @@
         },
         {
           "name": "Sekhmet",
-          "aliases": [],
+          "aliases": [
+            "Witch of Sloth"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199481,7 +200332,7 @@
           "rarity": "mythic"
         },
         {
-          "name": "Subaru's Gradfather",
+          "name": "Subaru's Grandfather",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -199507,12 +200358,16 @@
         },
         {
           "name": "Tivey Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Tivey"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Typhon",
-          "aliases": [],
+          "aliases": [
+            "Witch of Pride"
+          ],
           "rarity": "mythic"
         },
         {
@@ -199527,6 +200382,111 @@
         },
         {
           "name": "Young Men's Leader",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hungry Horse King",
+          "aliases": [
+            "Centaur"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Guiltilaw",
+          "aliases": [
+            "Guiltylowe"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wolgarm",
+          "aliases": [
+            "Ulgarm"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Frufoo",
+          "aliases": [
+            "Furufu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Louanna Astrea",
+          "aliases": [
+            "Louanna"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fourier Lugunica",
+          "aliases": [
+            "Fourier"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farsale Lugunica",
+          "aliases": [
+            "Farsale"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Alec Hoshin",
+          "aliases": [
+            "Hoshin of the Wilderness",
+            "Hoshin"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carol Remendis",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Grimm Fauzen",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Bilma",
+          "aliases": [
+            "Bilma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Alma",
+          "aliases": [
+            "Alma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Delma",
+          "aliases": [
+            "Delma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ton",
+          "aliases": [
+            "Gaston Ton"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chin",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kan",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -258194,7 +259154,9 @@
         },
         {
           "name": "Anastasia Hoshin",
-          "aliases": [],
+          "aliases": [
+            "Anastasia"
+          ],
           "rarity": "rare"
         },
         {
@@ -261345,6 +262307,14 @@
           "rarity": "mythic"
         },
         {
+          "name": "Alec Hoshin",
+          "aliases": [
+            "Hoshin of the Wilderness",
+            "Hoshin"
+          ],
+          "rarity": "mythic"
+        },
+        {
           "name": "Asato Kido",
           "aliases": [],
           "rarity": "legendary"
@@ -262652,6 +263622,13 @@
         {
           "name": "Batou",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
           "rarity": "rare"
         },
         {
@@ -264008,7 +264985,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -266554,12 +267533,16 @@
         },
         {
           "name": "Capella Emerada Lugunica",
-          "aliases": [],
+          "aliases": [
+            "Capella"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Carmilla",
-          "aliases": [],
+          "aliases": [
+            "Witch of Lust"
+          ],
           "rarity": "mythic"
         },
         {
@@ -266891,6 +267874,16 @@
         },
         {
           "name": "Captain (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Carol Remendis",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Chin",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -269164,7 +270157,9 @@
         },
         {
           "name": "Daphne (Re:Zero)",
-          "aliases": [],
+          "aliases": [
+            "Witch of Gluttony"
+          ],
           "rarity": "mythic"
         },
         {
@@ -269291,7 +270286,10 @@
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -269494,7 +270492,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
@@ -269955,6 +270955,14 @@
         {
           "name": "Electoplant",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
           "rarity": "rare"
         },
         {
@@ -271444,6 +272452,14 @@
           "rarity": "rare"
         },
         {
+          "name": "Flugel",
+          "aliases": [
+            "Sage Flugel",
+            "Great Sage"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Futa Kagetsu",
           "aliases": [],
           "rarity": "mythic"
@@ -272125,6 +273141,27 @@
         {
           "name": "Fox (Vinland Saga)",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Frufoo",
+          "aliases": [
+            "Furufu"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Fourier Lugunica",
+          "aliases": [
+            "Fourier"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Farsale Lugunica",
+          "aliases": [
+            "Farsale"
+          ],
           "rarity": "mythic"
         },
         {
@@ -273655,6 +274692,14 @@
           "rarity": "rare"
         },
         {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Gattai Zamasu",
           "aliases": [],
           "rarity": "mythic"
@@ -275118,6 +276163,18 @@
         },
         {
           "name": "Genbu (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Guiltilaw",
+          "aliases": [
+            "Guiltylowe"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Grimm Fauzen",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -277907,7 +278964,9 @@
         },
         {
           "name": "Hector",
-          "aliases": [],
+          "aliases": [
+            "Warlock of Melancholy"
+          ],
           "rarity": "mythic"
         },
         {
@@ -277917,7 +278976,9 @@
         },
         {
           "name": "Hetaro Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Hetaro"
+          ],
           "rarity": "mythic"
         },
         {
@@ -278298,6 +279359,13 @@
         {
           "name": "Hokushin (Yu Yu Hakusho)",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Hungry Horse King",
+          "aliases": [
+            "Centaur"
+          ],
           "rarity": "mythic"
         },
         {
@@ -287016,7 +288084,10 @@
         },
         {
           "name": "Kadomon Risch",
-          "aliases": [],
+          "aliases": [
+            "Appa Guy",
+            "Appa Man"
+          ],
           "rarity": "mythic"
         },
         {
@@ -287031,12 +288102,16 @@
         },
         {
           "name": "Kiritaka Muse",
-          "aliases": [],
+          "aliases": [
+            "Kiritaka"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Kurgan",
-          "aliases": [],
+          "aliases": [
+            "Eight-Armed Kurgan"
+          ],
           "rarity": "mythic"
         },
         {
@@ -287996,6 +289071,11 @@
         },
         {
           "name": "Kuroda (Yu Yu Hakusho)",
+          "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Kan",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -289649,7 +290729,11 @@
         },
         {
           "name": "Lye Batenkaitos",
-          "aliases": [],
+          "aliases": [
+            "Lye",
+            "Ley Batenkaitos",
+            "Ley"
+          ],
           "rarity": "mythic"
         },
         {
@@ -289877,6 +290961,13 @@
         {
           "name": "Lucas (Violet Evergarden)",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Louanna Astrea",
+          "aliases": [
+            "Louanna"
+          ],
           "rarity": "mythic"
         },
         {
@@ -290502,7 +291593,9 @@
         },
         {
           "name": "Meili Portroute",
-          "aliases": [],
+          "aliases": [
+            "Meili"
+          ],
           "rarity": "rare"
         },
         {
@@ -295151,7 +296244,10 @@
         },
         {
           "name": "Maicrotof McMahon",
-          "aliases": [],
+          "aliases": [
+            "Miklotov McMahon",
+            "Miklotov"
+          ],
           "rarity": "mythic"
         },
         {
@@ -295171,7 +296267,9 @@
         },
         {
           "name": "Melakura",
-          "aliases": [],
+          "aliases": [
+            "Melakuera"
+          ],
           "rarity": "mythic"
         },
         {
@@ -295181,7 +296279,9 @@
         },
         {
           "name": "Minerva",
-          "aliases": [],
+          "aliases": [
+            "Witch of Wrath"
+          ],
           "rarity": "mythic"
         },
         {
@@ -299559,12 +300659,19 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "uncommon"
         },
         {
           "name": "Priscilla Barielle",
-          "aliases": [],
+          "aliases": [
+            "Priscilla"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -299633,6 +300740,13 @@
         {
           "name": "Pedro",
           "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "Patrasche",
+          "aliases": [
+            "Patrache"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -301156,7 +302270,9 @@
         },
         {
           "name": "Pandora (Re:Zero)",
-          "aliases": [],
+          "aliases": [
+            "Witch of Vainglory"
+          ],
           "rarity": "mythic"
         },
         {
@@ -302958,6 +304074,14 @@
           "rarity": "rare"
         },
         {
+          "name": "Reid Astrea",
+          "aliases": [
+            "Reid",
+            "First Sword Saint"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Reo Kondou",
           "aliases": [],
           "rarity": "mythic"
@@ -304203,7 +305327,9 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "mythic"
         },
         {
@@ -304223,7 +305349,10 @@
         },
         {
           "name": "Rui Arneb",
-          "aliases": [],
+          "aliases": [
+            "Louis Arneb",
+            "Louis"
+          ],
           "rarity": "mythic"
         },
         {
@@ -304629,6 +305758,27 @@
         {
           "name": "Rui (Yu Yu Hakusho)",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Bilma",
+          "aliases": [
+            "Bilma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Alma",
+          "aliases": [
+            "Alma"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Ryuzu Delma",
+          "aliases": [
+            "Delma"
+          ],
           "rarity": "mythic"
         },
         {
@@ -305225,7 +306375,9 @@
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "rare"
         },
         {
@@ -308155,6 +309307,14 @@
           "rarity": "rare"
         },
         {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Shuuji Niekawa",
           "aliases": [],
           "rarity": "mythic"
@@ -310534,7 +311694,9 @@
         },
         {
           "name": "Sekhmet",
-          "aliases": [],
+          "aliases": [
+            "Witch of Sloth"
+          ],
           "rarity": "mythic"
         },
         {
@@ -310553,7 +311715,7 @@
           "rarity": "mythic"
         },
         {
-          "name": "Subaru's Gradfather",
+          "name": "Subaru's Grandfather",
           "aliases": [],
           "rarity": "mythic"
         },
@@ -312034,7 +313196,9 @@
         },
         {
           "name": "Theresia van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Theresia"
+          ],
           "rarity": "rare"
         },
         {
@@ -315290,12 +316454,16 @@
         },
         {
           "name": "Tivey Pearlbaton",
-          "aliases": [],
+          "aliases": [
+            "Tivey"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Typhon",
-          "aliases": [],
+          "aliases": [
+            "Witch of Pride"
+          ],
           "rarity": "mythic"
         },
         {
@@ -315899,7 +317067,10 @@
         },
         {
           "name": "Wilhelm van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Wilhelm",
+            "Sword Demon"
+          ],
           "rarity": "common"
         },
         {
@@ -315975,6 +317146,13 @@
         {
           "name": "Wakisaka",
           "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -316658,6 +317836,13 @@
         {
           "name": "Waitress (Spy x Family)",
           "aliases": [],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Wolgarm",
+          "aliases": [
+            "Ulgarm"
+          ],
           "rarity": "mythic"
         },
         {
@@ -335164,7 +336349,10 @@
         },
         {
           "name": "Wilhelm van Astrea",
-          "aliases": [],
+          "aliases": [
+            "Wilhelm",
+            "Sword Demon"
+          ],
           "rarity": "rare"
         },
         {
@@ -344801,17 +345989,27 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "rare"
         },
         {
@@ -344912,6 +346110,28 @@
         {
           "name": "Imu",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
           "rarity": "rare"
         },
         {
@@ -349299,7 +350519,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "mythic"
         },
         {
@@ -350410,6 +351632,14 @@
         {
           "name": "Claude Faustus",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
           "rarity": "rare"
         },
         {
@@ -352442,7 +353672,10 @@
         },
         {
           "name": "Elsa Granhiert",
-          "aliases": [],
+          "aliases": [
+            "Elsa",
+            "Bowel Hunter"
+          ],
           "rarity": "mythic"
         },
         {
@@ -353701,7 +354934,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "mythic"
         },
         {
@@ -355817,7 +357052,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "common"
         },
         {
@@ -356296,6 +357533,22 @@
         {
           "name": "Jellal Fernandes",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Rui Arneb",
+          "aliases": [
+            "Louis Arneb",
+            "Louis"
+          ],
           "rarity": "rare"
         },
         {
@@ -357883,12 +359136,16 @@
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "rare"
         },
         {
@@ -358122,6 +359379,22 @@
         {
           "name": "Alucard",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Reid Astrea",
+          "aliases": [
+            "Reid",
+            "First Sword Saint"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
           "rarity": "rare"
         },
         {
@@ -361497,12 +362770,16 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "rare"
         },
         {
@@ -361514,12 +362791,19 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "rare"
         },
         {
@@ -361817,6 +363101,30 @@
         {
           "name": "Kagura",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
           "rarity": "rare"
         },
         {
@@ -363234,7 +364542,9 @@
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "rare"
         },
         {
@@ -366838,7 +368148,9 @@
         },
         {
           "name": "Minerva",
-          "aliases": [],
+          "aliases": [
+            "Witch of Wrath"
+          ],
           "rarity": "rare"
         },
         {
@@ -366979,7 +368291,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "mythic"
         },
         {
@@ -373495,12 +374809,16 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "rare"
         },
         {
@@ -373512,7 +374830,9 @@
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "rare"
         },
         {
@@ -373694,6 +375014,51 @@
         {
           "name": "Kofuku",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Eridna",
+          "aliases": [
+            "Scarfdona",
+            "Foxdona"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ryuzu Bilma",
+          "aliases": [
+            "Bilma"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ryuzu Alma",
+          "aliases": [
+            "Alma"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Ryuzu Delma",
+          "aliases": [
+            "Delma"
+          ],
           "rarity": "rare"
         },
         {
@@ -374353,17 +375718,23 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Pandora",
-          "aliases": [],
+          "aliases": [
+            "Witch of Vainglory"
+          ],
           "rarity": "rare"
         },
         {
@@ -379390,12 +380761,16 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "rare"
         },
         {
           "name": "Regulus Corneas",
-          "aliases": [],
+          "aliases": [
+            "Regulus"
+          ],
           "rarity": "rare"
         },
         {
@@ -383668,6 +385043,14 @@
           "rarity": "rare"
         },
         {
+          "name": "Shaula",
+          "aliases": [
+            "Star Keeper",
+            "Crimson Scorpion"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Nekomamushi",
           "aliases": [],
           "rarity": "mythic"
@@ -387210,7 +388593,12 @@
         },
         {
           "name": "Petelgeuse Romanée-Conti",
-          "aliases": [],
+          "aliases": [
+            "Betelgeuse",
+            "Betelgeuse Romanee-Conti",
+            "Petelgeuse",
+            "Geuse"
+          ],
           "rarity": "mythic"
         },
         {
@@ -389229,6 +390617,50 @@
         {
           "name": "Inko",
           "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "name": "Patrasche",
+          "aliases": [
+            "Patrache"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Volcanica",
+          "aliases": [
+            "Divine Dragon",
+            "Divine Dragon Volcanica"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "White Whale",
+          "aliases": [
+            "Hakugei"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Great Rabbit",
+          "aliases": [
+            "Oousagi",
+            "Many Rabbit"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Black Serpent",
+          "aliases": [
+            "Kurohebi"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "name": "Hungry Horse King",
+          "aliases": [
+            "Centaur"
+          ],
           "rarity": "rare"
         },
         {
@@ -393941,7 +395373,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -393951,7 +395385,9 @@
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "uncommon"
         },
         {
@@ -395647,7 +397083,9 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "mythic"
         },
         {
@@ -398765,7 +400203,9 @@
         },
         {
           "name": "Crusch Karsten",
-          "aliases": [],
+          "aliases": [
+            "Crusch"
+          ],
           "rarity": "mythic"
         },
         {
@@ -398775,12 +400215,16 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "mythic"
         },
         {
@@ -399873,12 +401317,16 @@
         },
         {
           "name": "Echidna",
-          "aliases": [],
+          "aliases": [
+            "Witch of Greed"
+          ],
           "rarity": "mythic"
         },
         {
           "name": "Satella",
-          "aliases": [],
+          "aliases": [
+            "Witch of Envy"
+          ],
           "rarity": "mythic"
         },
         {

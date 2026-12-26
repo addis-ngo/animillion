@@ -82,7 +82,7 @@ export function RunLogChart({ rows, tiers, day }: RunLogChartProps) {
                     </>
                   ) : (
                     <span className="runlog-miss" aria-hidden="true">
-                      ×
+                      <RamenIcon tier="miss" size={20} className="runlog-icon" />
                     </span>
                   )}
                 </div>

@@ -6065,7 +6065,9 @@
         "re-zero-roswaal-l-mathers",
         "re-zero-petelgeuse-roman-e-conti",
         "re-zero-satella",
-        "re-zero-priscilla-barielle"
+        "re-zero-priscilla-barielle",
+        "re-zero-patrasche",
+        "re-zero-white-whale"
       ],
       "rare": [
         "re-zero-felt",
@@ -6115,7 +6117,14 @@
         "re-zero-rui-arneb",
         "re-zero-ryuuzu-meyer",
         "re-zero-ryuzu-shima",
-        "re-zero-schult"
+        "re-zero-schult",
+        "re-zero-shaula",
+        "re-zero-reid-astrea",
+        "re-zero-volcanica",
+        "re-zero-flugel",
+        "re-zero-eridna",
+        "re-zero-great-rabbit",
+        "re-zero-black-serpent"
       ],
       "mythic": [
         "re-zero-sekhmet",
@@ -6164,7 +6173,23 @@
         "re-zero-thames-astrea",
         "re-zero-tivey-pearlbaton",
         "re-zero-village-youth",
-        "re-zero-young-men-s-leader"
+        "re-zero-young-men-s-leader",
+        "re-zero-hungry-horse-king",
+        "re-zero-guiltilaw",
+        "re-zero-wolgarm",
+        "re-zero-frufoo",
+        "re-zero-louanna-astrea",
+        "re-zero-fourier-lugunica",
+        "re-zero-farsale-lugunica",
+        "re-zero-alec-hoshin",
+        "re-zero-carol-remendis",
+        "re-zero-grimm-fauzen",
+        "re-zero-ryuzu-bilma",
+        "re-zero-ryuzu-alma",
+        "re-zero-ryuzu-delma",
+        "re-zero-ton",
+        "re-zero-chin",
+        "re-zero-kan"
       ],
       "legendary": [
         "re-zero-annerose-miload"
@@ -21634,7 +21659,9 @@
         "re-zero-roswaal-l-mathers",
         "re-zero-petelgeuse-roman-e-conti",
         "re-zero-satella",
-        "re-zero-priscilla-barielle"
+        "re-zero-priscilla-barielle",
+        "re-zero-patrasche",
+        "re-zero-white-whale"
       ],
       "rare": [
         "re-zero-felt",
@@ -21696,7 +21723,14 @@
         "re-zero-quark",
         "re-zero-roy-alphard",
         "re-zero-rui-arneb",
-        "re-zero-ryuzu-shima"
+        "re-zero-ryuzu-shima",
+        "re-zero-shaula",
+        "re-zero-reid-astrea",
+        "re-zero-volcanica",
+        "re-zero-flugel",
+        "re-zero-eridna",
+        "re-zero-great-rabbit",
+        "re-zero-black-serpent"
       ],
       "mythic": [
         "re-zero-schult",
@@ -21757,7 +21791,23 @@
         "re-zero-tivey-pearlbaton",
         "re-zero-village-youth",
         "re-zero-wolf",
-        "re-zero-young-men-s-leader"
+        "re-zero-young-men-s-leader",
+        "re-zero-hungry-horse-king",
+        "re-zero-guiltilaw",
+        "re-zero-wolgarm",
+        "re-zero-frufoo",
+        "re-zero-louanna-astrea",
+        "re-zero-fourier-lugunica",
+        "re-zero-farsale-lugunica",
+        "re-zero-alec-hoshin",
+        "re-zero-carol-remendis",
+        "re-zero-grimm-fauzen",
+        "re-zero-ryuzu-bilma",
+        "re-zero-ryuzu-alma",
+        "re-zero-ryuzu-delma",
+        "re-zero-ton",
+        "re-zero-chin",
+        "re-zero-kan"
       ],
       "legendary": [
         "re-zero-annerose-miload"
@@ -29885,7 +29935,9 @@
         "re-zero-satella",
         "re-zero-wilhelm-van-astrea",
         "re-zero-reinhard-van-astrea",
-        "re-zero-roswaal-l-mathers"
+        "re-zero-roswaal-l-mathers",
+        "re-zero-patrasche",
+        "re-zero-white-whale"
       ],
       "rare": [
         "blue-lock-atsuto-tereasa",
@@ -29977,7 +30029,14 @@
         "re-zero-ryuuzu-meyer",
         "re-zero-ryuzu-shima",
         "re-zero-schult",
-        "re-zero-theresia-van-astrea"
+        "re-zero-theresia-van-astrea",
+        "re-zero-shaula",
+        "re-zero-reid-astrea",
+        "re-zero-volcanica",
+        "re-zero-flugel",
+        "re-zero-eridna",
+        "re-zero-great-rabbit",
+        "re-zero-black-serpent"
       ],
       "mythic": [
         "blue-lock-hajime-nishioka",
@@ -30068,7 +30127,23 @@
         "re-zero-village-youth",
         "re-zero-wolf",
         "re-zero-young-men-s-leader",
-        "blue-lock-yudai-imamura"
+        "blue-lock-yudai-imamura",
+        "re-zero-hungry-horse-king",
+        "re-zero-guiltilaw",
+        "re-zero-wolgarm",
+        "re-zero-frufoo",
+        "re-zero-louanna-astrea",
+        "re-zero-fourier-lugunica",
+        "re-zero-farsale-lugunica",
+        "re-zero-alec-hoshin",
+        "re-zero-carol-remendis",
+        "re-zero-grimm-fauzen",
+        "re-zero-ryuzu-bilma",
+        "re-zero-ryuzu-alma",
+        "re-zero-ryuzu-delma",
+        "re-zero-ton",
+        "re-zero-chin",
+        "re-zero-kan"
       ],
       "legendary": [
         "blue-lock-asahi-naruhaya"
@@ -43268,7 +43343,9 @@
         "re-zero-satella",
         "re-zero-wilhelm-van-astrea",
         "re-zero-reinhard-van-astrea",
-        "re-zero-roswaal-l-mathers"
+        "re-zero-roswaal-l-mathers",
+        "re-zero-patrasche",
+        "re-zero-white-whale"
       ],
       "rare": [
         "blue-exorcist-azazel",
@@ -43359,7 +43436,14 @@
         "re-zero-ryuuzu-meyer",
         "re-zero-ryuzu-shima",
         "re-zero-schult",
-        "re-zero-theresia-van-astrea"
+        "re-zero-theresia-van-astrea",
+        "re-zero-shaula",
+        "re-zero-reid-astrea",
+        "re-zero-volcanica",
+        "re-zero-flugel",
+        "re-zero-eridna",
+        "re-zero-great-rabbit",
+        "re-zero-black-serpent"
       ],
       "mythic": [
         "blue-exorcist-arthur-a-angel",
@@ -43447,7 +43531,23 @@
         "re-zero-typhon",
         "re-zero-village-youth",
         "re-zero-wolf",
-        "re-zero-young-men-s-leader"
+        "re-zero-young-men-s-leader",
+        "re-zero-hungry-horse-king",
+        "re-zero-guiltilaw",
+        "re-zero-wolgarm",
+        "re-zero-frufoo",
+        "re-zero-louanna-astrea",
+        "re-zero-fourier-lugunica",
+        "re-zero-farsale-lugunica",
+        "re-zero-alec-hoshin",
+        "re-zero-carol-remendis",
+        "re-zero-grimm-fauzen",
+        "re-zero-ryuzu-bilma",
+        "re-zero-ryuzu-alma",
+        "re-zero-ryuzu-delma",
+        "re-zero-ton",
+        "re-zero-chin",
+        "re-zero-kan"
       ],
       "legendary": [
         "re-zero-annerose-miload"

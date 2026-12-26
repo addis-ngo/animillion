@@ -14,14 +14,19 @@ import {
 } from './lib/gameGlobals';
 import { WorldCanvas, type WorldCanvasHandle } from './components/WorldCanvas';
 import { HeaderHud } from './components/HeaderHud';
-import { SettingsModal } from './components/SettingsModal';
+import { SettingsModal, type SettingsSection } from './components/SettingsModal';
 import { HelpModal } from './components/HelpModal';
 import { AnswersModal } from './components/AnswersModal';
 import { ShareFallbackModal } from './components/ShareFallbackModal';
 import { PromptText } from './components/PromptText';
 import { RamenIcon } from './components/RamenIcon';
 import { RunLogChart } from './components/RunLogChart';
-import { PixelArrowRightIcon, PixelPlayIcon, PixelShareIcon } from './components/PixelIcons';
+import {
+  PixelArrowLeftIcon,
+  PixelArrowRightIcon,
+  PixelPlayIcon,
+  PixelShareIcon,
+} from './components/PixelIcons';
 
 type ViewMode = 'home' | 'play' | 'run' | 'rest' | 'end';
 type ModalKind =
@@ -52,6 +57,9 @@ export function App() {
   const [clockFrac, setClockFrac] = useState(1);
   const [resetText, setResetText] = useState('');
   const [shareCopied, setShareCopied] = useState(false);
+  const [settingsSection, setSettingsSection] = useState<SettingsSection>(() =>
+    new URLSearchParams(window.location.search).has('upgrade') ? 'upgrades' : 'menu'
+  );
   const [modal, setModal] = useState<ModalKind>(() =>
     new URLSearchParams(window.location.search).has('upgrade') ? { type: 'settings' } : null
   );
@@ -107,6 +115,7 @@ export function App() {
   }, []);
 
   const openModal = useCallback((next: ModalKind) => {
+    if (next?.type === 'settings') setSettingsSection('menu');
     setModal(next);
   }, []);
 
@@ -539,7 +548,15 @@ export function App() {
 
   const modalTitle =
     modal?.type === 'settings'
-      ? 'Settings'
+      ? settingsSection === 'characters'
+        ? 'Characters'
+        : settingsSection === 'account'
+          ? 'Account'
+          : settingsSection === 'upgrades'
+            ? 'Upgrades'
+            : settingsSection === 'privacy'
+              ? 'Privacy Policy'
+              : 'Settings'
       : modal?.type === 'help'
         ? 'How to play'
         : modal?.type === 'answers'
@@ -565,6 +582,7 @@ export function App() {
           logoClassName={logoClassName}
           showReset={done && !activeUnlimited}
           resetText={resetText}
+          isUnlimited={activeUnlimited}
         />
 
         <HeaderHud
@@ -598,6 +616,7 @@ export function App() {
                 </h2>
                 <form
                   className="row"
+                  noValidate
                   onSubmit={(e) => {
                     e.preventDefault();
                     if (suggest) {
@@ -612,6 +631,11 @@ export function App() {
                           el.setSelectionRange(replacement.length, replacement.length);
                         }
                       });
+                      return;
+                    }
+                    if (!answerInput.trim()) {
+                      setNoteMsg('Please fill out this field.');
+                      answerRef.current?.focus({ preventScroll: true });
                       return;
                     }
                     void act('answer', answerInput);
@@ -636,7 +660,6 @@ export function App() {
                     autoFocus
                     placeholder="Type an answer…"
                     maxLength={100}
-                    required
                     value={answerInput}
                     onChange={(e) => {
                       setAnswerInput(e.target.value);
@@ -694,9 +717,11 @@ export function App() {
                           {hasScore ? <>&ldquo;{lastRow.name}&rdquo;</> : lastRow.name}
                         </div>
                       </div>
-                      {hasScore && lastRow.tier && (
+                      {hasScore && lastRow.tier ? (
                         <RamenIcon tier={lastRow.tier} size={38} className="res-ramen" />
-                      )}
+                      ) : lastRow.name === "Time's Up" ? (
+                        <RamenIcon tier="miss" size={34} className="res-ramen" />
+                      ) : null}
                       {hasScore && tierLabel && (
                         <span className="res-tape res-tape-top" style={tapeStyle}>
                           {tierLabel}
@@ -725,7 +750,11 @@ export function App() {
               <>
                 {justTimedOut && <p className="timeout-msg">Time&apos;s Up</p>}
                 {rows.length > 0 && (
-                  <RunLogChart rows={rows} tiers={g.tiers} day={gameState?.day} />
+                  <RunLogChart
+                    rows={rows}
+                    tiers={g.tiers}
+                    day={activeUnlimited ? undefined : gameState?.day}
+                  />
                 )}
               </>
             ) : null}
@@ -787,7 +816,13 @@ export function App() {
       <dialog
         ref={dialogRef}
         id="pop"
-        className={modal?.type === 'answers' ? 'answers-pop' : undefined}
+        className={
+          modal?.type === 'answers'
+            ? 'answers-pop'
+            : modal?.type === 'settings' && settingsSection === 'menu'
+              ? 'settings-menu-pop'
+              : undefined
+        }
         onCancel={(e) => {
           e.preventDefault();
           closeModal();
@@ -804,7 +839,19 @@ export function App() {
         {modal && (
           <>
             <div className="spread">
-              <h2>{modalTitle}</h2>
+              <div className="dlg-title-group">
+                {modal.type === 'settings' && settingsSection !== 'menu' && (
+                  <button
+                    type="button"
+                    className="dlg-back-icon"
+                    aria-label="Back to Settings"
+                    onClick={() => setSettingsSection('menu')}
+                  >
+                    <PixelArrowLeftIcon size={12} />
+                  </button>
+                )}
+                <h2>{modalTitle}</h2>
+              </div>
               <button id="close" aria-label="Close" onClick={closeModal}>
                 ×
               </button>
@@ -820,6 +867,8 @@ export function App() {
                 }}
                 runnerId={runnerId}
                 onSelectRunner={changeRunner}
+                section={settingsSection}
+                onSectionChange={setSettingsSection}
               />
             )}
             {modal.type === 'help' && <HelpModal tiers={g.tiers} meters={g.meters} />}

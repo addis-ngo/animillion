@@ -186,12 +186,41 @@ const LEGENDARY_BOWL: string[] = [
   '........................',
 ];
 
+// Miss / Time's Up: Crossed wooden chopsticks (same palette as the ramen bowls).
+const CHOPSTICKS_ONLY: string[] = [
+  '........................',
+  '........................',
+  '..k..................k..',
+  '.kkk................kkk.',
+  '.khjkk............kkjhk.',
+  '.kkhhjkk........kkjhhkk.',
+  '..kkhhjkk......kkjhhkk..',
+  '...kkhhjkk....kkjhhkk...',
+  '....kkhhjkk..kkjhhkk....',
+  '.....kkhhjkkkkjhhkk.....',
+  '......kkhhjkkjhhkk......',
+  '.......kkhhkjhhkk.......',
+  '........kkjhhjkk........',
+  '.......kjhhkkhhjk.......',
+  '......kjhhk..khhjk......',
+  '.....kjhhk....khhjk.....',
+  '....kjhhk......khhjk....',
+  '...kkhhk........khhkk...',
+  '..kkhkk..........kkhkk..',
+  '..khkk............kkhk..',
+  '...kk..............kk...',
+  '........................',
+  '........................',
+  '........................',
+];
+
 const SPRITES: Record<string, string[]> = {
   common: COMMON_CUP,
   uncommon: UNCOMMON_BOWL,
   rare: RARE_BOWL,
   mythic: MYTHIC_BOWL,
   legendary: LEGENDARY_BOWL,
+  miss: CHOPSTICKS_ONLY,
 };
 
 function renderGrid(grid: string[]) {
