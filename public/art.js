@@ -799,7 +799,7 @@ function drawPlfLeague(c,t){
  return true
 }
 function runner(canvas,id,x,y,t,run,colors){
-if(id===2&&colors&&colors.hdDeku)return
+if((id===2&&colors&&colors.hdDeku)||(id===1&&colors&&colors.hdIchigo))return
 ctx=canvas.getContext('2d');ctx.save();ctx.translate(round(x),round(y))
 if(id===1&&drawIchigoSprite(t,run)){ctx.restore();return}
 if(id===2&&drawDekuSprite(t,run)){ctx.restore();return}

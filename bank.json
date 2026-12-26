@@ -324357,6 +324357,20 @@
           "rarity": "common"
         },
         {
+          "name": "Attack on Titan",
+          "aliases": [
+            "AoT",
+            "Shingeki no Kyojin",
+            "SnK"
+          ],
+          "rarity": "common"
+        },
+        {
+          "name": "Vinland Saga",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
           "name": "Ghost in the Shell: Stand Alone Complex",
           "aliases": [],
           "rarity": "uncommon"
@@ -369073,6 +369087,15 @@
           "rarity": "rare"
         },
         {
+          "name": "Yami Sukehiro",
+          "aliases": [
+            "Sukehiro",
+            "Sukehiro Yami",
+            "Yami"
+          ],
+          "rarity": "rare"
+        },
+        {
           "name": "Shiro",
           "aliases": [],
           "rarity": "mythic"
@@ -369106,6 +369129,15 @@
           "aliases": [
             "Kyoraku Shunsui",
             "Shunsui"
+          ],
+          "rarity": "mythic"
+        },
+        {
+          "name": "Magna Swing",
+          "aliases": [
+            "Magna",
+            "Swing",
+            "Swing Magna"
           ],
           "rarity": "mythic"
         },

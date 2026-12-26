@@ -14,7 +14,7 @@ export function CharacterPortrait({ runnerId, size = 96 }: CharacterPortraitProp
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
-    if (runnerId === 2) {
+    if (runnerId === 1 || runnerId === 2) {
       let active = true;
       const img = new Image();
       img.onload = () => {
@@ -25,10 +25,15 @@ export function CharacterPortrait({ runnerId, size = 96 }: CharacterPortraitProp
         if (!tctx) return;
         tctx.clearRect(0, 0, size, size);
         tctx.imageSmoothingEnabled = false;
-        // Crop cleanly around Deku's full green hair, white highlight, face, collar, and fist.
-        tctx.drawImage(img, 2, 0, 36, 36, 0, 0, size, size);
+        if (runnerId === 1) {
+          // Crop cleanly around Ichigo's spiky orange hair, face, collar, and Zangetsu blade.
+          tctx.drawImage(img, 18, 0, 31, 31, 0, 0, size, size);
+        } else {
+          // Crop cleanly around Deku's full green hair, white highlight, face, collar, and fist.
+          tctx.drawImage(img, 2, 0, 36, 36, 0, 0, size, size);
+        }
       };
-      img.src = '/assets/deku-idle.png';
+      img.src = runnerId === 1 ? '/assets/ichigo-idle.png' : '/assets/deku-idle.png';
       return () => {
         active = false;
       };

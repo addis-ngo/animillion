@@ -41,6 +41,10 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
       idle: null,
       run: null,
     });
+    const ichigoImgsRef = useRef<{ idle: HTMLImageElement | null; run: HTMLImageElement | null }>({
+      idle: null,
+      run: null,
+    });
     const bubbleRef = useRef<HTMLDivElement | null>(null);
     const popupsRef = useRef<HTMLDivElement | null>(null);
     const bubbleTimerRef = useRef<{ timer?: number; hideTimer?: number } | null>(null);
@@ -53,16 +57,23 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
     propsRef.current = { runnerId, distance, onFrame };
 
     useEffect(() => {
-      const idle = new Image();
-      idle.onload = () => {
-        dekuImgsRef.current.idle = idle;
+      const load = (src: string, onLoad: (img: HTMLImageElement) => void) => {
+        const img = new Image();
+        img.onload = () => onLoad(img);
+        img.src = src;
       };
-      idle.src = '/assets/deku-idle.png';
-      const run = new Image();
-      run.onload = () => {
-        dekuImgsRef.current.run = run;
-      };
-      run.src = '/assets/deku-run.png';
+      load('/assets/deku-idle.png', (img) => {
+        dekuImgsRef.current.idle = img;
+      });
+      load('/assets/deku-run.png', (img) => {
+        dekuImgsRef.current.run = img;
+      });
+      load('/assets/ichigo-idle.png', (img) => {
+        ichigoImgsRef.current.idle = img;
+      });
+      load('/assets/ichigo-run.png', (img) => {
+        ichigoImgsRef.current.run = img;
+      });
     }, []);
 
     const runnerMetrics = () => {
@@ -357,19 +368,29 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
         }
         c.globalAlpha = 1;
 
-        const isMoving = Boolean(m);
+        const isMoving = Boolean(m && !reversing);
+        const animTime = reversing ? t : runnerTime;
         const dekuCv = dekuCanvasRef.current;
-        const hdIdle = dekuImgsRef.current.idle;
-        const hdRun = dekuImgsRef.current.run;
-        const useHdDeku = Boolean(id === 2 && dekuCv && (isMoving ? hdRun : hdIdle));
+        const hdDekuIdle = dekuImgsRef.current.idle;
+        const hdDekuRun = dekuImgsRef.current.run;
+        const hdIchigoIdle = ichigoImgsRef.current.idle;
+        const hdIchigoRun = ichigoImgsRef.current.run;
+        const useHdDeku = Boolean(id === 2 && dekuCv && (isMoving ? hdDekuRun : hdDekuIdle));
+        const useHdIchigo = Boolean(id === 1 && dekuCv && (isMoving ? hdIchigoRun : hdIchigoIdle));
+        const useHdRunner = useHdDeku || useHdIchigo;
+        const hdFlag = useHdDeku
+          ? ({ hdDeku: '1' } as Record<string, string>)
+          : useHdIchigo
+            ? ({ hdIchigo: '1' } as Record<string, string>)
+            : null;
 
         c.save();
         c.translate(0, sky);
-        g.drawPlayer(canvas, id, runnerTime, isMoving, useHdDeku ? ({ hdDeku: '1' } as Record<string, string>) : null);
+        g.drawPlayer(canvas, id, animTime, isMoving, hdFlag);
         c.restore();
 
         if (dekuCv) {
-          if (useHdDeku) {
+          if (useHdRunner) {
             const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
             const targetW = Math.round(width * dpr);
             const targetH = Math.round(height * dpr);
@@ -386,22 +407,37 @@ export const WorldCanvas = React.forwardRef<WorldCanvasHandle, WorldCanvasProps>
               dc.imageSmoothingEnabled = false;
               const rx = Math.round(w * 0.14) * scale;
               const footY = (sky + 143) * scale;
+              const hdIdle = useHdIchigo ? hdIchigoIdle : hdDekuIdle;
+              const hdRun = useHdIchigo ? hdIchigoRun : hdDekuRun;
               if (isMoving && hdRun) {
-                const fw = 58;
-                const fh = 74;
-                const frame = Math.floor(runnerTime * 12) % 6;
-                const dh = 56 * scale;
+                const fw = useHdIchigo ? 64 : 58;
+                const fh = useHdIchigo ? 69 : 74;
+                const frameCount = useHdIchigo ? 5 : 6;
+                const anchorRatio = useHdIchigo ? 40 / 64 : 0.5;
+                const frame = Math.floor(runnerTime * 12) % frameCount;
+                const dh = (useHdIchigo ? 58 : 56) * scale;
                 const dw = (fw / fh) * dh;
-                dc.drawImage(hdRun, frame * fw, 0, fw, fh, Math.round(rx - dw / 2), Math.round(footY - dh), Math.round(dw), Math.round(dh));
+                dc.drawImage(
+                  hdRun,
+                  frame * fw,
+                  0,
+                  fw,
+                  fh,
+                  Math.round(rx - anchorRatio * dw),
+                  Math.round(footY - dh),
+                  Math.round(dw),
+                  Math.round(dh),
+                );
               } else if (hdIdle) {
-                const dh = 56 * scale;
+                const dh = (useHdIchigo ? 59 : 56) * scale;
                 const dw = (hdIdle.naturalWidth / hdIdle.naturalHeight) * dh;
-                const x0 = Math.round(rx - dw / 2);
+                const anchorRatio = useHdIchigo ? 29 / 63 : 0.5;
+                const x0 = Math.round(rx - anchorRatio * dw);
                 const y0 = Math.round(footY - dh);
-                const lift = Math.sin(runnerTime * 2.8) < 0 ? -Math.max(1, Math.round(dh / hdIdle.naturalHeight)) : 0;
+                const lift = Math.sin(animTime * 2.8) < 0 ? -Math.max(1, Math.round(dh / hdIdle.naturalHeight)) : 0;
                 if (lift) {
-                  // Gentle upper-body breathing bob while keeping both sneakers planted.
-                  const splitSrcY = 46;
+                  // Gentle upper-body breathing bob while keeping both feet planted.
+                  const splitSrcY = useHdIchigo ? 40 : 46;
                   const splitDstY = Math.round((splitSrcY / hdIdle.naturalHeight) * dh);
                   dc.drawImage(
                     hdIdle,
